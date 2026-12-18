@@ -37,6 +37,9 @@ import {
   isWeaponEnhanceEligible,
 } from "../src/.vuepress/data/equipments.ts";
 
+import { createTextConverter } from "../src/.vuepress/plugins/chinese-variant-core.ts";
+import { convertToTraditional } from "../src/.vuepress/plugins/chinese-variant-converter.ts";
+
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const dataset = JSON.parse(
   await readFile(resolve(__dirname, "../src/.vuepress/data/advancements.json"), "utf8"),
@@ -1154,4 +1157,25 @@ test("Advancement player copy hides internal IDs while keeping technical summari
   const sm11 = dataset.nodes.find((n) => n.id === "pld:mission/shen/main/main11");
   assert.match(sm11.requirement, /对应剧情书卷/);
   assert.match(sm11.criteriaSummary, /panling:book_sm11/);
+});
+
+test("Chinese variant converter prioritizes datapack overrides and falls back to offline cn->tw", () => {
+  const custom = createTextConverter(convertToTraditional, {
+    exact: {
+      "新手疗愈丹": "新手治癒靈丹",
+    },
+    phrases: [
+      ["盘灵古域", "盤靈古域特版"],
+      ["盘灵", "盤靈短詞"],
+    ],
+  });
+
+  // 1. 精确匹配优先并保留首尾空白
+  assert.equal(custom("  新手疗愈丹\n"), "  新手治癒靈丹\n");
+  // 2. 词组最长匹配优先，未命中片段回退本地 OpenCC cn->tw
+  assert.equal(custom("欢迎来到盘灵古域攻略站，这里有盘灵装备"), "歡迎來到盤靈古域特版攻略站，這裡有盤靈短詞裝備");
+  // 3. 纯本地 OpenCC 台湾正体转换（含语境消歧）
+  assert.equal(convertToTraditional("里面有着设置、头发与发现"), "裡面有著設置、頭髮與發現");
+  // 4. 非汉字内容原样返回
+  assert.equal(convertToTraditional("/give @p minecraft:diamond_sword 1"), "/give @p minecraft:diamond_sword 1");
 });

@@ -3,6 +3,7 @@ import { computed, onMounted, reactive, ref, watch } from "vue";
 const key = "panling:preferences";
 const tabKey = "VUEPRESS_TAB_STORE";
 export const defaults = {
+  language: "zh-CN" as "zh-CN" | "zh-TW",
   size: "标准",
   spacing: "标准",
   wide: false,
@@ -71,6 +72,7 @@ function loadPreferences() {
     if (typeof saved[name] !== typeof fallback) saved[name] = fallback;
     Object.assign(prefs, { [name]: saved[name] });
   }
+  if (!["zh-CN", "zh-TW"].includes(prefs.language)) prefs.language = defaults.language;
   if (!["小", "标准", "大", "特大"].includes(prefs.size)) prefs.size = defaults.size;
   if (!["紧凑", "标准", "宽松"].includes(prefs.spacing)) prefs.spacing = defaults.spacing;
   if (!Number.isInteger(prefs.level) || prefs.level < 0 || prefs.level > 100) prefs.level = defaults.level;

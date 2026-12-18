@@ -84,6 +84,13 @@ async function reset() {
           <option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option>
         </select>
       </label>
+      <label>
+        <span>文字简繁<small>本地离线转换为繁体中文（台湾正体字形），跳过代码块与游戏指令。</small></span>
+        <select v-model="prefs.language" data-no-zh-convert aria-label="文字简繁">
+          <option value="zh-CN">简体中文</option>
+          <option value="zh-TW">繁體中文</option>
+        </select>
+      </label>
       <label>正文字号
         <select v-model="prefs.size"><option v-for="size in ['小', '标准', '大', '特大']" :key="size">{{ size }}</option></select>
       </label>
