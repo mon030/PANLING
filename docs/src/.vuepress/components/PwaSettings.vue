@@ -5,7 +5,19 @@ import {
   busy, cacheInfo, clearCache, installPrompt, online, registration,
   standalone, status, supported, waiting,
   installed, pack, packAction, removePack, packUpdating, checking, checkUpdate, applyUpdate, updateError,
+  latestVersion, fetchLatestVersion,
 } from "../pwa/client.js";
+
+declare const __APP_COMMIT__: string;
+declare const __APP_COMMIT_FULL__: string;
+
+const REPO_COMMIT_BASE = "https://github.com/mon030/PANLING/commit/";
+const appCommit = typeof __APP_COMMIT__ === "string" ? __APP_COMMIT__ : "";
+const appCommitFull = typeof __APP_COMMIT_FULL__ === "string" ? __APP_COMMIT_FULL__ : "";
+const commitHref = (full: string, short: string) => {
+  const sha = full || short;
+  return /^[0-9a-f]{7,40}$/i.test(sha) ? REPO_COMMIT_BASE + sha : "";
+};
 
 const message = ref("");
 const info = ref({ articles: [] as string[], count: 0 });
@@ -14,7 +26,16 @@ const reload = () => location.reload();
 const downloading = computed(() => pack.value.state === "downloading");
 const locked = computed(() => busy.value || pending.value || checking.value || downloading.value || packUpdating.value);
 const size = computed(() => (pack.value.bytes / 1024 / 1024).toFixed(1));
-onMounted(() => packAction("packStatus"));
+const showPwaVersions = computed(() => standalone.value || installed.value);
+const installedCommit = computed(() => pack.value.commit || appCommit);
+const installedCommitFull = computed(() => pack.value.commitFull || (pack.value.commit ? "" : appCommitFull));
+const hasNewCommit = computed(() =>
+  Boolean(latestVersion.value.commit && installedCommit.value && latestVersion.value.commit !== installedCommit.value),
+);
+onMounted(() => {
+  packAction("packStatus");
+  void fetchLatestVersion();
+});
 
 async function run(action: () => Promise<void>) {
   message.value = "";
@@ -82,6 +103,30 @@ function toggleOffline(event: Event) {
       </div>
       <button v-if="installPrompt && !standalone && !installed" :disabled="pending" type="button" @click="run(install)">安装应用</button>
     </div>
+    <div v-if="appCommit || showPwaVersions" class="version-info">
+      <div class="version-row">
+        <span>当前网页版本</span>
+        <a v-if="commitHref(appCommitFull, appCommit)" :href="commitHref(appCommitFull, appCommit)" target="_blank" rel="noopener noreferrer"><code>{{ appCommit }}</code></a>
+        <code v-else>{{ appCommit || "未知" }}</code>
+      </div>
+      <template v-if="showPwaVersions">
+        <div class="version-row">
+          <span>已安装版本</span>
+          <a v-if="commitHref(installedCommitFull, installedCommit)" :href="commitHref(installedCommitFull, installedCommit)" target="_blank" rel="noopener noreferrer"><code>{{ installedCommit }}</code></a>
+          <code v-else>{{ installedCommit || "未知" }}</code>
+        </div>
+        <div class="version-row">
+          <span>最新版本</span>
+          <span v-if="checking">正在检查…</span>
+          <span v-else-if="latestVersion.commit" class="version-latest">
+            <a v-if="commitHref(latestVersion.commitFull, latestVersion.commit)" :href="commitHref(latestVersion.commitFull, latestVersion.commit)" target="_blank" rel="noopener noreferrer"><code>{{ latestVersion.commit }}</code></a>
+            <code v-else>{{ latestVersion.commit }}</code>
+            <small :class="{ 'is-update': hasNewCommit }">{{ hasNewCommit ? "有新版本" : "已是最新" }}</small>
+          </span>
+          <small v-else>{{ online ? "未获取" : "离线未检查" }}</small>
+        </div>
+      </template>
+    </div>
     <details>
       <summary>如何安装或卸载应用？</summary>
       <p>在 Chrome 或 Edge 中，点击安装按钮或在浏览器菜单中选择「安装应用」。iPhone 和 iPad 请用 Safari 打开本站，选择「分享」→「添加到主屏幕」。</p>
@@ -147,6 +192,30 @@ function toggleOffline(event: Event) {
 }
 .app-info div { flex: 1 1 auto; }
 .app-info img { border-radius: 12px; }
+.version-info {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.7rem 0.9rem;
+  background: var(--vp-c-bg-alt);
+  border-radius: 10px;
+  font-size: 0.92rem;
+}
+.version-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.version-latest {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.version-latest .is-update {
+  color: #b64027;
+  font-weight: 600;
+}
 .actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 .offline-pack { display: grid; gap: 0.5rem; padding: 1rem; background: var(--vp-c-bg-alt); border-radius: 10px; }
 .offline-pack progress { width: 100%; accent-color: #b64027; }

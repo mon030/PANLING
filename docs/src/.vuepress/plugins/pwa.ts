@@ -1,10 +1,18 @@
 import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import type { PluginObject } from "vuepress";
+import { getGitCommit } from "./gitCommit.js";
 
 // 只预存入口与设置页的实际构建依赖。其余攻略和图鉴按访问缓存。
 export default {
   name: "panling-pwa",
+  define() {
+    const gitCommit = getGitCommit();
+    return {
+      __APP_COMMIT__: gitCommit.short,
+      __APP_COMMIT_FULL__: gitCommit.full,
+    };
+  },
   async onGenerated(app) {
     const core = new Set([
       "/", "/other/setting.html", "/manifest.webmanifest",
@@ -107,6 +115,7 @@ export default {
     if (chartSeeds.length) asyncChunks.ChartJS = collectClosure(chartSeeds);
     if (itemCmdSeeds.length) asyncChunks.__itemCommands = collectClosure(itemCmdSeeds);
 
+    const gitCommit = getGitCommit();
     const version = createHash("sha256")
       .update(worker)
       .update(JSON.stringify([...core]))
@@ -114,7 +123,13 @@ export default {
       .update(JSON.stringify(files))
       .digest("hex")
       .slice(0, 12);
-    const pack = { version, bytes, total: Object.keys(files).length };
+    const pack = {
+      version,
+      commit: gitCommit.short,
+      commitFull: gitCommit.full,
+      bytes,
+      total: Object.keys(files).length,
+    };
     await writeFile(app.dir.dest("offline-index.json"), JSON.stringify({ ...pack, files }));
     await writeFile(
       app.dir.dest("service-worker.js"),

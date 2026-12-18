@@ -20,15 +20,37 @@ export const busy = ref(false);
 export const installed = ref(false);
 export const checking = ref(false);
 export const pack = ref({
-  version: "", total: 0, bytes: 0, done: 0, error: "",
+  version: "", commit: "", commitFull: "", total: 0, bytes: 0, done: 0, error: "",
   state: "empty" as "empty" | "downloading" | "ready" | "paused",
+});
+export const latestVersion = ref({
+  version: "", commit: "", commitFull: "",
 });
 export const packUpdating = ref(false);
 export const updateError = ref("");
 
+export async function fetchLatestVersion() {
+  if (import.meta.env.DEV || !online.value) return;
+  try {
+    const res = await fetch("/offline-index.json", { cache: "no-store" });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (typeof data?.version === "string") {
+      latestVersion.value = {
+        version: data.version,
+        commit: typeof data.commit === "string" ? data.commit : "",
+        commitFull: typeof data.commitFull === "string" ? data.commitFull : "",
+      };
+    }
+  } catch {
+    // 忽略离线或临时网络异常
+  }
+}
+
 export function packAction(type: "download" | "pause" | "packStatus") {
   const reg = registration.value;
-  if (!standalone.value || !prefs.offline || !reg?.active) return;
+  if (!prefs.offline || !reg?.active) return;
+  if (type !== "packStatus" && !standalone.value) return;
   if (type === "download" && (!online.value || reg.installing || reg.waiting)) return;
   reg.active.postMessage({ type });
 }
@@ -49,7 +71,7 @@ export async function checkUpdate(manual = false) {
   updateError.value = "";
   lastCheck = Date.now();
   try {
-    await reg.update();
+    await Promise.all([reg.update(), fetchLatestVersion()]);
   } catch {
     updateError.value = "检查更新失败，请稍后重试。";
   } finally {
@@ -159,6 +181,10 @@ function observe(reg: ServiceWorkerRegistration) {
       if (worker.state === "activated") {
         activated = true;
         packAction("packStatus");
+        void fetchLatestVersion();
+      }
+      if (worker.state === "installed") {
+        void fetchLatestVersion();
       }
       updateState();
     });
@@ -182,7 +208,7 @@ async function configure() {
     if (!prefs.offline) {
       if (existing) await existing.unregister();
       registration.value = waiting.value = undefined;
-      pack.value = { ...pack.value, done: 0, state: "empty", error: "" };
+      pack.value = { ...pack.value, version: "", commit: "", commitFull: "", done: 0, state: "empty", error: "" };
       await clearCache(true);
       status.value = "已关闭";
       return;

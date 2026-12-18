@@ -1033,7 +1033,7 @@ test("PWA full offline pack tolerates CDN HTML injection, rejects mismatched/tru
     TextEncoder,
     TextDecoder,
     Uint8Array,
-    PACK: { version: "cf1", bytes: 512, total: 4 },
+    PACK: { version: "cf1", commit: "328c166", commitFull: "328c166b9d0e3684902f2d8a287df9400ca71f05", bytes: 512, total: 4 },
     CORE: ["/", "/other/setting.html"],
     ASYNC: {},
   });
@@ -1050,6 +1050,8 @@ test("PWA full offline pack tolerates CDN HTML injection, rejects mismatched/tru
   await p;
   assert.equal(messages.at(-1)?.state, "ready");
   assert.equal(messages.at(-1)?.done, 4);
+  assert.equal(messages.at(-1)?.commit, "328c166");
+  assert.equal(messages.at(-1)?.commitFull, "328c166b9d0e3684902f2d8a287df9400ca71f05");
 
   // 2. Offline navigation works for both /other/setting.html and Pretty URL /other/setting, with redirected === false
   serverOnline = false;
