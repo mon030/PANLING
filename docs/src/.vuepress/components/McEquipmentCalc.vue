@@ -23,7 +23,10 @@ import {
   RACES,
   TRIAL_OPTIONS,
   WEAPON_ENCHANTS,
+  WEAPON_ENHANCES,
   WEAPON_ITEMS,
+  getWeaponEnhanceMax,
+  isWeaponEnhanceEligible,
   type ArmorItemDef,
   type ArmorSlot,
   type BlessId,
@@ -33,6 +36,7 @@ import {
   type MissionBuffId,
   type RaceId,
   type TrialId,
+  type WeaponEnhanceDef,
   type WeaponItemDef,
 } from "../data/equipments.js";
 
@@ -49,6 +53,7 @@ interface WeaponSlotState {
   itemId: string;
   enchantId: "" | "blade" | "bow" | "alchemy" | "speed" | "knockback";
   enchantLvl: 1 | 2 | 3;
+  enhances: [number, number, number, number];
 }
 
 const job = ref<JobId>("warrior");
@@ -150,10 +155,13 @@ const weaponState = reactive<WeaponSlotState>({
   itemId: "sword6",
   enchantId: "blade",
   enchantLvl: 3,
+  enhances: [0, 0, 0, 0],
 });
 
 const armorById = new Map<string, ArmorItemDef>(ARMOR_ITEMS.map((a) => [a.id, a]));
 const weaponById = new Map<string, WeaponItemDef>(WEAPON_ITEMS.map((w) => [w.id, w]));
+const weaponEnhanceById = new Map<number, WeaponEnhanceDef>(WEAPON_ENHANCES.map((e) => [e.id, e]));
+const ENHANCE_SLOT_LABELS = ["一锻", "二锻", "三锻", "四锻"] as const;
 
 const currentJobMeta = computed(() => JOBS.find((j) => j.id === job.value)!);
 const currentRaceMeta = computed(() => RACES.find((r) => r.id === race.value)!);
@@ -196,6 +204,42 @@ const equippedArmor = computed<Record<ArmorSlot, ArmorItemDef | undefined>>(() =
 }));
 
 const equippedWeapon = computed<WeaponItemDef | undefined>(() => weaponById.get(weaponState.itemId));
+const weaponEnhanceMax = computed(() => getWeaponEnhanceMax(equippedWeapon.value));
+const activeWeaponEnhanceCount = computed(
+  () => weaponState.enhances.slice(0, weaponEnhanceMax.value).filter((id) => id > 0).length,
+);
+const hasActiveWeaponEnhances = computed(() => activeWeaponEnhanceCount.value > 0);
+
+function getWeaponEnhanceOptions(slotIndex: number): WeaponEnhanceDef[] {
+  return WEAPON_ENHANCES.filter((enh) => isWeaponEnhanceEligible(enh, equippedWeapon.value, slotIndex));
+}
+
+function isEnhanceTakenInOtherSlot(id: number, slotIndex: number): boolean {
+  return weaponState.enhances.some((val, idx) => idx !== slotIndex && val === id);
+}
+
+function clearWeaponEnhances() {
+  weaponState.enhances = [0, 0, 0, 0];
+}
+
+function pruneWeaponEnhances() {
+  const w = equippedWeapon.value;
+  const maxSlots = getWeaponEnhanceMax(w);
+  const seen = new Set<number>();
+  for (let i = 0; i < 4; i++) {
+    const id = weaponState.enhances[i];
+    if (!id || i >= maxSlots) {
+      weaponState.enhances[i] = 0;
+      continue;
+    }
+    const enh = weaponEnhanceById.get(id);
+    if (!enh || !isWeaponEnhanceEligible(enh, w, i) || seen.has(id)) {
+      weaponState.enhances[i] = 0;
+    } else {
+      seen.add(id);
+    }
+  }
+}
 
 const availableWeapons = computed(() =>
   WEAPON_ITEMS.filter((w) => w.job === "all" || w.job === job.value),
@@ -294,6 +338,7 @@ function applyPreset(presetId: string) {
       armorState[s.id].honorPrefixId = "";
     }
     weaponState.itemId = "";
+    clearWeaponEnhances();
     return;
   }
   if (!weaponState.itemId) {
@@ -403,6 +448,7 @@ watch(job, (newJob) => {
   if (nw && nw.enchantMax > 0) {
     weaponState.enchantLvl = clampEnchantLvl(nw.enchantMax, weaponState.enchantLvl);
   }
+  pruneWeaponEnhances();
 });
 
 for (const s of ARMOR_SLOTS) {
@@ -427,6 +473,7 @@ watch(
     if (w && w.enchantMax > 0) {
       weaponState.enchantLvl = clampEnchantLvl(w.enchantMax, weaponState.enchantLvl);
     }
+    pruneWeaponEnhances();
   },
 );
 
@@ -446,9 +493,13 @@ interface AggStats {
   speedPowerPct: number;
   weaponBaseAtk: number;
   attackSpeed: number | null;
+  attackSpeedPct: number;
   atkFlat: number;
   atkPct: number;
+  finalAtkFactors: number[];
+  finalAtkAdd: number;
   zfCooldownPct: number;
+  zfConsumeReducePct: number;
 }
 
 function createAgg(): AggStats {
@@ -468,9 +519,13 @@ function createAgg(): AggStats {
     speedPowerPct: 0,
     weaponBaseAtk: 0,
     attackSpeed: null,
+    attackSpeedPct: 0,
     atkFlat: 0,
     atkPct: 0,
+    finalAtkFactors: [],
+    finalAtkAdd: 0,
     zfCooldownPct: 0,
+    zfConsumeReducePct: 0,
   };
 }
 
@@ -491,9 +546,13 @@ function addStatBlock(target: AggStats, s: EquipStatBlock | undefined) {
   if (s.speedPowerPct) target.speedPowerPct += s.speedPowerPct;
   if (s.weaponBaseAtk) target.weaponBaseAtk += s.weaponBaseAtk;
   if (s.attackSpeed != null) target.attackSpeed = s.attackSpeed;
+  if (s.attackSpeedPct) target.attackSpeedPct += s.attackSpeedPct;
   if (s.atkFlat) target.atkFlat += s.atkFlat;
   if (s.atkPct) target.atkPct += s.atkPct;
+  if (s.finalAtkMultPct) target.finalAtkFactors.push(1 + s.finalAtkMultPct / 100);
+  if (s.finalAtkAdd) target.finalAtkAdd += s.finalAtkAdd;
   if (s.zfCooldownPct) target.zfCooldownPct += s.zfCooldownPct;
+  if (s.zfConsumeReducePct) target.zfConsumeReducePct += s.zfConsumeReducePct;
 }
 
 function getArmorBaseStats(slot: ArmorSlot): EquipStatBlock {
@@ -620,6 +679,8 @@ interface ComputedTotals {
   atkFinal: number;
   atkBaseSum: number;
   atkPctSum: number;
+  finalAtkMultPct: number;
+  finalAtkAdd: number;
   attackSpeed: number;
   dps: number;
   critDamage: number;
@@ -632,6 +693,7 @@ interface ComputedTotals {
   kbResistPct: number;
   speedPowerPct: number;
   zfCooldownPct: number;
+  zfConsumeReducePct: number;
   hpScaleAtkBonus: number;
   extraNotes: string[];
 }
@@ -732,6 +794,15 @@ function computeSnapshot(withEnchant: boolean): ComputedTotals {
   const wItem = weaponById.get(weaponState.itemId);
   if (wItem) {
     addStatBlock(agg, wItem.stats);
+    const maxEnh = getWeaponEnhanceMax(wItem);
+    for (let idx = 0; idx < maxEnh; idx++) {
+      const enhId = weaponState.enhances[idx];
+      if (!enhId) continue;
+      const enh = weaponEnhanceById.get(enhId);
+      if (!enh || !isWeaponEnhanceEligible(enh, wItem, idx)) continue;
+      addStatBlock(agg, enh.stats);
+      if (enh.note) extraNotes.push(`武器强化[${enh.name}]：${enh.note}`);
+    }
     if (withEnchant && wItem.enchantMax > 0 && weaponState.enchantId) {
       const wEnc = availableWeaponEnchants.value.find((e) => e.id === weaponState.enchantId);
       const lvl = Math.min(wItem.enchantMax, weaponState.enchantLvl) as 1 | 2 | 3;
@@ -776,8 +847,11 @@ function computeSnapshot(withEnchant: boolean): ComputedTotals {
   // 6. Offense formula
   const innateAtk = job.value === "warrior" ? 1 : 0;
   const atkBaseSum = innateAtk + agg.weaponBaseAtk + agg.atkFlat + hpScaleAtkBonus;
-  const atkFinal = atkBaseSum * (1 + agg.atkPct / 100);
-  const attackSpeed = agg.attackSpeed ?? 4.0;
+  let finalAtkFactor = 1;
+  for (const f of agg.finalAtkFactors) finalAtkFactor *= f;
+  const finalAtkMultPct = (finalAtkFactor - 1) * 100;
+  const atkFinal = atkBaseSum * (1 + agg.atkPct / 100) * finalAtkFactor + agg.finalAtkAdd;
+  const attackSpeed = (agg.attackSpeed ?? 4.0) * (1 + agg.attackSpeedPct / 100);
   const dps = job.value === "warrior" ? atkFinal * attackSpeed : 0;
   const critDamage = job.value === "warrior" ? atkFinal * 1.5 : 0;
   const isCrossbow = wItem?.weaponKind === "crossbow";
@@ -815,6 +889,7 @@ function computeSnapshot(withEnchant: boolean): ComputedTotals {
 
   const kbResistPct = Math.min(100, agg.kbResistPct);
   const zfCooldownPct = Math.min(100, agg.zfCooldownPct);
+  const zfConsumeReducePct = Math.min(100, agg.zfConsumeReducePct);
 
   return {
     baseLevelHp,
@@ -837,6 +912,8 @@ function computeSnapshot(withEnchant: boolean): ComputedTotals {
     atkFinal,
     atkBaseSum,
     atkPctSum: agg.atkPct,
+    finalAtkMultPct,
+    finalAtkAdd: agg.finalAtkAdd,
     attackSpeed,
     dps,
     critDamage,
@@ -849,6 +926,7 @@ function computeSnapshot(withEnchant: boolean): ComputedTotals {
     kbResistPct,
     speedPowerPct: agg.speedPowerPct,
     zfCooldownPct,
+    zfConsumeReducePct,
     hpScaleAtkBonus,
     extraNotes,
   };
@@ -1087,7 +1165,12 @@ const summaryRows = computed<SummaryTableRow[]>(() => {
       enchantText: fmtDelta(atkDiff, "", 2),
       enchantActive: on && Math.abs(atkDiff) >= 0.01,
       finalText: fmtNum(a.atkFinal, 2),
-      detail: `基础 ${fmtNum(a.atkBaseSum, 1)} × (1 + ${fmtNum(a.atkPctSum)}%)${a.hpScaleAtkBonus > 0 ? `（含命脉 +${fmtNum(a.hpScaleAtkBonus)}）` : ""}`,
+      detail: (() => {
+        const parts = [`基础 ${fmtNum(a.atkBaseSum, 1)} × (1 + ${fmtNum(a.atkPctSum)}%)`];
+        if (a.finalAtkMultPct > 0.05) parts.push(`× ${fmtNum(100 + a.finalAtkMultPct)}%`);
+        if (a.finalAtkAdd > 0.05) parts.push(`+ ${fmtNum(a.finalAtkAdd)}`);
+        return `${parts.join(" ")}${a.hpScaleAtkBonus > 0 ? `（含命脉 +${fmtNum(a.hpScaleAtkBonus)}）` : ""}`;
+      })(),
       highlight: true,
     },
   ];
@@ -1122,14 +1205,15 @@ const summaryRows = computed<SummaryTableRow[]>(() => {
   }
 
   if (job.value === "alchemist") {
+    const consumeSuffix = (v: number) => (v > 0 ? ` / 不消耗 ${fmtNum(v)}%` : "");
     rows.push({
       key: "zfcool",
       label: "实效阵法强度 / 冷却",
-      baseText: `${b.zfEffectiveStr} / 冷却 -${fmtNum(b.zfCooldownPct)}%`,
+      baseText: `${b.zfEffectiveStr} / 冷却 -${fmtNum(b.zfCooldownPct)}%${consumeSuffix(b.zfConsumeReducePct)}`,
       enchantText: e.zfEffectiveStr - b.zfEffectiveStr > 0 ? `+${e.zfEffectiveStr - b.zfEffectiveStr}` : "—",
       enchantActive: on && e.zfEffectiveStr - b.zfEffectiveStr > 0,
-      finalText: `${a.zfEffectiveStr} / 冷却 -${fmtNum(a.zfCooldownPct)}%`,
-      detail: "游戏内阵法强度最终向下取整生效；冷却缩减来自丹炉与防具",
+      finalText: `${a.zfEffectiveStr} / 冷却 -${fmtNum(a.zfCooldownPct)}%${consumeSuffix(a.zfConsumeReducePct)}`,
+      detail: "游戏内阵法强度最终向下取整生效；冷却缩减与不消耗率来自丹炉、防具与武器强化",
     });
   }
 
@@ -1162,7 +1246,7 @@ const summaryRows = computed<SummaryTableRow[]>(() => {
       enchantText: "—",
       enchantActive: false,
       finalText: `+${fmtNum(a.speedPowerPct)}%`,
-      detail: "来自六阶传说神器与七星词缀[天权]",
+      detail: "来自六阶传说神器、七星词缀[天权]与武器强化[策略]/[神策]/[如意]",
     },
   );
 
@@ -1188,10 +1272,14 @@ const slotBreakdownRows = computed(() => {
     if (s.kbResistPct) p.push(`抗击退 +${s.kbResistPct}%`);
     if (s.weaponBaseAtk) p.push(`基础攻 +${s.weaponBaseAtk}`);
     if (s.attackSpeed) p.push(`攻速 ${s.attackSpeed}`);
+    if (s.attackSpeedPct) p.push(`攻速 +${s.attackSpeedPct}%`);
     if (s.atkFlat) p.push(`进攻 +${s.atkFlat}`);
     if (s.atkPct) p.push(`进攻 +${s.atkPct}%`);
+    if (s.finalAtkMultPct) p.push(`最终进攻 +${s.finalAtkMultPct}%`);
+    if (s.finalAtkAdd) p.push(`最终进攻 +${s.finalAtkAdd}`);
     if (s.speedPowerPct) p.push(`速度力 +${s.speedPowerPct}%`);
     if (s.zfCooldownPct) p.push(`阵法冷却 -${s.zfCooldownPct}%`);
+    if (s.zfConsumeReducePct) p.push(`阵法不消耗 +${s.zfConsumeReducePct}%`);
     return p.length ? p.join("、") : "无直接面板属性";
   };
 
@@ -1277,11 +1365,25 @@ const slotBreakdownRows = computed(() => {
       const l = enc?.levels.find((x) => x.lvl === Math.min(w.enchantMax, weaponState.enchantLvl));
       enchStr = l ? `[${l.label}] ${l.summary}` : "无";
     }
+    let statsStr = describeStats(w.stats);
+    const activeEnhParts: string[] = [];
+    const maxEnh = getWeaponEnhanceMax(w);
+    for (let idx = 0; idx < maxEnh; idx++) {
+      const enhId = weaponState.enhances[idx];
+      if (!enhId) continue;
+      const enh = weaponEnhanceById.get(enhId);
+      if (enh && isWeaponEnhanceEligible(enh, w, idx)) {
+        activeEnhParts.push(`[${enh.name}] ${enh.summary}`);
+      }
+    }
+    if (activeEnhParts.length) {
+      statsStr += `；强化：${activeEnhParts.join("、")}`;
+    }
     list.push({
       slotLabel: "主手武器",
       name: w.name,
       url: w.url,
-      statsText: describeStats(w.stats),
+      statsText: statsStr,
       enchantText: enchStr,
     });
   }
@@ -1458,8 +1560,8 @@ const ENCHANT_LEVEL_LABELS: Record<1 | 2 | 3, string> = { 1: "壹级", 2: "贰�
           :slot-styles="viewerSlotStyles"
           :held-weapon="viewerHeldWeapon"
           :hide-toggles="true"
-          :width="224"
-          :height="282"
+          :width="232"
+          :height="320"
           label="3D 穿戴"
         />
       </div>
@@ -1649,6 +1751,61 @@ const ENCHANT_LEVEL_LABELS: Record<1 | 2 | 3, string> = { 1: "壹级", 2: "贰�
               </template>
             </div>
           </div>
+
+          <div v-if="equippedWeapon" class="mc-equip-slot__weapon-enhances">
+            <div class="mc-equip-slot__enhance-head">
+              <span class="mc-equip-slot__sub-label">强化特性</span>
+              <span v-if="weaponEnhanceMax === 0" class="mc-equip-slot__muted">不可强化</span>
+              <template v-else>
+                <span class="mc-equip-slot__muted">
+                  {{
+                    activeWeaponEnhanceCount > 0
+                      ? `已选 ${activeWeaponEnhanceCount}/${weaponEnhanceMax} 锻`
+                      : `上限 ${weaponEnhanceMax} 锻`
+                  }}
+                </span>
+                <div class="mc-equip-slot__enhance-actions">
+                  <RouterLink to="/equipments/weapon/enhance_affixes.html" class="mc-equip-slot__enhance-link">
+                    词条表 ↗
+                  </RouterLink>
+                  <button
+                    v-if="hasActiveWeaponEnhances"
+                    type="button"
+                    class="mc-equip-slot__enhance-clear"
+                    @click="clearWeaponEnhances"
+                  >
+                    清空
+                  </button>
+                </div>
+              </template>
+            </div>
+            <div v-if="weaponEnhanceMax > 0" class="mc-equip-slot__enhance-grid">
+              <div
+                v-for="slotIdx in weaponEnhanceMax"
+                :key="slotIdx"
+                class="mc-equip-slot__enhance-item"
+              >
+                <span class="mc-equip-slot__enhance-tag" :class="{ 'is-red': slotIdx === 4 }">
+                  {{ ENHANCE_SLOT_LABELS[slotIdx - 1] }}
+                </span>
+                <select
+                  v-model.number="weaponState.enhances[slotIdx - 1]"
+                  class="mc-equip-calc__select is-compact mc-equip-slot__enhance-select"
+                  :aria-label="`武器${ENHANCE_SLOT_LABELS[slotIdx - 1]}强化特性`"
+                >
+                  <option :value="0">无特性</option>
+                  <option
+                    v-for="enh in getWeaponEnhanceOptions(slotIdx - 1)"
+                    :key="enh.id"
+                    :value="enh.id"
+                    :disabled="isEnhanceTakenInOtherSlot(enh.id, slotIdx - 1)"
+                  >
+                    {{ enh.rarity === "red" ? "★ " : "" }}[{{ enh.name }}] {{ enh.summary }}
+                  </option>
+                </select>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -1753,6 +1910,9 @@ const ENCHANT_LEVEL_LABELS: Record<1 | 2 | 3, string> = { 1: "壹级", 2: "贰�
           <div class="mc-equip-hud__tags">
             <span class="mc-equip-hud__atk-tag">
               基础 {{ fmtNum(activeTotals.atkBaseSum, 1) }} × {{ fmtNum(100 + activeTotals.atkPctSum) }}%
+            </span>
+            <span v-if="activeTotals.finalAtkMultPct > 0.05 || activeTotals.finalAtkAdd > 0.05" class="mc-equip-hud__atk-tag">
+              强化{{ activeTotals.finalAtkMultPct > 0.05 ? ` ×${fmtNum(100 + activeTotals.finalAtkMultPct)}%` : "" }}{{ activeTotals.finalAtkAdd > 0.05 ? ` +${fmtNum(activeTotals.finalAtkAdd)}` : "" }}
             </span>
             <span v-if="job === 'warrior'" class="mc-equip-hud__atk-tag">
               攻速 {{ fmtNum(activeTotals.attackSpeed, 1) }}
@@ -2154,8 +2314,19 @@ const ENCHANT_LEVEL_LABELS: Record<1 | 2 | 3, string> = { 1: "壹级", 2: "贰�
     :deep(.mc-armor-viewer) {
       margin-block: 0;
       width: 100%;
-      justify-content: space-between;
       background: var(--vp-c-bg-elv, #fff);
+    }
+
+    :deep(.mc-armor-viewer__stage) {
+      flex: 1 1 auto;
+      width: 100% !important;
+      height: auto !important;
+      min-height: 320px;
+    }
+
+    :deep(.mc-armor-viewer__panel) {
+      padding-top: 8px;
+      border-top: 1px dashed var(--vp-c-divider, #e2e2e3);
     }
   }
 
@@ -2171,6 +2342,10 @@ const ENCHANT_LEVEL_LABELS: Record<1 | 2 | 3, string> = { 1: "壹级", 2: "贰�
 
     &__viewer :deep(.mc-armor-viewer) {
       width: auto;
+    }
+
+    &__viewer :deep(.mc-armor-viewer__stage) {
+      min-height: 280px;
     }
   }
 }
@@ -2330,6 +2505,95 @@ const ENCHANT_LEVEL_LABELS: Record<1 | 2 | 3, string> = { 1: "壹级", 2: "贰�
 
   &__weapon-ench {
     min-width: 0;
+  }
+
+  &__weapon-enhances {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 2px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--vp-c-divider, #e2e2e3);
+  }
+
+  &__enhance-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+  }
+
+  &__enhance-actions {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__enhance-link {
+    font-size: 11px;
+    color: var(--vp-c-text-mute, #666);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--vp-c-accent, tomato);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+  }
+
+  &__enhance-clear {
+    padding: 1px 7px;
+    border: 1px solid var(--vp-c-border, #c2c2c4);
+    border-radius: 5px;
+    background: var(--vp-c-bg-alt, #f6f6f7);
+    color: var(--vp-c-text-mute, #666);
+    font-size: 11px;
+    cursor: pointer;
+
+    &:hover {
+      border-color: var(--vp-c-accent, tomato);
+      color: var(--vp-c-accent, tomato);
+    }
+  }
+
+  &__enhance-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 10px;
+
+    @media (max-width: 560px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__enhance-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  &__enhance-tag {
+    flex-shrink: 0;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    background: color-mix(in srgb, #d97706 14%, transparent);
+    color: #b45309;
+
+    &.is-red {
+      background: color-mix(in srgb, #dc2626 14%, transparent);
+      color: #dc2626;
+    }
+  }
+
+  &__enhance-select {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 100%;
+    text-overflow: ellipsis;
   }
 
   &__head {
@@ -2917,6 +3181,14 @@ const ENCHANT_LEVEL_LABELS: Record<1 | 2 | 3, string> = { 1: "壹级", 2: "贰�
 
   .mc-equip-set-card__tag {
     color: #82e6a2;
+  }
+
+  .mc-equip-slot__enhance-tag {
+    color: #fbbf24;
+
+    &.is-red {
+      color: #f87171;
+    }
   }
 }
 </style>

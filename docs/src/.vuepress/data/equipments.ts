@@ -50,8 +50,16 @@ export interface EquipStatBlock {
   atkFlat?: number;
   /** 进攻属性 +% (multiply_base) */
   atkPct?: number;
+  /** 最终进攻乘区 +% (multiply，如六阶四锻[斗战]/[落日]/[初合一]) */
+  finalAtkMultPct?: number;
+  /** 最终进攻固定加成 +X (final_add，如[力击]/[破击]/[神击]/[张弓]/[满弓]/[满月]/[初法]/[源法]/[神法]) */
+  finalAtkAdd?: number;
+  /** 近战攻击速度 +% (Operation 1，如[灵巧] +20%、[神巧] +50%) */
+  attackSpeedPct?: number;
   /** 阵法冷却缩减 +% */
   zfCooldownPct?: number;
+  /** 阵法不消耗率 +% (如[节俭]/[节流]/[应五行]) */
+  zfConsumeReducePct?: number;
 }
 
 export interface LegendAwakeTier {
@@ -123,6 +131,23 @@ export interface WeaponEnchantDef {
     jobOnly?: JobId;
     stats: EquipStatBlock;
   }[];
+}
+
+export interface WeaponEnhanceDef {
+  id: number;
+  name: string;
+  summary: string;
+  tierMin: number;
+  tierMax: number;
+  jobs: JobId[];
+  /** 需要区分弓/弩或排除弓时限定武器类型 */
+  weaponKinds?: WeaponKind[];
+  /** 仅限六阶第 4 锻槽位（红色专属特性） */
+  slot4Only?: boolean;
+  rarity: "gold" | "red";
+  weight: number;
+  stats: EquipStatBlock;
+  note?: string;
 }
 
 export interface LegendPrefixDef {
@@ -427,6 +452,81 @@ export const WEAPON_ENCHANTS: WeaponEnchantDef[] = [
     ],
   },
 ];
+
+export const WEAPON_ENHANCES: WeaponEnhanceDef[] = [
+  // 六阶四锻专属红色特性（36–41）
+  { id: 36, name: "斗战", summary: "最终近战伤害 +20%", tierMin: 6, tierMax: 6, jobs: ["warrior"], slot4Only: true, rarity: "red", weight: 1, stats: { finalAtkMultPct: 20 } },
+  { id: 41, name: "如意", summary: "武器技冷却缩减 +30%", tierMin: 6, tierMax: 6, jobs: ["warrior"], slot4Only: true, rarity: "red", weight: 1, stats: { speedPowerPct: 30 } },
+  { id: 37, name: "落日", summary: "最终箭矢强度 +20%", tierMin: 6, tierMax: 6, jobs: ["archer"], slot4Only: true, rarity: "red", weight: 1, stats: { finalAtkMultPct: 20 } },
+  { id: 38, name: "杀气箭", summary: "基础箭矢强度 +2，箭支不再消耗", tierMin: 6, tierMax: 6, jobs: ["archer"], slot4Only: true, rarity: "red", weight: 1, stats: { atkFlat: 2 }, note: "箭支不再消耗（无限）" },
+  { id: 39, name: "初合一", summary: "最终阵法强度 +20%", tierMin: 6, tierMax: 6, jobs: ["alchemist"], slot4Only: true, rarity: "red", weight: 1, stats: { finalAtkMultPct: 20 } },
+  { id: 40, name: "应五行", summary: "阵法不消耗率 +20%", tierMin: 6, tierMax: 6, jobs: ["alchemist"], slot4Only: true, rarity: "red", weight: 1, stats: { zfConsumeReducePct: 20 } },
+  // 战士专属特性（1–11）
+  { id: 1, name: "力击", summary: "近战额外伤害 +1.5", tierMin: 2, tierMax: 6, jobs: ["warrior"], rarity: "gold", weight: 3, stats: { finalAtkAdd: 1.5 } },
+  { id: 2, name: "破击", summary: "近战额外伤害 +3", tierMin: 4, tierMax: 6, jobs: ["warrior"], rarity: "gold", weight: 2, stats: { finalAtkAdd: 3 } },
+  { id: 3, name: "神击", summary: "近战额外伤害 +4.5", tierMin: 6, tierMax: 6, jobs: ["warrior"], rarity: "gold", weight: 1, stats: { finalAtkAdd: 4.5 } },
+  { id: 4, name: "灵巧", summary: "近战攻速 +20%", tierMin: 2, tierMax: 3, jobs: ["warrior"], rarity: "gold", weight: 3, stats: { attackSpeedPct: 20 } },
+  { id: 5, name: "神巧", summary: "近战攻速 +50%（文本称无冷却）", tierMin: 4, tierMax: 6, jobs: ["warrior"], rarity: "gold", weight: 2, stats: { attackSpeedPct: 50 }, note: "数据包实测提供近战攻速 +50%" },
+  { id: 6, name: "镇邪", summary: "对死气生物额外 +2.5 伤害", tierMin: 2, tierMax: 3, jobs: ["warrior"], rarity: "gold", weight: 3, stats: {}, note: "对死气生物近战额外 +2.5 伤害（亡灵杀手 I）" },
+  { id: 7, name: "破邪", summary: "对死气生物额外 +5 伤害", tierMin: 4, tierMax: 5, jobs: ["warrior"], rarity: "gold", weight: 2, stats: {}, note: "对死气生物近战额外 +5 伤害（亡灵杀手 II）" },
+  { id: 8, name: "无邪", summary: "对死气生物额外 +7.5 伤害", tierMin: 6, tierMax: 6, jobs: ["warrior"], rarity: "gold", weight: 1, stats: {}, note: "对死气生物近战额外 +7.5 伤害（亡灵杀手 III）" },
+  { id: 9, name: "斩击", summary: "对节肢生物额外 +2.5 伤害", tierMin: 2, tierMax: 3, jobs: ["warrior"], rarity: "gold", weight: 3, stats: {}, note: "对节肢生物近战额外 +2.5 伤害（节肢杀手 I）" },
+  { id: 10, name: "斩断", summary: "对节肢生物额外 +5 伤害", tierMin: 4, tierMax: 5, jobs: ["warrior"], rarity: "gold", weight: 2, stats: {}, note: "对节肢生物近战额外 +5 伤害（节肢杀手 II）" },
+  { id: 11, name: "斩灭", summary: "对节肢生物额外 +7.5 伤害", tierMin: 6, tierMax: 6, jobs: ["warrior"], rarity: "gold", weight: 1, stats: {}, note: "对节肢生物近战额外 +7.5 伤害（节肢杀手 III）" },
+  // 弓箭手专属特性（12–19, 33–35）
+  { id: 12, name: "张弓", summary: "最终箭矢强度 +1", tierMin: 2, tierMax: 6, jobs: ["archer"], rarity: "gold", weight: 3, stats: { finalAtkAdd: 1 } },
+  { id: 13, name: "满弓", summary: "最终箭矢强度 +2", tierMin: 4, tierMax: 6, jobs: ["archer"], rarity: "gold", weight: 2, stats: { finalAtkAdd: 2 } },
+  { id: 14, name: "满月", summary: "最终箭矢强度 +3", tierMin: 6, tierMax: 6, jobs: ["archer"], rarity: "gold", weight: 1, stats: { finalAtkAdd: 3 } },
+  { id: 15, name: "穿透", summary: "箭矢额外穿透 1 个目标", tierMin: 2, tierMax: 3, jobs: ["archer"], rarity: "gold", weight: 3, stats: {}, note: "箭矢额外穿透 1 个目标" },
+  { id: 16, name: "破穿", summary: "箭矢额外穿透 2 个目标", tierMin: 4, tierMax: 6, jobs: ["archer"], rarity: "gold", weight: 2, stats: {}, note: "箭矢额外穿透 2 个目标" },
+  { id: 17, name: "破天", summary: "箭矢额外穿透 3 个目标", tierMin: 6, tierMax: 6, jobs: ["archer"], rarity: "gold", weight: 1, stats: {}, note: "箭矢额外穿透 3 个目标" },
+  { id: 18, name: "重整", summary: "装填时间 -0.25 秒", tierMin: 2, tierMax: 5, jobs: ["archer"], weaponKinds: ["crossbow"], rarity: "gold", weight: 3, stats: {}, note: "弩装填时间降低 0.25 秒（快速装填 III）" },
+  { id: 19, name: "精准", summary: "满弦箭附带额外暴击伤害", tierMin: 2, tierMax: 6, jobs: ["archer"], weaponKinds: ["bow"], rarity: "gold", weight: 3, stats: {}, note: "满弦弓箭解锁额外暴击伤害" },
+  { id: 33, name: "力矢", summary: "箭矢击退力增加", tierMin: 2, tierMax: 3, jobs: ["archer"], weaponKinds: ["bow"], rarity: "gold", weight: 3, stats: {}, note: "箭矢击退力增加（冲击 I）" },
+  { id: 34, name: "强矢", summary: "箭矢强力击退怪物", tierMin: 4, tierMax: 6, jobs: ["archer"], weaponKinds: ["bow"], rarity: "gold", weight: 3, stats: {}, note: "箭矢强力击退怪物（冲击 II）" },
+  { id: 35, name: "火矢", summary: "箭矢附加点火效果", tierMin: 2, tierMax: 6, jobs: ["archer"], weaponKinds: ["bow"], rarity: "gold", weight: 3, stats: {}, note: "箭矢附加点火效果（火矢）" },
+  // 炼丹师专属特性（20–26, 42）
+  { id: 20, name: "初法", summary: "最终阵法强度 +1", tierMin: 4, tierMax: 6, jobs: ["alchemist"], rarity: "gold", weight: 3, stats: { finalAtkAdd: 1 } },
+  { id: 21, name: "源法", summary: "最终阵法强度 +2", tierMin: 5, tierMax: 6, jobs: ["alchemist"], rarity: "gold", weight: 2, stats: { finalAtkAdd: 2 } },
+  { id: 22, name: "神法", summary: "最终阵法强度 +3", tierMin: 6, tierMax: 6, jobs: ["alchemist"], rarity: "gold", weight: 1, stats: { finalAtkAdd: 3 } },
+  { id: 23, name: "回流", summary: "阵法冷却缩减 +5%", tierMin: 4, tierMax: 6, jobs: ["alchemist"], rarity: "gold", weight: 3, stats: { zfCooldownPct: 5 } },
+  { id: 24, name: "轮转", summary: "阵法冷却缩减 +10%", tierMin: 5, tierMax: 6, jobs: ["alchemist"], rarity: "gold", weight: 2, stats: { zfCooldownPct: 10 } },
+  { id: 42, name: "万法", summary: "阵法冷却缩减 +15%", tierMin: 6, tierMax: 6, jobs: ["alchemist"], rarity: "gold", weight: 1, stats: { zfCooldownPct: 15 } },
+  { id: 25, name: "节俭", summary: "阵法不消耗率 +5%", tierMin: 4, tierMax: 6, jobs: ["alchemist"], rarity: "gold", weight: 3, stats: { zfConsumeReducePct: 5 } },
+  { id: 26, name: "节流", summary: "阵法不消耗率 +10%", tierMin: 5, tierMax: 6, jobs: ["alchemist"], rarity: "gold", weight: 2, stats: { zfConsumeReducePct: 10 } },
+  // 跨职业通用特性（27–32）
+  { id: 27, name: "策略", summary: "武器技冷却缩减 +5%", tierMin: 2, tierMax: 6, jobs: ["warrior", "archer"], rarity: "gold", weight: 3, stats: { speedPowerPct: 5 } },
+  { id: 28, name: "神策", summary: "武器技冷却缩减 +10%", tierMin: 4, tierMax: 6, jobs: ["warrior", "archer"], rarity: "gold", weight: 2, stats: { speedPowerPct: 10 } },
+  { id: 29, name: "附炎", summary: "近战附加点火效果", tierMin: 2, tierMax: 3, jobs: ["warrior", "archer", "alchemist"], weaponKinds: ["sword", "axe", "crossbow", "furnace"], rarity: "gold", weight: 3, stats: {}, note: "近战攻击附加点火（火焰附加 I）" },
+  { id: 30, name: "炎袭", summary: "近战附加长点火效果", tierMin: 4, tierMax: 6, jobs: ["warrior", "archer", "alchemist"], rarity: "gold", weight: 2, stats: {}, note: "近战攻击附加长点火（火焰附加 II）" },
+  { id: 31, name: "强力", summary: "近战击退力增加", tierMin: 2, tierMax: 3, jobs: ["warrior", "archer", "alchemist"], weaponKinds: ["sword", "axe", "crossbow", "furnace"], rarity: "gold", weight: 3, stats: {}, note: "近战攻击击退力增加（击退 I）" },
+  { id: 32, name: "强击", summary: "近战强力击退怪物", tierMin: 4, tierMax: 6, jobs: ["warrior", "archer", "alchemist"], weaponKinds: ["sword", "axe", "crossbow", "furnace"], rarity: "gold", weight: 2, stats: {}, note: "近战攻击强力击退怪物（击退 II）" },
+];
+
+export function getWeaponEnhanceMax(weapon: WeaponItemDef | undefined): number {
+  if (!weapon) return 0;
+  if (weapon.tier <= 1 || weapon.id === "furnace3") return 0;
+  if (weapon.id === "furnace4") return 2;
+  if (weapon.tier === 2) return 1;
+  if (weapon.tier === 3) return 2;
+  if (weapon.tier === 4 || weapon.tier === 5) return 3;
+  return 4;
+}
+
+export function isWeaponEnhanceEligible(
+  enhance: WeaponEnhanceDef,
+  weapon: WeaponItemDef | undefined,
+  slotIndex: number,
+): boolean {
+  if (!weapon) return false;
+  const maxSlots = getWeaponEnhanceMax(weapon);
+  if (slotIndex < 0 || slotIndex >= maxSlots) return false;
+  if (weapon.job === "all" || !enhance.jobs.includes(weapon.job)) return false;
+  if (weapon.tier < enhance.tierMin || weapon.tier > enhance.tierMax) return false;
+  if (enhance.weaponKinds && !enhance.weaponKinds.includes(weapon.weaponKind)) return false;
+  if (enhance.slot4Only && slotIndex !== 3) return false;
+  return true;
+}
 
 export const LEGEND_PREFIXES: LegendPrefixDef[] = [
   { id: "legend_0", name: "天枢", summary: "护甲韧性 +2", stats: { toughness: 2 } },

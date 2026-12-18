@@ -61,6 +61,10 @@
     "icon": "/assets/panling/panling/textures/item/bow2.png",
     "name": "青铜弓[狙击]"
   },
+  "/equipments/weapon/archer/bow6.html": {
+    "icon": "/assets/panling/panling/textures/item/bow6.png",
+    "name": "逐日"
+  },
   "/equipments/weapon/archer/crossbow2.html": {
     "icon": "/assets/panling/panling/textures/item/crossbow2.png",
     "name": "黑铁弩[游侠]"
@@ -80,6 +84,10 @@
   "/equipments/weapon/warrior/sword2.html": {
     "icon": "/assets/panling/panling/textures/item/sword2.png",
     "name": "青铜剑[金钟]"
+  },
+  "/equipments/weapon/warrior/sword6.html": {
+    "icon": "/assets/panling/panling/textures/item/stick2.png",
+    "name": "如意金箍棒"
   },
   "/items/common/acorep/": {
     "name": "装备核心图鉴"

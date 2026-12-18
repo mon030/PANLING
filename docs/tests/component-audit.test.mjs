@@ -29,7 +29,13 @@ import {
   matchEquipmentPreset,
   remapLoadoutForJob,
 } from "../src/.vuepress/components/equipmentPresetUtils.ts";
-import { ARMOR_ITEMS, WEAPON_ITEMS } from "../src/.vuepress/data/equipments.ts";
+import {
+  ARMOR_ITEMS,
+  WEAPON_ENHANCES,
+  WEAPON_ITEMS,
+  getWeaponEnhanceMax,
+  isWeaponEnhanceEligible,
+} from "../src/.vuepress/data/equipments.ts";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const dataset = JSON.parse(
@@ -904,4 +910,40 @@ test("P2-09: PWA Service Worker migrates on-demand cached articles + async compo
   assert.equal(await caches.has("panling-wiki-full-late"), true);
   const stillServedFromOldPack = await swLate.fetchNavigate("/");
   assert.equal(stillServedFromOldPack.status, 200);
+});
+
+test("Weapon enhance affixes cover all 42 IDs and enforce slot/tier/branch rules", () => {
+  const ids = WEAPON_ENHANCES.map((e) => e.id).sort((a, b) => a - b);
+  assert.equal(ids.length, 42);
+  assert.deepEqual(ids, Array.from({ length: 42 }, (_, i) => i + 1));
+
+  assert.equal(getWeaponEnhanceMax(weaponById.get("sword1")), 0);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("dagger")), 0);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("furnace3")), 0);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("sword2")), 1);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("sword3")), 2);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("furnace4")), 2);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("sword4")), 3);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("furnace5")), 3);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("sword6")), 4);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("bow6")), 4);
+  assert.equal(getWeaponEnhanceMax(weaponById.get("furnace6")), 4);
+
+  const byId = new Map(WEAPON_ENHANCES.map((e) => [e.id, e]));
+  const bow6 = weaponById.get("bow6");
+  const bow5 = weaponById.get("bow5");
+  const crossbow5 = weaponById.get("crossbow5");
+  const sword6 = weaponById.get("sword6");
+
+  // 杀气箭 (#38): only bow6 slot 4 (index 3)
+  assert.equal(isWeaponEnhanceEligible(byId.get(38), bow6, 3), true);
+  assert.equal(isWeaponEnhanceEligible(byId.get(38), bow6, 2), false);
+  assert.equal(isWeaponEnhanceEligible(byId.get(38), bow5, 2), false);
+  assert.equal(isWeaponEnhanceEligible(byId.get(38), sword6, 3), false);
+
+  // 重整 (#18) crossbow-only vs 精准 (#19) bow-only
+  assert.equal(isWeaponEnhanceEligible(byId.get(18), crossbow5, 0), true);
+  assert.equal(isWeaponEnhanceEligible(byId.get(18), bow5, 0), false);
+  assert.equal(isWeaponEnhanceEligible(byId.get(19), bow6, 0), true);
+  assert.equal(isWeaponEnhanceEligible(byId.get(19), crossbow5, 0), false);
 });
