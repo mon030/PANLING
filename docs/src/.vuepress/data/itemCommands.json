@@ -2653,6 +2653,15 @@
       "itemId": "panling:fish"
     }
   ],
+  "fishing_rod0": [
+    {
+      "name": "顾小汉的旧钓竿",
+      "base": "minecraft:fishing_rod",
+      "source": "functions/npcs/north/northtong.mcfunction",
+      "command": "/give @s minecraft:fishing_rod{HideFlags:1,id:\"panling:fishing_rod0\",display:{Name:'{\"translate\":\"pl.item.name.fishing_rod0\"}',Lore:['{\"translate\":\"pl.item.lore.fishing_rod0a\"}','{\"translate\":\"pl.item.lore.fishing_rod0b\"}']},Enchantments:[{id:\"lure\",lvl:1},{id:\"luck_of_the_sea\",lvl:1}]} 1",
+      "itemId": "panling:fishing_rod0"
+    }
+  ],
   "fishing_rod1": [
     {
       "name": "一般钓竿",
@@ -3762,6 +3771,24 @@
       "source": "functions/system/honor_shop/item9.mcfunction",
       "command": "/give @s minecraft:player_head{SkullOwner:{Id:[I;260497508,-338736586,-1333673891,-1422241753],Properties:{textures:[{Value: \"eyJ0aW1lc3RhbXAiOjE0MTEyODYxMjYzMjIsInByb2ZpbGVJZCI6IjViYjE5ZjBjNDBjNjQzMmZhMGY0NTQyZDAzY2YzZGNjIiwicHJvZmlsZU5hbWUiOiJBdWRpYWNlMDgwOSIsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jMTlmYzlhZTM3YmZkMTNlY2I5ZmNkMmJlNWYxOWRhZjkzOWI2OTA2ZjU5NjU3NmFlYWU1M2QxYjE1NGRlYiJ9fX0=\"}]}},id:\"panling:honor_head\",type:9,enchanted:0,display:{Name:'[{\"translate\":\"pl.item.name.honor_head9\"}]',Lore:['{\"translate\":\"pl.item.lore.honor_heads\"}','{\"translate\":\"pl.item.lore.honor_head9a\"}','{\"translate\":\"pl.item.lore.honor_head9b\"}','{\"translate\":\"\"}','{\"translate\":\"pl.item.lore.honor_head_can_enchant\"}']}} 1",
       "itemId": "panling:honor_head"
+    }
+  ],
+  "housekey_earth": [
+    {
+      "name": "城东坤府的钥匙",
+      "base": "minecraft:black_dye",
+      "source": "functions/system/honor_shop/item23.mcfunction",
+      "command": "/give @s minecraft:black_dye{id:\"panling:housekey_earth\",display:{Name:'{\"text\":\"§b城东坤府的钥匙\"}',Lore:['{\"translate\":\"pl.item.lore.housekeya\"}','{\"translate\":\"pl.item.lore.housekeyb\"}']}} 1",
+      "itemId": "panling:housekey_earth"
+    }
+  ],
+  "housekey_sky": [
+    {
+      "name": "城东乾府的钥匙",
+      "base": "minecraft:black_dye",
+      "source": "functions/system/honor_shop/item22.mcfunction",
+      "command": "/give @s minecraft:black_dye{id:\"panling:housekey_sky\",display:{Name:'{\"text\":\"§b城东乾府的钥匙\"}',Lore:['{\"translate\":\"pl.item.lore.housekeya\"}','{\"translate\":\"pl.item.lore.housekeyb\"}']}} 1",
+      "itemId": "panling:housekey_sky"
     }
   ],
   "hsw": [

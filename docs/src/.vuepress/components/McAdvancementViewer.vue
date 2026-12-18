@@ -2,7 +2,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from "vue";
 import rawDataset from "../data/advancements.json";
 import { hdTexture } from "../hdTextures.js";
-import { prefs, readTabs, saveTabs } from "../preferences.js";
+import { prefs, readTabs, saveTabs, useAdvancedTips } from "../preferences.js";
 import McAdvFrame from "./McAdvFrame.vue";
 import McFormattedText from "./McFormattedText.vue";
 import {
@@ -45,6 +45,7 @@ import {
 } from "./advancementUtils.js";
 
 const dataset = rawDataset as AdvancementDataset;
+const advancedTips = useAdvancedTips();
 
 const mounted = ref(false);
 const selectedRace = ref<string>("ren");
@@ -243,7 +244,9 @@ const filteredTableNodes = computed(() => {
     if (statusFilter.value === "todo" && isDone(n.id)) return false;
     if (statusFilter.value === "custom" && !n.custom) return false;
     if (q) {
-      const hay = `${stripMcText(n.title)} ${stripMcText(n.description)} ${n.requirement} ${n.id}`.toLowerCase();
+      const hay = advancedTips.value
+        ? `${stripMcText(n.title)} ${stripMcText(n.description)} ${n.requirement} ${n.id} ${n.criteriaSummary ?? ""}`.toLowerCase()
+        : `${stripMcText(n.title)} ${stripMcText(n.description)} ${n.requirement}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -253,16 +256,20 @@ const filteredTableNodes = computed(() => {
 const filteredToastIcons = computed(() => {
   const q = toastIconSearch.value.trim().toLowerCase();
   if (!q) return dataset.iconCatalog;
-  return dataset.iconCatalog.filter(
-    (ic) => ic.label.toLowerCase().includes(q) || ic.item.toLowerCase().includes(q),
+  return dataset.iconCatalog.filter((ic) =>
+    advancedTips.value
+      ? ic.label.toLowerCase().includes(q) || ic.item.toLowerCase().includes(q)
+      : ic.label.toLowerCase().includes(q),
   );
 });
 
 const filteredEditorIcons = computed(() => {
   const q = editorIconSearch.value.trim().toLowerCase();
   if (!q) return dataset.iconCatalog;
-  return dataset.iconCatalog.filter(
-    (ic) => ic.label.toLowerCase().includes(q) || ic.item.toLowerCase().includes(q),
+  return dataset.iconCatalog.filter((ic) =>
+    advancedTips.value
+      ? ic.label.toLowerCase().includes(q) || ic.item.toLowerCase().includes(q)
+      : ic.label.toLowerCase().includes(q),
   );
 });
 
@@ -1397,10 +1404,13 @@ onBeforeUnmount(() => {
             </div>
             <div class="mc-tooltip-body">
               <McFormattedText :text="hoveredNode.description" surface="mc" default-color="#55ff55" />
-              <div class="mc-tooltip-meta">
-                <code>{{ hoveredNode.id }}</code>
-                <span v-if="hoveredNode.hidden"> · 隐藏进度</span>
-                <span v-if="hoveredNode.custom"> · 自定义</span>
+              <div
+                v-if="advancedTips || hoveredNode.hidden || hoveredNode.custom"
+                class="mc-tooltip-meta"
+              >
+                <code v-if="advancedTips">{{ hoveredNode.id }}</code>
+                <span v-if="hoveredNode.hidden">{{ advancedTips ? " · " : "" }}隐藏进度</span>
+                <span v-if="hoveredNode.custom">{{ advancedTips || hoveredNode.hidden ? " · " : "" }}自定义</span>
               </div>
             </div>
           </div>
@@ -1434,6 +1444,7 @@ onBeforeUnmount(() => {
               载入弹窗生成器
             </button>
             <button
+              v-if="advancedTips && !selectedNode.custom"
               type="button"
               class="pl-btn pl-btn-sm"
               @click="copyText(`/advancement grant @s only ${selectedNode.id}`, '已复制命令')"
@@ -1466,7 +1477,7 @@ onBeforeUnmount(() => {
       <div class="pl-studio-head" @click="showToastStudio = !showToastStudio">
         <div>
           <h3>✨ 自定义进度完成弹出提示生成器</h3>
-          <p>自定义边框类型、标题颜色（支持 <code>§</code> 颜色码）、数据包/自定义图标，支持游戏内动画预览与高清像素 PNG 导出。</p>
+          <p>自定义边框类型、标题颜色（支持 <code>§</code> 颜色码）与图标，支持游戏内动画预览与高清像素 PNG 导出。</p>
         </div>
         <button type="button" class="pl-btn">
           {{ showToastStudio ? "收起生成器" : "展开生成器" }}
@@ -1556,7 +1567,7 @@ onBeforeUnmount(() => {
 
             <div class="pl-field">
               <div class="pl-icon-picker-head">
-                <span>选择图标（数据包材质 / 上传图片）</span>
+                <span>选择图标（内置图标 / 上传图片）</span>
                 <label class="pl-upload-label">
                   上传本地图标
                   <input type="file" accept="image/*" hidden @change="onToastIconUpload">
@@ -1565,7 +1576,7 @@ onBeforeUnmount(() => {
               <input
                 v-model="toastIconSearch"
                 type="search"
-                placeholder="搜索物品图标名称，如：剑、弓、炼丹炉、友好证明…"
+                :placeholder="advancedTips ? '搜索物品图标名称或物品 ID，如：剑、弓、emerald…' : '搜索物品图标名称，如：剑、弓、炼丹炉、友好证明…'"
               >
               <div class="pl-icon-grid">
                 <button
@@ -1612,7 +1623,7 @@ onBeforeUnmount(() => {
           v-model="searchQuery"
           type="search"
           class="pl-wiki-search"
-          placeholder="搜索进度名称、描述、实际需求或命名空间 ID…"
+          :placeholder="advancedTips ? '搜索进度名称、描述、实际需求或命名空间 ID…' : '搜索进度名称、描述或实际需求…'"
         >
 
         <select v-model="statusFilter" class="pl-wiki-select" aria-label="按状态筛选">
@@ -1627,7 +1638,7 @@ onBeforeUnmount(() => {
         <table class="pl-wiki-table">
           <thead>
             <tr class="pl-wiki-banner-row">
-              <th colspan="6">
+              <th :colspan="advancedTips ? 6 : 5">
                 <div class="pl-wiki-banner-inner">
                   <McTexture
                     v-if="tableScope === 'tab' && activeTab"
@@ -1654,7 +1665,7 @@ onBeforeUnmount(() => {
               <th class="col-desc">游戏内描述</th>
               <th class="col-parent">上游进度</th>
               <th class="col-req">实际需求（若异）</th>
-              <th class="col-id">命名空间 ID</th>
+              <th v-if="advancedTips" class="col-id">命名空间 ID</th>
             </tr>
           </thead>
           <tbody>
@@ -1716,26 +1727,28 @@ onBeforeUnmount(() => {
               </td>
               <td class="col-req">
                 <div>{{ node.requirement }}</div>
-                <details v-if="node.criteriaSummary" class="pl-tech-details">
+                <details v-if="advancedTips && node.criteriaSummary" class="pl-tech-details">
                   <summary>数据包触发详情</summary>
                   <small>{{ node.criteriaSummary }}</small>
                 </details>
               </td>
-              <td class="col-id">
+              <td v-if="advancedTips" class="col-id">
                 <code class="pl-id-code" title="点击复制命名空间 ID" @click="copyText(node.id, '已复制 ID')">
                   {{ node.id }}
                 </code>
                 <button
+                  v-if="!node.custom"
                   type="button"
                   class="pl-link-btn pl-copy-cmd-btn"
                   @click="copyText(`/advancement grant @s only ${node.id}`, '已复制命令')"
                 >
                   复制命令
                 </button>
+                <span v-else class="pl-muted">本地自定义</span>
               </td>
             </tr>
             <tr v-if="filteredTableNodes.length === 0">
-              <td colspan="6" class="pl-empty-cell">没有符合当前筛选条件的进度。</td>
+              <td :colspan="advancedTips ? 6 : 5" class="pl-empty-cell">没有符合当前筛选条件的进度。</td>
             </tr>
           </tbody>
         </table>
@@ -1783,7 +1796,7 @@ onBeforeUnmount(() => {
                   <span>上游父进度</span>
                   <select v-model="editorForm.parent">
                     <option v-for="p in editorParentChoices" :key="p.id" :value="p.id">
-                      {{ stripMcText(p.title) }} ({{ p.id }})
+                      {{ advancedTips ? `${stripMcText(p.title)} (${p.id})` : stripMcText(p.title) }}
                     </option>
                   </select>
                 </label>
@@ -1794,7 +1807,7 @@ onBeforeUnmount(() => {
                   <span>进度标题（支持 § 颜色码）</span>
                   <input v-model="editorForm.title" type="text" placeholder="例如：§e盘灵大师">
                 </label>
-                <label class="pl-field">
+                <label v-if="advancedTips" class="pl-field">
                   <span>命名空间 ID</span>
                   <input v-model="editorForm.id" type="text" placeholder="custom:my_adv">
                 </label>
@@ -1850,7 +1863,11 @@ onBeforeUnmount(() => {
                     <input type="file" accept="image/*" hidden @change="onEditorIconUpload">
                   </label>
                 </div>
-                <input v-model="editorIconSearch" type="search" placeholder="筛选数据包图标…">
+                <input
+                  v-model="editorIconSearch"
+                  type="search"
+                  :placeholder="advancedTips ? '筛选图标名称或物品 ID…' : '筛选图标名称…'"
+                >
                 <div class="pl-icon-grid is-compact">
                   <button
                     v-for="ic in filteredEditorIcons"

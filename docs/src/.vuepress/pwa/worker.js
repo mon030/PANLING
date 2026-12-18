@@ -26,6 +26,52 @@ async function notify(state, error = "") {
   }
 }
 
+function verifyHtml(data, response, revision) {
+  if (!/text\/html/i.test(response.headers.get("Content-Type") || "")) return false;
+  const html = new TextDecoder().decode(data);
+  if (!/<\/html>\s*$/i.test(html)) return false;
+  const contentPattern = new RegExp(`\\bcontent\\s*=\\s*(?:["']${revision}["']|${revision}(?=[\\s/>]))`, "i");
+  for (const tag of html.matchAll(/<meta\b[^>]*>/gi)) {
+    const meta = tag[0];
+    if (/\bname\s*=\s*(?:["']panling-rev["']|panling-rev(?=[\s/>]))/i.test(meta) && contentPattern.test(meta)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+async function toCleanResponse(response) {
+  if (!response.redirected) return response;
+  const data = await response.arrayBuffer();
+  const headers = new Headers(response.headers);
+  headers.delete("content-encoding");
+  headers.delete("vary");
+  headers.set("content-length", String(data.byteLength));
+  return new Response(data, { status: response.status, statusText: response.statusText, headers });
+}
+
+function pageCandidates(path) {
+  if (isPage(path)) return [path];
+  if (/\/[^/]+\.[^/]+$/.test(path)) return [path];
+  return [path, path + ".html", path + "/"];
+}
+
+async function matchCached(path, options, navigate = false) {
+  const candidates = navigate ? pageCandidates(path) : [path];
+  for (const candidate of candidates) {
+    const hit = await caches.match(candidate, options);
+    if (hit) return hit;
+  }
+}
+
+async function matchInCache(cache, path, navigate = false) {
+  const candidates = navigate ? pageCandidates(path) : [path];
+  for (const candidate of candidates) {
+    const hit = await cache.match(candidate);
+    if (hit) return hit;
+  }
+}
+
 async function readFile(path, revision, signal) {
   const response = await fetch(path, { cache: "no-store", signal });
   if (response.status !== 200 || new URL(response.url).origin !== self.location.origin ||
@@ -35,7 +81,9 @@ async function readFile(path, revision, signal) {
   const data = await response.arrayBuffer();
   const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", data));
   const hash = Array.from(digest, (byte) => byte.toString(16).padStart(2, "0")).join("");
-  if (hash !== revision) throw new Error("文件版本不一致，请检查更新后重试。");
+  if (hash !== revision && !(isPage(path) && verifyHtml(data, response, revision))) {
+    throw new Error("文件版本不一致，请检查更新后重试。");
+  }
   // 静态托管可能把 .html 重定向到无扩展名地址，离线导航需返回非重定向响应。
   const headers = new Headers(response.headers);
   headers.delete("content-encoding");
@@ -109,7 +157,13 @@ const isMedia = (path) =>
 
 async function cacheCore() {
   const cache = await caches.open(core);
-  await cache.addAll(CORE.map((path) => new Request(path, { cache: "reload" })));
+  await Promise.all(CORE.map(async (path) => {
+    const response = await fetch(new Request(path, { cache: "reload" }));
+    if (!response.ok || new URL(response.url).origin !== self.location.origin) {
+      throw new Error("无法缓存核心资源 " + path);
+    }
+    await cache.put(path, await toCleanResponse(response));
+  }));
 }
 
 // 收集旧版按需阅读缓存中的已读攻略路径，升级时重新拉取配套的新版 HTML 与脚本依赖。
@@ -145,11 +199,13 @@ async function cachePageAndDeps(pagesCache, rawPath, options = {}) {
   } else {
     const response = await fetch(reload ? new Request(path, { cache: "reload" }) : path);
     if (reload && response.status === 404) return;
-    if (!response.ok || response.redirected || response.headers.get("Cache-Control")?.includes("no-store")) {
+    if (!response.ok || new URL(response.url).origin !== self.location.origin ||
+        response.headers.get("Cache-Control")?.includes("no-store")) {
       throw new Error("无法缓存页面 " + path);
     }
-    html = await response.clone().text();
-    htmlResponse = response;
+    const clean = await toCleanResponse(response);
+    html = await clean.clone().text();
+    htmlResponse = clean;
   }
 
   const queue = [];
@@ -339,40 +395,53 @@ async function partial(response, range) {
 
 async function serve(url, request = url) {
   const path = url.pathname.replace(/\/index\.html$/, "/");
+  const navigate = request.mode === "navigate";
   // 注销之后旧标签页可能仍由本脚本控制，不再重建缓存。
   if (!await caches.has(core)) return fetch(request);
   if (await complete(full)) {
-    const file = await caches.match(path, { cacheName: full });
+    const file = await matchCached(path, { cacheName: full }, navigate);
     if (file) {
       const range = request.headers?.get("range");
       return range ? partial(file, range) : file;
     }
   }
-  if (request.headers?.has("range") || (!isPage(path) && !isMedia(path) &&
+  const pageReq = isPage(path) || (navigate && !/\/[^/]+\.[^/]+$/.test(path));
+  if (request.headers?.has("range") || (!pageReq && !isMedia(path) &&
       !isBundle(path) && !CORE.includes(path))) return fetch(request);
-  const name = CORE.includes(path) ? core : isMedia(path) ? media : pages;
+  const coreHit = CORE.includes(path) || (navigate && pageCandidates(path).some((c) => CORE.includes(c)));
+  const name = coreHit ? core : isMedia(path) ? media : pages;
   if (name === media && !await caches.has(media)) return fetch(request);
   const cache = await caches.open(name);
-  const saved = await cache.match(path);
+  const saved = await matchInCache(cache, path, navigate);
   if (saved && isBundle(path)) return saved;
   if (!saved && name === pages) {
-    const fallback = await previousFile(path, await pendingMigration());
-    if (fallback) return fallback;
+    const pending = await pendingMigration();
+    for (const candidate of navigate ? pageCandidates(path) : [path]) {
+      const fallback = await previousFile(candidate, pending);
+      if (fallback) return fallback;
+    }
   }
 
   try {
     const response = await fetch(request);
     if (saved && response.status >= 500) return saved;
+    const sameOrigin = !response.url || new URL(response.url).origin === self.location.origin;
     // 离线入口 HTML 必须始终与当前版本的 JS、CSS 成套使用。
-    if (name !== core && response.ok && !response.redirected && !url.search &&
+    if (name !== core && response.ok && sameOrigin && (!response.redirected || pageReq) && !url.search &&
         !response.headers.get("Cache-Control")?.includes("no-store")) {
+      const resolvedPath = response.url ? new URL(response.url).pathname : "";
+      const cacheKey = isPage(path) || !pageReq ? path :
+        resolvedPath.endsWith("/") ? path + "/" :
+        /text\/html/i.test(response.headers.get("Content-Type") || "") ? path + ".html" : path;
       // 配额不足时保留网络响应。
-      await cache.put(path, response.clone()).catch(() => {});
+      await toCleanResponse(response.clone())
+        .then((clean) => cache.put(cacheKey, clean))
+        .catch(() => {});
     }
     return response;
   } catch (error) {
     if (saved) return saved;
-    if (!isPage(path)) throw error;
+    if (!pageReq) throw error;
     return new Response(`<!doctype html><html lang="zh-CN"><meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       <title>离线阅读 · 盘灵古域攻略站</title>
@@ -389,7 +458,7 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET" || url.origin !== self.location.origin ||
       request.cache === "only-if-cached") return;
   const path = url.pathname;
-  if ((request.mode === "navigate" && isPage(path)) ||
+  if ((request.mode === "navigate" && !path.startsWith("/cdn-cgi/")) ||
       path.startsWith("/assets/") || isMedia(path) || CORE.includes(path) || path === "/favicon.ico") {
     event.respondWith(serve(url, request));
   }
@@ -427,9 +496,11 @@ self.addEventListener("message", (event) => {
       await Promise.all(event.data.paths.map(async (path) => {
         const url = new URL(path, self.location.origin);
         if (url.origin !== self.location.origin || CORE.includes(url.pathname)) return;
-        if (isPage(url.pathname)) {
-          if (!pending?.paths.includes(url.pathname)) {
-            await cachePageAndDeps(pagesCache, url.pathname, { reload: false }).catch(() => {});
+        const pagePath = isPage(url.pathname) ? url.pathname :
+          !/\/[^/]+\.[^/]+$/.test(url.pathname) && !url.pathname.startsWith("/cdn-cgi/") ? url.pathname + ".html" : "";
+        if (pagePath && !CORE.includes(pagePath)) {
+          if (!pending?.paths.includes(pagePath)) {
+            await cachePageAndDeps(pagesCache, pagePath, { reload: false }).catch(() => {});
           }
         } else if (isBundle(url.pathname) || isMedia(url.pathname)) {
           const targetCache = isMedia(url.pathname) ? media : pages;

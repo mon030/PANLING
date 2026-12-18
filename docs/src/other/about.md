@@ -34,7 +34,7 @@ category:
 
 [Telegram](https://t.me/HanakoPMBot)
 
-[Email](mailto:info@3onem.eu.org)
+[Email](mailto:faazi@duck.com)
 
 [服务器入驻申请表单](https://tally.so/r/woKKWX)
 

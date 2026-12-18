@@ -738,6 +738,7 @@ test("P2-09: PWA Service Worker migrates on-demand cached articles + async compo
       AbortController,
       crypto: globalThis.crypto,
       TextEncoder,
+      TextDecoder,
       Uint8Array,
       PACK: { version, bytes: 1000, total },
       CORE: coreList,
@@ -912,6 +913,186 @@ test("P2-09: PWA Service Worker migrates on-demand cached articles + async compo
   assert.equal(stillServedFromOldPack.status, 200);
 });
 
+test("PWA full offline pack tolerates CDN HTML injection, rejects mismatched/truncated HTML, and handles Pretty URL redirects", async () => {
+  const storeMap = new Map();
+  const caches = {
+    async open(name) {
+      if (!storeMap.has(name)) storeMap.set(name, new Map());
+      const bucket = storeMap.get(name);
+      return {
+        async put(req, res) {
+          const key = new URL(typeof req === "string" ? req : req.url, "https://panling.local").pathname;
+          bucket.set(key, res.clone());
+        },
+        async match(req) {
+          const key = new URL(typeof req === "string" ? req : req.url, "https://panling.local").pathname;
+          const hit = bucket.get(key);
+          return hit ? hit.clone() : undefined;
+        },
+        async keys() {
+          return [...bucket.keys()].map((k) => new Request("https://panling.local" + k));
+        },
+        async delete(req) {
+          const key = new URL(typeof req === "string" ? req : req.url, "https://panling.local").pathname;
+          return bucket.delete(key);
+        },
+      };
+    },
+    async has(name) { return storeMap.has(name); },
+    async keys() { return [...storeMap.keys()]; },
+    async delete(name) { return storeMap.delete(name); },
+    async match(req, opts = {}) {
+      const names = opts.cacheName ? [opts.cacheName] : [...storeMap.keys()];
+      for (const n of names) {
+        if (!storeMap.has(n)) continue;
+        const hit = await (await this.open(n)).match(req);
+        if (hit) return hit;
+      }
+      return undefined;
+    },
+  };
+
+  const sha256Hex = async (str) => {
+    const buf = new TextEncoder().encode(str);
+    const digest = new Uint8Array(await globalThis.crypto.subtle.digest("SHA-256", buf));
+    return Array.from(digest, (b) => b.toString(16).padStart(2, "0")).join("");
+  };
+
+  const raw404 = "<!doctype html><html><head><title>404</title></head><body>404</body></html>";
+  const rawHome = "<!doctype html><html><head><title>Home</title></head><body>Home</body></html>";
+  const rawSetting = "<!doctype html><html><head><title>Setting</title></head><body>Setting</body></html>";
+  const jsBody = "console.log('ok');";
+
+  const rev404 = await sha256Hex(raw404);
+  const revHome = await sha256Hex(rawHome);
+  const revSetting = await sha256Hex(rawSetting);
+  const revJs = await sha256Hex(jsBody);
+
+  const cfInject = "<script>(function(){window.__CF$cv$params={r:'abc',t:'123'};})();</script>";
+  const stampAndInject = (raw, rev) =>
+    raw.replace("</head>", `<meta name="panling-rev" content="${rev}"></head>`).replace("</body>", cfInject + "</body>");
+
+  const indexPayload = {
+    version: "cf1",
+    bytes: 512,
+    total: 4,
+    files: {
+      "/404.html": rev404,
+      "/": revHome,
+      "/other/setting.html": revSetting,
+      "/assets/app-cf1.js": revJs,
+    },
+  };
+
+  let serverOnline = true;
+  let serveMap = {
+    "/offline-index.json": { body: JSON.stringify(indexPayload), type: "application/json" },
+    "/404.html": { body: stampAndInject(raw404, rev404), type: "text/html; charset=utf-8", redirectedTo: "/404" },
+    "/": { body: stampAndInject(rawHome, revHome), type: "text/html; charset=utf-8" },
+    "/other/setting.html": { body: stampAndInject(rawSetting, revSetting), type: "text/html; charset=utf-8", redirectedTo: "/other/setting" },
+    "/assets/app-cf1.js": { body: jsBody, type: "application/javascript" },
+  };
+
+  async function mockFetch(input) {
+    if (!serverOnline) throw new TypeError("Failed to fetch");
+    const u = new URL(typeof input === "string" ? input : input.url, "https://panling.local");
+    const entry = serveMap[u.pathname];
+    if (!entry) return new Response("Not Found", { status: 404 });
+    const res = new Response(entry.body, { status: 200, headers: { "Content-Type": entry.type } });
+    Object.defineProperty(res, "url", { value: new URL(entry.redirectedTo || u.pathname, "https://panling.local").href });
+    Object.defineProperty(res, "redirected", { value: Boolean(entry.redirectedTo) });
+    return res;
+  }
+
+  class BrowserRequest extends Request {
+    constructor(input, init) {
+      super(typeof input === "string" ? new URL(input, "https://panling.local").href : input, init);
+    }
+  }
+
+  const messages = [];
+  const listeners = {};
+  const context = vm.createContext({
+    self: {
+      location: new URL("https://panling.local/service-worker.js"),
+      clients: {
+        matchAll: async () => [{ postMessage: (msg) => messages.push(msg) }],
+        claim: async () => {},
+      },
+      skipWaiting: async () => {},
+      addEventListener(type, fn) { listeners[type] = fn; },
+    },
+    caches,
+    fetch: mockFetch,
+    URL,
+    Request: BrowserRequest,
+    Response,
+    Headers,
+    AbortController,
+    crypto: globalThis.crypto,
+    TextEncoder,
+    TextDecoder,
+    Uint8Array,
+    PACK: { version: "cf1", bytes: 512, total: 4 },
+    CORE: ["/", "/other/setting.html"],
+    ASYNC: {},
+  });
+  vm.runInContext(workerSource, context);
+
+  let p;
+  listeners.install({ waitUntil: (pr) => { p = pr; } });
+  await p;
+  listeners.activate({ waitUntil: (pr) => { p = pr; } });
+  await p;
+
+  // 1. Full offline pack succeeds even when Cloudflare injects dynamic scripts and 308-redirects .html
+  listeners.message({ data: { type: "download" }, waitUntil: (pr) => { p = pr; } });
+  await p;
+  assert.equal(messages.at(-1)?.state, "ready");
+  assert.equal(messages.at(-1)?.done, 4);
+
+  // 2. Offline navigation works for both /other/setting.html and Pretty URL /other/setting, with redirected === false
+  serverOnline = false;
+  for (const path of ["/other/setting.html", "/other/setting", "/404"]) {
+    const req = new Request("https://panling.local" + path);
+    Object.defineProperty(req, "mode", { value: "navigate" });
+    listeners.fetch({ request: req, respondWith: (pr) => { p = pr; } });
+    const res = await p;
+    assert.equal(res.status, 200, `${path} should serve 200 offline`);
+    assert.equal(res.redirected, false, `${path} cached response must not be redirected`);
+  }
+
+  // 3. Mismatched HTML revision or truncated HTML or tampered JS must still be rejected
+  serverOnline = true;
+  await caches.delete("panling-wiki-full-cf1");
+  serveMap["/404.html"] = {
+    body: stampAndInject(raw404, "0".repeat(64)),
+    type: "text/html; charset=utf-8",
+  };
+  listeners.message({ data: { type: "download" }, waitUntil: (pr) => { p = pr; } });
+  await p;
+  assert.equal(messages.at(-1)?.state, "paused");
+  assert.match(messages.at(-1)?.error || "", /文件版本不一致/);
+
+  await caches.delete("panling-wiki-full-cf1");
+  serveMap["/404.html"] = {
+    body: `<!doctype html><html><head><meta name="panling-rev" content="${rev404}"></head><body>truncated`,
+    type: "text/html; charset=utf-8",
+  };
+  listeners.message({ data: { type: "download" }, waitUntil: (pr) => { p = pr; } });
+  await p;
+  assert.equal(messages.at(-1)?.state, "paused");
+  assert.match(messages.at(-1)?.error || "", /文件版本不一致/);
+
+  await caches.delete("panling-wiki-full-cf1");
+  serveMap["/404.html"] = { body: stampAndInject(raw404, rev404), type: "text/html; charset=utf-8" };
+  serveMap["/assets/app-cf1.js"] = { body: "console.log('tampered');", type: "application/javascript" };
+  listeners.message({ data: { type: "download" }, waitUntil: (pr) => { p = pr; } });
+  await p;
+  assert.equal(messages.at(-1)?.state, "paused");
+  assert.match(messages.at(-1)?.error || "", /文件版本不一致/);
+});
+
 test("Weapon enhance affixes cover all 42 IDs and enforce slot/tier/branch rules", () => {
   const ids = WEAPON_ENHANCES.map((e) => e.id).sort((a, b) => a - b);
   assert.equal(ids.length, 42);
@@ -946,4 +1127,29 @@ test("Weapon enhance affixes cover all 42 IDs and enforce slot/tier/branch rules
   assert.equal(isWeaponEnhanceEligible(byId.get(18), bow5, 0), false);
   assert.equal(isWeaponEnhanceEligible(byId.get(19), bow6, 0), true);
   assert.equal(isWeaponEnhanceEligible(byId.get(19), crossbow5, 0), false);
+});
+
+test("Advancement player copy hides internal IDs while keeping technical summaries", () => {
+  for (const node of dataset.nodes) {
+    assert.doesNotMatch(
+      node.requirement,
+      /(book_|leadingpaper|panling:|[a-z]{3,}_[a-z0-9_]+)/,
+      `internal ID leaked in requirement of ${node.id}: ${node.requirement}`,
+    );
+  }
+  for (const icon of dataset.iconCatalog) {
+    assert.doesNotMatch(
+      icon.label,
+      /[A-Za-z_]/,
+      `non-Chinese label in iconCatalog: ${icon.label} (${icon.src})`,
+    );
+  }
+  const rm1 = dataset.nodes.find((n) => n.id === "pld:mission/ren/main/main1");
+  assert.match(rm1.requirement, /《新手上路》/);
+  assert.match(rm1.criteriaSummary, /panling:book_rm1/);
+  const rm0 = dataset.nodes.find((n) => n.id === "pld:mission/ren/main/main0");
+  assert.match(rm0.requirement, /小仁的推荐函/);
+  const sm11 = dataset.nodes.find((n) => n.id === "pld:mission/shen/main/main11");
+  assert.match(sm11.requirement, /对应剧情书卷/);
+  assert.match(sm11.criteriaSummary, /panling:book_sm11/);
 });

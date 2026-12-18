@@ -328,7 +328,7 @@
       "points": 5,
       "extraReward": "",
       "requirement": "物品栏中持有「1级轻功羽毛」。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/feather/rank1"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/feather/rank1 · 物品 ID: panling:feather (lvl:1)"
     },
     {
       "id": "pld:experience/feather/rank2",
@@ -346,7 +346,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "与 NPC 交易获得「2级轻功羽毛」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/experience/feather/rank2"
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/experience/feather/rank2 · 物品 ID: panling:feather (lvl:2)"
     },
     {
       "id": "pld:experience/feather/rank3",
@@ -364,7 +364,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "与 NPC 交易获得「3级轻功羽毛」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/experience/feather/rank3"
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/experience/feather/rank3 · 物品 ID: panling:feather (lvl:3)"
     },
     {
       "id": "pld:experience/feather/rank4",
@@ -382,7 +382,7 @@
       "points": 15,
       "extraReward": "",
       "requirement": "物品栏中持有「4级轻功羽毛」。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/feather/rank4"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/feather/rank4 · 物品 ID: panling:feather (lvl:4)"
     },
     {
       "id": "pld:experience/job/0/axe2",
@@ -400,7 +400,7 @@
       "points": 5,
       "extraReward": "",
       "requirement": "物品栏中持有「开山刀[破军]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/axe2"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/axe2 · 物品 ID: panling:axe2"
     },
     {
       "id": "pld:experience/job/0/axe3",
@@ -418,7 +418,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「赤铜剑[破军]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/axe3"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/axe3 · 物品 ID: panling:axe3"
     },
     {
       "id": "pld:experience/job/0/axe4",
@@ -436,7 +436,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「破空斧[破军]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/axe4"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/axe4 · 物品 ID: panling:axe4"
     },
     {
       "id": "pld:experience/job/0/axe5",
@@ -454,7 +454,7 @@
       "points": 15,
       "extraReward": "",
       "requirement": "物品栏中持有「三宝玉如意[破军]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/axe5"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/axe5 · 物品 ID: panling:axe5"
     },
     {
       "id": "pld:experience/job/0/base",
@@ -490,7 +490,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「老战士的旧盾」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/shield"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/shield · 物品 ID: panling:shield"
     },
     {
       "id": "pld:experience/job/0/sword1",
@@ -508,7 +508,7 @@
       "points": 5,
       "extraReward": "",
       "requirement": "物品栏中持有「桃木剑」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword1"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword1 · 物品 ID: panling:sword1"
     },
     {
       "id": "pld:experience/job/0/sword2",
@@ -526,7 +526,7 @@
       "points": 5,
       "extraReward": "",
       "requirement": "物品栏中持有「青铜剑[金钟]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword2"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword2 · 物品 ID: panling:sword2"
     },
     {
       "id": "pld:experience/job/0/sword3",
@@ -544,7 +544,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「巨铜战锤[金钟]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword3"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword3 · 物品 ID: panling:sword3"
     },
     {
       "id": "pld:experience/job/0/sword4",
@@ -562,7 +562,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「太极剑[金钟]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword4"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword4 · 物品 ID: panling:sword4"
     },
     {
       "id": "pld:experience/job/0/sword5",
@@ -580,7 +580,7 @@
       "points": 15,
       "extraReward": "",
       "requirement": "物品栏中持有「昆仑飞仙剑[金钟]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword5"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/0/sword5 · 物品 ID: panling:sword5"
     },
     {
       "id": "pld:experience/job/1/arrowpack",
@@ -598,7 +598,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「老猎户特制的箭袋」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/arrowpack"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/arrowpack · 物品 ID: panling:arrowpack"
     },
     {
       "id": "pld:experience/job/1/base",
@@ -634,7 +634,7 @@
       "points": 5,
       "extraReward": "",
       "requirement": "物品栏中持有「藤木弓」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow1"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow1 · 物品 ID: panling:bow1"
     },
     {
       "id": "pld:experience/job/1/bow2",
@@ -652,7 +652,7 @@
       "points": 5,
       "extraReward": "",
       "requirement": "物品栏中持有「青铜弓[狙击]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow2"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow2 · 物品 ID: panling:bow2"
     },
     {
       "id": "pld:experience/job/1/bow3",
@@ -670,7 +670,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「焰铁弓[狙击]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow3"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow3 · 物品 ID: panling:bow3"
     },
     {
       "id": "pld:experience/job/1/bow4",
@@ -688,7 +688,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「重锤弓[狙击]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow4"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow4 · 物品 ID: panling:bow4"
     },
     {
       "id": "pld:experience/job/1/bow5",
@@ -706,7 +706,7 @@
       "points": 15,
       "extraReward": "",
       "requirement": "物品栏中持有「北斗灭神弓[狙击]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow5"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/bow5 · 物品 ID: panling:bow5"
     },
     {
       "id": "pld:experience/job/1/crossbow2",
@@ -724,7 +724,7 @@
       "points": 5,
       "extraReward": "",
       "requirement": "物品栏中持有「黑铁弩[游侠]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/crossbow2"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/crossbow2 · 物品 ID: panling:crossbow2"
     },
     {
       "id": "pld:experience/job/1/crossbow3",
@@ -742,7 +742,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「红翎弩[游侠]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/crossbow3"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/crossbow3 · 物品 ID: panling:crossbow3"
     },
     {
       "id": "pld:experience/job/1/crossbow4",
@@ -760,7 +760,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「蛟龙弩[游侠]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/crossbow4"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/crossbow4 · 物品 ID: panling:crossbow4"
     },
     {
       "id": "pld:experience/job/1/crossbow5",
@@ -778,7 +778,7 @@
       "points": 15,
       "extraReward": "",
       "requirement": "物品栏中持有「日月流星弩[游侠]」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/crossbow5"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/1/crossbow5 · 物品 ID: panling:crossbow5"
     },
     {
       "id": "pld:experience/job/2/base",
@@ -814,7 +814,7 @@
       "points": 5,
       "extraReward": "",
       "requirement": "物品栏中持有「炼丹炉」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/2/furnace3"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/2/furnace3 · 物品 ID: panling:furnace3"
     },
     {
       "id": "pld:experience/job/2/furnace4",
@@ -832,7 +832,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有「锁魂炉」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/2/furnace4"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/2/furnace4 · 物品 ID: panling:furnace4"
     },
     {
       "id": "pld:experience/job/2/furnace5",
@@ -850,7 +850,7 @@
       "points": 15,
       "extraReward": "",
       "requirement": "物品栏中持有「七煞鼎」（需先满足前置职业/进度条件）。",
-      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/2/furnace5"
+      "criteriaSummary": "触发器: inventory_changed · 奖励函数: pld:adv/gameplay/experience/job/2/furnace5 · 物品 ID: panling:furnace5"
     },
     {
       "id": "pld:experience/job/2/ld",
@@ -1299,8 +1299,8 @@
       "glint": false,
       "points": 10,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_northm3）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/exploration/main_north"
+      "requirement": "与 NPC 交易获得《玄武的认可》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/exploration/main_north · 物品 ID: panling:book_northm3"
     },
     {
       "id": "pld:exploration/main_ren",
@@ -1353,8 +1353,8 @@
       "glint": false,
       "points": 10,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_southm6）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/exploration/main_south"
+      "requirement": "与 NPC 交易获得《致无以回报的陌生人》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/exploration/main_south · 物品 ID: panling:book_southm6"
     },
     {
       "id": "pld:exploration/main_west",
@@ -1371,8 +1371,8 @@
       "glint": false,
       "points": 10,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_westm4）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/exploration/main_west"
+      "requirement": "与 NPC 交易获得《虎子的回报》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/gameplay/exploration/main_west · 物品 ID: panling:book_westm4"
     },
     {
       "id": "pld:exploration/main_xian",
@@ -2145,8 +2145,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「主线引导信件（leadingpaper4）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main0"
+      "requirement": "与 NPC 交易获得「小仁的推荐函」。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main0 · 物品 ID: panling:leadingpaper4"
     },
     {
       "id": "pld:mission/ren/main/main1",
@@ -2163,8 +2163,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm1）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main1"
+      "requirement": "与 NPC 交易获得《新手上路》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main1 · 物品 ID: panling:book_rm1"
     },
     {
       "id": "pld:mission/ren/main/main2",
@@ -2181,8 +2181,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm2）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main2"
+      "requirement": "与 NPC 交易获得《铁匠铺掌柜的招待》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main2 · 物品 ID: panling:book_rm2"
     },
     {
       "id": "pld:mission/ren/main/main3",
@@ -2199,8 +2199,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm3）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main3"
+      "requirement": "与 NPC 交易获得《丹药铺掌柜的招待》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main3 · 物品 ID: panling:book_rm3"
     },
     {
       "id": "pld:mission/ren/main/main4",
@@ -2217,8 +2217,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "新芽之羽",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm4）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main4"
+      "requirement": "与 NPC 交易获得《村长担忧的事情》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main4 · 物品 ID: panling:book_rm4"
     },
     {
       "id": "pld:mission/ren/main/main5",
@@ -2235,8 +2235,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm5）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main5"
+      "requirement": "与 NPC 交易获得《李公公的委托》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main5 · 物品 ID: panling:book_rm5"
     },
     {
       "id": "pld:mission/ren/main/main6",
@@ -2253,8 +2253,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm6）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main6"
+      "requirement": "与 NPC 交易获得《镇长的不满》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main6 · 物品 ID: panling:book_rm6"
     },
     {
       "id": "pld:mission/ren/main/main7",
@@ -2271,8 +2271,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm7）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main7"
+      "requirement": "与 NPC 交易获得《青龙分魂》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main7 · 物品 ID: panling:book_rm7"
     },
     {
       "id": "pld:mission/ren/main/main8",
@@ -2289,8 +2289,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "重华晶",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm8）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main8"
+      "requirement": "与 NPC 交易获得《收集祝福之力》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main8 · 物品 ID: panling:book_rm8"
     },
     {
       "id": "pld:mission/ren/main/main9",
@@ -2307,8 +2307,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm9）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main9"
+      "requirement": "与 NPC 交易获得《圣兽的去向》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main9 · 物品 ID: panling:book_rm9"
     },
     {
       "id": "pld:mission/ren/main/main10",
@@ -2325,8 +2325,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_rm10）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main10"
+      "requirement": "与 NPC 交易获得《沉睡的圣兽们》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/ren/main/main10 · 物品 ID: panling:book_rm10"
     },
     {
       "id": "pld:mission/ren/main/main11",
@@ -2415,8 +2415,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「主线引导信件（leadingpaper0）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main0"
+      "requirement": "与 NPC 交易获得「舒灵的推荐函」。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main0 · 物品 ID: panling:leadingpaper0"
     },
     {
       "id": "pld:mission/shen/main/main1",
@@ -2433,8 +2433,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm1）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main1"
+      "requirement": "与 NPC 交易获得《冷漠的神族长老》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main1 · 物品 ID: panling:book_sm1"
     },
     {
       "id": "pld:mission/shen/main/main2",
@@ -2451,8 +2451,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm2）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main2"
+      "requirement": "与 NPC 交易获得《资源中心负责人的介绍》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main2 · 物品 ID: panling:book_sm2"
     },
     {
       "id": "pld:mission/shen/main/main3",
@@ -2469,8 +2469,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm3）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main3"
+      "requirement": "与 NPC 交易获得《丹塔负责人的解说》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main3 · 物品 ID: panling:book_sm3"
     },
     {
       "id": "pld:mission/shen/main/main4",
@@ -2487,8 +2487,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "新芽之羽",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm4）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main4"
+      "requirement": "与 NPC 交易获得《神族长老的委托》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main4 · 物品 ID: panling:book_sm4"
     },
     {
       "id": "pld:mission/shen/main/main5",
@@ -2505,8 +2505,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm5）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main5"
+      "requirement": "与 NPC 交易获得《人皇的顾虑》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main5 · 物品 ID: panling:book_sm5"
     },
     {
       "id": "pld:mission/shen/main/main6",
@@ -2523,8 +2523,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm6）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main6"
+      "requirement": "与 NPC 交易获得《圣山的异常状况》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main6 · 物品 ID: panling:book_sm6"
     },
     {
       "id": "pld:mission/shen/main/main7",
@@ -2541,8 +2541,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm7）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main7"
+      "requirement": "与 NPC 交易获得《封闭的圣山？》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main7 · 物品 ID: panling:book_sm7"
     },
     {
       "id": "pld:mission/shen/main/main8",
@@ -2559,8 +2559,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "重华晶",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm8）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main8"
+      "requirement": "与 NPC 交易获得《无法控制的圣兽们》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main8 · 物品 ID: panling:book_sm8"
     },
     {
       "id": "pld:mission/shen/main/main9",
@@ -2577,8 +2577,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm9）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main9"
+      "requirement": "与 NPC 交易获得《前往蓬莱》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main9 · 物品 ID: panling:book_sm9"
     },
     {
       "id": "pld:mission/shen/main/main10",
@@ -2613,8 +2613,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_sm11）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main4"
+      "requirement": "与 NPC 交易获得对应剧情书卷。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/shen/main/main4 · 物品 ID: panling:book_sm11"
     },
     {
       "id": "pld:mission/shen/main/root",
@@ -2667,8 +2667,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「主线引导信件（leadingpaper2）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main0"
+      "requirement": "与 NPC 交易获得「小飞的推荐函」。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main0 · 物品 ID: panling:leadingpaper2"
     },
     {
       "id": "pld:mission/xian/main/main1",
@@ -2685,8 +2685,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm1）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main1"
+      "requirement": "与 NPC 交易获得《与仙族盟主会面》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main1 · 物品 ID: panling:book_xm1"
     },
     {
       "id": "pld:mission/xian/main/main2",
@@ -2703,8 +2703,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm2）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main2"
+      "requirement": "与 NPC 交易获得《仙器铺掌柜的招待》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main2 · 物品 ID: panling:book_xm2"
     },
     {
       "id": "pld:mission/xian/main/main3",
@@ -2721,8 +2721,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm3）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main3"
+      "requirement": "与 NPC 交易获得《灵丹铺掌柜的招待》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main3 · 物品 ID: panling:book_xm3"
     },
     {
       "id": "pld:mission/xian/main/main4",
@@ -2739,8 +2739,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "新芽之羽",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm4）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main4"
+      "requirement": "与 NPC 交易获得《人界的动荡》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main4 · 物品 ID: panling:book_xm4"
     },
     {
       "id": "pld:mission/xian/main/main5",
@@ -2757,8 +2757,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm5）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main5"
+      "requirement": "与 NPC 交易获得《羽罗的报告》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main5 · 物品 ID: panling:book_xm5"
     },
     {
       "id": "pld:mission/xian/main/main6",
@@ -2775,8 +2775,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm6）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main6"
+      "requirement": "与 NPC 交易获得《森林中的异变》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main6 · 物品 ID: panling:book_xm6"
     },
     {
       "id": "pld:mission/xian/main/main7",
@@ -2793,8 +2793,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm7）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main7"
+      "requirement": "与 NPC 交易获得《衰退的龙之力》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main7 · 物品 ID: panling:book_xm7"
     },
     {
       "id": "pld:mission/xian/main/main8",
@@ -2811,8 +2811,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "重华晶",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm8）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main8"
+      "requirement": "与 NPC 交易获得《未知的圣兽行踪》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main8 · 物品 ID: panling:book_xm8"
     },
     {
       "id": "pld:mission/xian/main/main9",
@@ -2829,8 +2829,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm9）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main9"
+      "requirement": "与 NPC 交易获得《祝福之地》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main9 · 物品 ID: panling:book_xm9"
     },
     {
       "id": "pld:mission/xian/main/main10",
@@ -2847,8 +2847,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm10）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main10"
+      "requirement": "与 NPC 交易获得《圣山的异常》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main10 · 物品 ID: panling:book_xm10"
     },
     {
       "id": "pld:mission/xian/main/main11",
@@ -2865,8 +2865,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm11）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main11"
+      "requirement": "与 NPC 交易获得对应剧情书卷。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main11 · 物品 ID: panling:book_xm11"
     },
     {
       "id": "pld:mission/xian/main/main12",
@@ -2883,8 +2883,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_xm11）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main11"
+      "requirement": "与 NPC 交易获得对应剧情书卷。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/xian/main/main11 · 物品 ID: panling:book_xm11"
     },
     {
       "id": "pld:mission/xian/root",
@@ -2937,8 +2937,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「主线引导信件（leadingpaper1）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main0"
+      "requirement": "与 NPC 交易获得「小花的推荐函」。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main0 · 物品 ID: panling:leadingpaper1"
     },
     {
       "id": "pld:mission/yao/main/main1",
@@ -2955,8 +2955,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym1）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main1"
+      "requirement": "与 NPC 交易获得《妖族据点-叶灵谷》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main1 · 物品 ID: panling:book_ym1"
     },
     {
       "id": "pld:mission/yao/main/main2",
@@ -2973,8 +2973,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym2）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main2"
+      "requirement": "与 NPC 交易获得《铁匠铺掌柜的招待》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main2 · 物品 ID: panling:book_ym2"
     },
     {
       "id": "pld:mission/yao/main/main3",
@@ -2991,8 +2991,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym3）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main3"
+      "requirement": "与 NPC 交易获得《丹药铺掌柜的招待》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main3 · 物品 ID: panling:book_ym3"
     },
     {
       "id": "pld:mission/yao/main/main4",
@@ -3009,8 +3009,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym4）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main4"
+      "requirement": "与 NPC 交易获得《图书馆导览》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main4 · 物品 ID: panling:book_ym4"
     },
     {
       "id": "pld:mission/yao/main/main5",
@@ -3027,8 +3027,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "新芽之羽",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym5）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main5"
+      "requirement": "与 NPC 交易获得《大长老的求救信息》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main5 · 物品 ID: panling:book_ym5"
     },
     {
       "id": "pld:mission/yao/main/main6",
@@ -3045,8 +3045,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym6）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main6"
+      "requirement": "与 NPC 交易获得《华夭的协助》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main6 · 物品 ID: panling:book_ym6"
     },
     {
       "id": "pld:mission/yao/main/main7",
@@ -3063,8 +3063,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym7）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main7"
+      "requirement": "与 NPC 交易获得《被囚禁的大长老》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main7 · 物品 ID: panling:book_ym7"
     },
     {
       "id": "pld:mission/yao/main/main8",
@@ -3081,8 +3081,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym8）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main8"
+      "requirement": "与 NPC 交易获得《森林中的祭坛》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main8 · 物品 ID: panling:book_ym8"
     },
     {
       "id": "pld:mission/yao/main/main9",
@@ -3099,8 +3099,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym9）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main9"
+      "requirement": "与 NPC 交易获得《试探结界》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main9 · 物品 ID: panling:book_ym9"
     },
     {
       "id": "pld:mission/yao/main/main10",
@@ -3117,8 +3117,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "重华晶",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym10）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main10"
+      "requirement": "与 NPC 交易获得《结界逐渐消失？》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main10 · 物品 ID: panling:book_ym10"
     },
     {
       "id": "pld:mission/yao/main/main11",
@@ -3135,8 +3135,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym11）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main11"
+      "requirement": "与 NPC 交易获得《振兴妖族》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main11 · 物品 ID: panling:book_ym11"
     },
     {
       "id": "pld:mission/yao/main/main12",
@@ -3153,8 +3153,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym12）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main12"
+      "requirement": "与 NPC 交易获得《圣山结界》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main12 · 物品 ID: panling:book_ym12"
     },
     {
       "id": "pld:mission/yao/main/main13",
@@ -3171,8 +3171,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym13）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main13"
+      "requirement": "与 NPC 交易获得对应剧情书卷。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main13 · 物品 ID: panling:book_ym13"
     },
     {
       "id": "pld:mission/yao/main/main14",
@@ -3189,8 +3189,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_ym14）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main14"
+      "requirement": "与 NPC 交易获得对应剧情书卷。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/yao/main/main14 · 物品 ID: panling:book_ym14"
     },
     {
       "id": "pld:mission/yao/root",
@@ -3243,8 +3243,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「主线引导信件（leadingpaper3）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main0"
+      "requirement": "与 NPC 交易获得「飞虎的推荐函」。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main0 · 物品 ID: panling:leadingpaper3"
     },
     {
       "id": "pld:mission/zhan/main/main1",
@@ -3261,8 +3261,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm1）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main1"
+      "requirement": "与 NPC 交易获得《族长的关心》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main1 · 物品 ID: panling:book_zm1"
     },
     {
       "id": "pld:mission/zhan/main/main2",
@@ -3279,8 +3279,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm2）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main2"
+      "requirement": "与 NPC 交易获得《战备补给》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main2 · 物品 ID: panling:book_zm2"
     },
     {
       "id": "pld:mission/zhan/main/main3",
@@ -3297,8 +3297,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm3）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main3"
+      "requirement": "与 NPC 交易获得《丹药管理员》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main3 · 物品 ID: panling:book_zm3"
     },
     {
       "id": "pld:mission/zhan/main/main4",
@@ -3315,8 +3315,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "新芽之羽",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm4）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main4"
+      "requirement": "与 NPC 交易获得《族长的嘱托》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main4 · 物品 ID: panling:book_zm4"
     },
     {
       "id": "pld:mission/zhan/main/main5",
@@ -3333,8 +3333,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm5）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main5"
+      "requirement": "与 NPC 交易获得《蚀日的报告》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main5 · 物品 ID: panling:book_zm5"
     },
     {
       "id": "pld:mission/zhan/main/main6",
@@ -3351,8 +3351,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm6）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main6"
+      "requirement": "与 NPC 交易获得《龙鳞之森的异常》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main6 · 物品 ID: panling:book_zm6"
     },
     {
       "id": "pld:mission/zhan/main/main7",
@@ -3369,8 +3369,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm7）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main7"
+      "requirement": "与 NPC 交易获得《青龙试炼》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main7 · 物品 ID: panling:book_zm7"
     },
     {
       "id": "pld:mission/zhan/main/main8",
@@ -3387,8 +3387,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm8）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main8"
+      "requirement": "与 NPC 交易获得《四兽依旧不知所踪》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main8 · 物品 ID: panling:book_zm8"
     },
     {
       "id": "pld:mission/zhan/main/main9",
@@ -3405,8 +3405,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "重华晶",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm9）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main9"
+      "requirement": "与 NPC 交易获得《收集祝福之力》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main9 · 物品 ID: panling:book_zm9"
     },
     {
       "id": "pld:mission/zhan/main/main10",
@@ -3423,8 +3423,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm10）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main10"
+      "requirement": "与 NPC 交易获得《前往蓬莱》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main10 · 物品 ID: panling:book_zm10"
     },
     {
       "id": "pld:mission/zhan/main/main11",
@@ -3441,8 +3441,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm11）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main11"
+      "requirement": "与 NPC 交易获得《四圣兽沉睡之处》。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main11 · 物品 ID: panling:book_zm11"
     },
     {
       "id": "pld:mission/zhan/main/main12",
@@ -3459,8 +3459,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm12）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main12"
+      "requirement": "与 NPC 交易获得对应剧情书卷。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main12 · 物品 ID: panling:book_zm12"
     },
     {
       "id": "pld:mission/zhan/main/main13",
@@ -3477,8 +3477,8 @@
       "glint": false,
       "points": 0,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得「剧情书卷（book_zm13）」。",
-      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main13"
+      "requirement": "与 NPC 交易获得对应剧情书卷。",
+      "criteriaSummary": "触发器: villager_trade · 奖励函数: pld:adv/mission/zhan/main/main13 · 物品 ID: panling:book_zm13"
     },
     {
       "id": "pld:mission/zhan/root",
@@ -3550,7 +3550,7 @@
       "points": 5,
       "extraReward": "",
       "requirement": "物品栏中持有任意一项：神族的友好证明、妖族的友好证明、仙族的友好证明、战神族的友好证明、人族的友好证明。",
-      "criteriaSummary": "触发器: inventory_changed · 条件数: 5（任选其一） · 奖励函数: pld:adv/gameplay/other/friends"
+      "criteriaSummary": "触发器: inventory_changed · 条件数: 5（任选其一） · 奖励函数: pld:adv/gameplay/other/friends · 物品 ID: panling:yh0, panling:yh1, panling:yh2, panling:yh3 等"
     },
     {
       "id": "pld:other/friends_30",
@@ -3604,7 +3604,7 @@
       "points": 10,
       "extraReward": "",
       "requirement": "物品栏中持有全部 5 项：神族的友好证明、妖族的友好证明、仙族的友好证明、战神族的友好证明、人族的友好证明。",
-      "criteriaSummary": "触发器: inventory_changed · 条件数: 5（全部完成） · 奖励函数: pld:adv/gameplay/other/friends_all"
+      "criteriaSummary": "触发器: inventory_changed · 条件数: 5（全部完成） · 奖励函数: pld:adv/gameplay/other/friends_all · 物品 ID: panling:yh0, panling:yh1, panling:yh2, panling:yh3 等"
     },
     {
       "id": "pld:other/kill_a_mob",
@@ -3765,8 +3765,8 @@
       "glint": false,
       "points": 5,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得任意一项：茶馆情报·第1篇、茶馆情报·第2篇、茶馆情报·第3篇、茶馆情报·第4篇 等 8 项。",
-      "criteriaSummary": "触发器: villager_trade · 条件数: 8（任选其一） · 奖励函数: pld:adv/gameplay/other/tea_info"
+      "requirement": "与 NPC 交易获得任意一项：《茶馆情报-老猎户的箭袋》、《茶馆情报-老战士的旧盾》、《茶馆情报-森林中的女王》、《茶馆情报-马贼与马贼首领》 等 8 项。",
+      "criteriaSummary": "触发器: villager_trade · 条件数: 8（任选其一） · 奖励函数: pld:adv/gameplay/other/tea_info · 物品 ID: panling:book_tea1, panling:book_tea2, panling:book_tea3, panling:book_tea4 等"
     },
     {
       "id": "pld:other/tea_info_all",
@@ -3783,8 +3783,8 @@
       "glint": false,
       "points": 15,
       "extraReward": "",
-      "requirement": "与 NPC 交易获得全部 8 项：茶馆情报·第1篇、茶馆情报·第2篇、茶馆情报·第3篇、茶馆情报·第4篇 等 8 项。",
-      "criteriaSummary": "触发器: villager_trade · 条件数: 8（全部完成） · 奖励函数: pld:adv/gameplay/other/tea_info_all"
+      "requirement": "与 NPC 交易获得全部 8 项：《茶馆情报-老猎户的箭袋》、《茶馆情报-老战士的旧盾》、《茶馆情报-森林中的女王》、《茶馆情报-马贼与马贼首领》 等 8 项。",
+      "criteriaSummary": "触发器: villager_trade · 条件数: 8（全部完成） · 奖励函数: pld:adv/gameplay/other/tea_info_all · 物品 ID: panling:book_tea1, panling:book_tea2, panling:book_tea3, panling:book_tea4 等"
     },
     {
       "id": "pld:other/test_all",
@@ -4131,16 +4131,6 @@
   ],
   "iconCatalog": [
     {
-      "src": "/assets/panling/panling/textures/item/ldl.png",
-      "label": "carrot_on_a_stick (ldl)",
-      "item": "minecraft:carrot_on_a_stick"
-    },
-    {
-      "src": "/assets/panling/minecraft/textures/item/bow.png",
-      "label": "wooden_pickaxe (bow)",
-      "item": "minecraft:wooden_pickaxe"
-    },
-    {
       "src": "/assets/panling/panling/textures/item/furnace5.png",
       "label": "七煞鼎",
       "item": "minecraft:carrot_on_a_stick"
@@ -4211,6 +4201,11 @@
       "item": "panling:custom"
     },
     {
+      "src": "/assets/panling/minecraft/textures/item/bow.png",
+      "label": "弓",
+      "item": "minecraft:wooden_pickaxe"
+    },
+    {
       "src": "/assets/panling/minecraft/textures/item/written_book.png",
       "label": "成书",
       "item": "minecraft:written_book"
@@ -4242,7 +4237,7 @@
     },
     {
       "src": "/assets/panling/minecraft/textures/block/other/wood_pickaxe.png",
-      "label": "木剑 (wood_pickaxe)",
+      "label": "木镐",
       "item": "minecraft:wooden_sword"
     },
     {
@@ -4259,6 +4254,11 @@
       "src": "/assets/panling/panling/textures/item/furnace6.png",
       "label": "混元神鼎",
       "item": "panling:custom"
+    },
+    {
+      "src": "/assets/panling/panling/textures/item/ldl.png",
+      "label": "炼丹炉",
+      "item": "minecraft:carrot_on_a_stick"
     },
     {
       "src": "/assets/panling/minecraft/textures/item/blaze_powder.png",

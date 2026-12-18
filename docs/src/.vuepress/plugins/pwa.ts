@@ -25,8 +25,22 @@ export default {
       // Hope 会在设置页挂载后加载图片预览和评论组件，HTML 里没有对应的 preload。
       if (/^assets\/(?:photoswipe\.esm|component)-[\w-]+\.js$/.test(relative)) core.add(url);
       const file = await readFile(app.dir.dest(path));
-      files[url] = createHash("sha256").update(file).digest("hex");
-      bytes += file.length;
+      const revision = createHash("sha256").update(file).digest("hex");
+      files[url] = revision;
+      if (relative.endsWith(".html")) {
+        const html = file.toString("utf8");
+        const meta = `<meta name="panling-rev" content="${revision}">`;
+        const stamped = /<\/head>/i.test(html)
+          ? html.replace(/<\/head>/i, `    ${meta}\n  $&`)
+          : html;
+        const output = Buffer.from(stamped, "utf8");
+        if (stamped !== html) {
+          await writeFile(app.dir.dest(path), output);
+        }
+        bytes += output.length;
+      } else {
+        bytes += file.length;
+      }
       if (/^\/assets\/[^/]+\.js$/.test(url)) {
         jsTexts.set(url, file.toString("utf8"));
       }

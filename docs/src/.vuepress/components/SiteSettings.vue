@@ -91,7 +91,7 @@ async function reset() {
         <select v-model="prefs.spacing"><option v-for="spacing in ['紧凑', '标准', '宽松']" :key="spacing">{{ spacing }}</option></select>
       </label>
       <label>
-        <span>高级提示<small>显示内部 ID 和资源路径，支持复制物品、音效和 NPC 传送命令。</small></span>
+        <span>高级提示<small>显示内部 ID、触发详情和资源路径，支持复制物品、进度、音效和 NPC 传送命令。</small></span>
         <input v-model="prefs.advancedTips" type="checkbox" role="switch" aria-label="高级提示">
       </label>
       <label v-for="[key, name] in reading" :key="key">

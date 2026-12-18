@@ -8,6 +8,7 @@ src/demo/
 src/vueguide/
 scripts/__pycache__/
 scripts/
+tests/
 
 # 将图鉴用到的盘灵站点材质纳入版本控制。
 !/src/.vuepress/public/assets/
