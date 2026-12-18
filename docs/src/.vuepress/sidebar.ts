@@ -18,6 +18,10 @@ export default sidebar({
     },
     "maps/",
     "items/",
-	"equipments/",
+    "equipments/",
+    "npcs/",
+    "loots/",
+    "other/achievement",
+    "other/setting",
   ],
 });

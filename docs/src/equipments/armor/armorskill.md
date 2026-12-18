@@ -1,6 +1,7 @@
 ---
 title: 装备套装属性表
 index: true
+order: 13
 icon: hugeicons:body-armor
 editLink: false
 author: "Len"

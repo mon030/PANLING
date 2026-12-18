@@ -5,11 +5,15 @@ icon: solar:map-bold-duotone
 category:
   - 新手教程
 ---
+<script setup>
+import McTextureCard from "../.vuepress/components/McTextureCard.vue"
+</script>
+
 ## 大陆地图
 
 <VPCard
 title="皇城"
-desc="茶馆、铁匠铺、"
+desc="茶馆、铁匠铺、护国殿、养心殿"
 logo ="/assets/panling/minecraft/textures/item/filled_map.png"
 link ="./ImperialCity"
 background ="rgba(253, 230, 138, 0.15)"
@@ -50,8 +54,8 @@ background ="rgba(253, 230, 138, 0.15)"
 />
 
 <VPCard
-  title="蓬莱岛&圣山"
-  desc="蓬莱岛入口、鲑鱼阵"
+  title="蓬莱岛与圣山"
+  desc="蓬莱岛入口、北边渡口、鲑鱼阵、圣山"
   logo="https://s2.loli.net/2023/09/10/OLynoTQ4D5RV3vq.png"
   link="./Penglai"
   background="rgba(253, 230, 138, 0.15)"
@@ -60,15 +64,15 @@ background ="rgba(253, 230, 138, 0.15)"
 
 ## 种族地图
 
-<VPCard
+<McTextureCard
   title="神族"
-  desc="神族大殿、蛋塔"
+  desc="神族大殿、丹塔"
   logo="/assets/panling/certificate/shen.png"
   link="./shen"
   background="rgba(253, 230, 138, 0.15)"
 />
 
-<VPCard
+<McTextureCard
   title="仙族"
   desc="仙族盟大殿、剑仙池"
   logo="/assets/panling/certificate/xian.png"
@@ -76,7 +80,7 @@ background ="rgba(253, 230, 138, 0.15)"
   background="rgba(253, 230, 138, 0.15)"
 />
 
-<VPCard
+<McTextureCard
   title="人族"
   desc="村长家、女娲试炼"
   logo="/assets/panling/certificate/ren.png"
@@ -84,7 +88,7 @@ background ="rgba(253, 230, 138, 0.15)"
   background="rgba(253, 230, 138, 0.15)"
 />
 
-<VPCard
+<McTextureCard
   title="妖族"
   desc="中央神木、图书馆"
   logo="/assets/panling/certificate/yao.png"
@@ -92,7 +96,7 @@ background ="rgba(253, 230, 138, 0.15)"
   background="rgba(253, 230, 138, 0.15)"
 />
 
-<VPCard
+<McTextureCard
   title="战神族"
   desc="议事厅、蚩尤试炼"
   logo="/assets/panling/certificate/zhan.png"

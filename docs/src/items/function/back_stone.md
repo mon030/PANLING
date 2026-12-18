@@ -1,7 +1,7 @@
 ---
 title: 回音玉
 index: true
-icon: game-icons:floating-crystal
+icon: solar:diamond-bold-duotone
 editLink: false
 author: "Len"
 category:

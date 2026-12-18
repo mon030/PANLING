@@ -1,18 +1,18 @@
 ---
-title: 大陆南部地图
+title: 焱砂大漠
 index: true
 icon: tabler:navigation-south
 author: Len
 category:
   - 新手教程	
-  - 大陆南部地图
+  - 焱砂大漠地图
   - 地图
 ---
 
 ## 盛地亚哥农场
 
 ```X,Y,Z
-2087 53 3
+110.4 50.0 213.8
 ```
 
 ## 公孙小少爷

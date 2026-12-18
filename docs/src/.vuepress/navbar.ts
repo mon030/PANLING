@@ -6,26 +6,64 @@ export default navbar([
   "/portfolio",
   {
     text: "指南",
-    icon: "lightbulb",
+    icon: "solar:book-bookmark-bold-duotone",
     prefix: "/guide/",
     children: [
       {
         text: "基础指南",
-        icon: "lightbulb",
+        icon: "solar:compass-bold-duotone",
         prefix: "basic/",
-        children: ["start", { text: "...", icon: "ellipsis", link: "" }],
+        children: [
+          "install",
+          "start",
+          "economy",
+          "recovery",
+          "alchemy_intro",
+          { text: "全部基础指南", icon: "solar:arrow-right-linear", link: "" },
+        ],
       },
       {
         text: "进阶指南",
-        icon: "lightbulb",
+        icon: "solar:flame-bold-duotone",
         prefix: "advanced/",
-        children: ["dragontest", { text: "...", icon: "ellipsis", link: "" }],
+        children: [
+          "enhancement",
+          "refining",
+          "enchanting",
+          "element-refining",
+          { text: "管理员工具书", icon: "solar:document-text-bold-duotone", link: "op/" },
+          { text: "全部进阶指南", icon: "solar:arrow-right-linear", link: "" },
+        ],
+      },
+    ],
+  },
+  {
+    text: "图鉴",
+    icon: "solar:library-bold-duotone",
+    children: [
+      {
+        text: "资料图鉴",
+        children: [
+          { text: "装备与配装计算器", icon: "solar:shield-star-bold-duotone", link: "/equipments/" },
+          { text: "道具图鉴", icon: "solar:backpack-bold-duotone", link: "/items/" },
+          { text: "NPC 交易", icon: "solar:shop-bold-duotone", link: "/npcs/" },
+          { text: "怪物与掉落", icon: "mdi:minecraft", link: "/loots/" },
+          { text: "地图与坐标", icon: "solar:map-point-bold-duotone", link: "/maps/" },
+        ],
+      },
+      {
+        text: "剧情与工具",
+        children: [
+          { text: "剧情记录", icon: "solar:book-2-bold-duotone", link: "/stories/" },
+          { text: "进度与成就", icon: "solar:cup-star-bold-duotone", link: "/other/achievement.html" },
+        ],
       },
     ],
   },
   {
     text: "服务器列表",
-    icon: "book",
+    icon: "solar:server-minimalistic-bold-duotone",
     link: "https://servers.panling.link/",
   },
+  { text: "设置", icon: "mdi:cog-outline", link: "/other/setting.html" },
 ]);

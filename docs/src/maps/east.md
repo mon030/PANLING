@@ -1,11 +1,11 @@
 ---
-title: 大陆东部地图
+title: 龙鳞之森
 index: true
 icon: tabler:navigation-east
 author: Len
 category:
   - 新手教程	
-  - 大陆东部地图
+  - 龙鳞之森地图
   - 地图
 ---
 

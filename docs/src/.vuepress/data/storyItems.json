@@ -1,0 +1,752 @@
+{
+  "/equipments/": {
+    "name": "武器&装备图鉴"
+  },
+  "/equipments/armor/": {
+    "name": "装备图鉴"
+  },
+  "/equipments/armor/arrowpack.html": {
+    "icon": "/assets/panling/panling/textures/item/arrowpack.png",
+    "name": "老猎户特制的箭袋"
+  },
+  "/equipments/armor/fashion/": {
+    "name": "时装头饰图鉴"
+  },
+  "/equipments/armor/shield.html": {
+    "icon": "/assets/panling/items/derived/shield.png",
+    "name": "老战士的旧盾"
+  },
+  "/equipments/armor/tier1/chuxinzhe.html": {
+    "icon": "/assets/panling/items/derived/leather_helmet_white.png",
+    "name": "初心者套装"
+  },
+  "/equipments/armor/tier2/houtu.html": {
+    "icon": "/assets/panling/items/derived/leather_helmet_warrior.png",
+    "name": "厚土套装"
+  },
+  "/equipments/armor/tier2/huomu.html": {
+    "icon": "/assets/panling/items/derived/leather_helmet_warrior.png",
+    "name": "活木套装"
+  },
+  "/equipments/armor/tier2/jingshui.html": {
+    "icon": "/assets/panling/items/derived/leather_helmet_warrior.png",
+    "name": "净水套装"
+  },
+  "/equipments/fishingrod/": {
+    "name": "钓竿图鉴"
+  },
+  "/equipments/fishingrod/fishing_rod0.html": {
+    "icon": "/assets/panling/minecraft/textures/item/fishing_rod.png",
+    "name": "顾小汉的旧钓竿"
+  },
+  "/equipments/weapon/": {
+    "name": "武器图鉴"
+  },
+  "/equipments/weapon/alchemist/": {
+    "name": "炼丹师武器"
+  },
+  "/equipments/weapon/alchemist/furnace3.html": {
+    "icon": "/assets/panling/panling/textures/item/ldl.png",
+    "name": "炼丹炉"
+  },
+  "/equipments/weapon/alchemist/furnace5.html": {
+    "icon": "/assets/panling/panling/textures/item/furnace5.png",
+    "name": "七煞鼎"
+  },
+  "/equipments/weapon/alchemist/furnace6.html": {
+    "icon": "/assets/panling/panling/textures/item/furnace6.png",
+    "name": "混元神鼎"
+  },
+  "/equipments/weapon/archer/bow2.html": {
+    "icon": "/assets/panling/panling/textures/item/bow2.png",
+    "name": "青铜弓[狙击]"
+  },
+  "/equipments/weapon/archer/crossbow2.html": {
+    "icon": "/assets/panling/panling/textures/item/crossbow2.png",
+    "name": "黑铁弩[游侠]"
+  },
+  "/equipments/weapon/dagger.html": {
+    "icon": "/assets/panling/items/derived/dagger.png",
+    "name": "防身短匕"
+  },
+  "/equipments/weapon/warrior/axe2.html": {
+    "icon": "/assets/panling/panling/textures/item/axe2.png",
+    "name": "开山刀[破军]"
+  },
+  "/equipments/weapon/warrior/axe3.html": {
+    "icon": "/assets/panling/panling/textures/item/axe3.png",
+    "name": "赤铜剑[破军]"
+  },
+  "/equipments/weapon/warrior/sword2.html": {
+    "icon": "/assets/panling/panling/textures/item/sword2.png",
+    "name": "青铜剑[金钟]"
+  },
+  "/items/common/acorep/": {
+    "name": "装备核心图鉴"
+  },
+  "/items/common/acorep/acore3.html": {
+    "icon": "/assets/panling/minecraft/textures/item/iron_nugget.png",
+    "name": "三阶装备原核"
+  },
+  "/items/common/coal.html": {
+    "icon": "/assets/panling/minecraft/textures/item/coal.png",
+    "name": "煤炭"
+  },
+  "/items/common/element/": {
+    "name": "元素图鉴"
+  },
+  "/items/common/element/concentrated/": {
+    "name": "浓缩元素图鉴"
+  },
+  "/items/common/element/concentrated/arearth.html": {
+    "icon": "/assets/panling/minecraft/textures/item/pumpkin_seeds.png",
+    "name": "浓缩土元素"
+  },
+  "/items/common/element/concentrated/arfire.html": {
+    "icon": "/assets/panling/minecraft/textures/item/charcoal.png",
+    "name": "浓缩火元素"
+  },
+  "/items/common/element/concentrated/armetal.html": {
+    "icon": "/assets/panling/minecraft/textures/item/flint.png",
+    "name": "浓缩金元素"
+  },
+  "/items/common/element/concentrated/arwater.html": {
+    "icon": "/assets/panling/minecraft/textures/item/wheat_seeds.png",
+    "name": "浓缩水元素"
+  },
+  "/items/common/element/concentrated/arwood.html": {
+    "icon": "/assets/panling/minecraft/textures/item/melon_seeds.png",
+    "name": "浓缩木元素"
+  },
+  "/items/common/element/normal/": {
+    "name": "普通元素图鉴"
+  },
+  "/items/common/element/normal/earth.html": {
+    "icon": "/assets/panling/minecraft/textures/item/magma_cream.png",
+    "name": "土元素"
+  },
+  "/items/common/element/normal/fire.html": {
+    "icon": "/assets/panling/minecraft/textures/item/blaze_rod.png",
+    "name": "火元素"
+  },
+  "/items/common/element/normal/metal.html": {
+    "icon": "/assets/panling/minecraft/textures/item/emerald.png",
+    "name": "金元素"
+  },
+  "/items/common/element/normal/water.html": {
+    "icon": "/assets/panling/minecraft/textures/item/string.png",
+    "name": "水元素"
+  },
+  "/items/common/element/normal/wood.html": {
+    "icon": "/assets/panling/minecraft/textures/item/bone.png",
+    "name": "木元素"
+  },
+  "/items/common/element/refined/": {
+    "name": "精炼元素图鉴"
+  },
+  "/items/common/element/refined/rearth.html": {
+    "icon": "/assets/panling/minecraft/textures/item/magma_cream.png",
+    "name": "精炼土元素"
+  },
+  "/items/common/element/refined/rfire.html": {
+    "icon": "/assets/panling/minecraft/textures/item/blaze_rod.png",
+    "name": "精炼火元素"
+  },
+  "/items/common/element/refined/rmetal.html": {
+    "icon": "/assets/panling/minecraft/textures/item/emerald.png",
+    "name": "精炼金元素"
+  },
+  "/items/common/element/refined/rwater.html": {
+    "icon": "/assets/panling/minecraft/textures/item/string.png",
+    "name": "精炼水元素"
+  },
+  "/items/common/element/refined/rwood.html": {
+    "icon": "/assets/panling/minecraft/textures/item/bone.png",
+    "name": "精炼木元素"
+  },
+  "/items/common/enchant_stone/": {
+    "name": "附灵石图鉴"
+  },
+  "/items/common/enchant_stone/armor/arrow_defense.html": {
+    "icon": "/assets/panling/panling/textures/item/enchant_stone_armor.png",
+    "name": "附灵石·防具 [落矢]"
+  },
+  "/items/common/enchant_stone/armor/defense.html": {
+    "icon": "/assets/panling/panling/textures/item/enchant_stone_armor.png",
+    "name": "附灵石·防具 [守御]"
+  },
+  "/items/common/enchant_stone/armor/fire_armor.html": {
+    "icon": "/assets/panling/panling/textures/item/enchant_stone_armor.png",
+    "name": "附灵石·防具 [炎铠]"
+  },
+  "/items/common/enchant_stone/enchant_stonepart.html": {
+    "icon": "/assets/panling/minecraft/textures/item/light_gray_dye.png",
+    "name": "附灵石碎片"
+  },
+  "/items/common/enchant_stone/weapon/alchemy.html": {
+    "icon": "/assets/panling/panling/textures/item/enchant_stone_weapon.png",
+    "name": "附灵石·武器 [法枢]"
+  },
+  "/items/common/enchant_stone/weapon/blade.html": {
+    "icon": "/assets/panling/panling/textures/item/enchant_stone_weapon.png",
+    "name": "附灵石·武器 [利刃]"
+  },
+  "/items/common/enchant_stone/weapon/bow.html": {
+    "icon": "/assets/panling/panling/textures/item/enchant_stone_weapon.png",
+    "name": "附灵石·武器 [强弓]"
+  },
+  "/items/common/enchant_stone/weapon/knockback.html": {
+    "icon": "/assets/panling/panling/textures/item/enchant_stone_weapon.png",
+    "name": "附灵石·武器 [千斤]"
+  },
+  "/items/common/enchant_stone/weapon/speed.html": {
+    "icon": "/assets/panling/panling/textures/item/enchant_stone_weapon.png",
+    "name": "附灵石·武器 [神速]"
+  },
+  "/items/common/fish/fish.html": {
+    "icon": "/assets/panling/minecraft/textures/item/cod.png",
+    "name": "生鱼"
+  },
+  "/items/common/fish/salmon.html": {
+    "icon": "/assets/panling/minecraft/textures/item/salmon.png",
+    "name": "生鲑鱼"
+  },
+  "/items/common/forge/core_iron_weapon.html": {
+    "icon": "/assets/panling/minecraft/textures/item/raw_iron.png",
+    "name": "九转镔铁"
+  },
+  "/items/common/forge/wcore3.html": {
+    "icon": "/assets/panling/minecraft/textures/item/clay_ball.png",
+    "name": "赤铜锭"
+  },
+  "/items/common/forge/wcore4.html": {
+    "icon": "/assets/panling/minecraft/textures/item/quartz.png",
+    "name": "玄铁锭"
+  },
+  "/items/common/forge/wcore5.html": {
+    "icon": "/assets/panling/minecraft/textures/item/diamond.png",
+    "name": "灵玉简"
+  },
+  "/items/common/instance/": {
+    "name": "副本货币图鉴"
+  },
+  "/items/common/instance/instance1_collection.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "皇陵信物"
+  },
+  "/items/common/instance/instance2_collection.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "燃火种"
+  },
+  "/items/common/instance/instance3_collection.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "太极碎星"
+  },
+  "/items/common/instance/instance4_collection.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "余泪"
+  },
+  "/items/common/instance/instance5_collection.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "圣兽徽记"
+  },
+  "/items/common/leather.html": {
+    "icon": "/assets/panling/minecraft/textures/item/leather.png",
+    "name": "破旧的皮革"
+  },
+  "/items/common/medicinal_liquor.html": {
+    "icon": "/assets/panling/minecraft/textures/item/pufferfish.png",
+    "name": "神秘的药酒"
+  },
+  "/items/common/rabbit.html": {
+    "icon": "/assets/panling/minecraft/textures/item/rabbit.png",
+    "name": "生兔肉"
+  },
+  "/items/common/rabbit_hide.html": {
+    "icon": "/assets/panling/minecraft/textures/item/rabbit_hide.png",
+    "name": "兔子皮"
+  },
+  "/items/common/refine/refine_stone.html": {
+    "icon": "/assets/panling/items/derived/fire_charge.webp",
+    "name": "词条洗炼石"
+  },
+  "/items/common/refine/refine_stone1.html": {
+    "icon": "/assets/panling/items/derived/fire_charge.webp",
+    "name": "词条洗炼石·一"
+  },
+  "/items/common/refine/refine_stone2.html": {
+    "icon": "/assets/panling/items/derived/fire_charge.webp",
+    "name": "词条洗炼石·二"
+  },
+  "/items/common/refine/refine_stone3.html": {
+    "icon": "/assets/panling/items/derived/fire_charge.webp",
+    "name": "词条洗炼石·三"
+  },
+  "/items/common/refine/refine_stone4.html": {
+    "icon": "/assets/panling/items/derived/fire_charge.webp",
+    "name": "词条洗炼石·四"
+  },
+  "/items/common/refine/refine_stone_legend0.html": {
+    "icon": "/assets/panling/items/derived/fire_charge.webp",
+    "name": "七星洗炼石·帽"
+  },
+  "/items/common/refine/refine_stone_legend1.html": {
+    "icon": "/assets/panling/items/derived/fire_charge.webp",
+    "name": "七星洗炼石·衣"
+  },
+  "/items/common/refine/refine_stone_legend2.html": {
+    "icon": "/assets/panling/items/derived/fire_charge.webp",
+    "name": "七星洗炼石·裤"
+  },
+  "/items/common/refine/refine_stone_legend3.html": {
+    "icon": "/assets/panling/items/derived/fire_charge.webp",
+    "name": "七星洗炼石·鞋"
+  },
+  "/items/common/spidereye.html": {
+    "icon": "/assets/panling/minecraft/textures/item/spider_eye.png",
+    "name": "蜘蛛眼"
+  },
+  "/items/common/unkonwn_colorful_crystal.html": {
+    "icon": "/assets/panling/minecraft/textures/block/diamond_block.png",
+    "name": "未知的彩色晶块"
+  },
+  "/items/common/wcorep/": {
+    "name": "武器雏形图鉴"
+  },
+  "/items/common/wcorep/wcorep420.html": {
+    "icon": "/assets/panling/minecraft/textures/item/phantom_membrane.png",
+    "name": "锁魂链"
+  },
+  "/items/common/wcorep/wcorep520.html": {
+    "icon": "/assets/panling/minecraft/textures/item/phantom_membrane.png",
+    "name": "七煞丹"
+  },
+  "/items/common/yy/": {
+    "name": "药引图鉴"
+  },
+  "/items/common/yy/yy1.html": {
+    "icon": "/assets/panling/minecraft/textures/item/poisonous_potato.png",
+    "name": "初级药引"
+  },
+  "/items/common/yy/yy2.html": {
+    "icon": "/assets/panling/minecraft/textures/item/poisonous_potato.png",
+    "name": "中级药引"
+  },
+  "/items/common/yy/yy40.html": {
+    "icon": "/assets/panling/minecraft/textures/item/glistering_melon_slice.png",
+    "name": "人参"
+  },
+  "/items/common/yy/yy41.html": {
+    "icon": "/assets/panling/minecraft/textures/item/potato.png",
+    "name": "灵芝"
+  },
+  "/items/common/yy/yy50.html": {
+    "icon": "/assets/panling/minecraft/textures/item/poisonous_potato.png",
+    "name": "究极药引-起死回生"
+  },
+  "/items/common/yy/yy51.html": {
+    "icon": "/assets/panling/minecraft/textures/item/poisonous_potato.png",
+    "name": "究极药引-见血封喉"
+  },
+  "/items/food/cooked_cod.html": {
+    "icon": "/assets/panling/minecraft/textures/item/cooked_cod.png",
+    "name": "烤鱼(5)"
+  },
+  "/items/food/food0.html": {
+    "icon": "/assets/panling/minecraft/textures/item/cooked_salmon.png",
+    "name": "琼浆鲑鱼(6)"
+  },
+  "/items/food/food3.html": {
+    "icon": "/assets/panling/minecraft/textures/item/cooked_beef.png",
+    "name": "岩烤肉(8)"
+  },
+  "/items/food/honey.html": {
+    "icon": "/assets/panling/minecraft/textures/item/honey_bottle.png",
+    "name": "高级贡蜜(6)"
+  },
+  "/items/function/arrow.html": {
+    "icon": "/assets/panling/minecraft/textures/item/arrow.png",
+    "name": "箭"
+  },
+  "/items/function/convert_material.html": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "熔铸材料"
+  },
+  "/items/function/currency/copper.html": {
+    "icon": "/assets/panling/minecraft/textures/item/gold_nugget.png",
+    "name": "铜钱"
+  },
+  "/items/function/currency/gold.html": {
+    "icon": "/assets/panling/minecraft/textures/item/gold_ingot.png",
+    "name": "金元宝"
+  },
+  "/items/function/currency/honor.html": {
+    "name": "功勋值"
+  },
+  "/items/function/currency/money0.html": {
+    "icon": "/assets/panling/panling/textures/item/money0.png",
+    "name": "神性"
+  },
+  "/items/function/currency/money1.html": {
+    "icon": "/assets/panling/panling/textures/item/money1.png",
+    "name": "灵木枝"
+  },
+  "/items/function/currency/money2.html": {
+    "icon": "/assets/panling/panling/textures/item/money2.png",
+    "name": "飞仙璧"
+  },
+  "/items/function/currency/money3.html": {
+    "icon": "/assets/panling/panling/textures/item/money3.png",
+    "name": "战神令"
+  },
+  "/items/function/currency/money4.html": {
+    "icon": "/assets/panling/panling/textures/item/money4.png",
+    "name": "银元"
+  },
+  "/items/function/currency/silver.html": {
+    "icon": "/assets/panling/minecraft/textures/item/iron_ingot.png",
+    "name": "银票"
+  },
+  "/items/function/feather/": {
+    "name": "羽毛图鉴"
+  },
+  "/items/function/feather/feather1.html": {
+    "icon": "/assets/panling/minecraft/textures/item/feather.png",
+    "name": "新芽之羽"
+  },
+  "/items/function/feather/feather2.html": {
+    "icon": "/assets/panling/minecraft/textures/item/feather.png",
+    "name": "轻盈之羽"
+  },
+  "/items/function/feather/feather3.html": {
+    "icon": "/assets/panling/minecraft/textures/item/feather.png",
+    "name": "神速羽毛"
+  },
+  "/items/function/map.html#皇城地图": {
+    "icon": "/assets/panling/minecraft/textures/item/filled_map.png",
+    "name": "皇城地图"
+  },
+  "/items/function/map.html#盘古大陆地图": {
+    "icon": "/assets/panling/minecraft/textures/item/filled_map.png",
+    "name": "盘古大陆地图"
+  },
+  "/items/function/npc_bubble.html": {
+    "icon": "/assets/panling/items/derived/pink_dye.webp",
+    "name": "NPC对话泡泡"
+  },
+  "/items/function/potion/": {
+    "name": "丹药图鉴"
+  },
+  "/items/function/potion/fd11.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "逢木回春露(初级[法])"
+  },
+  "/items/function/potion/fd12.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "逢木回春露(中级[法])"
+  },
+  "/items/function/potion/fd13.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "逢木回春露(高级[法])"
+  },
+  "/items/function/potion/fd21.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "天神护体(初级[法])"
+  },
+  "/items/function/potion/fd22.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "天神护体(中级[法])"
+  },
+  "/items/function/potion/fd23.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "天神护体(高级[法])"
+  },
+  "/items/function/potion/fd31.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "九转还魂香(初级[法])"
+  },
+  "/items/function/potion/fd32.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "九转还魂香(中级[法])"
+  },
+  "/items/function/potion/fd33.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "九转还魂香(高级[法])"
+  },
+  "/items/function/potion/fd4.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "起死回生泉(究极[法])"
+  },
+  "/items/function/potion/potionfornew.html": {
+    "icon": "/assets/panling/items/derived/potionfornew.png",
+    "name": "新手疗愈丹"
+  },
+  "/items/function/potion/sd11.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "封喉(初级[术])"
+  },
+  "/items/function/potion/sd12.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "封喉(中级[术])"
+  },
+  "/items/function/potion/sd13.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "封喉(高级[术])"
+  },
+  "/items/function/potion/sd2.html": {
+    "icon": "/assets/panling/items/derived/splash_potion.webp",
+    "name": "见血封喉(究极[术])"
+  },
+  "/items/function/potion/td2.html": {
+    "icon": "/assets/panling/items/derived/td2.png",
+    "name": "中级疗愈丹"
+  },
+  "/items/function/potion/td4.html": {
+    "icon": "/assets/panling/items/derived/td4.png",
+    "name": "山神的祝福"
+  },
+  "/items/function/potion/yd1.html": {
+    "icon": "/assets/panling/items/derived/potion_22ff4c.png",
+    "name": "万灵丹-速(初级[药])"
+  },
+  "/items/function/potion/yd2.html": {
+    "icon": "/assets/panling/items/derived/potion_1f1fa1.png",
+    "name": "洛神丹(初级[药])"
+  },
+  "/items/function/potion/yd31.html": {
+    "icon": "/assets/panling/items/derived/potion_d9c043.png",
+    "name": "混元一气丹(初级[药])"
+  },
+  "/items/function/potion/yd32.html": {
+    "icon": "/assets/panling/items/derived/potion_d9c043.png",
+    "name": "混元一气丹(中级[药])"
+  },
+  "/items/function/potion/yd33.html": {
+    "icon": "/assets/panling/items/derived/potion_d9c043.png",
+    "name": "混元一气丹(高级[药])"
+  },
+  "/items/function/potion/yd41.html": {
+    "icon": "/assets/panling/items/derived/potion_f82423.png",
+    "name": "辟谷丹(初级[药])"
+  },
+  "/items/function/potion/yd42.html": {
+    "icon": "/assets/panling/items/derived/potion_f82423.png",
+    "name": "辟谷丹(中级[药])"
+  },
+  "/items/function/potion/yd43.html": {
+    "icon": "/assets/panling/items/derived/potion_f82423.png",
+    "name": "辟谷丹(高级[药])"
+  },
+  "/items/function/potion/yd51.html": {
+    "icon": "/assets/panling/items/derived/potion_932423.png",
+    "name": "巨力丸(初级[药])"
+  },
+  "/items/function/potion/yd52.html": {
+    "icon": "/assets/panling/items/derived/potion_932423.png",
+    "name": "巨力丸(中级[药])"
+  },
+  "/items/function/potion/yd53.html": {
+    "icon": "/assets/panling/items/derived/potion_932423.png",
+    "name": "巨力丸(高级[药])"
+  },
+  "/items/function/potion/yd61.html": {
+    "icon": "/assets/panling/items/derived/potion_99453a.png",
+    "name": "玄甲丹(初级[药])"
+  },
+  "/items/function/potion/yd62.html": {
+    "icon": "/assets/panling/items/derived/potion_99453a.png",
+    "name": "玄甲丹(中级[药])"
+  },
+  "/items/function/potion/yd63.html": {
+    "icon": "/assets/panling/items/derived/potion_99453a.png",
+    "name": "玄甲丹(高级[药])"
+  },
+  "/items/function/potion/yd7.html": {
+    "icon": "/assets/panling/items/derived/potion_22ff4c.png",
+    "name": "万灵丹-跃(初级[药])"
+  },
+  "/items/function/relifestone.html": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_star.png",
+    "name": "重生石"
+  },
+  "/items/function/ticket/element_tick.html": {
+    "icon": "/assets/panling/minecraft/textures/item/paper.png",
+    "name": "元素兑换券"
+  },
+  "/items/function/tp_stone.html": {
+    "icon": "/assets/panling/minecraft/textures/item/warped_fungus_on_a_stick.png",
+    "name": "重华晶"
+  },
+  "/items/function/zf_fire_mark.html": {
+    "icon": "/assets/panling/minecraft/textures/item/blaze_rod.png",
+    "name": "烈火印"
+  },
+  "/items/task/enchanted_book.html": {
+    "icon": "/assets/panling/minecraft/textures/item/enchanted_book.png",
+    "name": "古老的竹简"
+  },
+  "/items/task/proof/": {
+    "name": "种族证明图鉴"
+  },
+  "/items/task/proof/yh2.html": {
+    "icon": "/assets/panling/minecraft/textures/item/blaze_powder.png",
+    "name": "仙族的友好证明"
+  },
+  "/items/task/proof/zm0.html": {
+    "icon": "/assets/panling/minecraft/textures/item/green_dye.png",
+    "name": "神族证明"
+  },
+  "/items/task/proof/zm1.html": {
+    "icon": "/assets/panling/minecraft/textures/item/purple_dye.png",
+    "name": "妖族证明"
+  },
+  "/items/task/proof/zm2.html": {
+    "icon": "/assets/panling/minecraft/textures/item/lapis_lazuli.png",
+    "name": "仙族证明"
+  },
+  "/items/task/proof/zm3.html": {
+    "icon": "/assets/panling/minecraft/textures/item/red_dye.png",
+    "name": "战神族证明"
+  },
+  "/items/task/proof/zm4.html": {
+    "icon": "/assets/panling/minecraft/textures/item/cocoa_beans.png",
+    "name": "人族证明"
+  },
+  "/items/task/story.html#lostbee": {
+    "name": "迷路的麦克蜂"
+  },
+  "/items/task/story.html#newchange": {
+    "icon": "/assets/panling/minecraft/textures/item/paper.png",
+    "name": "新手装备兑换券"
+  },
+  "/items/task/story.html#newren": {
+    "icon": "/assets/panling/minecraft/textures/item/paper.png",
+    "name": "小仁的推荐函"
+  },
+  "/items/task/story.html#newshen": {
+    "icon": "/assets/panling/minecraft/textures/item/paper.png",
+    "name": "舒灵的推荐函"
+  },
+  "/items/task/story.html#newxian": {
+    "icon": "/assets/panling/minecraft/textures/item/paper.png",
+    "name": "小飞的推荐函"
+  },
+  "/items/task/story.html#newyao": {
+    "icon": "/assets/panling/minecraft/textures/item/paper.png",
+    "name": "小花的推荐函"
+  },
+  "/items/task/story.html#newzhan": {
+    "icon": "/assets/panling/minecraft/textures/item/paper.png",
+    "name": "飞虎的推荐函"
+  },
+  "/items/task/story.html#re1": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "装着小兔子的笼子"
+  },
+  "/items/task/story.html#ren_hide_key": {
+    "name": "密室的钥匙"
+  },
+  "/items/task/story.html#se1": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "半枚玉佩"
+  },
+  "/items/task/story.html#shen_hide_key": {
+    "name": "胡椒粉"
+  },
+  "/items/task/story.html#southm1": {
+    "icon": "/assets/panling/minecraft/textures/item/potion.png",
+    "name": "抵抗岩浆的试验丹药"
+  },
+  "/items/task/story.html#southm2": {
+    "icon": "/assets/panling/minecraft/textures/item/blaze_powder.png",
+    "name": "给镇长的信件"
+  },
+  "/items/task/story.html#sunday_material": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "辛齐天需要的药材包"
+  },
+  "/items/task/story.html#sword_earth": {
+    "name": "地之剑意"
+  },
+  "/items/task/story.html#sword_ren": {
+    "name": "人之剑意"
+  },
+  "/items/task/story.html#sword_sky": {
+    "name": "天之剑意"
+  },
+  "/items/task/story.html#td5": {
+    "icon": "/assets/panling/minecraft/textures/item/potion.png",
+    "name": "辛氏抗毒丹"
+  },
+  "/items/task/story.html#te32": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "致雨竹的信"
+  },
+  "/items/task/story.html#westm": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "小孩子的肚兜"
+  },
+  "/items/task/story.html#xe": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "织女的委托:织女的彩带"
+  },
+  "/items/task/story.html#xian_hide_item1": {
+    "name": "未鉴定的设计蓝图"
+  },
+  "/items/task/story.html#xian_hide_key": {
+    "name": "四圣兽计划的秘卷"
+  },
+  "/items/task/story.html#yao_hide_key": {
+    "name": "太上老君书房的钥匙"
+  },
+  "/items/task/story.html#yaomain3": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "图书管理员的包裹"
+  },
+  "/items/task/story.html#ye": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "龙鳞森林神木的委托:红色的缎带"
+  },
+  "/items/task/story.html#ze": {
+    "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",
+    "name": "公孙小少爷的委托:娘亲的发钗"
+  },
+  "/items/task/story.html#zhan_hide_key": {
+    "name": "谷主忘尘家的钥匙"
+  },
+  "/items/task/story.html#三剑意": {
+    "name": "三剑意"
+  },
+  "/items/task/te1.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "王员外被抢走的货物"
+  },
+  "/items/task/te2.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "山魅"
+  },
+  "/items/task/te3.html": {
+    "icon": "/assets/panling/minecraft/textures/item/quartz.png",
+    "name": "山魅晶铁"
+  },
+  "/items/task/teren.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "被抢走的山神庙贡品"
+  },
+  "/items/task/teshen.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "陈大夫需要的草药束"
+  },
+  "/items/task/texian.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "上仙被抢走的文献"
+  },
+  "/items/task/teyao.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "怨气的结晶"
+  },
+  "/items/task/tezhan.html": {
+    "icon": "/assets/panling/minecraft/textures/item/dye_powder_orange.png",
+    "name": "温泉客栈需要的补给品"
+  }
+}

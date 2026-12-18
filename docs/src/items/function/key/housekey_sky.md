@@ -1,0 +1,26 @@
+---
+title: "城东乾府的钥匙"
+index: true
+order: 6
+icon: solar:key-minimalistic-square-bold-duotone
+editLink: false
+category:
+  - 道具图鉴
+  - 功能道具图鉴
+  - 钥匙图鉴
+itemIds:
+  - housekey_sky
+---
+
+![城东乾府的钥匙](/assets/panling/minecraft/textures/item/black_dye.png)
+
+## 描述
+
+~~~minecraft-lore
+§7§o手持钥匙右击门边的箱子
+§7§o即可打开府邸的大门
+~~~
+
+## 功勋兑换
+
+在皇城南方忠烈祠消耗 **2000 点[功勋值](../currency/honor.md)** 购买城东乾府空屋获得（共 **5** 把钥匙，限售 1 幢）。

@@ -1,6 +1,279 @@
+@use "sass:list";
+
+.pl-settings {
+  display: grid;
+  gap: 0.9rem;
+  padding: clamp(0.9rem, 3vw, 1.4rem);
+  border: 1px solid var(--vp-c-border);
+  border-radius: 14px;
+  background: var(--vp-c-bg);
+
+  label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 2rem;
+    cursor: pointer;
+  }
+  small {
+    display: block;
+    color: var(--vp-c-text-mute);
+    line-height: 1.65;
+  }
+  button, select {
+    justify-self: start;
+    border: 1px solid var(--vp-c-border);
+    border-radius: 8px;
+    background: var(--vp-c-bg-alt);
+    color: inherit;
+    font: inherit;
+    font-size: 0.93em;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    &:hover { border-color: var(--vp-c-accent); }
+  }
+  select { min-width: 7rem; }
+  input[role="switch"] {
+    appearance: none;
+    flex-shrink: 0;
+    width: 2.7rem;
+    height: 1.55rem;
+    border-radius: 1rem;
+    padding: 0.2rem;
+    background: #82858c;
+    cursor: pointer;
+    &::before {
+      content: "";
+      display: block;
+      width: 1.15rem;
+      height: 1.15rem;
+      border-radius: 50%;
+      background: white;
+      transition: transform 0.15s;
+    }
+    &:checked {
+      background: #c4432b;
+      &::before { transform: translateX(1.15rem); }
+    }
+  }
+  :disabled { cursor: default; opacity: 0.5; }
+  :focus-visible { outline: 2px solid var(--vp-c-accent); outline-offset: 3px; }
+}
+
+html.pl-wide { --content-width: 1080px; }
+html:not(.pl-advanced-tips) .pl-advanced { display: none !important; }
+.pl-advanced code { user-select: all; }
+#markdown-content {
+  font-size: var(--pl-size, 100%);
+  :is(p, li, blockquote) { line-height: var(--pl-spacing, 1.75); }
+}
+.pl-hide-comments .vp-comment,
+.pl-hide-meta .vp-page-meta,
+.pl-hide-nav .vp-page-nav,
+.pl-hide-top .vp-back-to-top-button {
+  display: none !important;
+}
+.pl-reduce-motion {
+  &, *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 // place your custom styles here
 .home {
     .vp-hero-info-wrapper {
       min-height: 345px;
     }
   }
+
+// 物品与装备材质通常为 16、32 或 64 像素宽。按整数倍放大可保留像素边缘。
+#markdown-content > :is(figure, p) > img:is(
+  [src*="/assets/panling/minecraft/textures/item/"],
+  [src*="/assets/panling/panling/textures/item/"],
+  [src*="/assets/panling/items/derived/"],
+  [src*="/assets/panling/items/hd/"],
+  [src$="/assets/panling/minecraft/textures/block/diamond_block.png"]
+) {
+  inline-size: 128px;
+  max-inline-size: 100%;
+  block-size: auto;
+  image-rendering: pixelated;
+}
+
+#markdown-content > p:has(> img:is(
+  [src*="/assets/panling/minecraft/textures/item/"],
+  [src*="/assets/panling/panling/textures/item/"],
+  [src*="/assets/panling/items/derived/"],
+  [src*="/assets/panling/items/hd/"]
+)) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.pl-story-news {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem 2rem;
+  margin-block: 1rem;
+
+  h3 {
+    margin-block: 0 0.5rem;
+    font-size: 1.05rem;
+  }
+
+  ul {
+    margin-block: 0;
+    padding-inline-start: 1.25rem;
+    line-height: 2;
+  }
+}
+
+.pl-book-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+  color: var(--vp-c-text-mute);
+  font-size: 0.9rem;
+
+  > span:last-child {
+    border-inline-start: 1px solid var(--vp-c-border);
+    padding-inline-start: 0.9rem;
+    line-height: 1.2;
+  }
+}
+
+.pl-book-number {
+  display: inline-block;
+  margin-inline-end: 0.5rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 0.35rem;
+  background: var(--vp-c-bg-alt);
+  color: var(--vp-c-text-mute);
+  font-size: 0.825rem;
+  font-weight: 600;
+  line-height: 1.6;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.pl-book-page {
+  margin-block: 1.25rem;
+  max-inline-size: 42rem;
+  overflow-wrap: anywhere;
+
+  p {
+    margin-block: 0.65rem;
+    line-height: 1.95;
+    text-align: start;
+  }
+
+  + .pl-book-page {
+    padding-block-start: 1.2rem;
+    border-block-start: 1px solid var(--vp-c-divider);
+  }
+
+  [class*="minecraft-lore--color-"] {
+    word-break: keep-all;
+  }
+}
+
+.minecraft-lore {
+  margin-block: 1em;
+  white-space: break-spaces;
+
+  &--bold { font-weight: 700; }
+  &--italic { font-style: italic; }
+  &--underline { text-decoration-line: underline; }
+  &--strikethrough { text-decoration-line: line-through; }
+  &--underline.minecraft-lore--strikethrough {
+    text-decoration-line: underline line-through;
+  }
+}
+
+// Minecraft 色相在白色和深灰色正文背景上的可读配色。
+$minecraft-lore-colors: (
+  "1": (#263c94, #a4b9ff),
+  "2": (#32620c, #90df7a),
+  "3": (#00636b, #6fd7d9),
+  "4": (#a01920, #ff8c91),
+  "5": (#823380, #e5a5ee),
+  "6": (#8a4f00, #ffd06a),
+  "7": (#5d5d63, #c6c6ce),
+  "8": (#45454c, #a9a9b3),
+  "9": (#3d4abb, #aeb7ff),
+  "a": (#23702b, #a0f29e),
+  "b": (#00697a, #a0f0fa),
+  "c": (#aa292e, #ffa0a0),
+  "d": (#a02888, #f6aaf0),
+  "e": (#736000, #f7e488),
+);
+
+@each $code, $colors in $minecraft-lore-colors {
+  .minecraft-lore--color-#{$code},
+  .pl-mc-c-#{$code} {
+    color: list.nth($colors, 1);
+  }
+
+  [data-theme="dark"] .minecraft-lore--color-#{$code},
+  [data-theme="dark"] .pl-mc-c-#{$code} {
+    color: list.nth($colors, 2);
+  }
+}
+
+// 剧情彩色文本语义类（与 minecraft-lore 共享高对比度明暗双主题配色）
+[class*="pl-mc-c-"] {
+  font-weight: 500;
+}
+
+.pl-mc-b { font-weight: 700; }
+.pl-mc-i { font-style: italic; }
+.pl-mc-u {
+  text-decoration-line: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+}
+.pl-mc-s { text-decoration-line: line-through; }
+
+.vds-audio-layout {
+  margin-block: 8px 16px;
+
+  &,
+  &.light,
+  &.dark {
+    --audio-bg: var(--vp-c-bg-alt);
+    --audio-border: 1px solid var(--vp-c-border);
+    --audio-controls-color: var(--vp-c-text);
+    --default-color: var(--vp-c-text);
+    --default-controls-color: var(--vp-c-text);
+    --audio-play-button-color: #fff;
+    --audio-slider-track-bg: var(--vp-c-control-hover);
+    --audio-slider-progress-bg: var(--vp-c-border-hard);
+    --audio-slider-chapter-title-color: var(--vp-c-text);
+    --audio-volume-bg: var(--vp-c-bg-elv);
+    --audio-volume-border: 1px solid var(--vp-c-border);
+    --media-menu-bg: var(--vp-c-bg-elv);
+    --media-menu-border: 1px solid var(--vp-c-border);
+    --media-menu-text-color: var(--vp-c-text);
+    --media-menu-text-secondary-color: var(--vp-c-text-mute);
+    --media-tooltip-bg-color: var(--vp-c-bg-elv);
+    --media-tooltip-border: 1px solid var(--vp-c-border);
+    --media-tooltip-color: var(--vp-c-text);
+  }
+
+  .vds-title,
+  .vds-time {
+    color: var(--vp-c-text);
+  }
+}
+
+// 桌面端顶栏隐藏「设置」（左侧边栏已有入口），仅在移动端导航菜单保留
+.vp-nav-links .vp-nav-item:has(> a[href$="/other/setting.html"]) {
+  display: none;
+}

@@ -7,7 +7,7 @@ author: "Len"
 category:
   - 基础教程
   - 游戏指南
-prev: ./ImperialCity
+prev: ./economy
 next: ./east
 ---
 
@@ -19,45 +19,54 @@ next: ./east
 
 ![龙须镇](https://s21.ax1x.com/2024/12/24/pAjC16H.png)
 
-## 前面的区域，以后再来探索吧
+## 主线NPC
 
-龙须镇附近的怪物强度较弱，建议萌新玩家在龙须镇附近发育到拥有二届装备后再前往青龙祭坛。
+龙须镇在 `552 34 42`。人族找[镇长王卯](/stories/ren/main/06.md) `597 45 37`，仙族找[祭司楚兰](/stories/xian/main/06.md) `562 33 71`，战神族绕到木材堆后找[左焰](/stories/zhan/main/06.md) `591 33 46`。妖族和神族先核对[本族剧情进度](./ImperialCity.md)。
 
-##### 一些推荐的座标点
+## 刷材料
 
-- 440 54 10
-- 460 56 20
-- 490 46 0
+从镇子往皇城方向走，沿途可在 `490 46 0`、`460 56 20`、`440 54 10` 附近打怪。选一处能安全撤退的位置即可。
 
-‎
+| 元素 | 掉落来源 |
+| --- | --- |
+| <McGuideLink item="/items/common/element/normal/wood.html">木元素</McGuideLink> | 僵尸、骷髅、蜘蛛都有机会掉落 |
+| <McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink> | 骷髅，同时可以攒木元素和铜钱 |
+| <McGuideLink item="/items/common/element/normal/water.html">水元素</McGuideLink> | 蜘蛛，同时可以攒木元素 |
+| <McGuideLink item="/items/common/element/normal/metal.html">金元素</McGuideLink> | 僵尸，同时可以攒木元素和铜钱 |
 
-以下是一份清单
+缺钱时可打僵尸和骷髅，回城再卖杂物。**元素按属性分开数**，每 5 枚同属性元素才能换 1 枚对应的精炼元素。
 
-- 元素 x32 (用于制作二阶装备，其中至少需要10枚木元素)
-- 铜钱 x32 (用于购买武器雏形与防具锻核)
-- 重生石 x5
-- 新手疗愈丹 x5
-- 达到15级或以上
+铜钱不够时，先查[皇城收购价格与元素兑换办法](./economy.md)，再决定哪些材料可以卖。
 
-在满足以上条件后返回请皇城制作二届装备
+## 进阶清单
 
-## 制作二届装备
+以两件<McGuideLink item="/equipments/armor/tier2/huomu.html">活木</McGuideLink>配两件<McGuideLink item="/equipments/armor/tier2/houtu.html">厚土</McGuideLink>为例。想换成<McGuideLink item="/equipments/armor/tier2/jingshui.html">净水</McGuideLink>，把下表的土元素等量换成水元素即可。铜钱只算锻核和雏形，另留食物钱。
 
-要制作二届装备，需要前往铁匠铺兑换精炼元素,武器雏形与防具锻核。
+| 这趟要做什么 | 普通元素 | 铜钱 |
+| --- | --- | --- |
+| 只做一把战士或弓箭手武器 | 木 × 10 | 10 |
+| 只做四件防具（三职业通用清单） | 木 × 10、土 × 10 | 20 |
+| 一把武器加四件防具 | 木 × 20、土 × 10 | 30 |
 
-请参考下面的[装备套装属性表](/equipments/armor/armorskill)来选择装备的元素属性。
+**炼丹师**按四件防具这一行准备，保留现有丹炉。二阶武器雏形只有战士和弓箭手的四种。
 
-::: important 
+## 回皇城锻造二阶装备
 
-基础属性只需两件装备即可激活，职业专属与传说增幅须集齐四件同属性装备才可激活。
+到铁匠铺 `83 46 143`，按以下顺序兑换。材料暂时不够，可以先做两件同属性防具，激活[两件套效果](/equipments/armor/armorskill.md)。
 
- :::
+1. **<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>** `87 46 149`。按上表最后一行，换 4 枚<McGuideLink item="/items/common/element/refined/rwood.html">精炼木元素</McGuideLink>和 2 枚<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>。给武器留出 2 枚精炼木元素。
+2. **<McGuideLink npc="middle/tong9">装备锻造师</McGuideLink>** `82 46 153`。每枚二阶防具锻核 5 铜钱，选四枚自己职业的锻核。
+3. **<McGuideLink npc="middle/tong10">武器锻造师</McGuideLink>** `81 46 151`。每个雏形 10 铜钱，只选一个。战士选<McGuideLink item="/equipments/weapon/warrior/sword2.html">青铜剑·金钟</McGuideLink>或<McGuideLink item="/equipments/weapon/warrior/axe2.html">开山刀·破军</McGuideLink>，弓箭手选<McGuideLink item="/equipments/weapon/archer/crossbow2.html">黑铁弩·游侠</McGuideLink>或<McGuideLink item="/equipments/weapon/archer/bow2.html">青铜弓·狙击</McGuideLink>。
 
-::: tip
+在锻造台一次做一件，按下方图示摆放后按台上方的按钮。例如做活木靴，放入初心者靴、对应职业的二阶防具锻核和 1 枚精炼木元素。做完两件活木，剩下两个部位改放精炼土元素。
 
-在五届装备之前，我们推荐制作土木/水木套装。
+## 换装后再出发
 
-:::
+上述二阶装备要求 **10 级**。第一次深入森林建议练到 **15 级左右**，带好食物、<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>和<McGuideLink item="/items/function/potion/potionfornew.html">新手疗愈丹</McGuideLink>（后两种各备 5 个）。这是沿路战斗的准备建议，青龙答题入口没有这项等级要求。
+
+回到龙须镇，按[龙鳞之森路线](./east.md)去青龙祭坛。
+
+## 图示
 
 ![装备套装属性表](https://s21.ax1x.com/2024/12/27/pAvruzn.png)
 
@@ -75,4 +84,4 @@ next: ./east
 
 ![装备制作](https://s21.ax1x.com/2025/01/01/pAzxrKH.png)
 
-装备需要任意精炼元素 x1, 防具锻核 x1与部位材料 x1
+每件防具需要精炼元素 × 1、对应职业的二阶防具锻核 × 1、对应部位的初心者防具或二阶防具 × 1。

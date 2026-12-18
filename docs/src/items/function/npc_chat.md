@@ -1,7 +1,7 @@
 ---
 title: NPC闲聊内容
 index: true
-icon: solar:chat-round-dots-bold
+icon: solar:dialog-2-bold-duotone
 editLink: false
 author: "Len"
 category:

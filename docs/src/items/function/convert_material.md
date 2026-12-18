@@ -1,21 +1,25 @@
 ---
 title: 熔铸材料
 index: true
-icon: simple-icons:curseforge
+icon: solar:refresh-circle-bold-duotone
 editLink: false
 author: "Len"
 category:
   - 道具图鉴
   - 功能道具图鉴
+itemIds:
+  - convert_material
 ---
 
 ![熔铸材料](/assets/panling/minecraft/textures/item/nether_wart.png)
 
 ## 描述
 
-*用来熔铸武器的一次性材料*
-*放在[部位材料]处*
-*用以将[核心]处的武器熔铸成词条洗炼石*
+~~~minecraft-lore
+§7§o用来熔铸武器的一次性材料
+§7§o放在[部位材料]处
+§7§o用以将[核心]处的武器熔铸成词条洗炼石
+~~~
 
 ## 获取方式
 
@@ -37,3 +41,7 @@ category:
 获得<span style="color: #5555FF;">词条洗炼石</span>后，就可以洗炼<span style="color: #5555FF;">武器</span>对应位置的词条咯
 
 将<span style="color: #5555FF;">词条洗炼石</span>放置在<span style="color: #5555FF;">「元素」</span>，需要洗炼的<span style="color: #5555FF;">武器</span>放置在<span style="color: #5555FF;">「核心」</span>，按下按钮即可洗炼对应位置的<span style="color: #5555FF;">武器词条</span>了。
+
+## NPC 交易
+
+<McItemTrades :item-ids="['convert_material']" />

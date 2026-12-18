@@ -7,13 +7,17 @@ author: "Len"
 category:
   - 基础教程
   - 游戏指南
-prev: ./races
+prev: ./race-job
 next: ./training
 ---
 
+| 职业 | 前期武器推荐 | 后期教学 |
+| --- | --- | --- |
+| 战士 | 对付成群的怪选金钟，追击落单目标选破军 | 去千思谷用 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink>兑换[老战士的旧盾](../advanced/shield.md) |
+| 弓箭手 | 喜欢移动连射选游侠，追求单发伤害选狙击 | 攒到 1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>后，去龙须镇二层找<McGuideLink npc="east/east04">老猎户</McGuideLink>[换箭袋、开启自动补箭](../advanced/arrowpack.md) |
+| 炼丹师 | 领取<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">三阶炼丹炉</McGuideLink>，留一些普通木元素 | 在野外[右键施阵](./alchemy_skill.md)，回城后用药引[炼制第一炉治疗药](./alchemy_intro.md) |
 
-
-##  不同的职业有不同的武器，且各职业的武器不通用。请仔细考虑后再做出选择
+## 职业介绍
 
 ::: tabs#Jobs
 
@@ -77,7 +81,7 @@ next: ./training
 
 攻击力相较狙击低，但是移动速度快
 
-游侠武器拥有*较快的攻速*而且能够*同时射出三只箭矢*
+游侠武器拥有*较快的攻速*而且能够*同时射出三支箭矢*
 
 游侠相对适合在敌阵中穿梭
 

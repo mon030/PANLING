@@ -1,11 +1,11 @@
 ---
-title: 大陆西部地图
+title: 虎爪山脉
 index: true
 icon: tabler:navigation-west
 author: Len
 category:
   - 新手教程	
-  - 大陆西部地图
+  - 虎爪山脉地图
   - 地图
 ---
 
@@ -90,7 +90,7 @@ category:
 ## 白虎迷宫入口
 
 ```X,Y,Z
-189 64 -1682
+-331.5 110 102.5
 ```
 
 ## 水牛精

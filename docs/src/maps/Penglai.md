@@ -1,11 +1,11 @@
 ---
-title: 蓬莱地图
+title: 蓬莱岛与圣山
 index: true
 icon: ph:island-duotone
 author: Len
 category:
   - 新手教程	
-  - 蓬莱地图
+  - 蓬莱岛与圣山地图
   - 地图
 ---
 
@@ -69,6 +69,12 @@ category:
 
 ```X,Y,Z
 337 33 -726
+```
+
+## 北边渡口（前往圣山）
+
+```X,Y,Z
+308 34 -735
 ```
 
 ## 圣山凉亭

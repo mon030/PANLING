@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "盘灵古域攻略站",
+  "short_name": "盘灵攻略",
+  "description": "查阅盘灵古域的剧情、地图、装备与道具攻略。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b64027",
+  "icons": [
+    { "src": "/assets/icon/chrome-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icon/chrome-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "shortcuts": [
+    { "name": "道具图鉴", "url": "/items/" },
+    { "name": "装备图鉴", "url": "/equipments/" },
+    { "name": "站点设置", "url": "/other/setting.html" }
+  ]
+}

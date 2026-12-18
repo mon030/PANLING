@@ -11,125 +11,138 @@ prev: ./alchemy_intro
 next: ./alchemy_skill
 ---
 
+第一次开炉先看[炼丹入门](./alchemy_intro.md)。下面按炉子从左到右列出用量，**每炉药引只放 1 份**。点药引等级可查看该成品的效果、职业限制和摆放图。想按效果选药，打开[丹药效果速查](/items/function/potion/)。
+
+药丹供单人饮用。法丹和术丹可以投掷，前者用来支援队友，后者用来对付敌人。教学书里的「逢木回春泉」在游戏中叫「逢木回春露」。
+
 ## 药丹篇
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">混元一气丹</span></span>
+### 混元一气丹
 
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">土元素</span>每级十五份
+提供抗性提升、抗火和伤害吸收。
 
-药效:
-增加使用者的防御力:抗火能力
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/yd31.html">初级药引</McGuideLink> | 土 × 15 | 2 瓶 |
+| <McGuideLink item="/items/function/potion/yd32.html">中级药引</McGuideLink> | 土 × 30 | 3 瓶 |
+| <McGuideLink item="/items/function/potion/yd33.html">高级药引</McGuideLink> | 土 × 45 | 3 瓶 |
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">洛神丹</span></span>
+### 洛神丹
 
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">水元素</span>每级十份
+提供潮涌能量和海豚的恩惠，适合水下探索。
 
-药效:
-增强使用者在水下的活动力,如鱼一般畅游水中
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/yd2.html">初级药引</McGuideLink> | 水 × 10 | 10 瓶 |
 
-此丹药药效没有高低之分,使用<span style="color: #5555FF;">初级药引</span>炼制即可
+### 万灵丹-速
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">万灵丹-速</span></span>
+提供速度和夜视，适合夜间赶路。
 
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">金元素</span>每级五份
-<span style="color: #5555FF;">水元素</span>每级五份
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/yd1.html">初级药引</McGuideLink> | 金 × 5 → 水 × 5 | 10 瓶 |
 
-药效:
-增强使用者的水平移动力与视觉能力
+### 万灵丹-跃
 
-此丹药药效没有高低之分,使用<span style="color: #5555FF;">初级药引</span>炼制即可
+提供跳跃提升和缓降，适合翻越高差较大的地形。
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">万灵丹-跃</span></span>
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/yd7.html">初级药引</McGuideLink> | 金 × 5 → 木 × 5 | 10 瓶 |
 
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">金元素</span>每级五份
-<span style="color: #5555FF;">木元素</span>每级五份
+### 辟谷丹
 
-药效:
-增强使用者的竖直移动力.
-可以跳的更高,并且不会摔伤
+恢复饱食度，并持续恢复生命。
 
-此丹药药效没有高低之分,使用<span style="color: #5555FF;">初级药引</span>炼制即可
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/yd41.html">初级药引</McGuideLink> | 木 × 5 → 土 × 5 | 2 瓶 |
+| <McGuideLink item="/items/function/potion/yd42.html">中级药引</McGuideLink> | 木 × 10 → 土 × 10 | 5 瓶 |
+| <McGuideLink item="/items/function/potion/yd43.html">高级药引</McGuideLink> | 木 × 15 → 土 × 15 | 8 瓶 |
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">辟谷丹</span></span>
+### 巨力丸
 
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">木元素</span>每级五份
-<span style="color: #5555FF;">土元素</span>每级五份
+提供力量效果，增强近战攻击。
 
-药效:
-能够减轻使用者饥饿感的丹药,同时缓慢地治愈伤口
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/yd51.html">初级药引</McGuideLink> | 火 × 10 | 2 瓶 |
+| <McGuideLink item="/items/function/potion/yd52.html">中级药引</McGuideLink> | 火 × 20 | 3 瓶 |
+| <McGuideLink item="/items/function/potion/yd53.html">高级药引</McGuideLink> | 火 × 30 | 4 瓶 |
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">巨力丸</span></span>
+### 玄甲丹
 
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">火元素</span>每级十份
+提供抗性提升和伤害吸收，同时会减慢移动速度。
 
-药效:
-增加使用者的近战攻击力和拉弓射出箭的强度
-
-### <span style="color: #0066cc;"><span style="font-weight: bold;">玄甲丹</span></span>
-
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">金元素</span>每级五份
-<span style="color: #5555FF;">土元素</span>每级五份
-
-药效:
-短时间增加使用者的防御力,受到的全部伤害大幅度下降,但是同时行动会变得缓慢
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/yd61.html">初级药引</McGuideLink> | 金 × 5 → 土 × 5 | 8 瓶 |
+| <McGuideLink item="/items/function/potion/yd62.html">中级药引</McGuideLink> | 金 × 10 → 土 × 10 | 12 瓶 |
+| <McGuideLink item="/items/function/potion/yd63.html">高级药引</McGuideLink> | 金 × 15 → 土 × 15 | 15 瓶 |
 
 ## 法丹篇
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">逢木回春泉</span></span>&nbsp;[双]
+### 逢木回春露
 
-药方:
+提供瞬间治疗和生命恢复。注意给队友治疗时要用可投掷的成品。
 
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">木元素</span>每级五份
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/fd11.html">初级药引</McGuideLink> | 木 × 5 | 16 瓶 |
+| <McGuideLink item="/items/function/potion/fd11.html">初级药引</McGuideLink>（双倍） | 木 × 10 | 32 瓶 |
+| <McGuideLink item="/items/function/potion/fd12.html">中级药引</McGuideLink> | 木 × 10 | 24 瓶 |
+| <McGuideLink item="/items/function/potion/fd12.html">中级药引</McGuideLink>（双倍） | 木 × 20 | 48 瓶 |
+| <McGuideLink item="/items/function/potion/fd13.html">高级药引</McGuideLink> | 木 × 15 | 32 瓶 |
+| <McGuideLink item="/items/function/potion/fd13.html">高级药引</McGuideLink>（双倍） | 木 × 30 | 64 瓶 |
 
-药效:
-回复使用者的体力,治愈伤口
+### 天神护体
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">天神护体</span></span>&nbsp;
+提供伤害吸收和力量，适合在交战前使用。
 
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">木元素</span>每级五份
-<span style="color: #5555FF;">火元素</span>每级五份
-<span style="color: #5555FF;">土元素</span>每级五份
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/fd21.html">初级药引</McGuideLink> | 木 × 5 → 火 × 5 → 土 × 5 | 10 瓶 |
+| <McGuideLink item="/items/function/potion/fd22.html">中级药引</McGuideLink> | 木 × 10 → 火 × 10 → 土 × 10 | 10 瓶 |
+| <McGuideLink item="/items/function/potion/fd23.html">高级药引</McGuideLink> | 木 × 15 → 火 × 15 → 土 × 15 | 10 瓶 |
 
-药效:
-给予使用者如石头一般坚硬的皮肤,同时增加使用者的力量,如天神降临一般
+### 九转还魂香
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">九转还魂香</span></span>
+提高生命上限并持续恢复生命，同时带有虚弱和反胃效果。
 
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">木元素</span>每级五份
-<span style="color: #5555FF;">水元素</span>每级五份
-<span style="color: #5555FF;">火元素</span>每级五份
-<span style="color: #5555FF;">土元素</span>每级五份
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/fd31.html">初级药引</McGuideLink> | 木 × 5 → 水 × 5 → 火 × 5 → 土 × 5 | 5 瓶 |
+| <McGuideLink item="/items/function/potion/fd32.html">中级药引</McGuideLink> | 木 × 10 → 水 × 10 → 火 × 10 → 土 × 10 | 8 瓶 |
+| <McGuideLink item="/items/function/potion/fd33.html">高级药引</McGuideLink> | 木 × 15 → 水 × 15 → 火 × 15 → 土 × 15 | 10 瓶 |
 
-药效:
-一开始会造成激烈的恶心和虚弱,但是会增加使用者的体力上限,以及缓慢回复体力值
+### 起死回生泉
+
+使用专用的「<McGuideLink item="/items/common/yy/yy50.html">究极药引-起死回生</McGuideLink>」。效果是瞬间治疗和生命恢复，队友已经死亡时不能靠它复活。
+
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/fd4.html">究极药引</McGuideLink> | 木 × 10 → 土 × 10 | 10 瓶 |
 
 ## 术丹篇
 
-### <span style="color: #0066cc;"><span style="font-weight: bold;">封喉</span></span>&nbsp;[双]
+### 封喉
 
-药方:
-<span style="color: #5555FF;">药引</span>一份
-<span style="color: #5555FF;">金元素</span>每级五份
+造成瞬间伤害。部分怪物不受此效果影响。
 
-药效:
-药如其名,见血封喉,可以对使用者造成大量伤害.
-但是要注意,对某些怪物没有效果.
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/sd11.html">初级药引</McGuideLink> | 金 × 5 | 32 瓶 |
+| <McGuideLink item="/items/function/potion/sd11.html">初级药引</McGuideLink>（双倍） | 金 × 10 | 64 瓶 |
+| <McGuideLink item="/items/function/potion/sd12.html">中级药引</McGuideLink> | 金 × 10 | 32 瓶 |
+| <McGuideLink item="/items/function/potion/sd12.html">中级药引</McGuideLink>（双倍） | 金 × 20 | 64 瓶 |
+| <McGuideLink item="/items/function/potion/sd13.html">高级药引</McGuideLink> | 金 × 15 | 32 瓶 |
+| <McGuideLink item="/items/function/potion/sd13.html">高级药引</McGuideLink>（双倍） | 金 × 30 | 64 瓶 |
+
+### 见血封喉
+
+使用专用的「<McGuideLink item="/items/common/yy/yy51.html">究极药引-见血封喉</McGuideLink>」，投掷后造成瞬间伤害。
+
+| 药引 | 普通元素（从左到右） | 每炉产量 |
+| --- | --- | --- |
+| <McGuideLink item="/items/function/potion/sd2.html">究极药引</McGuideLink> | 金 × 10 → 火 × 10 → 土 × 10 | 10 瓶 |

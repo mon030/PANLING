@@ -1,61 +1,51 @@
 ---
-title: 设置终端
+title: 站点设置
+description: 安装盘灵古域攻略站，管理离线缓存、阅读偏好、角色、高清材质与图鉴预览。
 index: false
-icon: setting
+icon: mdi:cog-outline
 editLink: false
 author: "Len"
-category:
-  - 关于本站
+pageInfo: false
+pageview: false
 comment: false
 ---
 
-#  盘灵古域攻略站&Wiki设置终端
+<script setup>
+import PwaSettings from "../.vuepress/components/PwaSettings.vue"
+import SiteSettings from "../.vuepress/components/SiteSettings.vue"
+</script>
 
-:::  tip
+更改会自动保存在当前浏览器中。不同设备、浏览器及独立安装的应用可能各自保存一份设置。
 
-### 以下设置的内容将会以Cookies的形式保存在阁下的浏览器里。
+## 应用与离线阅读
 
-:::
+<ClientOnly>
+  <PwaSettings />
+</ClientOnly>
 
-------
+## 阅读与导航
 
-::: details 种族与职业配置
+<ClientOnly>
+  <SiteSettings section="reading" />
+</ClientOnly>
 
-::: tabs#Races
+## 角色与装备
 
-@tab 人族
+种族和职业与[种族介绍](../guide/basic/races.md)、[职业介绍](../guide/basic/jobs.md)的选项卡同步，也会在下次打开装备计算器时使用。
 
-你已选择人族
+<ClientOnly>
+  <SiteSettings section="player" />
+</ClientOnly>
 
-@tab 仙族
+原攻略适配版本为 Minecraft 1.20.1、数据包 1.1.0b。其他版本请查看[下载资源](./download/README.md)。
 
-你已选择仙族
+## 图鉴与动效
 
-@tab 神族
-
-你已选择神族
-
-@tab 妖族
-
-你已选择妖族
-
-@tab 战神族
-
-你已选择战神族
-
-::::::
-
-
-
-::: details Minecraft版本
-
-::: tabs#Version
-
-@tab 1.20.1
-
-适配数据包版本1.1.0b
-
-::::::
+<ClientOnly>
+  <SiteSettings section="preview">
+    <template #textures>部分材质获得高清重绘。</template>
+  </SiteSettings>
+</ClientOnly>
 
 
 

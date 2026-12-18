@@ -25,9 +25,9 @@ next: ./supplies
 
 请先仔细阅读[盘古大陆通则]､[扩展包新增属性介绍]以及[菜单书]
 
-然后，请在种族出生点周围寻找[新手引导员]并使用种族证明兑换一份推荐书。
+然后，请在种族出生点周围寻找[新手引导员]并使用种族证明兑换一封推荐函。
 
-兑换推荐书之后需要寻找种族介绍完成接下来的新手指引。
+读推荐函上的收信人名字，按下方图片找到对应建筑。进门后可查[收信人坐标与装备领取流程](./supplies.md)。
 
 
 
@@ -35,7 +35,7 @@ next: ./supplies
 
 @tab 人族
 
-新手引导员-小仁 `1677 134 138`
+<McGuideLink npc="ren/renmain1">新手引导员-小仁</McGuideLink> `1677 134 141`（可兑换<McGuideLink item="/items/task/story.html#newren">小仁的推荐函</McGuideLink>）
 
 
 
@@ -54,7 +54,7 @@ next: ./supplies
 
 @tab 仙族
 
-新手引导员-小飞 `3190 103 784`
+<McGuideLink npc="xian/xianmain1">新手引导员-小飞</McGuideLink> `3190 103 784`（可兑换<McGuideLink item="/items/task/story.html#newxian">小飞的推荐函</McGuideLink>）
 
 
 
@@ -73,7 +73,7 @@ next: ./supplies
 
 @tab 神族
 
-新手引导员-舒灵 `3196 76 376`
+<McGuideLink npc="shen/shenmain1">新手引导员-舒灵</McGuideLink> `3195 76 374`（可兑换<McGuideLink item="/items/task/story.html#newshen">舒灵的推荐函</McGuideLink>）
 
 
 
@@ -92,7 +92,7 @@ next: ./supplies
 
 @tab 妖族
 
-新手引导员-小花 `2848 48 888`
+<McGuideLink npc="yao/yaomain1">新手引导员-小花</McGuideLink> `2849 48 885`（可兑换<McGuideLink item="/items/task/story.html#newyao">小花的推荐函</McGuideLink>）
 
 
 
@@ -110,7 +110,7 @@ next: ./supplies
 
 @tab 战神族
 
-新手引导员-飞虎 `2848 48 888`
+<McGuideLink npc="zhan/zhanmain1">新手引导员-飞虎</McGuideLink> `3284 20 -136`（可兑换<McGuideLink item="/items/task/story.html#newzhan">飞虎的推荐函</McGuideLink>）
 
 
 

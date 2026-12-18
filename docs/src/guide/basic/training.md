@@ -39,7 +39,7 @@ next: ./bg-intro
 
 这是重生平台，踩了之后会记忆位置
 
-死亡时使用重生石就可以回到记忆地点
+死亡后在奈何桥选择「返回记忆的位置」，靠近告示牌投入一枚<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。
 
 <span style="color: #AA00AA;">但是重生石只能记忆一个位置，
 </span><span style="color: #AA00AA;">所以只能回到最后记忆的地点哦
