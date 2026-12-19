@@ -85,17 +85,25 @@ async function reset() {
         </select>
       </label>
       <label>
-        <span>文字简繁<small>本地离线转换为繁体中文（台湾正体字形），跳过代码块与游戏指令。</small></span>
+        <span>文字简繁<small>刷新页面后完全生效</small></span>
         <select v-model="prefs.language" data-no-zh-convert aria-label="文字简繁">
           <option value="zh-CN">简体中文</option>
           <option value="zh-TW">繁體中文</option>
         </select>
       </label>
+      <label>
+        <span>阅读字体<small>部分字体需要下载，加载可能需要一些时间。</small></span>
+        <select v-model="prefs.font" aria-label="阅读字体">
+          <option value="default">系统黑体（默认）</option>
+          <option value="serif">经典宋体</option>
+          <option value="wenkai">霞鹜文楷</option>
+        </select>
+      </label>
       <label>正文字号
-        <select v-model="prefs.size"><option v-for="size in ['小', '标准', '大', '特大']" :key="size">{{ size }}</option></select>
+        <select v-model="prefs.size"><option v-for="size in ['小', '标准', '大', '特大']" :key="size" :value="size">{{ size }}</option></select>
       </label>
       <label>段落行距
-        <select v-model="prefs.spacing"><option v-for="spacing in ['紧凑', '标准', '宽松']" :key="spacing">{{ spacing }}</option></select>
+        <select v-model="prefs.spacing"><option v-for="spacing in ['紧凑', '标准', '宽松']" :key="spacing" :value="spacing">{{ spacing }}</option></select>
       </label>
       <label>
         <span>高级提示<small>显示内部 ID、触发详情和资源路径，支持复制物品、进度、音效和 NPC 传送命令。</small></span>
@@ -111,13 +119,13 @@ async function reset() {
       <label>种族
         <select v-model="tabs.Races" @change="saveTabs(tabs)">
           <option value="">页面默认</option>
-          <option v-for="race in ['人族', '仙族', '神族', '妖族', '战神族']" :key="race">{{ race }}</option>
+          <option v-for="race in ['人族', '仙族', '神族', '妖族', '战神族']" :key="race" :value="race">{{ race }}</option>
         </select>
       </label>
       <label>职业
         <select v-model="tabs.Jobs" @change="saveTabs(tabs)">
           <option value="">页面默认</option>
-          <option v-for="job in ['战士', '弓箭手', '炼丹师']" :key="job">{{ job }}</option>
+          <option v-for="job in ['战士', '弓箭手', '炼丹师']" :key="job" :value="job">{{ job }}</option>
         </select>
       </label>
       <label>计算器初始等级

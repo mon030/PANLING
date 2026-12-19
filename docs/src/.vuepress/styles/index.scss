@@ -62,6 +62,36 @@
 }
 
 html.pl-wide { --content-width: 1080px; }
+html[lang="zh-TW"] {
+  --vp-font: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Segoe UI", Roboto, sans-serif;
+  --vp-font-heading: Georgia, -apple-system, "PingFang TC", "Microsoft JhengHei", "Noto Serif TC", sans-serif;
+  --font-family: var(--vp-font);
+  --font-family-heading: var(--vp-font-heading);
+}
+html[data-pl-font="serif"] {
+  --vp-font: Georgia, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --vp-font-heading: var(--vp-font);
+  --font-family: var(--vp-font);
+  --font-family-heading: var(--vp-font);
+}
+html[lang="zh-TW"][data-pl-font="serif"] {
+  --vp-font: Georgia, "Noto Serif TC", "Source Han Serif TC", "Songti TC", "PMingLiU", "MingLiU", serif;
+  --vp-font-heading: var(--vp-font);
+  --font-family: var(--vp-font);
+  --font-family-heading: var(--vp-font);
+}
+html[data-pl-font="wenkai"] {
+  --vp-font: "LXGW WenKai Screen", "Kaiti SC", "STKaiti", "KaiTi", "Noto Serif SC", serif;
+  --vp-font-heading: var(--vp-font);
+  --font-family: var(--vp-font);
+  --font-family-heading: var(--vp-font);
+}
+html[lang="zh-TW"][data-pl-font="wenkai"] {
+  --vp-font: "LXGW WenKai Screen", "BiauKai", "DFKai-SB", "Kaiti TC", "Noto Serif TC", serif;
+  --vp-font-heading: var(--vp-font);
+  --font-family: var(--vp-font);
+  --font-family-heading: var(--vp-font);
+}
 html:not(.pl-advanced-tips) .pl-advanced { display: none !important; }
 .pl-advanced code { user-select: all; }
 #markdown-content {

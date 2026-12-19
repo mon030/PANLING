@@ -74,6 +74,7 @@ export function createChineseVariantDomController(doc: Document = document): Chi
   const attrRecords = new WeakMap<Element, Map<string, TextRecord>>();
   const activeTexts = new Set<Text>();
   const activeElements = new Set<Element>();
+  const lockedOptions = new Set<HTMLOptionElement>();
 
   let active = false;
   let converter: TextConverter | null = null;
@@ -99,6 +100,14 @@ export function createChineseVariantDomController(doc: Document = document): Chi
 
     const next = converter(current);
     if (next === current) return;
+
+    // 若 <option> 未显式声明 value 属性，先锁定其原始文本作为 value，避免转换显示文字后导致 select/v-model 失配。
+    const parentEl = node.parentElement;
+    if (parentEl && parentEl.tagName === "OPTION" && !parentEl.hasAttribute("value")) {
+      const opt = parentEl as HTMLOptionElement;
+      opt.setAttribute("value", opt.textContent ?? current);
+      lockedOptions.add(opt);
+    }
 
     textRecords.set(node, { orig: current, converted: next });
     activeTexts.add(node);
@@ -283,6 +292,13 @@ export function createChineseVariantDomController(doc: Document = document): Chi
       textRecords.delete(node);
     }
     activeTexts.clear();
+
+    for (const opt of lockedOptions) {
+      if (opt.isConnected) {
+        opt.removeAttribute("value");
+      }
+    }
+    lockedOptions.clear();
 
     for (const el of activeElements) {
       const recordMap = attrRecords.get(el);
