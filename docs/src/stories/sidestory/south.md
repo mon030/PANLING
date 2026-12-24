@@ -65,7 +65,7 @@ category:
 ~~~
 
 ~~~story-page 3
-我翻了很多的数据,准备调配一种可以§9<McGuideLink item="/items/task/story.html#southm1">让人不畏惧岩浆的丹药</McGuideLink>§0,要是能有多一点的时间就好了…
+我翻了很多的数据,准备调配一种可以§9<McGuideLink item="/items/function/potion/southm1.html">让人不畏惧岩浆的丹药</McGuideLink>§0,要是能有多一点的时间就好了…
 你要帮我？那我就先谢过了.
 为了要调配§9<McGuideLink item="/items/function/potion/">丹药</McGuideLink>§0,我需要十个§9<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>§0,以及三枚§9<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>§0,你将这些给我,我就能调配出这种§9丹药§0来.
 帮你调配好之后,服下§9丹药§0,直接跳进§2§o<McMapLink loc-id="south:焱砂大漠火山口">岩浆口</McMapLink>§0吧.

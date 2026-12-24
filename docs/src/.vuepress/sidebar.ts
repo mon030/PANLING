@@ -5,13 +5,13 @@ export default sidebar({
     "",
     {
       text: "服务器列表",
-      icon: "person-chalkboard",
+      icon: "solar:server-minimalistic-bold-duotone",
       link: "https://servers.panling.link/",
     },
     "portfolio",
     {
       text: "剧情记录",
-      icon: "laptop-code",
+      icon: "solar:book-2-bold-duotone",
       prefix: "stories/",
       link: "stories/",
       children: "structure",
@@ -20,6 +20,7 @@ export default sidebar({
     "items/",
     "equipments/",
     "npcs/",
+    "mobs/",
     "loots/",
     "other/achievement",
     "other/setting",

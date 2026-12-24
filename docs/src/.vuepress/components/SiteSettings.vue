@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { nextTick, onMounted, onUnmounted, reactive, ref, watch } from "vue";
 import { defaults, prefs, readTabs, saveTabs, storageError } from "../preferences.js";
+import { mapViews } from "../blueMap.js";
+import McMapLink from "./McMapLink.vue";
 
 defineProps<{ section: "reading" | "player" | "preview" }>();
 
@@ -86,9 +88,10 @@ async function reset() {
       </label>
       <label>
         <span>文字简繁<small>刷新页面后完全生效</small></span>
-        <select v-model="prefs.language" data-no-zh-convert aria-label="文字简繁">
-          <option value="zh-CN">简体中文</option>
-          <option value="zh-TW">繁體中文</option>
+        <select v-model="prefs.language" aria-label="文字简繁">
+          <option value="auto">自动选择</option>
+          <option value="zh-CN" data-no-zh-convert>简体中文</option>
+          <option value="zh-TW" data-no-zh-convert>繁體中文</option>
         </select>
       </label>
       <label>
@@ -109,6 +112,18 @@ async function reset() {
         <span>高级提示<small>显示内部 ID、触发详情和资源路径，支持复制物品、进度、音效和 NPC 传送命令。</small></span>
         <input v-model="prefs.advancedTips" type="checkbox" role="switch" aria-label="高级提示">
       </label>
+      <label>
+        <span>用 3D 地图打开坐标<small>开启后，点击攻略地名可在新标签页打开云·盘灵。</small></span>
+        <input v-model="prefs.blueMap" type="checkbox" role="switch" aria-label="用 3D 地图打开坐标">
+      </label>
+      <template v-if="prefs.blueMap">
+        <label>预览视角
+          <select v-model="prefs.mapView" aria-label="预览视角">
+            <option v-for="(name, view) in mapViews" :key="view" :value="view">{{ name }}</option>
+          </select>
+        </label>
+        <small>试试看，点击<McMapLink loc-id="ImperialCity">皇城</McMapLink>预览当前视角。</small>
+      </template>
       <label v-for="[key, name] in reading" :key="key">
         {{ name }}<input v-model="prefs[key]" type="checkbox" role="switch">
       </label>

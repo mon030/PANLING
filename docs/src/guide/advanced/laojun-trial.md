@@ -20,12 +20,22 @@ category:
 待灰烟消散、炉顶出现**白色云团**后，立即离开试炼。离场时间约为 **25 秒**。
 :::
 
+## 试炼准备
+
+**推荐炼丹师 40 级，带五阶七煞鼎，防具沿用四阶。** 试炼期间出现的怪物属于干扰，不用为了打怪更换防具。40 级和五阶丹炉是通过后施放阵法的条件，想学完就用，可以先备好[七煞鼎](/equipments/weapon/alchemist/furnace5.md)。它提供 17.5 点阵法强度，阵法冷却缩短 5%。
+
+### 支线推荐
+
+进府后可以顺路找<McGuideLink npc="penglai/tong1a">太上老君</McGuideLink>，用 NPC 对话泡泡换取[《关于特殊药引与究极丹药》](/stories/other/elixirs.md#te28)。另用 5 条生鲑鱼可换《究极丹药药方》。
+
+如果进门也用生鲑鱼，连同试炼后换《秘术-元素炼化大法》的 5 条，两本都要换就带 **11 条生鲑鱼**。找药童兑换浓缩元素结晶用的鱼另算。
+
 ## 进入试炼之池
 
-1. 集齐青龙、白虎、朱雀、玄武的祝福后，前往北方的<McMapLink loc-id="north:前往蓬莱的港口(渡口)">渡口</McMapLink>（`337 35 -511`），在码头尽头（`345 33 -541`）乘船前往蓬莱。
-2. 前往<McMapLink loc-id="Penglai:太上君府">太上君府</McMapLink>（`337 33 -726`），在府门两侧任意一个投入口投入 1 条<McGuideLink item="/items/common/fish/salmon.html">生鲑鱼</McGuideLink>或<McGuideLink item="/items/food/food0.html">琼浆鲑鱼</McGuideLink>。每次进入仅需消耗一条鱼，请勿一次投入多条。
-3. 进入府内后向西走，在 `332 33 -718` 附近找到「试炼之池」的入口。该区域仅对炼丹师开放。进入后，可在<McGuideLink npc="penglai/tong1b">太上老君</McGuideLink>（`1378 105 438`）处使用 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC 对话泡泡</McGuideLink>兑换[《关于元素炼化大法》](../../stories/other/element-mastery.md#te30)。
-4. 站在 `1371 105 436` 处的金色地板上，出现「试炼开始」的提示并完成传送后，面朝西侧的丹炉，在原地等待。
+1. 集齐青龙、白虎、朱雀、玄武的祝福后，前往北方的<McMapLink loc-id="north:前往蓬莱的港口(渡口)">渡口</McMapLink>，在码头尽头乘船前往蓬莱。
+2. 前往<McMapLink loc-id="Penglai:太上君府">太上君府</McMapLink>，在府门两侧任意一个投入口投入 1 条<McGuideLink item="/items/common/fish/salmon.html">生鲑鱼</McGuideLink>或<McGuideLink item="/items/food/food0.html">琼浆鲑鱼</McGuideLink>。每次进入仅需消耗一条鱼，请勿一次投入多条。
+3. 进入府内后向西走，找到<McMapLink loc-id="Penglai:太上君府" name="「试炼之池」的入口" coords="332 33 -718">「试炼之池」的入口</McMapLink>。该区域仅对炼丹师开放。进入后，可在<McGuideLink npc="penglai/tong1b">太上老君</McGuideLink>处使用 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC 对话泡泡</McGuideLink>兑换[《关于元素炼化大法》](../../stories/other/element-mastery.md#te30)。
+4. 站在 <McMapLink loc-id="other:太上老君试炼之池" name="金色地板" coords="1371 105 436">金色地板</McMapLink>上，出现「试炼开始」的提示并完成传送后，面朝西侧的丹炉，在原地等待。
 
 试炼每次仅允许一名玩家参加。如果已有其他玩家正在试炼，需要等待其结束后才能进入。
 
@@ -55,7 +65,7 @@ category:
 | 「可是我刚刚什么也没讲啊」 | 提前离场 |
 | 「这炉丹已经焦掉了」 | 未在规定时间内离场 |
 
-试炼失败后，玩家将被传送至太上君府内（`333 34 -718`），可通过旁边的「试炼之池」入口重新参加试炼。
+试炼失败后，玩家将被传送至太上君府内，可通过旁边的「试炼之池」入口重新参加试炼。
 
 ## 试炼奖励
 
@@ -65,13 +75,13 @@ category:
 
 ### 元素炼化大法
 
-在下层的<McGuideLink npc="penglai/tong1c">太上老君</McGuideLink>（`1378 75 438`）处，可以使用 5 条生鲑鱼兑换[《秘术-元素炼化大法》](../../stories/other/element-mastery.md#te31)。
+在下层的<McGuideLink npc="penglai/tong1c">太上老君</McGuideLink>处，可以使用 5 条生鲑鱼兑换[《秘术-元素炼化大法》](../../stories/other/element-mastery.md#te31)。
 
 该书介绍了五种元素阵法的使用方法，兑换书籍并非解锁阵法的必要条件。
 
 ### 浓缩元素结晶
 
-下层的<McGuideLink npc="penglai/tong2c">药童</McGuideLink>（`1378 75 434`）提供<McGuideLink item="/items/common/element/concentrated/">浓缩元素结晶</McGuideLink>的兑换服务。
+下层的<McGuideLink npc="penglai/tong2c">药童</McGuideLink>提供<McGuideLink item="/items/common/element/concentrated/">浓缩元素结晶</McGuideLink>的兑换服务。
 
 | 兑换材料 | 兑换产物 |
 | --- | --- |

@@ -22,6 +22,7 @@ category:
 - [逢木回春露（训练用）](./example_potion.md)
 - [新手疗愈丹](./potionfornew.md)
 - [剧毒-鹤顶丹](./killpotion.md)
+- [抵抗岩浆的试验丹药](./southm1.md)
 
 ## 炼丹师配方药剂
 

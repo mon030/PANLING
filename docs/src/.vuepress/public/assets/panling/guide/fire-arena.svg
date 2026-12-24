@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="820" viewBox="0 0 800 820" role="img" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="600">
+<title>火焰魔王 · 每轮刷新位置</title>
+<defs><pattern id="grid" width="65" height="65" patternUnits="userSpaceOnUse"><path d="M0 65 V0 H65" fill="none" stroke="#DAE3E6" stroke-width="2"/></pattern></defs>
+<rect width="100%" height="100%" fill="#F6F9FA" rx="20"/>
+<rect x="20" y="110" width="760" height="610" fill="url(#grid)"/>
+<text x="32" y="48" text-anchor="start" font-size="32" fill="#162E42">火焰魔王 · 每轮刷新位置</text>
+<text x="33" y="84" text-anchor="start" font-size="20" fill="#456074">俯视图    /    网格间距 5 格    /    下方为心脏区</text>
+<text x="760" y="56" text-anchor="end" font-size="25" fill="#08766B">↑ 北</text>
+<path d="M461 617l13 13 -13 13 -13 -13Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<path d="M253 617l13 13 -13 13 -13 -13Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<path d="M331 604l13 13 -13 13 -13 -13Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<path d="M383 604l13 13 -13 13 -13 -13Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<rect x="99" y="151" width="22" height="22" rx="2" fill="#155DB1" stroke="white" stroke-width="2"/>
+<rect x="242" y="567" width="22" height="22" rx="2" fill="#155DB1" stroke="white" stroke-width="2"/>
+<rect x="463" y="593" width="22" height="22" rx="2" fill="#155DB1" stroke="white" stroke-width="2"/>
+<rect x="658" y="203" width="22" height="22" rx="2" fill="#155DB1" stroke="white" stroke-width="2"/>
+<circle cx="487" cy="344" r="11" fill="#C43D2C" stroke="white" stroke-width="2"/>
+<circle cx="318" cy="253" r="11" fill="#C43D2C" stroke="white" stroke-width="2"/>
+<circle cx="227" cy="422" r="11" fill="#C43D2C" stroke="white" stroke-width="2"/>
+<circle cx="396" cy="513" r="11" fill="#C43D2C" stroke="white" stroke-width="2"/>
+<rect x="281" y="437" width="22" height="22" rx="2" fill="#9D5B00" stroke="white" stroke-width="2"/>
+<rect x="411" y="437" width="22" height="22" rx="2" fill="#9D5B00" stroke="white" stroke-width="2"/>
+<circle cx="279" cy="643" r="10" fill="#08766B" stroke="white" stroke-width="2"/>
+<circle cx="357" cy="617" r="10" fill="#08766B" stroke="white" stroke-width="2"/>
+<circle cx="357" cy="643" r="10" fill="#08766B" stroke="white" stroke-width="2"/>
+<circle cx="435" cy="643" r="10" fill="#08766B" stroke="white" stroke-width="2"/>
+<path d="M357 371l12 12 -12 12 -12 -12Z" fill="#162E42" stroke="white" stroke-width="2"/>
+<text x="357" y="360" text-anchor="middle" font-size="21" fill="#162E42">进场</text>
+<text x="134" y="169" text-anchor="start" font-size="21" fill="#155DB1">西北</text>
+<text x="644" y="222" text-anchor="end" font-size="21" fill="#155DB1">东北</text>
+<text x="357" y="695" text-anchor="middle" font-size="21" fill="#08766B">四处候选位置，每轮两颗心脏</text>
+<circle cx="61" cy="764" r="10" fill="#C43D2C" stroke="white" stroke-width="2"/>
+<text x="80" y="772" text-anchor="start" font-size="22" fill="#C43D2C">部下</text>
+<rect x="180" y="754" width="20" height="20" rx="2" fill="#9D5B00" stroke="white" stroke-width="2"/>
+<text x="209" y="772" text-anchor="start" font-size="22" fill="#9D5B00">宠物</text>
+<rect x="309" y="754" width="20" height="20" rx="2" fill="#155DB1" stroke="white" stroke-width="2"/>
+<text x="338" y="772" text-anchor="start" font-size="22" fill="#155DB1">下层侍卫</text>
+<path d="M490 752l12 12 -12 12 -12 -12Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<text x="509" y="772" text-anchor="start" font-size="22" fill="#7342A2">高台侍卫</text>
+<circle cx="674" cy="764" r="10" fill="#08766B" stroke="white" stroke-width="2"/>
+<text x="693" y="772" text-anchor="start" font-size="22" fill="#08766B">心脏</text>
+</svg>

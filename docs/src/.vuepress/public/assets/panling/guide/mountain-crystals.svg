@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="740" viewBox="0 0 900 740" role="img" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="600">
+<title>假盘古 · 兑泽与巽风</title>
+<defs><pattern id="grid" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M0 70 V0 H70" fill="none" stroke="#DAE3E6" stroke-width="2"/></pattern></defs>
+<rect width="100%" height="100%" fill="#F6F9FA" rx="20"/>
+<rect x="20" y="110" width="860" height="530" fill="url(#grid)"/>
+<text x="32" y="48" text-anchor="start" font-size="32" fill="#162E42">假盘古 · 兑泽与巽风</text>
+<text x="33" y="84" text-anchor="start" font-size="20" fill="#456074">俯视图    /    网格间距 10 格    /    数字为水晶高度 Y</text>
+<text x="860" y="56" text-anchor="end" font-size="25" fill="#08766B">↑ 北</text>
+<rect x="192" y="637" width="26" height="26" rx="2" fill="#08766B" stroke="white" stroke-width="2"/>
+<rect x="605" y="196" width="26" height="26" rx="2" fill="#08766B" stroke="white" stroke-width="2"/>
+<rect x="794" y="357" width="26" height="26" rx="2" fill="#08766B" stroke="white" stroke-width="2"/>
+<rect x="598" y="483" width="26" height="26" rx="2" fill="#08766B" stroke="white" stroke-width="2"/>
+<path d="M674 391l14 14 -14 14 -14 -14Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<text x="650" y="413" text-anchor="end" font-size="21" fill="#7342A2">正面 132</text>
+<path d="M499 461l14 14 -14 14 -14 -14Z" fill="#155DB1" stroke="white" stroke-width="2"/>
+<text x="522" y="483" text-anchor="start" font-size="21" fill="#155DB1">朱雀 156</text>
+<path d="M597 314l14 14 -14 14 -14 -14Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<text x="574" y="336" text-anchor="end" font-size="21" fill="#7342A2">背部上方 202</text>
+<path d="M86 496l14 14 -14 14 -14 -14Z" fill="#155DB1" stroke="white" stroke-width="2"/>
+<text x="109" y="518" text-anchor="start" font-size="21" fill="#155DB1">玄武 175</text>
+<path d="M709 265l14 14 -14 14 -14 -14Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<text x="731" y="286" text-anchor="start" font-size="21" fill="#7342A2">左角 188</text>
+<path d="M135 139l14 14 -14 14 -14 -14Z" fill="#155DB1" stroke="white" stroke-width="2"/>
+<text x="158" y="161" text-anchor="start" font-size="21" fill="#155DB1">白虎 132</text>
+<path d="M709 363l14 14 -14 14 -14 -14Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<text x="731" y="341" text-anchor="start" font-size="21" fill="#7342A2">右角 188</text>
+<path d="M408 132l14 14 -14 14 -14 -14Z" fill="#155DB1" stroke="white" stroke-width="2"/>
+<text x="431" y="154" text-anchor="start" font-size="21" fill="#155DB1">青龙 139</text>
+<rect x="60" y="677" width="20" height="20" rx="2" fill="#08766B" stroke="white" stroke-width="2"/>
+<text x="93" y="695" text-anchor="start" font-size="23" fill="#08766B">兑泽漏斗  Y 127</text>
+<path d="M365 675l12 12 -12 12 -12 -12Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<text x="388" y="695" text-anchor="start" font-size="23" fill="#7342A2">盘古周围水晶</text>
+<path d="M665 675l12 12 -12 12 -12 -12Z" fill="#155DB1" stroke="white" stroke-width="2"/>
+<text x="688" y="695" text-anchor="start" font-size="23" fill="#155DB1">石柱水晶</text>
+</svg>

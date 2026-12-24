@@ -14,10 +14,10 @@ category:
 
 ## 去龙须镇换箭袋
 
-1. 准备 **1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>**。如果只有金元宝，可以到皇城找<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>（`33 47 163`），用 10 个金元宝兑换。
-2. 从皇城东门出发，沿火把指引前往<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>。到镇上后上到**二层**，在 `508 51 33` 找<McGuideLink npc="east/east04">退休的老猎户</McGuideLink>，用银票换取箭袋。老猎户的故事见[茶馆情报](../../stories/other/tea/tea1.md)。
+1. 准备 **1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>**。如果只有金元宝，可以到皇城找<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>，用 10 个金元宝兑换。
+2. 从皇城东门出发，沿火把指引前往<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>。到镇上后上到**二层**，找<McGuideLink npc="east/east04">退休的老猎户</McGuideLink>，用银票换取箭袋。老猎户的故事见[茶馆情报](../../stories/other/tea/tea1.md)。
 
-![老猎户传送点 (512 39 36)](https://i.111666.best/image/kDGFqk9HP6tEHrUIdggs1k.jpeg)
+![老猎户传送点](https://i.111666.best/image/kDGFqk9HP6tEHrUIdggs1k.jpeg)
 
 弓箭手首次获得箭袋时，会解锁成就 **「箭袋是个好东西」**，获得 **10 点资历**。系统菜单里也会解锁【开启/关闭自动补充箭支】。
 

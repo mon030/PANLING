@@ -1,5 +1,5 @@
 ---
-title: 进入盘古大陆
+title: 进入盘灵大陆
 index: false
 icon: grommet-icons:install
 editLink: false
@@ -21,13 +21,13 @@ next: ./supplies
 
 ------
 
-## 恭喜你正式进入盘古大陆~
+## 恭喜你正式进入盘灵大陆~
 
 请先仔细阅读[盘古大陆通则]､[扩展包新增属性介绍]以及[菜单书]
 
 然后，请在种族出生点周围寻找[新手引导员]并使用种族证明兑换一封推荐函。
 
-读推荐函上的收信人名字，按下方图片找到对应建筑。进门后可查[收信人坐标与装备领取流程](./supplies.md)。
+读推荐函上的收信人名字，按下方图片找到对应建筑。进门后可查[收信人与装备领取流程](./supplies.md)。
 
 
 
@@ -35,7 +35,7 @@ next: ./supplies
 
 @tab 人族
 
-<McGuideLink npc="ren/renmain1">新手引导员-小仁</McGuideLink> `1677 134 141`（可兑换<McGuideLink item="/items/task/story.html#newren">小仁的推荐函</McGuideLink>）
+<McGuideLink npc="ren/renmain1">新手引导员-小仁</McGuideLink>（可兑换<McGuideLink item="/items/task/story.html#newren">小仁的推荐函</McGuideLink>）
 
 
 
@@ -50,11 +50,11 @@ next: ./supplies
 
 ![村长家](https://s21.ax1x.com/2024/12/17/pALi3nI.png)
 
-村长家座标: `1690 143 113`
+<McMapLink loc-id="ren:村长家">村长家</McMapLink>
 
 @tab 仙族
 
-<McGuideLink npc="xian/xianmain1">新手引导员-小飞</McGuideLink> `3190 103 784`（可兑换<McGuideLink item="/items/task/story.html#newxian">小飞的推荐函</McGuideLink>）
+<McGuideLink npc="xian/xianmain1">新手引导员-小飞</McGuideLink>（可兑换<McGuideLink item="/items/task/story.html#newxian">小飞的推荐函</McGuideLink>）
 
 
 
@@ -69,11 +69,11 @@ next: ./supplies
 
 ![仙族盟大殿](https://s21.ax1x.com/2024/12/17/pALimtO.png)
 
-仙族盟大殿座标: `3313 108 942`
+<McMapLink loc-id="xian:仙族盟大殿">仙族盟大殿</McMapLink>
 
 @tab 神族
 
-<McGuideLink npc="shen/shenmain1">新手引导员-舒灵</McGuideLink> `3195 76 374`（可兑换<McGuideLink item="/items/task/story.html#newshen">舒灵的推荐函</McGuideLink>）
+<McGuideLink npc="shen/shenmain1">新手引导员-舒灵</McGuideLink>（可兑换<McGuideLink item="/items/task/story.html#newshen">舒灵的推荐函</McGuideLink>）
 
 
 
@@ -88,11 +88,11 @@ next: ./supplies
 
 ![昆仑大殿](https://s21.ax1x.com/2024/12/17/pALkh01.png)
 
-昆仑大殿座标: `3333 155 160`
+<McMapLink loc-id="shen:昆仑大殿-长老居处">昆仑大殿</McMapLink>
 
 @tab 妖族
 
-<McGuideLink npc="yao/yaomain1">新手引导员-小花</McGuideLink> `2849 48 885`（可兑换<McGuideLink item="/items/task/story.html#newyao">小花的推荐函</McGuideLink>）
+<McGuideLink npc="yao/yaomain1">新手引导员-小花</McGuideLink>（可兑换<McGuideLink item="/items/task/story.html#newyao">小花的推荐函</McGuideLink>）
 
 
 
@@ -104,13 +104,13 @@ next: ./supplies
 
 ![叶灵谷谷主](https://s21.ax1x.com/2024/12/17/pALEjFP.png)
 
-叶灵谷谷主座标: `2788 53 863`
+<McMapLink loc-id="yao:叶灵谷谷主">叶灵谷谷主</McMapLink>
 
 
 
 @tab 战神族
 
-<McGuideLink npc="zhan/zhanmain1">新手引导员-飞虎</McGuideLink> `3284 20 -136`（可兑换<McGuideLink item="/items/task/story.html#newzhan">飞虎的推荐函</McGuideLink>）
+<McGuideLink npc="zhan/zhanmain1">新手引导员-飞虎</McGuideLink>（可兑换<McGuideLink item="/items/task/story.html#newzhan">飞虎的推荐函</McGuideLink>）
 
 
 
@@ -122,7 +122,7 @@ next: ./supplies
 
 ![战神族议事厅](https://s21.ax1x.com/2024/12/17/pALVCLj.png)
 
-战神族议事厅座标: `3266 20 -148`
+<McMapLink loc-id="zhan:战神族议事厅">战神族议事厅</McMapLink>
 
 :::
 

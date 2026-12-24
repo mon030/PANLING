@@ -53,11 +53,11 @@ category:
 
 | 等阶 | 每枚所需碎片 | 兑换地点 |
 | --- | --- | --- |
-| 壹 | 4 枚 | 皇城<McGuideLink npc="middle/tong18">附灵师·太一</McGuideLink>（`79 46 145`） |
-| 贰 | 16 枚 | 皇城<McGuideLink npc="middle/tong19">高阶附灵师</McGuideLink>（`77 46 145`） |
-| 叁 | 64 枚 | 叶灵谷<McGuideLink npc="yao/tong20">竹简管理员</McGuideLink>（`2749 44 869`） |
+| 壹 | 4 枚 | 皇城<McGuideLink npc="middle/tong18">附灵师·太一</McGuideLink> |
+| 贰 | 16 枚 | 皇城<McGuideLink npc="middle/tong19">高阶附灵师</McGuideLink> |
+| 叁 | 64 枚 | 叶灵谷<McGuideLink npc="yao/tong20">竹简管理员</McGuideLink> |
 
-三位 NPC 都提供上表中的八种效果。如果有<McGuideLink item="/items/task/enchanted_book.html">古老的竹简</McGuideLink>，皇城的<McGuideLink npc="middle/tong20">竹简管理员</McGuideLink>（`247 59 -159`）收 1 份换 1 枚碎片，叶灵谷的竹简管理员收 2 份换 3 枚碎片。
+三位 NPC 都提供上表中的八种效果。如果有<McGuideLink item="/items/task/enchanted_book.html">古老的竹简</McGuideLink>，皇城的<McGuideLink npc="middle/tong20">竹简管理员</McGuideLink>收 1 份换 1 枚碎片，叶灵谷的竹简管理员收 2 份换 3 枚碎片。
 
 想直接开出叁级石，可以查[副本金宝箱的附灵石掉落表](../../loots/chests.md#loot-chests_goldchests_enchant_stone)。始皇陵、火焰魔王巢穴、镇妖塔地上层和哭声回荡山谷的金宝箱有 20% 概率开出任意一枚叁级石，指定一种为 2.5%。圣山分别为 19.5% 和约 2.44%。
 

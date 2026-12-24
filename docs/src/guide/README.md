@@ -1,9 +1,11 @@
 ---
 title: 游戏指南
 index: true
-icon: laptop-code
+icon: solar:book-bookmark-bold-duotone
 category:
   - 游戏指南
 ---
+
+[新手主线](./basic/README.md) · [练级路线](./advanced/leveling.md) · [装备清单](./advanced/gear.md) · [副本攻略](./advanced/instances/README.md) · [五族隐藏任务](./advanced/truth.md)
 
 <Catalog />

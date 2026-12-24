@@ -5,6 +5,12 @@ import { dirname, resolve } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import { blueMapUrl } from "../src/.vuepress/blueMap.ts";
+import { MAP_LOCATIONS } from "../src/.vuepress/data/mapLocations.ts";
+import * as catalog from "../src/.vuepress/data/equipments.ts";
+import {
+  canCustomize, customizeEquipment, defaultSettings, equipmentOptions,
+} from "../src/.vuepress/components/equipmentCommand.ts";
 
 import {
   applyRaceProgressDelta,
@@ -37,12 +43,22 @@ import {
   isWeaponEnhanceEligible,
 } from "../src/.vuepress/data/equipments.ts";
 
-import { createTextConverter } from "../src/.vuepress/plugins/chinese-variant-core.ts";
+import {
+  createTextConverter,
+  detectBrowserChineseVariant,
+  resolveLanguagePreference,
+} from "../src/.vuepress/plugins/chinese-variant-core.ts";
 import { convertToTraditional } from "../src/.vuepress/plugins/chinese-variant-converter.ts";
+import { LOOT_TABLES } from "../src/.vuepress/data/lootTables.ts";
+import { MOBS_BY_ID, MOBS_DATA, MOB_URL_BY_LOOT_ID } from "../src/.vuepress/data/mobs.ts";
+import { VILLAGER_TRADES } from "../src/.vuepress/data/villagerTrades.ts";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const dataset = JSON.parse(
   await readFile(resolve(__dirname, "../src/.vuepress/data/advancements.json"), "utf8"),
+);
+const mobCommands = JSON.parse(
+  await readFile(resolve(__dirname, "../src/.vuepress/data/mobCommands.json"), "utf8"),
 );
 const workerSource = await readFile(
   resolve(__dirname, "../src/.vuepress/pwa/worker.js"),
@@ -1134,6 +1150,85 @@ test("Weapon enhance affixes cover all 42 IDs and enforce slot/tier/branch rules
   assert.equal(isWeaponEnhanceEligible(byId.get(19), crossbow5, 0), false);
 });
 
+const equipmentData = {
+  catalog,
+  stacks: JSON.parse(await readFile(resolve(__dirname, "../src/.vuepress/data/equipmentCommands.json"), "utf8")),
+};
+const commands = JSON.parse(await readFile(resolve(__dirname, "../src/.vuepress/data/itemCommands.json"), "utf8"));
+
+function equipmentCommand(id, changes = {}) {
+  const settings = { ...defaultSettings(), ...changes };
+  const options = equipmentOptions(id, commands[id][0], settings, equipmentData);
+  return customizeEquipment(options, settings, equipmentData);
+}
+
+test("六阶武器默认锻造版，其余保留原命令，各阶段附灵与附灵石一致", () => {
+  for (const id of ["sword1", "furnace3", "sealed_sword6", "helmet1", "gold"]) {
+    assert.equal(canCustomize(commands[id][0].command), false, id);
+  }
+  assert.equal(Object.keys(equipmentData.stacks.awakened).length, 15);
+  for (const [id, [entry]] of Object.entries(commands)) {
+    if (!canCustomize(entry.command)) continue;
+    const forged = equipmentData.stacks.forged[id];
+    assert.equal(equipmentCommand(id), (forged ?? entry).command, id);
+    const variants = [{}];
+    if (entry.command.includes("awake:0")) {
+      for (const awake of [0, 1, 2, 3]) {
+        variants.push({ forged: false, awake });
+        const text = equipmentCommand(id, { forged: false, awake });
+        assert.ok(text.includes("awake:" + awake) && text.includes("pl.lore.awake" + awake), id);
+        assert.ok(text.includes("pl.lore.awaken" + Number(awake === 3)), id);
+      }
+    }
+    for (const variant of variants) {
+      const opts = equipmentOptions(id, entry, { ...defaultSettings(), ...variant }, equipmentData);
+      for (const { number } of opts.enchants) {
+        for (let level = 1; level <= opts.maxLevel; level++) {
+          const code = `${opts.weapon ? 1 : 2}${level}0${number}`;
+          const stone = commands["enchant_stone_" + code][0].command;
+          assert.ok(stone.includes(`lvl:${level},enchant_id:${number}`), code);
+          const text = equipmentCommand(id, { ...variant, enchant: number, level });
+          assert.ok(text.includes(`enchant_id:${number},enchant_lvl:${level}`), id);
+          assert.ok(text.includes("pl.item.lore.enchant_stoned" + code), id);
+          assert.doesNotMatch(text, /pl\.enchant\.canenchant|undefined/, id);
+          assert.ok(text.endsWith("} 1") && text.length < 32500, id);
+          for (const [, json] of text.matchAll(/'([^']+)'/g)) JSON.parse(json);
+        }
+      }
+    }
+  }
+});
+
+test("解封与锻造形态分开，强化连续去重并按分支和槽位限制", () => {
+  const awake = equipmentCommand("bow6", { forged: false, awake: 1, traits: [12], enchant: 2, level: 3 });
+  assert.match(awake, /awake:1/);
+  assert.match(awake, /enchant_id:2,enchant_lvl:2/);
+  assert.doesNotMatch(awake, /enhance_lvl/);
+  const forged = equipmentCommand("bow6", { traits: [12, 19, 35, 38], enchant: 2, level: 3 });
+  assert.match(forged, /is_bow:1b,CustomModelData:60/);
+  assert.match(forged, /enhance_lvl:4,enhance_lvl_max:4/);
+  assert.match(forged, /enhance1_id:12,enhance2_id:19,enhance3_id:35,enhance4_id:38/);
+  assert.match(forged, /pl.lore.enhance.lvl4/);
+  assert.match(forged, /pl.lore.enhance.38/);
+  assert.doesNotMatch(forged, /unlock_tag|awake:/);
+  assert.doesNotMatch(equipmentCommand("bow6", { forged: true, traits: [38] }), /enhance1_id/);
+  assert.doesNotMatch(equipmentCommand("crossbow4", { traits: [19], enchant: 1 }), /enhance1_id|enchant_id/);
+  assert.match(equipmentCommand("sword4", { traits: [1, 1, 5] }), /enhance_lvl:1,/);
+  const furnace = equipmentCommand("furnace6", { forged: true, traits: [30, 32], enchant: 3, level: 3 });
+  assert.match(furnace, /fire_aspect",lvl:2s.*knockback",lvl:2s/);
+  assert.match(furnace, /movement_speed",Amount:0.15/);
+  assert.equal(equipmentCommand("furnace6", { forged: false, awake: 3, enchant: 4 }).match(/AttributeModifiers:/g).length, 1);
+});
+
+test("七星词缀与附灵共存，时装只写入自己的前缀", () => {
+  const helmet = equipmentCommand("helmet60.0", { prefix: "legend_0", enchant: 1, level: 3 });
+  assert.match(helmet, /pl.item.name.legend_0.*pl.item.lore.legend_0.*pl.item.lore.enchant_stoned2301/);
+  assert.match(helmet, /legend_id:0,enchant_id:1,enchant_lvl:3/);
+  const head = equipmentCommand("honor_head7", { prefix: "honor_head_prefix2", enchant: 1 });
+  assert.match(head, /zombie_head.*enchanted:2.*pl.item.name.honor_head_prefix2.*pl.item.lore.honor_head_prefix2c/);
+  assert.doesNotMatch(head, /enchant_id|honor_head_can_enchant/);
+});
+
 test("Advancement player copy hides internal IDs while keeping technical summaries", () => {
   for (const node of dataset.nodes) {
     assert.doesNotMatch(
@@ -1178,4 +1273,178 @@ test("Chinese variant converter prioritizes datapack overrides and falls back to
   assert.equal(convertToTraditional("里面有着设置、头发与发现"), "裡面有著設置、頭髮與發現");
   // 4. 非汉字内容原样返回
   assert.equal(convertToTraditional("/give @p minecraft:diamond_sword 1"), "/give @p minecraft:diamond_sword 1");
+});
+
+test("Browser language auto-detection selects Traditional for Hant/TW/HK/MO and Simplified otherwise", () => {
+  assert.equal(detectBrowserChineseVariant(["zh-TW"]), "zh-TW");
+  assert.equal(detectBrowserChineseVariant(["zh_HK"]), "zh-TW");
+  assert.equal(detectBrowserChineseVariant(["zh-MO"]), "zh-TW");
+  assert.equal(detectBrowserChineseVariant(["zh-Hant"]), "zh-TW");
+  assert.equal(detectBrowserChineseVariant(["en-US", "zh-Hant-TW", "zh-CN"]), "zh-TW");
+
+  assert.equal(detectBrowserChineseVariant(["zh-CN", "zh-TW"]), "zh-CN");
+  assert.equal(detectBrowserChineseVariant(["zh-SG"]), "zh-CN");
+  assert.equal(detectBrowserChineseVariant(["zh-Hans-HK"]), "zh-CN");
+  assert.equal(detectBrowserChineseVariant(["en-US", "ja-JP"]), "zh-CN");
+  assert.equal(detectBrowserChineseVariant([]), "zh-CN");
+
+  assert.equal(resolveLanguagePreference("auto", ["zh-TW"]), "zh-TW");
+  assert.equal(resolveLanguagePreference("auto", ["zh-CN"]), "zh-CN");
+  assert.equal(resolveLanguagePreference("zh-CN", ["zh-TW"]), "zh-CN");
+  assert.equal(resolveLanguagePreference("zh-TW", ["zh-CN"]), "zh-TW");
+});
+
+test("Mob bestiary dataset covers all 904 spawners, translates equipment names, and links monster loot tables", () => {
+  assert.ok(MOBS_DATA.mobs.length >= 140, `expected >= 140 mobs, got ${MOBS_DATA.mobs.length}`);
+
+  const ids = new Set();
+  const lootSourceIds = new Set(LOOT_TABLES.sources.map((s) => s.id));
+  let totalSpawners = 0;
+
+  for (const mob of MOBS_DATA.mobs) {
+    assert.ok(!ids.has(mob.id), `duplicate mob id: ${mob.id}`);
+    ids.add(mob.id);
+    assert.ok(mob.hp > 0, `mob ${mob.id} has non-positive hp: ${mob.hp}`);
+    assert.ok(MOBS_DATA.categories[mob.cat], `unknown mob category ${mob.cat} on ${mob.id}`);
+
+    if (mob.spawnType === "spawner") {
+      assert.ok(mob.spawners.length > 0, `spawner mob ${mob.id} has 0 spawner coordinates`);
+      totalSpawners += mob.spawners.length;
+    }
+    if (mob.lootId) {
+      assert.ok(lootSourceIds.has(mob.lootId), `mob ${mob.id} references missing lootId ${mob.lootId}`);
+      assert.ok(MOB_URL_BY_LOOT_ID[mob.lootId]?.startsWith("/mobs/"), `unmapped lootId ${mob.lootId}`);
+    }
+    for (const lm of mob.landmarks) {
+      assert.ok(lm.url.startsWith("/maps/"), `invalid landmark url on ${mob.id}: ${lm.url}`);
+    }
+    for (const note of mob.notes) {
+      const stripped = note.replace(/Size=\d+/g, "").replace(/RabbitType=\d+/g, "");
+      assert.doesNotMatch(
+        stripped,
+        /\b(diamond_block|lime_terracotta|end_stone|bedrock|bamboo|carrot_on_a_stick|nether_brick)\b/,
+        `untranslated item ID leaked in note of ${mob.id}: ${note}`,
+      );
+    }
+  }
+
+  assert.equal(totalSpawners, 904, "spawner total must match all 904 panlingdata spawners");
+
+  // 金乌妖鸟应为普通副本怪（非 Boss）且显示实际生成血量 300
+  const ghast1 = MOBS_BY_ID["instance4/ghast1"];
+  assert.ok(ghast1);
+  assert.equal(ghast1.isBoss, false);
+  assert.equal(ghast1.hp, 300);
+
+  // 幼年沼精 Size=0 接触伤害应为 0（原版 Slime.isDealsDamage 规则）
+  const babySlime = MOBS_DATA.mobs.find((m) => m.name === "幼年沼精");
+  assert.ok(babySlime);
+  assert.equal(babySlime.hp, 1);
+  assert.equal(babySlime.damage, 0);
+
+  // 全部怪物类战利品表均已指向 /mobs/
+  const monsterCats = new Set(["east", "south", "west", "north", "instance1", "instance2", "instance3", "instance4", "instance5"]);
+  for (const src of LOOT_TABLES.sources) {
+    if (monsterCats.has(src.cat)) {
+      assert.ok(
+        MOB_URL_BY_LOOT_ID[src.id]?.startsWith("/mobs/"),
+        `monster loot table ${src.id} (${src.cat}) missing /mobs/ redirect target`,
+      );
+    }
+  }
+
+  // 全部 143 种怪物均具备命令方块召唤指令，且聊天栏指令严格 <= 256 字符、不含 kill @s
+  for (const mob of MOBS_DATA.mobs) {
+    const cmd = mobCommands[mob.id];
+    assert.ok(cmd, `missing mobCommands entry for ${mob.id}`);
+    assert.match(cmd.block, /^summon minecraft:[a-z_]+ ~ ~1 ~ \{.*\}$/, `invalid block summon on ${mob.id}`);
+    if (cmd.chat !== null) {
+      assert.ok(cmd.chat.startsWith("/summon "), `chat command must start with /summon on ${mob.id}`);
+      assert.ok(cmd.chat.length <= 256, `chat command exceeds 256 chars (${cmd.chat.length}) on ${mob.id}`);
+      assert.doesNotMatch(cmd.chat, /kill\s+@s/, `chat command must not kill player on ${mob.id}`);
+    }
+  }
+  assert.match(mobCommands["south/bosshusk"].chat, /"south","bosspigman"/);
+  const emp = MOBS_DATA.mobs.find((m) => m.name === "强力的 始皇帝亡魂");
+  assert.ok(emp);
+  assert.doesNotMatch(mobCommands[emp.id].block, /Passengers\s*:/);
+});
+
+test("P0-17: dungeon & trial items link cleanly across lootTables, villagerTrades, and itemCommands", async () => {
+  const itemCommands = JSON.parse(
+    await readFile(resolve(__dirname, "../src/.vuepress/data/itemCommands.json"), "utf8"),
+  );
+
+  // 副本掉落道具与退火符严格区分并均具有效 URL 与反向索引
+  const expectedLootIds = [
+    ["instance3_0", "/items/function/instance/gouyu.html"],
+    ["instance3_1", "/items/function/instance/gouyu.html"],
+    ["in3_0_black", "/items/function/instance/yin_yang_wool.html"],
+    ["in3_0_white", "/items/function/instance/yin_yang_wool.html"],
+    ["bird_tear", "/items/function/instance/bird_tear.html"],
+    ["instance5_dirt", "/items/function/instance/xirang.html"],
+    ["instance5_snowball", "/items/function/instance/knockback_charm.html"],
+  ];
+  for (const [id, url] of expectedLootIds) {
+    const entry = LOOT_TABLES.items.find((it) => it.id === id);
+    assert.ok(entry, `missing LOOT_TABLES item for ${id}`);
+    assert.equal(entry.u, url);
+    assert.ok((LOOT_TABLES.byItem[id]?.length ?? 0) > 0, `missing LOOT_TABLES.byItem[${id}]`);
+  }
+  assert.equal(LOOT_TABLES.byItem.extinguish_charm, undefined, "extinguish_charm must not inherit instance5_snowball drop");
+
+  // 真盘古战备营道具均接入 villagerTrades 反向索引
+  for (const id of [
+    "back_stone",
+    "zf_core_metal",
+    "zf_core_wood",
+    "zf_core_water",
+    "zf_core_fire",
+    "zf_core_earth",
+    "zf_increase_block",
+    "final_battle_fd13",
+    "final_battle_fd23",
+    "final_battle_sd13",
+    "final_battle_yd33",
+  ]) {
+    assert.ok((VILLAGER_TRADES.byItem[id]?.o?.length ?? 0) > 0, `missing VILLAGER_TRADES.byItem[${id}]`);
+    assert.ok(itemCommands[id]?.length === 1, `missing itemCommands[${id}]`);
+  }
+
+  // 副本与试炼道具生成指令完整收录
+  for (const id of [
+    "instance3_0",
+    "instance3_1",
+    "bird_tear",
+    "instance5_dirt",
+    "instance5_snowball",
+    "ren_test_bless",
+    "shen_test_bless",
+    "shen_test_bless0",
+    "zhan_test_bless",
+  ]) {
+    assert.ok(itemCommands[id]?.length === 1, `missing itemCommands[${id}]`);
+  }
+});
+
+test("云·盘灵视角使用目标坐标，自由飞行相机高两格", () => {
+  const coords = "179 43 63";
+  const prefix = "https://map.panling.link/#world:";
+  assert.equal(blueMapUrl(coords, "perspective"), prefix + "179:43:63:120:0:0.5:0:0:perspective");
+  assert.equal(blueMapUrl(coords, "flat"), prefix + "179:43:63:120:0:0:0:1:flat");
+  assert.equal(blueMapUrl(coords, "free"), prefix + "179:45:63:0:0:1.57:0:0:free");
+});
+
+test("保留负数与小数，选取首组坐标，无效坐标保留原链接", () => {
+  assert.match(blueMapUrl(" -331.5  110 102.5 / 0 0 0", "flat"), /#world:-331\.5:110:102\.5:/);
+  for (const coords of ["", "1 2", "1 2 3 4", "1 ~ 3", "1 2 NaN"]) {
+    assert.equal(blueMapUrl(coords, "flat"), undefined);
+  }
+});
+
+test("地图索引中各地点的每组坐标均可定位", () => {
+  for (const loc of Object.values(MAP_LOCATIONS)) {
+    if (!loc.u.includes("#")) continue;
+    for (const coords of loc.c.split("/")) assert.ok(blueMapUrl(coords, "perspective"), loc.u);
+  }
 });

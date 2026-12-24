@@ -238,6 +238,16 @@
       "model": 35
     }
   ],
+  "back_stone": [
+    {
+      "name": "回音玉",
+      "base": "minecraft:carrot_on_a_stick",
+      "source": "functions/npcs/final_story/12.mcfunction",
+      "command": "/give @s minecraft:carrot_on_a_stick{id:\"panling:back_stone\",CustomModelData:3,HideFlags:63,final_battle:1,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],display:{Name:'{\"translate\":\"pl.item.name.back_stone\"}',Lore:['{\"translate\":\"pl.item.lore.back_stone.a\"}','{\"translate\":\"pl.item.lore.back_stone.b\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}']}} 1",
+      "itemId": "panling:back_stone",
+      "model": 3
+    }
+  ],
   "baked_potato": [
     {
       "name": "烤地瓜",
@@ -254,6 +264,15 @@
       "source": "functions/npcs/east/tong6.mcfunction",
       "command": "/give @s minecraft:bread{display:{Name:'{\"translate\":\"pl.item.name.baozi\"}'},id:\"panling:baozi\"} 1",
       "itemId": "panling:baozi"
+    }
+  ],
+  "bird_tear": [
+    {
+      "name": "妖鸟之泪",
+      "base": "minecraft:ghast_tear",
+      "source": "loot_tables/items/bird_tear.json",
+      "command": "/loot give @s loot pld:items/bird_tear",
+      "itemId": "panling:bird_tear"
     }
   ],
   "boot": [
@@ -2581,6 +2600,87 @@
       "itemId": "panling:feather_branch5"
     }
   ],
+  "final_battle_baked_potato": [
+    {
+      "name": "烤地瓜[战役限定]",
+      "base": "minecraft:baked_potato",
+      "source": "functions/npcs/final_story/11.mcfunction",
+      "command": "/give @s minecraft:baked_potato{final_battle:1,display:{Name:'{\"translate\":\"pl.item.name.final_battle_baked_potato\"}',Lore:['{\"translate\":\"pl.item.lore.final_battle_limit\"}']},id:\"panling:baked_potato\"} 1",
+      "itemId": "panling:baked_potato"
+    }
+  ],
+  "final_battle_baozi": [
+    {
+      "name": "包子[战役限定]",
+      "base": "minecraft:bread",
+      "source": "functions/npcs/final_story/11.mcfunction",
+      "command": "/give @s minecraft:bread{final_battle:1,display:{Name:'{\"translate\":\"pl.item.name.final_battle_baozi\"}',Lore:['{\"translate\":\"pl.item.lore.final_battle_limit\"}']},id:\"panling:baozi\"} 1",
+      "itemId": "panling:baozi"
+    }
+  ],
+  "final_battle_cooked_beef": [
+    {
+      "name": "牛排[战役限定]",
+      "base": "minecraft:cooked_beef",
+      "source": "functions/npcs/final_story/11.mcfunction",
+      "command": "/give @s minecraft:cooked_beef{final_battle:1,display:{Name:'{\"translate\":\"pl.item.name.final_battle_cooked_beef\"}',Lore:['{\"translate\":\"pl.item.lore.final_battle_limit\"}']},id:\"panling:cooked_beef\"} 1",
+      "itemId": "panling:cooked_beef"
+    }
+  ],
+  "final_battle_cooked_porkchop": [
+    {
+      "name": "猪排[战役限定]",
+      "base": "minecraft:cooked_porkchop",
+      "source": "functions/npcs/final_story/11.mcfunction",
+      "command": "/give @s minecraft:cooked_porkchop{final_battle:1,display:{Name:'{\"translate\":\"pl.item.name.final_battle_cooked_porkchop\"}',Lore:['{\"translate\":\"pl.item.lore.final_battle_limit\"}']},id:\"panling:cooked_porkchop\"} 1",
+      "itemId": "panling:cooked_porkchop"
+    }
+  ],
+  "final_battle_fd13": [
+    {
+      "name": "逢木回春露(高级[法])[战役限定]",
+      "base": "minecraft:splash_potion",
+      "source": "functions/npcs/final_story/3.mcfunction",
+      "command": "/give @s minecraft:splash_potion{limit:2b,id:\"panling:final_battle_fd1\",lvl:3,final_battle:1,CustomPotionColor:16262179,CustomPotionEffects:[{Id:6b,Amplifier:3b},{Id:10b,Amplifier:3b,Duration:200},],display:{Lore:['{\"translate\":\"pl.lore.limit2\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}'],Name:'{\"translate\":\"pl.item.potion.final_battle_fd13\"}'}} 1",
+      "itemId": "panling:final_battle_fd1"
+    }
+  ],
+  "final_battle_fd23": [
+    {
+      "name": "天神护体(高级[法])[战役限定]",
+      "base": "minecraft:splash_potion",
+      "source": "functions/npcs/final_story/3.mcfunction",
+      "command": "/give @s minecraft:splash_potion{limit:2b,id:\"panling:final_battle_fd2\",lvl:3,final_battle:1,CustomPotionColor:9643043,CustomPotionEffects:[{Id:22b,Amplifier:3b,Duration:12000},{Id:5b,Amplifier:2b,Duration:6000},],display:{Lore:['{\"translate\":\"pl.lore.limit2\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}'],Name:'{\"translate\":\"pl.item.potion.final_battle_fd23\"}'}} 1",
+      "itemId": "panling:final_battle_fd2"
+    }
+  ],
+  "final_battle_sd13": [
+    {
+      "name": "封喉(高级[术])[战役限定]",
+      "base": "minecraft:splash_potion",
+      "source": "functions/npcs/final_story/2.mcfunction",
+      "command": "/give @s minecraft:splash_potion{limit:2b,id:\"panling:final_battle_sd1\",final_battle:1,lvl:3,CustomPotionColor:4393481,CustomPotionEffects:[{Id:7b,Amplifier:5b}],display:{Lore:['{\"translate\":\"pl.lore.limit2\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}'],Name:'{\"translate\":\"pl.item.potion.final_battle_sd13\"}'}} 1",
+      "itemId": "panling:final_battle_sd1"
+    }
+  ],
+  "final_battle_xibing": [
+    {
+      "name": "囍饼[战役限定]",
+      "base": "minecraft:pumpkin_pie",
+      "source": "functions/npcs/final_story/11.mcfunction",
+      "command": "/give @s minecraft:pumpkin_pie{final_battle:1,display:{Name:'{\"translate\":\"pl.item.name.final_battle_xibing\"}',Lore:['{\"translate\":\"pl.item.lore.final_battle_limit\"}']},id:\"panling:xibing\"} 1",
+      "itemId": "panling:xibing"
+    }
+  ],
+  "final_battle_yd33": [
+    {
+      "name": "混元一气丹(高级[药])[战役限定]",
+      "base": "minecraft:potion",
+      "source": "functions/npcs/final_story/2.mcfunction",
+      "command": "/give @s minecraft:potion{id:\"panling:final_battle_yd3\",lvl:3,final_battle:1,CustomPotionColor:14270531,CustomPotionEffects:[{Id:11b,Amplifier:0b,Duration:30000},{Id:12b,Amplifier:0b,Duration:30000},{Id:22b,Amplifier:0b,Duration:30000},],display:{Lore:['{\"translate\":\"pl.item.lore.final_battle_limit\"}'],Name:'{\"translate\":\"pl.item.potion.final_battle_yd33\"}'}} 1",
+      "itemId": "panling:final_battle_yd3"
+    }
+  ],
   "fire": [
     {
       "name": "火元素",
@@ -3818,6 +3918,24 @@
       "itemId": "panling:instance2_collection"
     }
   ],
+  "instance3_0": [
+    {
+      "name": "白色勾玉",
+      "base": "minecraft:gray_dye",
+      "source": "loot_tables/instance3/10_skeleton.json",
+      "command": "/give @s minecraft:gray_dye{id:\"panling:instance3_0\",display:{Name:'{\"translate\": \"pl.item.name.instance3_0\"}',Lore:['{\"translate\": \"pl.item.lore.instance3_0a\"}','{\"translate\": \"pl.item.lore.instance3_0b\"}']}} 1",
+      "itemId": "panling:instance3_0"
+    }
+  ],
+  "instance3_1": [
+    {
+      "name": "黑色勾玉",
+      "base": "minecraft:cyan_dye",
+      "source": "loot_tables/instance3/10_wither_skeleton.json",
+      "command": "/give @s minecraft:cyan_dye{id:\"panling:instance3_1\",display:{Name:'{\"translate\": \"pl.item.name.instance3_1\"}',Lore:['{\"translate\": \"pl.item.lore.instance3_1a\"}','{\"translate\": \"pl.item.lore.instance3_1b\"}']}} 1",
+      "itemId": "panling:instance3_1"
+    }
+  ],
   "instance3_collection": [
     {
       "name": "太极碎星",
@@ -3843,6 +3961,24 @@
       "source": "loot_tables/items/instance5_collection.json",
       "command": "/loot give @s loot pld:items/instance5_collection",
       "itemId": "panling:instance5_collection"
+    }
+  ],
+  "instance5_dirt": [
+    {
+      "name": "息壤",
+      "base": "minecraft:slime_ball",
+      "source": "loot_tables/instance5/slime.json",
+      "command": "/give @s minecraft:slime_ball{id:\"panling:instance5_dirt\",display:{Name:'{\"translate\":\"pl.item.name.instance5_dirt\"}',Lore:['{\"translate\":\"pl.item.lore.instance5_dirta\"}','{\"translate\":\"pl.item.lore.instance5_dirtb\"}']}} 1",
+      "itemId": "panling:instance5_dirt"
+    }
+  ],
+  "instance5_snowball": [
+    {
+      "name": "击退符",
+      "base": "minecraft:snowball",
+      "source": "loot_tables/instance5/sky.json",
+      "command": "/give @s minecraft:snowball{id:\"panling:instance5_snowball\",display:{Name:'{\"translate\":\"pl.item.name.instance5_snowball\"}',Lore:['{\"translate\":\"pl.item.lore.instance5_snowballa\"}','{\"translate\":\"pl.item.lore.instance5_snowballb\"}']}} 1",
+      "itemId": "panling:instance5_snowball"
     }
   ],
   "job1food1": [
@@ -4919,6 +5055,16 @@
       "itemId": "panling:relive_stone"
     }
   ],
+  "ren_test_bless": [
+    {
+      "name": "祝福-女娲守护",
+      "base": "minecraft:carrot_on_a_stick",
+      "source": "functions/system/test_bless/act/get_item.mcfunction",
+      "command": "/give @s minecraft:carrot_on_a_stick{HideFlags:63,Unbreakable:1b,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],id:\"panling:ren_test_bless\",CustomModelData:14,display:{Name:'{\"translate\":\"pl.item.name.ren_test_bless\"}',Lore:['{\"translate\":\"pl.item.lore.ren_test_blessa\"}','{\"translate\":\"pl.item.lore.ren_test_blessb\"}','{\"translate\":\"pl.item.lore.ren_test_blessc\"}','{\"translate\":\"pl.item.lore.ren_test_blessd\"}']}} 1",
+      "itemId": "panling:ren_test_bless",
+      "model": 14
+    }
+  ],
   "rfire": [
     {
       "name": "精炼火元素",
@@ -5142,6 +5288,25 @@
       "source": "functions/system/chests/goldchests/instance5/judge.mcfunction",
       "command": "/give @s minecraft:sugar{HideFlags:63,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],id:\"panling:sealed_sword6\",display:{Name:'{\"translate\":\"pl.item.name.sealed_sword6\"}',Lore:['{\"translate\":\"pl.lore.rare6\"}','[{\"translate\":\"pl.lore.limit0\"},{\"text\":\"  \"},{\"translate\":\"pl.lore.limit_lvl_50\"}]','{\"translate\":\"pl.item.lore.sword6a\"}','{\"translate\":\"pl.item.lore.sword6b\"}','{\"translate\":\"pl.item.lore.sword6c\"}','{\"translate\":\"pl.item.lore.sword6d\"}','{\"translate\":\"pl.lore.sealed\"}']}} 1",
       "itemId": "panling:sealed_sword6"
+    }
+  ],
+  "shen_test_bless": [
+    {
+      "name": "祝福-盘古命脉[启]",
+      "base": "minecraft:totem_of_undying",
+      "source": "functions/system/test_bless/act/get_item.mcfunction",
+      "command": "/give @s minecraft:totem_of_undying{HideFlags:63,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],id:\"panling:shen_test_bless\",display:{Name:'{\"translate\":\"pl.item.name.shen_test_bless\"}',Lore:['{\"translate\":\"pl.item.lore.shen_test_blessa\"}','{\"translate\":\"pl.item.lore.shen_test_blessb\"}','{\"translate\":\"pl.item.lore.shen_test_blessc\"}','{\"translate\":\"pl.item.lore.shen_test_blessd\"}']}} 1",
+      "itemId": "panling:shen_test_bless"
+    }
+  ],
+  "shen_test_bless0": [
+    {
+      "name": "祝福-盘古命脉[熄]",
+      "base": "minecraft:carrot_on_a_stick",
+      "source": "functions/system/test_bless/act/get_item.mcfunction",
+      "command": "/give @s minecraft:carrot_on_a_stick{HideFlags:63,Unbreakable:1b,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],id:\"panling:shen_test_bless\",CustomModelData:10,display:{Name:'{\"translate\":\"pl.item.name.shen_test_bless0\"}',Lore:['{\"translate\":\"pl.item.lore.shen_test_blessa\"}','{\"translate\":\"pl.item.lore.shen_test_blessb\"}','{\"translate\":\"pl.item.lore.shen_test_blessc\"}','{\"translate\":\"pl.item.lore.shen_test_blessd\"}']}} 1",
+      "itemId": "panling:shen_test_bless",
+      "model": 10
     }
   ],
   "shield": [
@@ -5933,6 +6098,51 @@
       "itemId": "panling:yy51"
     }
   ],
+  "zf_core_earth": [
+    {
+      "name": "阵法核心-土",
+      "base": "minecraft:brown_stained_glass",
+      "source": "functions/npcs/final_story/8.mcfunction",
+      "command": "/give @s minecraft:brown_stained_glass{id:\"panling:zf_core_earth\",final_battle:1,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],display:{Name:'{\"translate\":\"pl.item.name.zf_core_earth\"}',Lore:['{\"translate\":\"pl.item.lore.zf_core.a\"}','{\"translate\":\"pl.item.lore.zf_core_earth.b\"}','{\"translate\":\"pl.item.lore.zf_core.c\"}','{\"translate\":\"pl.item.lore.zf_core.d\"}','{\"translate\":\"pl.item.lore.zf_core.e\"}','{\"translate\":\"pl.item.lore.zf_core.f\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}']},CanPlaceOn:[\"minecraft:glass\"],HideFlags:17} 1",
+      "itemId": "panling:zf_core_earth"
+    }
+  ],
+  "zf_core_fire": [
+    {
+      "name": "阵法核心-火",
+      "base": "minecraft:red_stained_glass",
+      "source": "functions/npcs/final_story/8.mcfunction",
+      "command": "/give @s minecraft:red_stained_glass{id:\"panling:zf_core_fire\",final_battle:1,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],display:{Name:'{\"translate\":\"pl.item.name.zf_core_fire\"}',Lore:['{\"translate\":\"pl.item.lore.zf_core.a\"}','{\"translate\":\"pl.item.lore.zf_core_fire.b\"}','{\"translate\":\"pl.item.lore.zf_core.c\"}','{\"translate\":\"pl.item.lore.zf_core.d\"}','{\"translate\":\"pl.item.lore.zf_core.e\"}','{\"translate\":\"pl.item.lore.zf_core.f\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}']},CanPlaceOn:[\"minecraft:glass\"],HideFlags:17} 1",
+      "itemId": "panling:zf_core_fire"
+    }
+  ],
+  "zf_core_metal": [
+    {
+      "name": "阵法核心-金",
+      "base": "minecraft:yellow_stained_glass",
+      "source": "functions/npcs/final_story/8.mcfunction",
+      "command": "/give @s minecraft:yellow_stained_glass{id:\"panling:zf_core_metal\",final_battle:1,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],display:{Name:'{\"translate\":\"pl.item.name.zf_core_metal\"}',Lore:['{\"translate\":\"pl.item.lore.zf_core.a\"}','{\"translate\":\"pl.item.lore.zf_core_metal.b\"}','{\"translate\":\"pl.item.lore.zf_core.c\"}','{\"translate\":\"pl.item.lore.zf_core.d\"}','{\"translate\":\"pl.item.lore.zf_core.e\"}','{\"translate\":\"pl.item.lore.zf_core.f\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}']},CanPlaceOn:[\"minecraft:glass\"],HideFlags:17} 1",
+      "itemId": "panling:zf_core_metal"
+    }
+  ],
+  "zf_core_water": [
+    {
+      "name": "阵法核心-水",
+      "base": "minecraft:blue_stained_glass",
+      "source": "functions/npcs/final_story/8.mcfunction",
+      "command": "/give @s minecraft:blue_stained_glass{id:\"panling:zf_core_water\",final_battle:1,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],display:{Name:'{\"translate\":\"pl.item.name.zf_core_water\"}',Lore:['{\"translate\":\"pl.item.lore.zf_core.a\"}','{\"translate\":\"pl.item.lore.zf_core_water.b\"}','{\"translate\":\"pl.item.lore.zf_core.c\"}','{\"translate\":\"pl.item.lore.zf_core.d\"}','{\"translate\":\"pl.item.lore.zf_core.e\"}','{\"translate\":\"pl.item.lore.zf_core.f\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}']},CanPlaceOn:[\"minecraft:glass\"],HideFlags:17} 1",
+      "itemId": "panling:zf_core_water"
+    }
+  ],
+  "zf_core_wood": [
+    {
+      "name": "阵法核心-木",
+      "base": "minecraft:lime_stained_glass",
+      "source": "functions/npcs/final_story/8.mcfunction",
+      "command": "/give @s minecraft:lime_stained_glass{id:\"panling:zf_core_wood\",final_battle:1,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],display:{Name:'{\"translate\":\"pl.item.name.zf_core_wood\"}',Lore:['{\"translate\":\"pl.item.lore.zf_core.a\"}','{\"translate\":\"pl.item.lore.zf_core_wood.b\"}','{\"translate\":\"pl.item.lore.zf_core.c\"}','{\"translate\":\"pl.item.lore.zf_core.d\"}','{\"translate\":\"pl.item.lore.zf_core.e\"}','{\"translate\":\"pl.item.lore.zf_core.f\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}']},CanPlaceOn:[\"minecraft:glass\"],HideFlags:17} 1",
+      "itemId": "panling:zf_core_wood"
+    }
+  ],
   "zf_fire_mark": [
     {
       "name": "烈火印",
@@ -5940,6 +6150,25 @@
       "source": "functions/system/zf/shifang/main/refined/fire/main.mcfunction",
       "command": "/give @s minecraft:blaze_rod{display:{Name:'{\"translate\":\"pl.item.name.zf_fire_mark\"}'},id:\"panling:zf_fire_mark\"} 1",
       "itemId": "panling:zf_fire_mark"
+    }
+  ],
+  "zf_increase_block": [
+    {
+      "name": "阵法增幅块",
+      "base": "minecraft:diamond_block",
+      "source": "functions/npcs/final_story/8.mcfunction",
+      "command": "/give @s minecraft:diamond_block{id:\"panling:zf_increase_block\",final_battle:1,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],display:{Name:'{\"translate\":\"pl.item.name.zf_increase_block\"}',Lore:['{\"translate\":\"pl.item.lore.zf_increase_block.a\"}','{\"translate\":\"pl.item.lore.zf_increase_block.b\"}','{\"translate\":\"pl.item.lore.zf_increase_block.c\"}','{\"translate\":\"pl.item.lore.zf_increase_block.d\"}','{\"translate\":\"pl.item.lore.zf_increase_block.e\"}','{\"translate\":\"pl.item.lore.final_battle_limit\"}']},CanPlaceOn:[\"minecraft:yellow_stained_glass\",\"minecraft:blue_stained_glass\",\"minecraft:red_stained_glass\",\"minecraft:lime_stained_glass\",\"minecraft:brown_stained_glass\",\"minecraft:diamond_block\"],HideFlags:17} 1",
+      "itemId": "panling:zf_increase_block"
+    }
+  ],
+  "zhan_test_bless": [
+    {
+      "name": "祝福-战神之力",
+      "base": "minecraft:carrot_on_a_stick",
+      "source": "functions/system/test_bless/act/get_item.mcfunction",
+      "command": "/give @s minecraft:carrot_on_a_stick{HideFlags:63,Unbreakable:1b,Enchantments:[{id:\"minecraft:protection\",lvl:1s}],id:\"panling:zhan_test_bless\",CustomModelData:13,display:{Name:'{\"translate\":\"pl.item.name.zhan_test_bless\"}',Lore:['{\"translate\":\"pl.item.lore.zhan_test_blessa\"}','{\"translate\":\"pl.item.lore.zhan_test_blessb\"}','{\"translate\":\"pl.item.lore.zhan_test_blessc\"}','{\"translate\":\"pl.item.lore.zhan_test_blessd\"}']}} 1",
+      "itemId": "panling:zhan_test_bless",
+      "model": 13
     }
   ],
   "zm0": [
@@ -5985,6 +6214,15 @@
       "source": "functions/npcs/east/re1.mcfunction",
       "command": "/give @s minecraft:cocoa_beans{display:{Lore:['{\"translate\":\"pl.item.lore.zm4\"}'],Name:'{\"translate\":\"pl.item.name.zm4\"}'},id:\"panling:zm_ren\"} 1",
       "itemId": "panling:zm_ren"
+    }
+  ],
+  "southm1": [
+    {
+      "name": "抵抗岩浆的试验丹药",
+      "base": "minecraft:potion",
+      "source": "functions/npcs/south/southmain3.mcfunction",
+      "command": "/give @s minecraft:potion{id:\"panling:southm1\",CustomPotionColor:14270531,CustomPotionEffects:[{Id:12b,Amplifier:0b,Duration:1200}],display:{Name:'{\"translate\":\"pl.item.name.southm1\"}',Lore:['{\"translate\":\"pl.item.lore.southm1a\"}','{\"translate\":\"pl.item.lore.southm1b\"}']}} 1",
+      "itemId": "panling:southm1"
     }
   ]
 }

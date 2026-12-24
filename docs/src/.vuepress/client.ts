@@ -39,7 +39,10 @@ export default defineClientConfig({
     app.component("McItemTrades", defineAsyncComponent(() => import("./components/McItemTrades.vue")));
     app.component("McLootTable", defineAsyncComponent(() => import("./components/McLootTable.vue")));
     app.component("McMapLink", defineAsyncComponent(() => import("./components/McMapLink.vue")));
+    app.component("McMapButtons", defineAsyncComponent(() => import("./components/McMapButtons.vue")));
     app.component("McGuideLink", defineAsyncComponent(() => import("./components/McGuideLink.vue")));
+    app.component("McGuideRoute", defineAsyncComponent(() => import("./components/McGuideRoute.vue")));
+    app.component("McMobCard", defineAsyncComponent(() => import("./components/McMobCard.vue")));
     app.component("McModelViewer", defineAsyncComponent(() => import("./components/McModelViewer.vue")));
     app.component("McNpcTrades", defineAsyncComponent(() => import("./components/McNpcTrades.vue")));
     app.component("McPotionEffects", defineAsyncComponent(() => import("./components/McPotionEffects.vue")));

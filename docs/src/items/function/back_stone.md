@@ -7,17 +7,26 @@ author: "Len"
 category:
   - 道具图鉴
   - 功能道具图鉴
+itemIds:
+  - back_stone
 ---
 
 ![回音玉](/assets/panling/panling/textures/item/back_stone.png)
 
+## 基本信息
+
+- **产出副本**：[真盘古](../../mobs/final_battle.md)
+- **获取方式**：在真盘战备营（`-348, 206, -1444`）与[仙族盟主](../../npcs/final_story.md#npc-12)使用 1 个[NPC对话泡泡](./npc_bubble.md)兑换。
+- **主要用途**：右键使用后经过 3 秒读条即可从战场任意位置传送返回真盘战备营补给或更换阶段道具；战役结束后自动回收。
+
 ## 描述
 
-<span style="font-style: italic;">能将使用者传送回战备基地的神奇玉器
-</span><span style="color: #55FF55;">使用：3秒后，回到战备基地上</span>
+~~~minecraft-lore
+§7§o能将使用者传送回战备基地的神奇玉器
+§a使用：3秒后，回到战备基地上
+§c[限制]§b战役结束后回收
+~~~
 
-<span style="color: #FF5555;">[限制]</span><span style="color: #55FFFF;">战役结束后回收</span>
+## NPC 交易
 
-## 获取方式
-
-在战备基地与仙族盟主兑换
+<McItemTrades :item-ids="['back_stone']" />

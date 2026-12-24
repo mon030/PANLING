@@ -2,6 +2,7 @@ import { defineUserConfig } from "vuepress";
 
 import minecraftLore from "./plugins/minecraft-lore.js";
 import advancedTips from "./plugins/advanced-tips.js";
+import mapButtons from "./plugins/map-buttons.js";
 import hdTextures from "./plugins/hd-textures.js";
 import chineseVariant from "./plugins/chinese-variant.js";
 import pwa from "./plugins/pwa.js";
@@ -16,7 +17,7 @@ export default defineUserConfig({
   description: "盘灵古域WIKI&攻略站",
 
   theme,
-  plugins: [minecraftLore, advancedTips, hdTextures, chineseVariant, pwa],
+  plugins: [minecraftLore, advancedTips, mapButtons, hdTextures, chineseVariant, pwa],
   shouldPrefetch: false,
   head: [
     ["link", { rel: "manifest", href: "/manifest.webmanifest" }],

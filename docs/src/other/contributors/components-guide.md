@@ -392,7 +392,7 @@ category:
 | 参数 | 类型 | 默认值 | 说明 |
 | --- | --- | --- | --- |
 | `potion-id` | `string` | `""` | 预设丹药 ID（对应 `potions.ts`，如 `td2`、`yd53`、`fd11`） |
-| `mode` | `'single' \| 'overview'` | `'single'` | `single` 为单丹药卡片，`overview` 为全站 37 种丹药分类搜索速查表 |
+| `mode` | `'single' \| 'overview'` | `'single'` | `single` 为单丹药卡片，`overview` 为全站 38 种丹药分类搜索速查表 |
 | `title` / `note` | `string` | `""` | 覆盖单丹药卡片标题或底部补充说明 |
 | `:effects` / `usage` / `job-limit` / `color` | 内联模式参数 | — | 不传 `potion-id` 时可直接内联传入自定义状态效果数组与药剂元信息 |
 

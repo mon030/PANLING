@@ -35,11 +35,11 @@ category:
 ~~~story-page 1
 你没看到我现在很忙吗,去去去,别碍着我工作.
 …§4§n<McGuideLink npc="north/northmain1">族长</McGuideLink>§0叫你来找我的？
-啊？你要进§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">神庙</McMapLink>§0？这可不行,洄游季三天后举行,我得准备好这些东西,除了祭典的干部之外,谁都不允许在祭典之前进入§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">神庙</McMapLink>§0,而且祭典当天虽然开放外族<McGuideLink item="/items/common/yy/yy40.html">人参</McGuideLink>观,但是也只能在族里参与庆祝晚会,祭典的祭神仪式是不允许你们这些外<McGuideLink item="/items/common/yy/yy40.html">人参</McGuideLink>观的.这是传统,你求我也没有用啊.
+啊？你要进§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">神庙</McMapLink>§0？这可不行,洄游季三天后举行,我得准备好这些东西,除了祭典的干部之外,谁都不允许在祭典之前进入§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">神庙</McMapLink>§0,而且祭典当天虽然开放外族人参观,但是也只能在族里参与庆祝晚会,祭典的祭神仪式是不允许你们这些外人参观的.这是传统,你求我也没有用啊.
 ~~~
 
 ~~~story-page 2
-呃…无论如何也必须要进去吗…这样吧,我想到了一个办法,你来帮我准备祭典如何？祭神的时候不允许外<McGuideLink item="/items/common/yy/yy40.html">人参</McGuideLink>加,可是事前准备的时候干部可以进入§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">神庙</McMapLink>§0里面.所以如果你来帮我准备§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">神庙</McMapLink>§0祭神所需要的东西,那么你就可以在前一天先进去逛逛,如何？
+呃…无论如何也必须要进去吗…这样吧,我想到了一个办法,你来帮我准备祭典如何？祭神的时候不允许外人参加,可是事前准备的时候干部可以进入§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">神庙</McMapLink>§0里面.所以如果你来帮我准备§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">神庙</McMapLink>§0祭神所需要的东西,那么你就可以在前一天先进去逛逛,如何？
 好,那就这么说定了.
 ~~~
 
@@ -54,7 +54,7 @@ category:
 
 ~~~story-page
 太感谢你了！
-接下来就再帮我一个忙吧,帮我到族里的五个§2§o<McMapLink loc-id="north:玄武祭坛">祭台</McMapLink>§0,供奉上五种§9<McGuideLink item="/items/common/element/">元素</McGuideLink>§0各10个.
+接下来就再帮我一个忙吧,帮我到族里的五个§2§o<McMapLink loc-id="north:水族村庄">祭台</McMapLink>§0,供奉上五种§9<McGuideLink item="/items/common/element/">元素</McGuideLink>§0各10个.
 供奉之后就可以获得§4§n玄武§0的认可,也就可以进入§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">玄武神庙</McMapLink>§0啰.虽然还想让你多做些事,不过其他事情都是你帮不上忙的,所以做到这里就可以啰.
 获取认可之后,就可以从东侧的出口前往§2§o<McMapLink loc-id="north:玄武祭坛">玄武祭坛</McMapLink>§0,然后进入§2§o<McMapLink loc-id="north:玄武祭坛/玄武神庙">神庙</McMapLink>§0啰.
 ~~~

@@ -21,11 +21,11 @@ next: ./east
 
 ## 主线NPC
 
-龙须镇在 `552 34 42`。人族找[镇长王卯](/stories/ren/main/06.md) `597 45 37`，仙族找[祭司楚兰](/stories/xian/main/06.md) `562 33 71`，战神族绕到木材堆后找[左焰](/stories/zhan/main/06.md) `591 33 46`。妖族和神族先核对[本族剧情进度](./ImperialCity.md)。
+到<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>后，人族找<McGuideLink npc="east/renmain6">镇长王卯</McGuideLink>（[剧情](/stories/ren/main/06.md)），仙族找<McGuideLink npc="east/xianmain6">祭司楚兰</McGuideLink>（[剧情](/stories/xian/main/06.md)），战神族绕到木材堆后找<McGuideLink npc="east/zhanmain6">左焰</McGuideLink>（[剧情](/stories/zhan/main/06.md)）。妖族和神族先核对[本族剧情进度](./ImperialCity.md)。
 
 ## 刷材料
 
-从镇子往皇城方向走，沿途可在 `490 46 0`、`460 56 20`、`440 54 10` 附近打怪。选一处能安全撤退的位置即可。
+从镇子往皇城方向走，沿途可在<McMapLink loc-id="east:龙须镇" name="龙须镇外的路段" coords="490 46 0">镇外路段</McMapLink>、<McMapLink loc-id="east:龙须镇" name="西南侧的高处" coords="460 56 20">西南侧的高处</McMapLink>、<McMapLink loc-id="east:龙须镇" name="西北侧的路段" coords="440 54 10">西北侧的路段</McMapLink>附近打怪。选一处能安全撤退的位置即可。
 
 | 元素 | 掉落来源 |
 | --- | --- |
@@ -52,11 +52,11 @@ next: ./east
 
 ## 回皇城锻造二阶装备
 
-到铁匠铺 `83 46 143`，按以下顺序兑换。材料暂时不够，可以先做两件同属性防具，激活[两件套效果](/equipments/armor/armorskill.md)。
+到<McMapLink loc-id="ImperialCity:铁匠铺">铁匠铺</McMapLink>，按以下顺序兑换。材料暂时不够，可以先做两件同属性防具，激活[两件套效果](/equipments/armor/armorskill.md)。
 
-1. **<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>** `87 46 149`。按上表最后一行，换 4 枚<McGuideLink item="/items/common/element/refined/rwood.html">精炼木元素</McGuideLink>和 2 枚<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>。给武器留出 2 枚精炼木元素。
-2. **<McGuideLink npc="middle/tong9">装备锻造师</McGuideLink>** `82 46 153`。每枚二阶防具锻核 5 铜钱，选四枚自己职业的锻核。
-3. **<McGuideLink npc="middle/tong10">武器锻造师</McGuideLink>** `81 46 151`。每个雏形 10 铜钱，只选一个。战士选<McGuideLink item="/equipments/weapon/warrior/sword2.html">青铜剑·金钟</McGuideLink>或<McGuideLink item="/equipments/weapon/warrior/axe2.html">开山刀·破军</McGuideLink>，弓箭手选<McGuideLink item="/equipments/weapon/archer/crossbow2.html">黑铁弩·游侠</McGuideLink>或<McGuideLink item="/equipments/weapon/archer/bow2.html">青铜弓·狙击</McGuideLink>。
+1. **<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>**。按上表最后一行，换 4 枚<McGuideLink item="/items/common/element/refined/rwood.html">精炼木元素</McGuideLink>和 2 枚<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>。给武器留出 2 枚精炼木元素。
+2. **<McGuideLink npc="middle/tong9">装备锻造师</McGuideLink>**。每枚二阶防具锻核 5 铜钱，选四枚自己职业的锻核。
+3. **<McGuideLink npc="middle/tong10">武器锻造师</McGuideLink>**。每个雏形 10 铜钱，只选一个。战士选<McGuideLink item="/equipments/weapon/warrior/sword2.html">青铜剑·金钟</McGuideLink>或<McGuideLink item="/equipments/weapon/warrior/axe2.html">开山刀·破军</McGuideLink>，弓箭手选<McGuideLink item="/equipments/weapon/archer/crossbow2.html">黑铁弩·游侠</McGuideLink>或<McGuideLink item="/equipments/weapon/archer/bow2.html">青铜弓·狙击</McGuideLink>。
 
 在锻造台一次做一件，按下方图示摆放后按台上方的按钮。例如做活木靴，放入初心者靴、对应职业的二阶防具锻核和 1 枚精炼木元素。做完两件活木，剩下两个部位改放精炼土元素。
 
@@ -65,6 +65,8 @@ next: ./east
 上述二阶装备要求 **10 级**。第一次深入森林建议练到 **15 级左右**，带好食物、<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>和<McGuideLink item="/items/function/potion/potionfornew.html">新手疗愈丹</McGuideLink>（后两种各备 5 个）。这是沿路战斗的准备建议，青龙答题入口没有这项等级要求。
 
 回到龙须镇，按[龙鳞之森路线](./east.md)去青龙祭坛。
+
+到 20 级前可以顺路去[山神庙收集贡品](../advanced/leveling.md#third)，回城按[三阶装备清单](../advanced/gear.md#example)换装。
 
 ## 图示
 

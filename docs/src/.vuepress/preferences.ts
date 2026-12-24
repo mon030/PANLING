@@ -1,4 +1,5 @@
 import { computed, onMounted, reactive, ref, watch } from "vue";
+import { mapViews, type MapView } from "./blueMap.js";
 
 const key = "panling:preferences";
 const tabKey = "VUEPRESS_TAB_STORE";
@@ -16,12 +17,14 @@ function ensureWenkaiFont() {
 }
 
 export const defaults = {
-  language: "zh-CN" as "zh-CN" | "zh-TW",
+  language: "auto" as "auto" | "zh-CN" | "zh-TW",
   font: "default" as "default" | "serif" | "wenkai",
   size: "标准",
   spacing: "标准",
   wide: false,
   advancedTips: false,
+  blueMap: false,
+  mapView: "free" as MapView,
   hdTextures: false,
   comments: true,
   metadata: true,
@@ -86,7 +89,8 @@ function loadPreferences() {
     if (typeof saved[name] !== typeof fallback) saved[name] = fallback;
     Object.assign(prefs, { [name]: saved[name] });
   }
-  if (!["zh-CN", "zh-TW"].includes(prefs.language)) prefs.language = defaults.language;
+  if (!["auto", "zh-CN", "zh-TW"].includes(prefs.language)) prefs.language = defaults.language;
+  if (!Object.hasOwn(mapViews, prefs.mapView)) prefs.mapView = defaults.mapView;
   if (!["default", "serif", "wenkai"].includes(prefs.font)) prefs.font = defaults.font;
   if (!["小", "标准", "大", "特大"].includes(prefs.size)) prefs.size = defaults.size;
   if (!["紧凑", "标准", "宽松"].includes(prefs.spacing)) prefs.spacing = defaults.spacing;

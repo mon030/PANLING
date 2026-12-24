@@ -111,6 +111,8 @@ category:
 §7§o服下后,身体能够暂时抵御滚烫的岩浆
 ~~~
 
+[查看丹药效果与兑换材料](../function/potion/southm1.md)
+
 [查看剧情 · 南方主线](/stories/sidestory/south.md)
 
 ### 给镇长的信件 {#southm2}

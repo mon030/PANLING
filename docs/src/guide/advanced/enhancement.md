@@ -14,10 +14,10 @@ category:
 
 ## 第一次强化武器
 
-以战士的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑［破军］</McGuideLink>为例。假设你已经有一把未强化的赤铜剑，到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>（`83 46 143`）准备下一锻的材料。
+以战士的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑［破军］</McGuideLink>为例。假设你已经有一把未强化的赤铜剑，到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>准备下一锻的材料。
 
-1. 找<McGuideLink npc="middle/tong10">武器锻造师</McGuideLink>（`81 46 151`），用 1 个<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink>和 20 枚铜钱换 1 个赤铜剑雏形。注意别换成同阶的战锤雏形。
-2. 找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>（`87 46 149`），用 20 个普通土元素换 4 个精炼土元素。已有精炼土元素就可以直接去锻造室。
+1. 找<McGuideLink npc="middle/tong10">武器锻造师</McGuideLink>，用 1 个<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink>和 20 枚铜钱换 1 个赤铜剑雏形。注意别换成同阶的战锤雏形。
+2. 找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>，用 20 个普通土元素换 4 个精炼土元素。已有精炼土元素就可以直接去锻造室。
 3. 打开装备锻造台，清空成品格。按下图摆好三格，按下按钮，从右侧取回赤铜剑，查看物品说明中的「强化特性」。
 
 <McForgeRecipe
@@ -51,7 +51,7 @@ category:
 
 皇城武器锻造师出售二至五阶的<McGuideLink item="/items/common/wcorep/">武器雏形</McGuideLink>。每个二阶雏形要 10 枚铜钱。三阶要 1 个赤铜锭和 20 枚铜钱，四阶要 1 个<McGuideLink item="/items/common/forge/wcore4.html">玄铁锭</McGuideLink>和 8 个金元宝，五阶要 1 个<McGuideLink item="/items/common/forge/wcore5.html">灵玉简</McGuideLink>和 4 张银票。锁魂炉和七煞鼎对应的材料分别叫<McGuideLink item="/items/common/wcorep/wcorep420.html">锁魂链</McGuideLink>和<McGuideLink item="/items/common/wcorep/wcorep520.html">七煞丹</McGuideLink>。
 
-六阶雏形找圣山的<McGuideLink npc="penglai/trader_legend_forge">神匠·无名</McGuideLink>（`-21 48 -921`），用 1 个<McGuideLink item="/items/common/forge/core_iron_weapon.html">九转镔铁</McGuideLink>和 16 张银票换取。锻造台还要另外放 16 枚圣兽徽记。
+六阶雏形找圣山的<McGuideLink npc="penglai/trader_legend_forge">神匠·无名</McGuideLink>，用 1 个<McGuideLink item="/items/common/forge/core_iron_weapon.html">九转镔铁</McGuideLink>和 16 张银票换取。锻造台还要另外放 16 枚圣兽徽记。
 
 ### 强化后能得到什么
 
@@ -61,7 +61,7 @@ category:
 
 ## 防具升阶与重锻 {#armor}
 
-普通五行防具用**防具锻核**升阶。在<McGuideLink npc="middle/tong9">装备锻造师</McGuideLink>（`82 46 153`）处换取目标品阶的<McGuideLink item="/items/common/acorep/">锻核</McGuideLink>，按下表放材料。元素格只放一种精炼元素，它决定成品的[五行套装效果](../../equipments/armor/armorskill.md)。
+普通五行防具用**防具锻核**升阶。在<McGuideLink npc="middle/tong9">装备锻造师</McGuideLink>处换取目标品阶的<McGuideLink item="/items/common/acorep/">锻核</McGuideLink>，按下表放材料。元素格只放一种精炼元素，它决定成品的[五行套装效果](../../equipments/armor/armorskill.md)。
 
 | 目标品阶 | 元素 | 核心 | 部位材料 |
 | --- | --- | --- | --- |

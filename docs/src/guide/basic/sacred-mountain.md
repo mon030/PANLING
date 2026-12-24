@@ -1,0 +1,37 @@
+---
+title: 进入圣山
+index: true
+category:
+  - 基础教程
+  - 游戏指南
+prev: ./penglai
+next: ../advanced/instances/instance5
+---
+
+## 进山前的准备 {#party}
+
+**第一次打圣山**，先在[蓬莱岛](./penglai.md#岛上主线)完成本族交易。登船和圣山传送只查四项祝福，但结算主线还要检查之前的剧情进度。队友能进场，不代表每个人都已经补齐剧情。
+
+- 首通建议 40 级、[五阶武器和防具](../advanced/gear.md)。缺灵玉简或五阶装备原核，可先打[镇妖塔正塔](../advanced/leveling.md#fifth)。普通副本的通关顺序不影响圣山入场。
+- 每人带[高级痊愈丹](/items/function/potion/td3.md)和[重生石](/items/function/relifestone.md)。预留 3 次复活要 7 枚重生石，5 次要 31 枚。单人挑战时要自己处理同时开启的阵法，组队首通建议至少 4 人，分两组破阵。
+- 想接真盘古的队伍至少需要 5 人，五个种族都要有已完成[本族隐藏任务](../advanced/truth.md)的代表。第一次通关的玩家可以先走普通结局。
+
+## 从蓬莱岛出发
+
+在[蓬莱岛](./penglai.md#岛上主线)完成本族对话后，到<McMapLink loc-id="Penglai:北边渡口（前往圣山）">北边渡口</McMapLink>搭船。抵达圣山后，往西走到<McMapLink loc-id="Penglai:圣山凉亭">圣山凉亭</McMapLink>。
+
+凉亭旁有<McGuideLink npc="penglai/trader_instance5">旅行收藏家-圣山</McGuideLink>和<McGuideLink npc="penglai/trader_legend_forge">神匠-无名</McGuideLink>。
+
+从凉亭旁的石阶上山，山路沿海岸绕行。沿途认准插着火把的石阶，登上山顶后穿过白色门楼，往下走到巨蛋前。
+
+![圣山沿海一侧的石阶与火把](https://i.111666.best/image/kn7LbSXYN76LHLpZiz8k9q.jpeg)
+
+## 进入战斗
+
+等队友到齐，按下巨蛋北侧告示牌下的<McMapLink loc-id="Penglai:圣山内部/圣山入口按钮">石按钮</McMapLink>。遇到「这颗蛋毫无反应，过一会儿再来吧。」的提示，说明战斗场地里还有玩家，等他们离场后再试。
+
+![圣山入口的巨蛋](https://i.111666.best/image/uDwKltPbNNA7a8WKiWZUkY.jpeg)
+
+入场剧情结束时，**以<McMapLink loc-id="Penglai:圣山内部/圣山集合点">集合点</McMapLink>为中心、半径 40 格内**集齐四项祝福的玩家会一起传送到<McMapLink loc-id="Penglai:圣山内部/假盘古战斗">假盘古战斗场地</McMapLink>。范围内缺少祝福的玩家会直接死亡。
+
+进入战斗后，重生点会改到<McMapLink loc-id="Penglai:圣山内部/假盘古复活房">假盘古复活房</McMapLink>。八卦阵的破法、内核位置和复活消耗见[圣山通关攻略](../advanced/instances/instance5.md)，场内怪物见[圣山怪物图鉴](/mobs/instance5.md)。

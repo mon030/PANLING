@@ -13,8 +13,8 @@ next: false
 
 ## 前往青龙祭坛的捷径
 
-从东城门出发然后沿着森林边缘向南方前进，然后在座标`280 44 300`附近向东前进即可直达废弃村庄。
+从东城门出发，沿森林边缘向南走，在<McMapLink loc-id="east" name="林缘转弯处" coords="280 44 300">林缘转弯处</McMapLink>向东走即可到达废弃村庄。
 
 ![东城门](https://s21.ax1x.com/2025/01/02/pES0Y3d.png)
 
-![280 44 300](https://s21.ax1x.com/2025/01/02/pES0J9H.png)
+![林缘转弯处](https://s21.ax1x.com/2025/01/02/pES0J9H.png)

@@ -21,6 +21,7 @@ interface ElementDef {
 }
 
 interface McModelJson {
+  display?: { thirdperson_lefthand?: { scale: number[]; translation: number[] } };
   parent?: string;
   textures?: Record<string, string>;
   elements?: ElementDef[];
@@ -37,7 +38,7 @@ async function loadModel(url: string, signal: AbortSignal): Promise<McModelJson>
     // Child textures override the slots used by the parent's faces.
     textures = { ...model.textures, ...textures };
     if (model.elements?.length || !model.parent) {
-      return { elements: model.elements, textures };
+      return { ...model, textures };
     }
     const [namespace, path] = model.parent.includes(":")
       ? model.parent.split(":")
@@ -50,6 +51,7 @@ async function loadModel(url: string, signal: AbortSignal): Promise<McModelJson>
 const props = withDefaults(
   defineProps<{
     model: string;
+    wetSpongeOffhand?: boolean;
     poster?: string;
     autoRotate?: boolean;
     label?: string;
@@ -155,6 +157,34 @@ function rotatePoint(
     y = ny;
   }
   return [x + ox, y + oy, z + oz];
+}
+
+// 站内 Len__kun 使用旧版 64×32 皮肤，左右肢体共用贴图。
+function playerParts(): ElementDef[] {
+  function part(x: number, y: number, w: number, h: number, d: number,
+                u: number, v: number, inflate = 0): ElementDef {
+    const face = (a: number, b: number, width: number, height: number): FaceDef => ({
+      texture: "#player",
+      uv: [a / 4, b / 2, (a + width) / 4, (b + height) / 2],
+    });
+    return {
+      from: [x - w / 2 - inflate, y - inflate, -d / 2 - inflate],
+      to: [x + w / 2 + inflate, y + h + inflate, d / 2 + inflate],
+      faces: {
+        up: face(u + d, v, w, d), down: face(u + d + w, v, w, d),
+        west: face(u, v + d, d, h), south: face(u + d, v + d, w, h),
+        east: face(u + d + w, v + d, d, h), north: face(u + 2 * d + w, v + d, w, h),
+      },
+    };
+  }
+  return [
+    part(0, 24, 8, 8, 8, 0, 0), part(0, 24, 8, 8, 8, 32, 0, 0.5),
+    part(0, 12, 8, 12, 4, 16, 16),
+    ...[-1, 1].flatMap(side => [
+      part(side * 6, 12, 4, 12, 4, 40, 16),
+      part(side * 2, 0, 4, 12, 4, 0, 16),
+    ]),
+  ];
 }
 
 function mat4Multiply(a: Float32Array, b: Float32Array): Float32Array {
@@ -287,6 +317,17 @@ onMounted(async () => {
 
   const elements = data.elements ?? [];
   const texturesMap = data.textures ?? {};
+  if (props.wetSpongeOffhand && data.display?.thirdperson_lefthand) {
+    // 湿海绵的 [90, 180, 0] 抵消持物旋转。左手握点相对脚底为 (6, 12, 2)。
+    const { scale, translation: [tx, ty, tz] } = data.display.thirdperson_lefthand;
+    const center = [6 + tx, 12 + tz, 2 + ty];
+    for (const el of elements) {
+      for (const point of [el.from, el.to]) {
+        for (let i = 0; i < 3; i++) point[i] = center[i] + (point[i] - 8) * scale[i];
+      }
+    }
+    elements.unshift(...playerParts());
+  }
   if (!elements.length) {
     loadError.value = "模型不包含 3D 元素";
     return;
@@ -410,7 +451,9 @@ onMounted(async () => {
         uvs = [uvs[3], uvs[0], uvs[1], uvs[2]];
       }
 
-      const url = resolveTextureUrl(face.texture, texturesMap);
+      const url = props.wetSpongeOffhand && face.texture === "#player"
+        ? "/assets/panling/items/derived/skin_len__kun.png"
+        : resolveTextureUrl(face.texture, texturesMap);
       let batch = batches.get(url);
       if (!batch) {
         batch = { url, verts: [] };
@@ -487,12 +530,17 @@ onMounted(async () => {
   const locMvp = gl.getUniformLocation(prog, "uMvp");
   const locTex = gl.getUniformLocation(prog, "uTex");
 
-  const loadTex = (url: string): Promise<WebGLTexture> =>
+  const loadTex = ({ url, verts }: Batch): Promise<WebGLTexture> =>
     new Promise((resolve, reject) => {
       const img = new Image();
       img.crossOrigin = "anonymous";
       img.onload = () => {
         if (controller.signal.aborted) return reject(controller.signal.reason);
+        // 静水贴图是纵向动画条，只取第一帧。
+        if (props.wetSpongeOffhand && url.endsWith("/water_still.png")) {
+          const frameHeight = img.width / img.height;
+          for (let i = 4; i < verts.length; i += 6) verts[i] *= frameHeight;
+        }
         const tex = gl.createTexture()!;
         gl.bindTexture(gl.TEXTURE_2D, tex);
         gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, 0);
@@ -509,7 +557,7 @@ onMounted(async () => {
 
   try {
     for (const batch of batches.values()) {
-      batch.texture = await loadTex(batch.url);
+      batch.texture = await loadTex(batch);
       if (controller.signal.aborted) return;
       batch.buffer = gl.createBuffer();
       gl.bindBuffer(gl.ARRAY_BUFFER, batch.buffer);
@@ -523,6 +571,10 @@ onMounted(async () => {
   }
 
   gl.enable(gl.DEPTH_TEST);
+  if (props.wetSpongeOffhand) {
+    gl.enable(gl.BLEND);
+    gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+  }
   gl.clearColor(0, 0, 0, 0);
 
   const dpr = Math.min(window.devicePixelRatio || 1, 2);

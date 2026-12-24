@@ -431,6 +431,17 @@ const POTION_LIST: PotionDef[] = [
     effects: [{ id: "instant_health", amplifier: 0 }],
   },
   {
+    id: "southm1",
+    name: "抵抗岩浆的试验丹药",
+    url: "/items/function/potion/southm1.html",
+    icon: "/assets/panling/items/derived/potion_d9c043.png",
+    category: "normal",
+    tier: "任务丹药",
+    usage: "drink",
+    color: "#d9c043",
+    effects: [{ id: "fire_resistance", amplifier: 0, duration: 1200 }],
+  },
+  {
     id: "killpotion",
     name: "剧毒-鹤顶丹",
     url: "/items/function/potion/killpotion.html",

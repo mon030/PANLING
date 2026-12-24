@@ -1,6 +1,11 @@
-import { nextTick, onMounted, onUnmounted, watch } from "vue";
+import { nextTick, onMounted, onUnmounted, ref, watch } from "vue";
 import { defineClientConfig, useRouter } from "vuepress/client";
 import { prefs } from "../preferences.js";
+import {
+  detectBrowserChineseVariant,
+  resolveLanguagePreference,
+  type ResolvedChineseVariant,
+} from "./chinese-variant-core.ts";
 import { createChineseVariantDomController } from "./chinese-variant-dom.js";
 
 let converterPromise: Promise<(text: string) => string> | null = null;
@@ -20,20 +25,31 @@ export default defineClientConfig({
 
     const router = useRouter();
     const controller = createChineseVariantDomController(document);
+    const browserVariant = ref<ResolvedChineseVariant>(detectBrowserChineseVariant());
     let version = 0;
     let stopWatch: (() => void) | null = null;
     let removeAfterEach: (() => void) | null = null;
 
-    async function applyLanguage(language: string) {
+    function getTargetVariant(): ResolvedChineseVariant {
+      return prefs.language === "auto"
+        ? browserVariant.value
+        : resolveLanguagePreference(prefs.language);
+    }
+
+    function handleLanguageChange() {
+      browserVariant.value = detectBrowserChineseVariant();
+    }
+
+    async function applyLanguage(target: ResolvedChineseVariant) {
       const token = ++version;
-      if (language !== "zh-TW") {
+      if (target !== "zh-TW") {
         controller.disable();
         return;
       }
 
       try {
         const convert = await loadTraditionalConverter();
-        if (token !== version || prefs.language !== "zh-TW") return;
+        if (token !== version || getTargetVariant() !== "zh-TW") return;
         controller.enable(convert);
       } catch (error) {
         // 加载失败时重置缓存，允许下次切换重试。
@@ -44,22 +60,26 @@ export default defineClientConfig({
 
     // 仅在根应用完成首次水合挂载后再操作 DOM，避免 SSR 水合不一致。
     onMounted(() => {
+      browserVariant.value = detectBrowserChineseVariant();
+      window.addEventListener("languagechange", handleLanguageChange);
+
       stopWatch = watch(
-        () => prefs.language,
-        (language) => {
-          void applyLanguage(language);
+        getTargetVariant,
+        (target) => {
+          void applyLanguage(target);
         },
         { immediate: true },
       );
 
       removeAfterEach = router.afterEach(() => {
-        if (prefs.language === "zh-TW") {
+        if (getTargetVariant() === "zh-TW") {
           void nextTick(() => controller.syncTitle());
         }
       });
     });
 
     onUnmounted(() => {
+      window.removeEventListener("languagechange", handleLanguageChange);
       stopWatch?.();
       removeAfterEach?.();
       controller.disable();

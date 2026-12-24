@@ -2,7 +2,7 @@
 title: "附灵石·武器 [利刃]"
 index: true
 order: 1
-icon: solar:sword-bold-duotone
+icon: mdi:sword
 editLink: false
 category:
   - 道具图鉴

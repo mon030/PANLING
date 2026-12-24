@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import { useMapLink } from "./useMapLink.js";
 import { MAP_LOCATIONS, type MapLocationDef } from "../data/mapLocations.js";
 
 const props = defineProps<{
@@ -42,6 +43,20 @@ const resolved = computed<MapLocationDef | null>(() => {
   return null;
 });
 
+const mapLink = useMapLink();
+const link = computed(() => resolved.value && mapLink(resolved.value.u, resolved.value.c));
+
+function alignTip(event: Event) {
+  const wrapper = event.currentTarget as HTMLElement;
+  const tip = wrapper.querySelector<HTMLElement>(".mc-map-link__tip");
+  if (!tip) return;
+  const rect = wrapper.getBoundingClientRect();
+  const center = rect.left + rect.width / 2;
+  const inset = tip.offsetWidth / 2 + 8;
+  const target = Math.max(inset, Math.min(center, document.documentElement.clientWidth - inset));
+  wrapper.style.setProperty("--tip-shift", `${target - center}px`);
+}
+
 const nativeTitle = computed(() => {
   const loc = resolved.value;
   if (!loc) return "";
@@ -53,9 +68,11 @@ const nativeTitle = computed(() => {
 </script>
 
 <template>
-  <span v-if="resolved" class="mc-map-link" :class="kind && 'mc-map-link--' + kind">
-    <RouterLink
-      :to="resolved.u"
+  <span v-if="resolved" class="mc-map-link" :class="kind && 'mc-map-link--' + kind"
+    @mouseenter="alignTip" @focusin="alignTip">
+    <component
+      :is="link?.href ? 'a' : 'RouterLink'"
+      v-bind="link"
       class="mc-map-link__anchor"
       :title="nativeTitle"
     >
@@ -75,7 +92,7 @@ const nativeTitle = computed(() => {
         />
       </svg>
       <span class="mc-map-link__text"><slot>{{ label || resolved.n }}</slot></span>
-    </RouterLink>
+    </component>
 
     <span class="mc-map-link__tip" role="tooltip">
       <span class="mc-map-link__tip-head">
@@ -86,7 +103,7 @@ const nativeTitle = computed(() => {
         <span class="mc-map-link__tip-axis">X Y Z</span>
         <code>{{ resolved.c }}</code>
       </span>
-      <span class="mc-map-link__tip-hint">{{ kind === "npc" ? "查看 NPC 图鉴" : kind === "item" ? "查看物品图鉴" : "点击前往地图查看" }} ↗</span>
+      <span class="mc-map-link__tip-hint">{{ link?.href ? "在 3D 地图中查看" : kind === "npc" ? "查看 NPC 图鉴" : kind === "item" ? "查看物品图鉴" : "点击前往地图查看" }} ↗</span>
     </span>
   </span>
   <span v-else><slot>{{ label }}</slot></span>
@@ -138,15 +155,16 @@ const nativeTitle = computed(() => {
 
   &__tip {
     position: absolute;
-    left: 50%;
+    left: calc(50% + var(--tip-shift, 0px));
     bottom: calc(100% + 8px);
     // Keep coordinates above the sticky page outline (99), below the navbar (175).
     z-index: 110;
-    display: flex;
+    display: none;
     flex-direction: column;
     gap: 4px;
     min-width: 175px;
-    max-width: 280px;
+    width: max-content;
+    max-width: min(280px, 100vw - 52px);
     padding: 8px 11px;
     border: 1px solid var(--vp-c-border, #d0d7de);
     border-radius: 8px;
@@ -156,7 +174,8 @@ const nativeTitle = computed(() => {
     font-weight: 400;
     font-size: 12px;
     line-height: 1.4;
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
     opacity: 0;
     visibility: hidden;
@@ -167,7 +186,7 @@ const nativeTitle = computed(() => {
     &::after {
       content: "";
       position: absolute;
-      left: 50%;
+      left: calc(50% - var(--tip-shift, 0px));
       top: 100%;
       width: 8px;
       height: 8px;
@@ -180,6 +199,7 @@ const nativeTitle = computed(() => {
 
   &:hover &__tip,
   &:focus-within &__tip {
+    display: flex;
     opacity: 1;
     visibility: visible;
     transform: translate(-50%, 0);

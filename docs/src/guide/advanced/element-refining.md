@@ -22,9 +22,9 @@ category:
 
 ## 准备丹炉和元素
 
-- **炼丹炉**　用新手装备兑换券在[本族兑换点](../basic/supplies.md)换取<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">三阶炼丹炉</McGuideLink>。如果已经用掉兑换券，也可以到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>找<McGuideLink npc="middle/tong2">武器销售员</McGuideLink>（`86 46 140`），花 **20 枚铜钱**购买。
-- **普通元素**　野外收集的<McGuideLink item="/items/common/element/normal/">普通五行元素</McGuideLink>可以直接使用。想换一种属性，找皇城的<McGuideLink npc="middle/tong12">元素回收员</McGuideLink>（`256 48 34`），用 3 个同种普通元素和 1 枚铜钱换 1 张<McGuideLink item="/items/function/ticket/element_tick.html">元素兑换券</McGuideLink>，再换成 3 个想要的普通元素。
-- **教学书（可选）**　到<McMapLink loc-id="ImperialCity:丹药铺">皇城丹药铺</McMapLink>找<McGuideLink npc="middle/te25">炼丹铺掌柜</McGuideLink>（`255 49 23`），用 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC 对话泡泡</McGuideLink>换取[《即时元素炼化》](../../stories/other/element-refining.md#te40)。
+- **炼丹炉**　用新手装备兑换券在[本族兑换点](../basic/supplies.md)换取<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">三阶炼丹炉</McGuideLink>。如果已经用掉兑换券，也可以到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>找<McGuideLink npc="middle/tong2">武器销售员</McGuideLink>，花 **20 枚铜钱**购买。
+- **普通元素**　野外收集的<McGuideLink item="/items/common/element/normal/">普通五行元素</McGuideLink>可以直接使用。想换一种属性，找皇城的<McGuideLink npc="middle/tong12">元素回收员</McGuideLink>，用 3 个同种普通元素和 1 枚铜钱换 1 张<McGuideLink item="/items/function/ticket/element_tick.html">元素兑换券</McGuideLink>，再换成 3 个想要的普通元素。
+- **教学书（可选）**　到<McMapLink loc-id="ImperialCity:丹药铺">皇城丹药铺</McMapLink>找<McGuideLink npc="middle/te25">炼丹铺掌柜</McGuideLink>，用 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC 对话泡泡</McGuideLink>换取[《即时元素炼化》](../../stories/other/element-refining.md#te40)。
 
 ## 第一次施放
 
@@ -50,7 +50,7 @@ category:
 
 ### 在哪里精炼
 
-到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>（`87 46 149`），用 **5 个同属性普通元素换 1 个精炼元素**。例如，5 个普通木元素可换 1 个精炼木元素。这里还能把 1 个精炼元素换回 5 个对应的普通元素。
+到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>，用 **5 个同属性普通元素换 1 个精炼元素**。例如，5 个普通木元素可换 1 个精炼木元素。这里还能把 1 个精炼元素换回 5 个对应的普通元素。
 
 还没到皇城时，也可以在本族领地按相同比例精炼。人族找<McGuideLink npc="ren/renmain3">铁匠铺掌柜</McGuideLink>，妖族找<McGuideLink npc="yao/yaomain3">铁匠铺掌柜</McGuideLink>，仙族找<McGuideLink npc="xian/xianmain3">仙器铺掌柜</McGuideLink>，战神族找<McGuideLink npc="zhan/zhanmain3">战备资源部负责人</McGuideLink>，神族找<McGuideLink npc="shen/shenmain3">资源中心负责人</McGuideLink>。
 
@@ -72,7 +72,7 @@ category:
 
 ### 找药童兑换结晶
 
-通过[太上老君的试炼](./laojun-trial.md)后，到<McMapLink loc-id="other:太上老君试炼之池">试炼之池下层</McMapLink>找<McGuideLink npc="penglai/tong2c">药童</McGuideLink>（`1378 75 434`）。药童收取**同属性的普通元素**和<McGuideLink item="/items/common/fish/salmon.html">生鲑鱼</McGuideLink>，金、木、水、火、土都能换，出发前无需先精炼。
+通过[太上老君的试炼](./laojun-trial.md)后，到<McMapLink loc-id="other:太上老君试炼之池">试炼之池下层</McMapLink>找<McGuideLink npc="penglai/tong2c">药童</McGuideLink>。药童收取**同属性的普通元素**和<McGuideLink item="/items/common/fish/salmon.html">生鲑鱼</McGuideLink>，金、木、水、火、土都能换，出发前无需先精炼。
 
 | 交给药童 | 获得 | 每个结晶消耗的普通元素 |
 | --- | --- | --- |

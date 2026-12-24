@@ -2,7 +2,7 @@
 title: "虎爪山脉"
 index: true
 order: 9
-icon: solar:mountain-bold-duotone
+icon: ph:mountains-duotone
 editLink: false
 category:
   - NPC 交易图鉴

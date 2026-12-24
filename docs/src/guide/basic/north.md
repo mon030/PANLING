@@ -1,0 +1,37 @@
+---
+title: 深入玄水湖泊
+index: true
+category:
+  - 基础教程
+  - 游戏指南
+prev: ./birdtest
+next: ./turtletest
+---
+
+## 水族村庄
+
+从皇城往西北走，前往玄水湖泊的<McMapLink loc-id="north:水族村庄">水族村庄</McMapLink>。进村后跟着[北部主线](/stories/sidestory/north.md)帮祭司准备洄游祭的供品。
+
+1. 找<McGuideLink npc="north/northmain1">水族族长-水渊</McGuideLink>，用一枚<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>换取《住在湖底的民族》。
+2. 往西北走，把书交给<McGuideLink npc="north/northmain2">水族祭司-洛禾</McGuideLink>，换取《洄游祭的准备工作》。
+3. 交给洛禾**《洄游祭的准备工作》和 10 条生鱼**，换取[《玄武的认可》](/stories/sidestory/north.md#水族祭司-洛禾2)。
+
+洛禾收的「一般鱼」是<McGuideLink item="/items/common/fish/fish.html">生鱼</McGuideLink>。没带钓竿就回到族长附近，往南上到村庄上层。<McGuideLink npc="north/northtong">顾小汉</McGuideLink>出售「顾小汉的旧钓竿」，每根 20 铜钱。
+
+## 五行祭台
+
+拿到《玄武的认可》后，还要在洛禾附近的五座祭台上供奉元素。打开每座祭台的漏斗，把对应的**普通元素恰好 10 个放在正中间的第三格**。放在第一格、分成两叠或多放都不能通过。如果在焱砂大漠用土元素换过药，先补足 10 个再来。
+
+![五行祭台](https://i.111666.best/image/SLvbfm6jsvuQFBjq3rkw1k.jpeg)
+
+| 供品 | 投放位置 |
+| --- | --- |
+| 金元素 × 10 | <McMapLink loc-id="north:水族村庄" name="金祭台漏斗" coords="-341 18 -694">金祭台漏斗</McMapLink> |
+| 木元素 × 10 | <McMapLink loc-id="north:水族村庄" name="木祭台漏斗" coords="-343 18 -696">木祭台漏斗</McMapLink> |
+| 水元素 × 10 | <McMapLink loc-id="north:水族村庄" name="水祭台漏斗" coords="-342 18 -698">水祭台漏斗</McMapLink> |
+| 火元素 × 10 | <McMapLink loc-id="north:水族村庄" name="火祭台漏斗" coords="-340 18 -699">火祭台漏斗</McMapLink> |
+| 土元素 × 10 | <McMapLink loc-id="north:水族村庄" name="土祭台漏斗" coords="-338 18 -697">土祭台漏斗</McMapLink> |
+
+面朝北，金祭台在左后方。从金祭台顺时针走，依次是木、水、火、土。放齐后，到<McMapLink loc-id="north:水族村庄" name="五座祭台中间" coords="-340 19 -696">五座祭台中间</McMapLink>确认供奉。看到「你向玄武神供奉了祭品,获得了进入祭坛和神庙的许可」，再从村庄东侧的出口前往[玄武祭坛](./turtletest.md)。
+
+**组队时轮流供奉。** 每次只给一人许可，成功后五座祭台的供品都会清空。确认前取出多余物品，让还没拿到许可的队友单独站到中央。

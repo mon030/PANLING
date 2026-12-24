@@ -1,6 +1,10 @@
 <script setup lang="ts">
 import { computed, ref, shallowRef, watch } from "vue";
 import { prefs } from "../preferences.js";
+import {
+  canCustomize, customizeEquipment, defaultSettings, equipmentOptions, loadEquipmentData,
+  type EquipmentData,
+} from "./equipmentCommand.js";
 
 interface ItemCommand {
   name: string;
@@ -37,20 +41,56 @@ const choices = computed(() => props.ids.split(",").flatMap<{ id: string; item?:
 }));
 const current = computed(() => choices.value[selected.value]);
 const item = computed(() => current.value?.item);
-const long = computed(() => (item.value?.command.length ?? 0) > 256);
+const equipment = shallowRef<EquipmentData>();
+const equipmentFailed = ref(false);
+const settings = ref(defaultSettings());
+const customizable = computed(() => !!item.value && canCustomize(item.value.command));
+watch(customizable, async (enabled) => {
+  if (!enabled || equipment.value) return;
+  equipmentFailed.value = false;
+  try {
+    equipment.value = await loadEquipmentData();
+  } catch {
+    equipmentFailed.value = true;
+  }
+});
+const options = computed(() => customizable.value && item.value && equipment.value
+  ? equipmentOptions(current.value.id, item.value, settings.value, equipment.value)
+  : undefined);
+const variant = computed(() => options.value?.variant ?? item.value);
+const selectedEnchant = computed(() => options.value?.enchants.find((e) => e.number === settings.value.enchant));
+const rawCommand = computed(() => options.value && equipment.value
+  ? customizeEquipment(options.value, settings.value, equipment.value)
+  : item.value?.command ?? "");
+const modified = computed(() => rawCommand.value !== (options.value?.forged ?? item.value)?.command);
+const long = computed(() => rawCommand.value.length > 256);
 const validTarget = computed(() => mode.value === "chat" ||
   (mode.value === "block" && !target.value) || /^[A-Za-z0-9_]{1,16}$/.test(target.value));
 const command = computed(() => {
-  const text = item.value?.command ?? "";
+  const text = rawCommand.value;
   if (mode.value === "chat") return text;
   if (!validTarget.value) return "";
   return text.slice(1).replace(" @s ", ` ${target.value || "@p"} `);
 });
 watch(() => props.ids, () => { selected.value = 0; });
+watch(current, () => { settings.value = defaultSettings(); });
+watch(() => settings.value.forged, () => {
+  settings.value.awake = 0;
+  settings.value.traits = [];
+});
+watch(() => options.value?.maxLevel, (max) => {
+  if (max) settings.value.level = Math.min(settings.value.level, max);
+});
 watch(long, (value) => {
   if (value && mode.value === "chat") mode.value = "block";
 }, { immediate: true });
-watch([current, target, mode], () => { feedback.value = ""; });
+watch([current, command, mode], () => { feedback.value = ""; });
+
+function changeTrait(slot: number, event: Event) {
+  const id = Number((event.target as HTMLSelectElement).value);
+  if (id) settings.value.traits[slot] = id;
+  else settings.value.traits.splice(slot);
+}
 
 async function copy() {
   const text = command.value;
@@ -80,11 +120,64 @@ async function copy() {
     <small v-if="failed">命令加载失败，请联网刷新。</small>
     <template v-else-if="item">
       <div>{{ item.name }} · <code>{{ item.itemId }}</code> · <code>{{ item.base }}</code>
-        <template v-if="item.model !== undefined"> · CustomModelData <code>{{ item.model }}</code></template>
+        <template v-if="variant?.model !== undefined"> · CustomModelData <code>{{ variant.model }}</code></template>
       </div>
       <details>
         <summary>复制命令获取该物品</summary>
         <div class="command">
+          <fieldset v-if="options" class="equipment">
+            <legend>自定义装备</legend>
+            <label v-if="options.forged">武器形态
+              <select v-model="settings.forged">
+                <option :value="true">锻造版 · 可强化</option>
+                <option :value="false">解封版 · 可觉醒</option>
+              </select>
+            </label>
+            <label v-if="options.stages">觉醒程度
+              <select v-model="settings.awake">
+                <option :value="0">未觉醒</option>
+                <option v-for="(_, index) in options.stages" :key="index" :value="index + 1">
+                  {{ ['一星', '二星', '三星 · 完全觉醒'][index] }}
+                </option>
+              </select>
+            </label>
+            <label v-if="options.prefixes.length">{{ options.honor ? "时装附灵" : "七星词缀" }}
+              <select v-model="settings.prefix">
+                <option value="">无</option>
+                <option v-for="p in options.prefixes" :key="p.id" :value="p.id">{{ p.name }} · {{ p.summary }}</option>
+              </select>
+            </label>
+            <div v-if="options.maxLevel" class="enchant">
+              <label>附灵
+                <select v-model="settings.enchant">
+                  <option :value="0">无附灵</option>
+                  <option v-for="e in options.enchants" :key="e.id" :value="e.number">{{ e.name }}</option>
+                </select>
+              </label>
+              <label v-if="selectedEnchant">附灵等级
+                <select v-model="settings.level">
+                  <option v-for="lv in selectedEnchant.levels.slice(0, options.maxLevel)" :key="lv.lvl" :value="lv.lvl">
+                    {{ lv.label }} · {{ lv.summary }}
+                  </option>
+                </select>
+              </label>
+              <small v-else>最高{{ "壹贰叁"[options.maxLevel - 1] }}级</small>
+            </div>
+            <template v-if="options.traits.length">
+              <strong>武器词条 · {{ settings.traits.length }} / {{ options.traits.length }} 锻</strong>
+              <label v-for="(pool, slot) in options.traits" :key="slot">第{{ "一二三四"[slot] }}锻
+                <select :value="settings.traits[slot] ?? 0" :disabled="slot > settings.traits.length" @change="changeTrait(slot, $event)">
+                  <option value="0">{{ slot < settings.traits.length - 1 ? "清空此锻及后续词条" : "未强化" }}</option>
+                  <option v-for="t in pool" :key="t.id" :value="t.id"
+                    :disabled="settings.traits.includes(t.id) && settings.traits[slot] !== t.id">
+                    {{ t.slot4Only ? "四锻专属 · " : "" }}{{ t.name }} · {{ t.summary }}
+                  </option>
+                </select>
+              </label>
+            </template>
+            <button v-if="modified" type="button" @click="settings = defaultSettings()">恢复基础装备</button>
+          </fieldset>
+          <small v-else-if="customizable">{{ equipmentFailed ? "装备参数加载失败，仍可复制基础命令。" : "正在加载装备参数…" }}</small>
           <label>执行位置
             <select v-model="mode">
               <option value="chat" :disabled="long">聊天栏{{ long ? "（超长）" : " · @s" }}</option>
@@ -97,10 +190,10 @@ async function copy() {
           </label>
           <small v-if="!validTarget" role="alert">请输入游戏名（字母、数字、下划线）。</small>
           <textarea ref="input" :value="command" readonly rows="3" aria-label="物品获取命令" @focus="input?.select()" />
-          <div><button type="button" :disabled="!command" @click="copy">复制命令</button>
+          <div><button type="button" :disabled="!command || (customizable && !options && !equipmentFailed)" @click="copy">复制命令</button>
             <span role="status">{{ feedback }}</span>
           </div>
-          <small>Java 1.20.1 · 基础物品 ×1 · pld/{{ item.source }}</small>
+          <small>Java 1.20.1 · {{ modified ? "自定义装备" : "基础物品" }} ×1 · pld/{{ variant?.source }}</small>
         </div>
       </details>
     </template>
@@ -121,6 +214,21 @@ async function copy() {
   overflow-wrap: anywhere;
 }
 .command { margin-top: 0.75rem; }
+.equipment {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  margin: 0;
+  padding: 0.6rem 0.8rem 0.8rem;
+  gap: 0.6rem;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 0.4rem;
+}
+legend { padding-inline: 0.35rem; font-weight: 600; }
+.equipment button { justify-self: start; }
+.enchant { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.enchant label { min-width: 0; }
+select:disabled { cursor: default; opacity: 0.6; }
 summary, button, select { cursor: pointer; }
 summary { font-weight: 600; }
 small { color: var(--vp-c-text-mute); }

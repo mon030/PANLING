@@ -8,26 +8,38 @@ category:
   - 基础教程
   - 游戏指南
 prev: ./east
-next: false
+next: ./blessings
 ---
+
+## 试炼准备
+
+**10 级可穿二阶防具，初次穿越森林建议练到 15 级左右。** 神庙里只考答题，等级和装备主要看去祭坛的路上能不能应付怪物。已经进了神庙，穿着初心者装备也能直接答题。
+
+二阶防具可以穿两件[活木](/equipments/armor/tier2/huomu.md)和两件[厚土](/equipments/armor/tier2/houtu.md)，受伤后能回血，厚土的护盾还能吸收 8 点伤害。废弃村庄的[蜘蛛女王](/mobs/east.md#mob-east_bossspider)有 240 点生命值，普通僵尸只有 18 点。只想拿祝福，绕过蜘蛛女王往南走就行。
+
+### 支线推荐
+
+在龙鳞之森练级时，可以顺手做[消失的供品](/stories/sidestory/errands.md#teren)。找<McGuideLink npc="east/teren">山神庙的庙公</McGuideLink>交「被抢走的山神庙贡品」。30 个能换 1 个三阶装备原核，60 个能换 1 枚赤铜锭，留着到 20 级换装。准备去焱砂大漠又缺药引的话，30 个也能换 2 枚初级药引。
 
 ## 开始试炼
 
-从[青龙祭坛](./east.md)传送到青龙神庙，完成本族对话后，上二楼找雕像 `1697 118 713`。多人同行时，轮流靠近入口。进入答题区后，起点在 `2087 56 3`。
+从[青龙祭坛](./east.md)传送到青龙神庙，完成本族对话后，上二楼找<McMapLink loc-id="east:青龙祭坛/青龙神庙" name="雕像" coords="1697 118 713">雕像</McMapLink>。多人同行时，轮流靠近入口。
 
 **一人选错，同一房间的所有人都会回到起点。** 组队时先商量答案，再由一人操作。题号从第 7 题直接跳到第 9 题，共 19 道题。第 16 题先读题干，原版和新版问的是两件事。
 
 ## 完成试炼
 
-全部答完后会收到「你获得了青龙的祝福」的提示，并回到神庙 `1697 116 727`。结束之后就可以直接去回报。
+全部答完后会收到「你获得了青龙的祝福」的提示，并回到神庙。此时可以回报任务。
 
 | 种族 | 后续剧情 |
 | --- | --- |
-| 人族 | 皇宫找[李公公](/stories/ren/main/08.md) `172 66 -158` |
-| 仙族 | 皇宫找[羽罗](/stories/xian/main/08.md) `185 66 -158` |
-| 战神族 | 先回龙须镇木材堆后找[左焰](/stories/zhan/main/08.md) `591 33 46`，再回皇宫后院找[蚀日](/stories/zhan/main/09.md) |
-| 妖族 | 回镇妖塔找[华夭](/stories/yao/main/10.md) `-197 65 -173` |
+| 人族 | 皇宫找<McGuideLink npc="middle/renmain5">李公公</McGuideLink>（[剧情](/stories/ren/main/08.md)） |
+| 仙族 | 皇宫找<McGuideLink npc="middle/xianmain5">羽罗</McGuideLink>（[剧情](/stories/xian/main/08.md)） |
+| 战神族 | 先回龙须镇木材堆后找<McGuideLink npc="east/zhanmain6">左焰</McGuideLink>（[剧情](/stories/zhan/main/08.md)），再回皇宫后院找[蚀日](/stories/zhan/main/09.md) |
+| 妖族 | 回镇妖塔找<McGuideLink npc="west/yaomain6">华夭</McGuideLink>（[剧情](/stories/yao/main/10.md)） |
 | 神族 | 按[长老的任务](/stories/shen/main/08.md)核对四兽祝福，缺哪一项就继续前往对应祭坛 |
+
+其余三座祭坛的位置和集齐祝福后的回报地点见[四圣兽的祝福](./blessings.md)。
 
 ## 答案速查
 

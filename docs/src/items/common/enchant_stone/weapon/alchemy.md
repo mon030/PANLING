@@ -2,7 +2,7 @@
 title: "附灵石·武器 [法枢]"
 index: true
 order: 5
-icon: solar:sword-bold-duotone
+icon: solar:magic-stick-3-bold-duotone
 editLink: false
 category:
   - 道具图鉴

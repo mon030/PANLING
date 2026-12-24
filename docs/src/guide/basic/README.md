@@ -1,7 +1,7 @@
 ---
 title: 基础指南
 index: true
-icon: laptop-code
+icon: solar:book-bookmark-bold-duotone
 category:
   - 基础教程
   - 游戏指南
@@ -20,6 +20,11 @@ category:
 | 已拿到推荐函 | [找本族负责人、领装备和丹药、前往皇城](./supplies.md) |
 | 已抵达皇城 | [完成城内主线并补给](./ImperialCity.md)，看[怎么赚钱和花第一张银票](./economy.md)，再去[龙须镇](./longxutown.md) |
 | 已到龙须镇 | [深入龙鳞之森](./east.md)，再查[青龙试炼](./dragontest.md) |
+| 已通过青龙试炼 | 按本族主线[收集四圣兽的祝福](./blessings.md)，到[焱砂大漠](./south.md)找莲心换药，跳进火山口参加[朱雀试炼](./birdtest.md) |
+| 已获得朱雀的祝福 | 去[玄水湖泊](./north.md)帮洛禾准备供品，进入[玄武试炼](./turtletest.md) |
+| 已获得玄武的祝福 | 到[虎爪山脉](./west.md)找虎子，穿过迷宫参加[白虎试炼](./tigertest.md) |
+| 已集齐四项祝福 | [回报本族主线](./blessings.md#集齐祝福后回报)，搭船[前往蓬莱](./penglai.md)，从岛北渡口[进入圣山](./sacred-mountain.md) |
+| 已通关圣山 | 核对本族主线进度，完成[五族隐藏任务](../advanced/truth.md)，组队挑战[真盘古](../advanced/instances/final_battle.md) |
 
 ## 选完职业后学什么？
 

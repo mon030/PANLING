@@ -1,7 +1,7 @@
 ---
 title: 剧情记录
 index: true
-icon: laptop-code
+icon: solar:book-2-bold-duotone
 category:
   - 剧情记录
 ---

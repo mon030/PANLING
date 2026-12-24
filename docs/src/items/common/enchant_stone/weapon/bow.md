@@ -2,7 +2,7 @@
 title: "附灵石·武器 [强弓]"
 index: true
 order: 2
-icon: solar:sword-bold-duotone
+icon: lucide:bow-arrow
 editLink: false
 category:
   - 道具图鉴

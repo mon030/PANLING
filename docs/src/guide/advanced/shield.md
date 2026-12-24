@@ -14,12 +14,12 @@ category:
 
 ## 在哪里换盾
 
-[茶馆情报](../../stories/other/tea/tea2.md)里提到的「世外桃源」就是焱砂大漠的<McMapLink loc-id="south:千丝谷">千丝谷</McMapLink>。过吊桥后，往桥下的<McMapLink loc-id="south:千丝谷/老战士">老战士隐居处</McMapLink>走，在 `-834 83 438` 找到<McGuideLink npc="qiansi/chat9">邵斌</McGuideLink>，交给他两样物品就能换到旧盾。
+[茶馆情报](../../stories/other/tea/tea2.md)里提到的「世外桃源」就是焱砂大漠的<McMapLink loc-id="south:千丝谷">千丝谷</McMapLink>。过吊桥后，往桥下的<McMapLink loc-id="south:千丝谷/老战士">老战士隐居处</McMapLink>走，找到<McGuideLink npc="qiansi/chat9">邵斌</McGuideLink>，交给他两样物品就能换到旧盾。
 
 | 所需物品 | 在哪里准备 |
 | --- | --- |
-| 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink> | 战神族的<McGuideLink npc="zhan/zhantong6">补给室管理员</McGuideLink>（`3272 23 -277`）每份收 2 枚铜钱。也可以在皇城找<McGuideLink npc="middle/tong21a_2">茶楼小二</McGuideLink>（`60 47 110`），每份收 1 个金元宝。 |
-| 1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink> | 在皇城找<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>（`33 47 163`），用 10 个金元宝兑换。 |
+| 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink> | 战神族的<McGuideLink npc="zhan/zhantong6">补给室管理员</McGuideLink>每份收 2 枚铜钱。也可以在皇城找<McGuideLink npc="middle/tong21a_2">茶楼小二</McGuideLink>，每份收 1 个金元宝。 |
+| 1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink> | 在皇城找<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>，用 10 个金元宝兑换。 |
 
 从皇城出发的话，带 **15 个金元宝**就能在城里买齐两样物品。记得把岩烤肉留给邵斌，普通牛排不能代替。
 

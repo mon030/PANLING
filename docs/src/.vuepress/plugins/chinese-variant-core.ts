@@ -1,6 +1,46 @@
 import type { ZhTwOverrides } from "../data/zhTwOverrides.ts";
 
+export type LanguagePreference = "auto" | "zh-CN" | "zh-TW";
+export type ResolvedChineseVariant = "zh-CN" | "zh-TW";
+
 const HAN_RE = /[\u3400-\u9fff\uf900-\ufaff]/;
+const HANS_LOCALE_RE = /^zh(?:-[a-z0-9]+)*-hans(?:-|$)/;
+const TRADITIONAL_LOCALE_RE = /^zh(?:-[a-z0-9]+)*-(?:hant|tw|hk|mo)(?:-|$)/;
+
+/**
+ * 根据浏览器首选语言列表判断偏好的中文简繁变体：
+ * - 按优先级取第一个中文语言标签；
+ * - 明确指定 Hans 时判定为简体（zh-CN）；
+ * - 含 Hant / TW / HK / MO 子标签判定为繁体（zh-TW）；
+ * - 其余中文（zh、zh-CN、zh-SG 等）或无中文标签时回退为简体（zh-CN）。
+ */
+export function detectBrowserChineseVariant(
+  languages?: readonly string[],
+): ResolvedChineseVariant {
+  const list =
+    languages ??
+    (typeof navigator !== "undefined"
+      ? (navigator.languages?.length ? navigator.languages : [navigator.language])
+      : []);
+
+  for (const raw of list) {
+    if (!raw) continue;
+    const tag = raw.trim().toLowerCase().replaceAll("_", "-");
+    if (tag === "zh" || tag.startsWith("zh-")) {
+      if (HANS_LOCALE_RE.test(tag)) return "zh-CN";
+      return TRADITIONAL_LOCALE_RE.test(tag) ? "zh-TW" : "zh-CN";
+    }
+  }
+  return "zh-CN";
+}
+
+export function resolveLanguagePreference(
+  preference: LanguagePreference,
+  languages?: readonly string[],
+): ResolvedChineseVariant {
+  if (preference === "zh-TW" || preference === "zh-CN") return preference;
+  return detectBrowserChineseVariant(languages);
+}
 
 interface TrieNode {
   children: Map<string, TrieNode>;

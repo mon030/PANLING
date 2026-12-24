@@ -19,12 +19,12 @@ next: ./alchemy_guide
 
 ## 一、去哪里找材料
 
-- **<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>**：在龙鳞之森打骷髅有机会获得。手上有<McGuideLink item="/items/common/medicinal_liquor.html">神秘的药酒</McGuideLink>时，也可以在皇城收购市集找<McGuideLink npc="middle/tong14">古董收购员</McGuideLink> `84 47 112`，用 2 份药酒换 1 份初级药引。
+- **<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>**：在龙鳞之森打骷髅有机会获得。手上有<McGuideLink item="/items/common/medicinal_liquor.html">神秘的药酒</McGuideLink>时，也可以在皇城收购市集找<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>，用 2 份药酒换 1 份初级药引。
 - **<McGuideLink item="/items/common/element/normal/wood.html">普通木元素</McGuideLink>**：在[龙须镇附近](./longxutown.md)打僵尸、骷髅或蜘蛛都有机会获得。准备炼丹的那一份先留着，别全部拿去铁匠铺精炼。
 
 ## 二、五个格子怎么放
 
-到[皇城丹药铺](./ImperialCity.md) `260 50 30` 附设的炼丹房，打开标有「炼丹炉」的容器。从最左边开始放，第一格放初级药引 × 1，第二格放木元素 × 5，后三格留空。
+到<McMapLink loc-id="ImperialCity:丹药铺">皇城丹药铺</McMapLink>附设的炼丹房，打开标有「炼丹炉」的容器。从最左边开始放，第一格放初级药引 × 1，第二格放木元素 × 5，后三格留空。
 
 <McAlchemyRecipe recipe-id="fd11" />
 

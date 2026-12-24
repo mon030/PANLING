@@ -23,18 +23,18 @@ next: ./longxutown
 
 相关商人及商品价格如下：
 
-| 商品 | 商人 | 坐标 | 价格 |
-| --- | --- | --- | --- |
-| <McGuideLink item="/items/food/cooked_cod.html">烤鱼</McGuideLink> × 15 | <McGuideLink npc="middle/food1">海鲜摊贩</McGuideLink> | `162 46 185` | 6 铜钱 |
-| <McGuideLink item="/items/function/arrow.html">箭</McGuideLink> × 64 | <McGuideLink npc="middle/tong11">南北杂货批发</McGuideLink> | `101 46 185` | 4 铜钱 |
-| <McGuideLink item="/items/common/acorep/">二阶锻核</McGuideLink> × 1 | <McGuideLink npc="middle/tong9">装备锻造师</McGuideLink> | `82 46 153` | 5 铜钱 |
-| <McGuideLink item="/items/common/wcorep/">二阶雏形</McGuideLink> × 1 | <McGuideLink npc="middle/tong10">武器锻造师</McGuideLink> | `81 46 151` | 10 铜钱 |
+| 商品 | 商人 | 价格 |
+| --- | --- | --- |
+| <McGuideLink item="/items/food/cooked_cod.html">烤鱼</McGuideLink> × 15 | <McGuideLink npc="middle/food1">海鲜摊贩</McGuideLink> | 6 铜钱 |
+| <McGuideLink item="/items/function/arrow.html">箭</McGuideLink> × 64 | <McGuideLink npc="middle/tong11">南北杂货批发</McGuideLink> | 4 铜钱 |
+| <McGuideLink item="/items/common/acorep/">二阶锻核</McGuideLink> × 1 | <McGuideLink npc="middle/tong9">装备锻造师</McGuideLink> | 5 铜钱 |
+| <McGuideLink item="/items/common/wcorep/">二阶雏形</McGuideLink> × 1 | <McGuideLink npc="middle/tong10">武器锻造师</McGuideLink> | 10 铜钱 |
 
 上述预算以自行收集元素为前提，不包含额外购买药品、兑换元素及箭袋的费用。已有的补给无需重复购买。
 
 ## 货币兑换
 
-大陆共有三种货币，可以在皇城<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>（`33 47 163`）处双向兑换。
+大陆共有三种货币，可以在皇城<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>处双向兑换。
 
 **1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink> = 10 个<McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink> = 100 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>**
 
@@ -46,13 +46,13 @@ next: ./longxutown
 
 僵尸和骷髅有概率掉落铜钱、金元宝或破旧的皮革，蜘蛛则会掉落蜘蛛眼。暂时用不到的材料可以带回皇城出售。
 
-| 收购物品 | 商人 | 坐标 | 收购价格 |
-| --- | --- | --- | --- |
-| <McGuideLink item="/items/common/spidereye.html">蜘蛛眼</McGuideLink> × 1 | <McGuideLink npc="middle/tong16">杂物收购员</McGuideLink> | `89 47 112` | 2 铜钱 |
-| <McGuideLink item="/items/common/rabbit_hide.html">兔子皮</McGuideLink> × 1 | 杂物收购员 | `89 47 112` | 2 铜钱 |
-| <McGuideLink item="/items/common/leather.html">破旧的皮革</McGuideLink> × 1 | 杂物收购员 | `89 47 112` | 4 铜钱 |
-| <McGuideLink item="/items/common/coal.html">煤炭</McGuideLink> × 1 | <McGuideLink npc="middle/tong15">矿物收购员</McGuideLink> | `87 47 115` | 4 铜钱 |
-| <McGuideLink item="/items/common/unkonwn_colorful_crystal.html">未知的彩色晶块</McGuideLink> × 1 | <McGuideLink npc="middle/tong17">神秘商人</McGuideLink> | `77 47 103` | 1 张银票 |
+| 收购物品 | 商人 | 收购价格 |
+| --- | --- | --- |
+| <McGuideLink item="/items/common/spidereye.html">蜘蛛眼</McGuideLink> × 1 | <McGuideLink npc="middle/tong16">杂物收购员</McGuideLink> | 2 铜钱 |
+| <McGuideLink item="/items/common/rabbit_hide.html">兔子皮</McGuideLink> × 1 | <McGuideLink npc="middle/tong16">杂物收购员</McGuideLink> | 2 铜钱 |
+| <McGuideLink item="/items/common/leather.html">破旧的皮革</McGuideLink> × 1 | <McGuideLink npc="middle/tong16">杂物收购员</McGuideLink> | 4 铜钱 |
+| <McGuideLink item="/items/common/coal.html">煤炭</McGuideLink> × 1 | <McGuideLink npc="middle/tong15">矿物收购员</McGuideLink> | 4 铜钱 |
+| <McGuideLink item="/items/common/unkonwn_colorful_crystal.html">未知的彩色晶块</McGuideLink> × 1 | <McGuideLink npc="middle/tong17">神秘商人</McGuideLink> | 1 张银票 |
 
 ## 建议保留的物品
 
@@ -61,11 +61,11 @@ next: ./longxutown
 - **初心者防具**：二阶防具需要使用对应部位的初心者防具进行锻造，具体配方见[装备锻造](./longxutown.md)。
 - **普通元素**：制作两件活木和两件厚土装备共需 10 个木元素和 10 个土元素。战士和弓箭手制作二阶武器还需额外准备 10 个木元素，用于兑换 2 枚精炼木元素。炼丹师则需要额外保留用于[治疗和施阵](./alchemy_skill.md)的元素。
 - **箭**：杂物收购员的收购价格为 32 支箭换 1 铜钱，仅为购买价格的一半。弓箭手可以自行保留，其他职业也可以将其交给队友。
-- **<McGuideLink item="/items/common/medicinal_liquor.html">神秘的药酒</McGuideLink>**：可在皇城<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>（`84 47 112`）处使用 2 份神秘的药酒兑换 1 份<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>。
+- **<McGuideLink item="/items/common/medicinal_liquor.html">神秘的药酒</McGuideLink>**：可在皇城<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>处使用 2 份神秘的药酒兑换 1 份<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>。
 
 ### 元素兑换与回收
 
-皇城丹药铺的<McGuideLink npc="middle/tong12">元素回收员</McGuideLink>（`256 48 34`）提供普通元素的兑换及回收服务。
+皇城丹药铺的<McGuideLink npc="middle/tong12">元素回收员</McGuideLink>提供普通元素的兑换及回收服务。
 
 | 所需材料 | 兑换产物 |
 | --- | --- |
@@ -83,7 +83,7 @@ next: ./longxutown
 
 | 物品 | 兑换条件 | 获取方式 |
 | --- | --- | --- |
-| <McGuideLink item="/equipments/armor/arrowpack.html">箭袋</McGuideLink> | 1 张银票 | 龙须镇二层的<McGuideLink npc="east/east04">退休的老猎户</McGuideLink>（`508 51 33`），详见[箭袋](../advanced/arrowpack.md) |
+| <McGuideLink item="/equipments/armor/arrowpack.html">箭袋</McGuideLink> | 1 张银票 | 龙须镇二层的<McGuideLink npc="east/east04">退休的老猎户</McGuideLink>，详见[箭袋](../advanced/arrowpack.md) |
 | <McGuideLink item="/equipments/armor/shield.html">老战士的旧盾</McGuideLink> | 1 张银票 + 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink> | 详见[老战士的旧盾](../advanced/shield.md) |
 | <McGuideLink item="/items/function/feather/feather2.html">轻盈之羽</McGuideLink> | 1 张银票 + <McGuideLink item="/items/function/feather/feather1.html">新芽之羽</McGuideLink> | 南北杂货批发 |
 

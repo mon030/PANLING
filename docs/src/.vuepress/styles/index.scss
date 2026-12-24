@@ -120,6 +120,13 @@ html:not(.pl-advanced-tips) .pl-advanced { display: none !important; }
     }
   }
 
+// 攻略图未加载时先为实景预留空间，减少锚点跳动。加载后按原图比例显示。
+#markdown-content figure > img[src^="https://i.111666.best/image/"] {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto 16 / 9;
+}
+
 // 物品与装备材质通常为 16、32 或 64 像素宽。按整数倍放大可保留像素边缘。
 #markdown-content > :is(figure, p) > img:is(
   [src*="/assets/panling/minecraft/textures/item/"],

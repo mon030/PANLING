@@ -6,4 +6,8 @@ AGENTS.md
 GEMINI.md
 docs/MAINTENANCE.md
 docs/COMPONENT-AUDIT.md
+/docs/tests/*
+docs/GUIDE-CHECKLIST.md
+/docs/scripts
+/docs/workshop
 /docs/tests

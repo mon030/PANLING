@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import { LOOT_TABLES } from "../data/lootTables.js";
+import { MOB_URL_BY_LOOT_ID } from "../data/mobs.js";
 
 const props = defineProps<{
   itemIds: string[];
@@ -61,7 +62,7 @@ const entries = computed<ItemDropEntry[]>(() => {
         sourceName: src.name,
         cat: src.cat,
         catName: cats[src.cat]?.name ?? src.cat,
-        url: `/loots/${src.cat}.html#${src.anchor}`,
+        url: MOB_URL_BY_LOOT_ID[src.id] ?? `/loots/${src.cat}.html#${src.anchor}`,
         itemName: items[itemIdx]?.n ?? id,
         showItemName: multi,
         prob,

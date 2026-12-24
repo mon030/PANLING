@@ -2,7 +2,7 @@
 title: "附灵石·武器 [千斤]"
 index: true
 order: 4
-icon: solar:sword-bold-duotone
+icon: solar:sledgehammer-bold-duotone
 editLink: false
 category:
   - 道具图鉴

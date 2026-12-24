@@ -505,6 +505,10 @@
     "icon": "/assets/panling/items/derived/splash_potion.webp",
     "name": "见血封喉(究极[术])"
   },
+  "/items/function/potion/southm1.html": {
+    "icon": "/assets/panling/items/derived/potion_d9c043.png",
+    "name": "抵抗岩浆的试验丹药"
+  },
   "/items/function/potion/td2.html": {
     "icon": "/assets/panling/items/derived/td2.png",
     "name": "中级疗愈丹"
@@ -660,10 +664,6 @@
   },
   "/items/task/story.html#shen_hide_key": {
     "name": "胡椒粉"
-  },
-  "/items/task/story.html#southm1": {
-    "icon": "/assets/panling/minecraft/textures/item/potion.png",
-    "name": "抵抗岩浆的试验丹药"
   },
   "/items/task/story.html#southm2": {
     "icon": "/assets/panling/minecraft/textures/item/blaze_powder.png",

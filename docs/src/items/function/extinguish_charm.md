@@ -12,6 +12,10 @@ itemIds:
 
 ![退火符](/assets/panling/minecraft/textures/item/snowball.png)
 
+## 基本信息
+
+- **主要用途**：针对[焱砂大漠](../../mobs/south.md)与[火焰魔王的巢穴](../../mobs/instance2.md)中的火焰魔特制的投掷符咒，对普通怪物仅具击退作用（圣山乾天阵眼掉落的同图标道具见[击退符](./instance/knockback_charm.md)）。
+
 ## 描述
 
 ~~~minecraft-lore
@@ -22,7 +26,3 @@ itemIds:
 ## NPC 交易
 
 <McItemTrades :item-ids="['extinguish_charm']" />
-
-## 掉落来源
-
-<McItemDrops :item-ids="['extinguish_charm']" />

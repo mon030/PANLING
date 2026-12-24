@@ -33,7 +33,7 @@ export default hopeTheme({
   sidebar,
 
   // 页脚
-  footer: "盘灵古域攻略站",
+  footer: '盘灵古域攻略站 · <a href="/other/privacy.html">隐私政策</a>',
   copyright: "Copyright © 2015 - 2027 3ON EM",
   license: "CC BY 4.0",
   displayFooter: true,

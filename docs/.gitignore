@@ -7,8 +7,10 @@ src/.vuepress/debug.log
 src/demo/
 src/vueguide/
 scripts/__pycache__/
-scripts/
-tests/
+scripts/*
+!scripts/generate-prop-textures.py
+tests/*
+!tests/custom-item.test.mjs
 
 # 将图鉴用到的盘灵站点材质纳入版本控制。
 !/src/.vuepress/public/assets/

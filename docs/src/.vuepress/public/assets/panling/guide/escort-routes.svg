@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1180" viewBox="0 0 760 1180" role="img" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="600">
+<title>真盘古 · 死士护送路线</title>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40 V0 H40" fill="none" stroke="#DAE3E6" stroke-width="2"/></pattern></defs>
+<rect width="100%" height="100%" fill="#F6F9FA" rx="20"/>
+<rect x="20" y="110" width="720" height="970" fill="url(#grid)"/>
+<text x="32" y="48" text-anchor="start" font-size="32" fill="#162E42">真盘古 · 死士护送路线</text>
+<text x="33" y="84" text-anchor="start" font-size="20" fill="#456074">俯视图    /    网格间距 10 格    /    从圆点护送至方块</text>
+<text x="720" y="56" text-anchor="end" font-size="25" fill="#08766B">↑ 北</text>
+<polyline points="600,438 600,462 596,470 592,478 584,478 580,486 580,494 572,498 564,498 552,502 544,510 548,522 544,530 548,538 544,546 540,554 544,562 552,566 560,570 564,578 572,582 576,590 572,598 576,606 572,614 568,622" fill="none" stroke="#9D5B00" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="496,902 484,898 476,894 468,902 464,910 460,914 456,926 452,934 444,938 436,934 432,938 428,946 424,950 412,954 408,954 396,946 392,946 380,950 376,954 364,958 360,966 352,970 340,970 336,974 332,982 328,990 324,990 320,994 316,998 308,1002 308,1006 296,1006 292,1006 288,1014 284,1014 276,1022 272,1026 260,1030 256,1030 244,1034 236,1042 236,1046 228,1050 220,1054" fill="none" stroke="#08766B" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="140,154 152,154 160,158 164,158 176,154 180,154 184,162 188,166 192,166 200,170 204,170 212,174 216,174 224,174 224,178 232,182 236,190 244,194 248,198 252,198 256,206 260,214 268,218 272,226 276,230 280,230 284,234 284,238 288,238 296,246 296,250 304,262 308,262 312,270 316,282 324,282 320,290" fill="none" stroke="#865336" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="600,438 580,446 568,450 560,454 556,454 548,462 540,462 536,470 536,474 528,482 524,482 516,486 508,490 504,502 496,506 496,526 488,538 488,554 488,558 480,570 480,574 476,586 472,590 460,590 448,594" fill="none" stroke="#7342A2" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="448,594 308,642" fill="none" stroke="#7342A2" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 12"/>
+<polyline points="308,642 300,638 296,638 292,630 288,618 280,610 276,602 276,598 272,586 272,574 272,570 272,566 272,554 268,546 272,538 264,530 260,518 260,506 272,502 276,498 276,490 276,478 276,466 276,450 276,446 272,438 268,426 256,418 256,406" fill="none" stroke="#C43D2C" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="308,642 300,638 296,638 284,634 280,634 272,630 260,626 256,626 252,614 256,602" fill="none" stroke="#155DB1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="556.0" y="610.0" width="24" height="24" rx="2" fill="#9D5B00" stroke="white" stroke-width="2"/>
+<circle cx="496.0" cy="902.0" r="12" fill="#162E42" stroke="white" stroke-width="2"/>
+<rect x="208.0" y="1042.0" width="24" height="24" rx="2" fill="#08766B" stroke="white" stroke-width="2"/>
+<circle cx="600.0" cy="438.0" r="12" fill="#162E42" stroke="white" stroke-width="2"/>
+<rect x="244.0" y="590.0" width="24" height="24" rx="2" fill="#155DB1" stroke="white" stroke-width="2"/>
+<rect x="244.0" y="394.0" width="24" height="24" rx="2" fill="#C43D2C" stroke="white" stroke-width="2"/>
+<circle cx="140.0" cy="154.0" r="12" fill="#162E42" stroke="white" stroke-width="2"/>
+<rect x="308.0" y="278.0" width="24" height="24" rx="2" fill="#865336" stroke="white" stroke-width="2"/>
+<path d="M308.0 630.0l12 12 -12 12 -12 -12Z" fill="#7342A2" stroke="white" stroke-width="2"/>
+<text x="165" y="155" text-anchor="start" font-size="22" fill="#162E42">土阵起点</text>
+<text x="345" y="298" text-anchor="start" font-size="22" fill="#865336">土阵</text>
+<text x="281" y="393" text-anchor="start" font-size="22" fill="#C43D2C">火阵</text>
+<text x="562" y="407" text-anchor="start" font-size="22" fill="#162E42">金、水、火起点</text>
+<text x="328" y="508" text-anchor="start" font-size="22" fill="#7342A2">水火共线</text>
+<text x="596" y="650" text-anchor="start" font-size="22" fill="#9D5B00">金阵</text>
+<text x="229" y="611" text-anchor="end" font-size="22" fill="#155DB1">水阵</text>
+<text x="285" y="687" text-anchor="start" font-size="22" fill="#7342A2">下层接应  Y 100</text>
+<text x="524" y="911" text-anchor="start" font-size="22" fill="#162E42">木阵起点</text>
+<text x="245" y="1062" text-anchor="start" font-size="22" fill="#08766B">木阵</text>
+<text x="36" y="1126" text-anchor="start" font-size="21" fill="#162E42">水、火两阵沿紫线同行。虚线为快速下落段，仅标起止位置。</text>
+<text x="36" y="1157" text-anchor="start" font-size="20" fill="#08766B">抵达终点后继续守护 5 秒。</text>
+</svg>

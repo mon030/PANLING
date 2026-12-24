@@ -3,7 +3,7 @@ title: 附灵石·武器
 index: false
 dir:
   order: 2
-icon: solar:sword-bold-duotone
+icon: ph:sword-duotone
 category:
   - 道具图鉴
   - 收集材料图鉴

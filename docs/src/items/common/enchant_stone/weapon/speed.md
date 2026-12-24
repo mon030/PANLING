@@ -2,7 +2,7 @@
 title: "附灵石·武器 [神速]"
 index: true
 order: 3
-icon: solar:sword-bold-duotone
+icon: solar:wind-bold-duotone
 editLink: false
 category:
   - 道具图鉴
