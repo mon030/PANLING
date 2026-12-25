@@ -52,6 +52,7 @@ export default navbar([
         children: [
           { text: "装备与配装计算器", icon: "solar:shield-star-bold-duotone", link: "/equipments/" },
           { text: "道具图鉴", icon: "solar:backpack-bold-duotone", link: "/items/" },
+          { text: "材料刷取规划器", icon: "solar:calculator-bold-duotone", link: "/items/planner.html" },
           { text: "NPC 交易", icon: "solar:shop-bold-duotone", link: "/npcs/" },
           { text: "怪物图鉴", icon: "solar:ghost-bold-duotone", link: "/mobs/" },
           { text: "宝箱与特殊掉落", icon: "solar:box-bold-duotone", link: "/loots/" },

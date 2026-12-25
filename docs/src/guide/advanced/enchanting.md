@@ -49,7 +49,7 @@ category:
 
 ## 附灵石来源与兑换 {#获取碎片与兑换附灵石}
 
-击杀野外怪物、开启副本铜宝箱或银宝箱均有机会获得<McGuideLink item="/items/common/enchant_stone/enchant_stonepart.html">附灵石碎片</McGuideLink>。在五大副本的旅行收藏家处，每个对应的副本信物可兑换 8 枚碎片。兑换[七星洗炼石](./refining.md#stars)还需按部位另留 16 个信物。
+击杀野外怪物、开启副本铜宝箱或银宝箱均有机会获得<McGuideLink item="/items/common/enchant_stone/enchant_stonepart.html">附灵石碎片</McGuideLink>。在五大副本的旅行收藏家处，每 1 个对应副本的信物可兑换 8 枚碎片。兑换[七星洗炼石](./refining.md#stars)还需按部位另留 16 个信物。
 
 | 等阶 | 每枚所需碎片 | 兑换地点 |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ category:
 | 皇城<McGuideLink npc="middle/tong20">竹简管理员</McGuideLink> | 1 份 | 1 枚 |
 | 叶灵谷竹简管理员 | 2 份 | 3 枚 |
 
-副本金宝箱也能开出叁级附灵石。下表分别列出获得任意一种和指定一种叁级附灵石的概率，详见[副本金宝箱的附灵石掉落表](../../loots/chests.md#loot-chests_goldchests_enchant_stone)。
+副本金宝箱有几率开出叁级附灵石，各种附灵石的掉落概率见[副本金宝箱的附灵石掉落表](../../loots/chests.md#loot-chests_goldchests_enchant_stone)。
 
 | 金宝箱所在副本 | 任意叁级附灵石 | 指定一种叁级附灵石 |
 | --- | --- | --- |

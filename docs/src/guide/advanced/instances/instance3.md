@@ -32,7 +32,7 @@ category:
 
 ## 第二至第九层
 
-初次从第二层「坤之地」开始。每层倒计时 **150 秒**，每杀一只怪，自己的倒计时额外减少 1 秒。撑到倒计时结束就能过层，队友杀得快会先被传走。
+首次挑战从第二层「坤之地」开始。每层倒计时 **150 秒**，存活至倒计时结束便可过关。每击杀一只怪物，个人倒计时额外减少 1 秒，因此队友可能先行传送。
 
 ![镇妖塔正塔第二层坤之地](https://i.111666.best/image/9PMcQXN89wJqvKjo72lqGY.jpeg)
 
@@ -136,7 +136,7 @@ category:
 
 只需赤铜锭时，通过第五层后可直接领取 1 个。已解锁第六层的玩家也可从第六层开始挑战，过关后直接领奖。通过第八层可领取玄铁锭，继续通过第九层再领奖可额外获得 2 枚四阶装备原核。
 
-打完末层会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
+通过末层后会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
 
 **正塔第十层首次领奖**解锁「封妖之力」，另得<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink> 1 枚，资历点增加 15 点，无需开箱。
 

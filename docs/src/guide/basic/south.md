@@ -12,7 +12,7 @@ next: ./birdtest
 
 从皇城南门出发，往西南走到<McMapLink loc-id="south:绿洲小镇">绿洲小镇</McMapLink>。朱雀祭坛藏在岩浆下面，先到镇上打听火山的事。
 
-出城前留出 **10 个<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>和 3 枚<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>**，到废弃村庄找莲心换药。缺药引的话，皇城的<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>收<McGuideLink item="/items/common/medicinal_liquor.html">神秘的药酒</McGuideLink>，6 份能换齐 3 枚。
+出城前留出 **10 个<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>和 3 枚<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>**，到废弃村庄找莲心换药。药引不足时，可向皇城的<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>交付<McGuideLink item="/items/common/medicinal_liquor.html">神秘的药酒</McGuideLink>，6 份可兑换 3 枚初级药引。
 
 准备接着跑<McMapLink loc-id="north:玄武祭坛">玄武祭坛</McMapLink>的，可以多留 10 个土元素。两地各用 10 个，合计 20 个。
 

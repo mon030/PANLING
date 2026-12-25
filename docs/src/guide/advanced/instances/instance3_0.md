@@ -41,7 +41,7 @@ category:
 
 | 楼层 | 守层核心 | 打法 |
 | --- | --- | --- |
-| 地下一层·爻阴 | [傀儡-茗](/mobs/instance3.md#mob-instance3_0_boss_14_zombie) | 茗会连同周围的守卫一起回血。出现后集中打茗，别再追远处的守卫。 |
+| 地下一层·爻阴 | [傀儡-茗](/mobs/instance3.md#mob-instance3_0_boss_14_zombie) | 茗会连同周围的守卫一起回血。茗出现后优先集火，停止追击远处的守卫。 |
 | 地下二层·爻阳 | [傀儡-梓](/mobs/instance3.md#mob-instance3_0_boss_17_zombie) | 梓发动进攻阵法时力量和速度大幅提高，被追的人先拉开距离。 |
 | 地下三层·太初 | [傀儡-珑](/mobs/instance3.md#mob-instance3_0_boss_20_skeleton) | 珑出场时有五级防御，免疫伤害。隔约 2 秒杀一名守卫，每次降一级。 |
 
@@ -163,9 +163,9 @@ category:
 | 反塔三层·太初 | 四阶装备原核 ×2、玄铁锭 ×1、中级药引 ×2 | 五种各 10 | 8 格 |
 | 反塔无极 | <McGuideLink item="/items/common/instance/instance3_collection.html">太极碎星</McGuideLink> ×2、<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> ×1 | 五种各 25 | 7 格 |
 
-只缺玄铁锭时，爻阳和太初都给 1 个。选择在太初领奖会多拿 2 枚四阶装备原核，想拿太极碎星则要打完无极。
+爻阳和太初均可领取 1 个玄铁锭，在太初领奖可额外获得 2 枚四阶装备原核。太极碎星需通过无极后领取。
 
-打完末层会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
+通过末层后会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
 
 反塔无极不计入「封妖之力」。想拿<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink>，要去[正塔第十层](./instance3.md#rewards)首次领奖。
 

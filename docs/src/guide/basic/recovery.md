@@ -9,7 +9,6 @@ prev: ./training
 next: ./bg-intro
 ---
 
-
 物品补领与找回见[菜单书补领](#menu)、[种族证明与 NPC 对话泡泡](#proof)、[羽毛与重华晶](#travel)和[装备与任务物品](#lost)。
 
 ## 死亡与复活

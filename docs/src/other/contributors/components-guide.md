@@ -20,6 +20,7 @@ category:
 | `<McPotionEffects />` | 丹药状态效果卡片与全丹药分类/搜索速查表 | `.vuepress/data/potions.ts` / 自定义 |
 | `<McFireworkViewer />` | 3D 烟花粒子绽放模拟与六族试放台（可选 Web Audio 音效） | `.vuepress/data/fireworks.ts` |
 | `<McEquipmentCalc />` | 装备搭配与面板属性计算器（含 3D 穿戴、附灵、种族与试炼/任务增益） | `.vuepress/data/equipments.ts` |
+| `<McMaterialPlanner />` | 材料刷取规划器（按职业/等级/装备推荐刷点、特定时长掉落与换装缺口倒推） | `.vuepress/data/mobs.ts`、`lootTables.ts`、`equipments.ts` |
 | `<McMapLink />` | 剧情/攻略行内地名超链接与悬停坐标提示卡片，点击直达 `/maps/` 对应锚点 | `.vuepress/data/mapLocations.ts` / 自定义 |
 | `<McGuideLink />` | 在剧情中显示物品、装备或 NPC 的图鉴链接 | `.vuepress/data/villagerTrades.ts` 与图鉴页面 |
 | `<McArmorViewer />` | WebGL 3D 玩家防具试穿展示（支持分部位勾选、混搭与皮革染色/头颅） | 资源包防具与头颅贴图 |

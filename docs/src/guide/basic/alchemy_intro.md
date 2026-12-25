@@ -20,7 +20,7 @@ next: ./alchemy_guide
 ## 材料来源 {#一、去哪里找材料}
 
 - <McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>有几率从龙鳞之森的骷髅身上掉落。也可带上<McGuideLink item="/items/common/medicinal_liquor.html">神秘的药酒</McGuideLink>，到皇城收购市集找<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>，用 2 份药酒换 1 份初级药引。
-- <McGuideLink item="/items/common/element/normal/wood.html">普通木元素</McGuideLink>可在[龙须镇附近](./longxutown.md)打僵尸、骷髅或蜘蛛获得。炼丹只用普通木元素，精炼前需预留相应用量。
+- <McGuideLink item="/items/common/element/normal/wood.html">普通木元素</McGuideLink>可在[龙须镇附近](./longxutown.md)打僵尸、骷髅或蜘蛛获得。精炼前需预留本配方所需的普通木元素。
 
 ## 炼丹炉摆法 {#二、五个格子怎么放}
 

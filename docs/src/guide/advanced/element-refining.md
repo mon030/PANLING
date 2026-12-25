@@ -50,7 +50,7 @@ category:
 
 ### 元素精炼与换回 {#在哪里精炼}
 
-<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>的<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>提供双向兑换。5 个同属性普通元素可换 1 个精炼元素，1 个精炼元素也可换回 5 个对应属性的普通元素。
+<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>的<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>提供双向兑换。5 个同属性普通元素可兑换 1 个精炼元素，1 个精炼元素也可换回 5 个对应属性的普通元素。
 
 本族领地的精炼比例相同。人族找<McGuideLink npc="ren/renmain3">铁匠铺掌柜</McGuideLink>，妖族找<McGuideLink npc="yao/yaomain3">铁匠铺掌柜</McGuideLink>，仙族找<McGuideLink npc="xian/xianmain3">仙器铺掌柜</McGuideLink>，战神族找<McGuideLink npc="zhan/zhanmain3">战备资源部负责人</McGuideLink>，神族找<McGuideLink npc="shen/shenmain3">资源中心负责人</McGuideLink>。
 
