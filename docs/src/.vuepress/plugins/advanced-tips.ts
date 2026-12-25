@@ -9,7 +9,9 @@ const advanced = '<span class="pl-advanced">$&</span>';
 export default {
   name: "panling-advanced-tips",
   extendsMarkdown(md) {
-    md.core.ruler.before("inline", "panling-advanced-tips", ({ tokens, env, Token }) => {
+    md.core.ruler.before("inline", "panling-advanced-tips", (state) => {
+      if (state.inlineMode) return;
+      const { tokens, env, Token } = state;
       if (!/^(items|equipments|loots)\//.test(env.filePathRelative?.replaceAll("\\", "/") ?? "")) return;
       const hiddenColumns = new Set<number>();
       let column = 0;

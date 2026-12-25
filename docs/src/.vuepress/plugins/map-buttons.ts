@@ -11,7 +11,9 @@ export default {
       const coords = tokens[index].meta?.mapCoords;
       return coords ? `<McMapButtons coords="${coords}" />${html}` : html;
     };
-    md.core.ruler.before("inline", "panling-map-buttons", ({ tokens, env }) => {
+    md.core.ruler.before("inline", "panling-map-buttons", (state) => {
+      if (state.inlineMode) return;
+      const { tokens, env } = state;
       if (!env.filePathRelative?.replaceAll("\\", "/").startsWith("maps/")) return;
       let heading = -1;
       const locations = new Map<number, string[]>();

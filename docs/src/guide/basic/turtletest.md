@@ -12,11 +12,11 @@ next: ./west
 
 **推荐 20 级，沿用朱雀试炼的三阶武器和防具。** 进入祭坛要先完成[五行供奉](./north.md#五行祭台)，不用特意练到 30 级再来。
 
-玄水湖泊的[枯骨弓箭手](/mobs/north.md#mob-north_skeleton)有 35 点生命值，弓带力量 VII 和冲击 I。两件[三阶土系防具](/equipments/armor/tier3/earth.md)能提供 8 点护盾，另外两件留给[水系](/equipments/armor/tier3/water.md)，遇到毒牙蜘蛛时能用上净水的毒素抗性。赶路时先找掩体挡箭，再处理追上来的蜘蛛。
+玄水湖泊的[枯骨弓箭手](/mobs/north.md#mob-north_skeleton)有 35 点生命值，弓带力量 VII 和冲击 I。两件<McGuideLink item="/equipments/armor/tier3/earth.html">三阶土系防具</McGuideLink>能提供 8 点护盾，另外两件留给<McGuideLink item="/equipments/armor/tier3/water.html">水系</McGuideLink>，遇到[毒牙蜘蛛](/mobs/north.md#mob-north_cave_spider)时能用上净水的毒素抗性。赶路时先找掩体挡箭，再处理追上来的蜘蛛。
 
 ### 支线推荐
 
-经过皇城北边的墓园时，可以找<McGuideLink npc="north/teyao">墓园的白骨精</McGuideLink>接[解决日渐增强的怨气](/stories/sidestory/gravekeeper.md#teyao)。20 个「怨气的结晶」能换 5 枚中级疗愈丹。墓园在水族村庄以东，已经到了村里就不必专程折返。
+经过皇城北边的<McMapLink loc-id="north:枯木林-乱葬岗(墓园)">墓园</McMapLink>时，可以找<McGuideLink npc="north/teyao">墓园的白骨精</McGuideLink>接[解决日渐增强的怨气](/stories/sidestory/gravekeeper.md#teyao)。20 个<McGuideLink item="/items/task/teyao.html">怨气的结晶</McGuideLink>能换 5 枚<McGuideLink item="/items/function/potion/td2.html">中级疗愈丹</McGuideLink>。墓园在<McMapLink loc-id="north:水族村庄">水族村庄</McMapLink>以东，已经到了村里就不必专程折返。
 
 ## 玄武祭坛
 

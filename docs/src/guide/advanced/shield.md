@@ -18,7 +18,7 @@ category:
 
 | 所需物品 | 在哪里准备 |
 | --- | --- |
-| 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink> | 战神族的<McGuideLink npc="zhan/zhantong6">补给室管理员</McGuideLink>每份收 2 枚铜钱。也可以在皇城找<McGuideLink npc="middle/tong21a_2">茶楼小二</McGuideLink>，每份收 1 个金元宝。 |
+| 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink> | 战神族的<McGuideLink npc="zhan/zhantong6">补给室管理员</McGuideLink>每份收 2 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>。也可以在皇城找<McGuideLink npc="middle/tong21a_2">茶楼小二</McGuideLink>，每份收 1 个<McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink>。 |
 | 1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink> | 在皇城找<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>，用 10 个金元宝兑换。 |
 
 从皇城出发的话，带 **15 个金元宝**就能在城里买齐两样物品。记得把岩烤肉留给邵斌，普通牛排不能代替。

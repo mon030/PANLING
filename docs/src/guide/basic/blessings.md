@@ -21,7 +21,7 @@ next: ./south
 | 北 · 玄水湖泊 | <McMapLink loc-id="north:玄武祭坛">玄武祭坛</McMapLink> |
 | 西 · 虎爪山脉 | <McMapLink loc-id="west:白虎祭坛">白虎祭坛</McMapLink> |
 
-走[焱砂大漠主线](./south.md)要用 10 个土元素和 3 枚初级药引换药。接着去[玄水湖泊](./north.md)，还要交 10 条生鱼，供奉金、木、水、火、土五种元素各 10 个。两地的材料一起备，**土元素要留 20 个**。
+走[焱砂大漠主线](./south.md)要用 10 个<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>和 3 枚<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>换药。接着去[玄水湖泊](./north.md)，还要交 10 条<McGuideLink item="/items/common/fish/fish.html">生鱼</McGuideLink>，供奉<McGuideLink item="/items/common/element/normal/">金、木、水、火、土五种普通元素</McGuideLink>各 10 个。两地的材料一起备，**土元素要留 20 个**。
 
 去[虎爪山脉](./west.md)时，白虎试炼的[守卫](/mobs/west.md#mob-west_tiger_skeleton)有 500 点生命值，弓上还带冲击 V，被射中很容易偏离落脚点。
 
@@ -33,7 +33,7 @@ next: ./south
 
 ## 集齐祝福后回报
 
-带上本族的剧情书，找下表中的 NPC 换取下一本。战神族要找月老庙的蚀日，别跑到地下同名的 NPC 那里。
+带上本族的剧情书，找下表中的 NPC 换取下一本。战神族要找<McMapLink loc-id="ImperialCity:月老庙">月老庙</McMapLink>的蚀日，别跑到地下同名的 NPC 那里。
 
 | 种族 | 交付的剧情书 | 回报对象 |
 | --- | --- | --- |

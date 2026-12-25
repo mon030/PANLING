@@ -12,11 +12,11 @@ next: ./turtletest
 
 从皇城往西北走，前往玄水湖泊的<McMapLink loc-id="north:水族村庄">水族村庄</McMapLink>。进村后跟着[北部主线](/stories/sidestory/north.md)帮祭司准备洄游祭的供品。
 
-1. 找<McGuideLink npc="north/northmain1">水族族长-水渊</McGuideLink>，用一枚<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>换取《住在湖底的民族》。
-2. 往西北走，把书交给<McGuideLink npc="north/northmain2">水族祭司-洛禾</McGuideLink>，换取《洄游祭的准备工作》。
+1. 找<McGuideLink npc="north/northmain1">水族族长-水渊</McGuideLink>，用一枚<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>换取[《住在湖底的民族》](/stories/sidestory/north.md#水族族长-水渊)。
+2. 往西北走，把书交给<McGuideLink npc="north/northmain2">水族祭司-洛禾</McGuideLink>，换取[《洄游祭的准备工作》](/stories/sidestory/north.md#水族祭司-洛禾1)。
 3. 交给洛禾**《洄游祭的准备工作》和 10 条生鱼**，换取[《玄武的认可》](/stories/sidestory/north.md#水族祭司-洛禾2)。
 
-洛禾收的「一般鱼」是<McGuideLink item="/items/common/fish/fish.html">生鱼</McGuideLink>。没带钓竿就回到族长附近，往南上到村庄上层。<McGuideLink npc="north/northtong">顾小汉</McGuideLink>出售「顾小汉的旧钓竿」，每根 20 铜钱。
+洛禾收的「一般鱼」是<McGuideLink item="/items/common/fish/fish.html">生鱼</McGuideLink>。没带钓竿就回到族长附近，往南上到村庄上层。<McGuideLink npc="north/northtong">顾小汉</McGuideLink>出售<McGuideLink item="/equipments/fishingrod/fishing_rod0.html">顾小汉的旧钓竿</McGuideLink>，每根 20 <McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>。
 
 ## 五行祭台
 
@@ -26,11 +26,11 @@ next: ./turtletest
 
 | 供品 | 投放位置 |
 | --- | --- |
-| 金元素 × 10 | <McMapLink loc-id="north:水族村庄" name="金祭台漏斗" coords="-341 18 -694">金祭台漏斗</McMapLink> |
-| 木元素 × 10 | <McMapLink loc-id="north:水族村庄" name="木祭台漏斗" coords="-343 18 -696">木祭台漏斗</McMapLink> |
-| 水元素 × 10 | <McMapLink loc-id="north:水族村庄" name="水祭台漏斗" coords="-342 18 -698">水祭台漏斗</McMapLink> |
-| 火元素 × 10 | <McMapLink loc-id="north:水族村庄" name="火祭台漏斗" coords="-340 18 -699">火祭台漏斗</McMapLink> |
-| 土元素 × 10 | <McMapLink loc-id="north:水族村庄" name="土祭台漏斗" coords="-338 18 -697">土祭台漏斗</McMapLink> |
+| <McGuideLink item="/items/common/element/normal/metal.html">金元素</McGuideLink> × 10 | <McMapLink loc-id="north:水族村庄" name="金祭台漏斗" coords="-341 18 -694">金祭台漏斗</McMapLink> |
+| <McGuideLink item="/items/common/element/normal/wood.html">木元素</McGuideLink> × 10 | <McMapLink loc-id="north:水族村庄" name="木祭台漏斗" coords="-343 18 -696">木祭台漏斗</McMapLink> |
+| <McGuideLink item="/items/common/element/normal/water.html">水元素</McGuideLink> × 10 | <McMapLink loc-id="north:水族村庄" name="水祭台漏斗" coords="-342 18 -698">水祭台漏斗</McMapLink> |
+| <McGuideLink item="/items/common/element/normal/fire.html">火元素</McGuideLink> × 10 | <McMapLink loc-id="north:水族村庄" name="火祭台漏斗" coords="-340 18 -699">火祭台漏斗</McMapLink> |
+| <McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink> × 10 | <McMapLink loc-id="north:水族村庄" name="土祭台漏斗" coords="-338 18 -697">土祭台漏斗</McMapLink> |
 
 面朝北，金祭台在左后方。从金祭台顺时针走，依次是木、水、火、土。放齐后，到<McMapLink loc-id="north:水族村庄" name="五座祭台中间" coords="-340 19 -696">五座祭台中间</McMapLink>确认供奉。看到「你向玄武神供奉了祭品,获得了进入祭坛和神庙的许可」，再从村庄东侧的出口前往[玄武祭坛](./turtletest.md)。
 

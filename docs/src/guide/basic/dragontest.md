@@ -15,15 +15,15 @@ next: ./blessings
 
 **10 级可穿二阶防具，初次穿越森林建议练到 15 级左右。** 神庙里只考答题，等级和装备主要看去祭坛的路上能不能应付怪物。已经进了神庙，穿着初心者装备也能直接答题。
 
-二阶防具可以穿两件[活木](/equipments/armor/tier2/huomu.md)和两件[厚土](/equipments/armor/tier2/houtu.md)，受伤后能回血，厚土的护盾还能吸收 8 点伤害。废弃村庄的[蜘蛛女王](/mobs/east.md#mob-east_bossspider)有 240 点生命值，普通僵尸只有 18 点。只想拿祝福，绕过蜘蛛女王往南走就行。
+二阶防具可以穿两件<McGuideLink item="/equipments/armor/tier2/huomu.html">活木</McGuideLink>和两件<McGuideLink item="/equipments/armor/tier2/houtu.html">厚土</McGuideLink>，受伤后能回血，厚土的护盾还能吸收 8 点伤害。<McMapLink loc-id="east:废弃村庄">废弃村庄</McMapLink>的[蜘蛛女王](/mobs/east.md#mob-east_bossspider)有 240 点生命值，普通僵尸只有 18 点。只想拿祝福，绕过蜘蛛女王往南走就行。
 
 ### 支线推荐
 
-在龙鳞之森练级时，可以顺手做[消失的供品](/stories/sidestory/errands.md#teren)。找<McGuideLink npc="east/teren">山神庙的庙公</McGuideLink>交「被抢走的山神庙贡品」。30 个能换 1 个三阶装备原核，60 个能换 1 枚赤铜锭，留着到 20 级换装。准备去焱砂大漠又缺药引的话，30 个也能换 2 枚初级药引。
+在龙鳞之森练级时，可以顺手做[消失的供品](/stories/sidestory/errands.md#teren)。找<McGuideLink npc="east/teren">山神庙的庙公</McGuideLink>交<McGuideLink item="/items/task/teren.html">被抢走的山神庙贡品</McGuideLink>。30 个能换 1 个<McGuideLink item="/items/common/acorep/acore3.html">三阶装备原核</McGuideLink>，60 个能换 1 枚<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink>，留着到 20 级换装。准备去焱砂大漠又缺药引的话，30 个也能换 2 枚<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>。
 
 ## 开始试炼
 
-从[青龙祭坛](./east.md)传送到青龙神庙，完成本族对话后，上二楼找<McMapLink loc-id="east:青龙祭坛/青龙神庙" name="雕像" coords="1697 118 713">雕像</McMapLink>。多人同行时，轮流靠近入口。
+从[青龙祭坛](./east.md)传送到<McMapLink loc-id="east:青龙祭坛/青龙神庙">青龙神庙</McMapLink>，完成本族对话后，上二楼找<McMapLink loc-id="east:青龙祭坛/青龙神庙" name="雕像" coords="1697 118 713">雕像</McMapLink>。多人同行时，轮流靠近入口。
 
 **一人选错，同一房间的所有人都会回到起点。** 组队时先商量答案，再由一人操作。题号从第 7 题直接跳到第 9 题，共 19 道题。第 16 题先读题干，原版和新版问的是两件事。
 
@@ -35,7 +35,7 @@ next: ./blessings
 | --- | --- |
 | 人族 | 皇宫找<McGuideLink npc="middle/renmain5">李公公</McGuideLink>（[剧情](/stories/ren/main/08.md)） |
 | 仙族 | 皇宫找<McGuideLink npc="middle/xianmain5">羽罗</McGuideLink>（[剧情](/stories/xian/main/08.md)） |
-| 战神族 | 先回龙须镇木材堆后找<McGuideLink npc="east/zhanmain6">左焰</McGuideLink>（[剧情](/stories/zhan/main/08.md)），再回皇宫后院找[蚀日](/stories/zhan/main/09.md) |
+| 战神族 | 先回龙须镇木材堆后找<McGuideLink npc="east/zhanmain6">左焰</McGuideLink>（[剧情](/stories/zhan/main/08.md)），再回皇宫后院找<McGuideLink npc="middle/zhanmain5">蚀日</McGuideLink>（[剧情](/stories/zhan/main/09.md)） |
 | 妖族 | 回镇妖塔找<McGuideLink npc="west/yaomain6">华夭</McGuideLink>（[剧情](/stories/yao/main/10.md)） |
 | 神族 | 按[长老的任务](/stories/shen/main/08.md)核对四兽祝福，缺哪一项就继续前往对应祭坛 |
 

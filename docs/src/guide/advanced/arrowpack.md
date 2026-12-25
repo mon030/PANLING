@@ -14,7 +14,7 @@ category:
 
 ## 去龙须镇换箭袋
 
-1. 准备 **1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>**。如果只有金元宝，可以到皇城找<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>，用 10 个金元宝兑换。
+1. 准备 **1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>**。如果只有<McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink>，可以到皇城找<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>，用 10 个金元宝兑换。
 2. 从皇城东门出发，沿火把指引前往<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>。到镇上后上到**二层**，找<McGuideLink npc="east/east04">退休的老猎户</McGuideLink>，用银票换取箭袋。老猎户的故事见[茶馆情报](../../stories/other/tea/tea1.md)。
 
 ![老猎户传送点](https://i.111666.best/image/kDGFqk9HP6tEHrUIdggs1k.jpeg)

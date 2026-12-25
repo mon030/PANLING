@@ -38,22 +38,22 @@ category:
 
 | NPC | 兑换内容 |
 | --- | --- |
-| <McGuideLink npc="final_story/8">蓬莱岛主-梓决</McGuideLink> | 1 个 [NPC对话泡泡](/items/function/npc_bubble.md)换 1 枚当前属性的[阵法核心](/items/function/instance/zf_core.md)或 1 个[阵法增幅块](/items/function/instance/zf_increase_block.md) |
-| <McGuideLink npc="final_story/12">仙族盟主</McGuideLink> | 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>换 1 枚[回音玉](/items/function/back_stone.md) |
-| <McGuideLink npc="final_story/2">太上老君</McGuideLink> | 1 枚[铜钱](/items/function/currency/copper.md)换 64 瓶封喉或 5 瓶混元一气丹（均为战役限定） |
+| <McGuideLink npc="final_story/8">蓬莱岛主-梓决</McGuideLink> | 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>换 1 枚当前属性的<McGuideLink item="/items/function/instance/zf_core.html">阵法核心</McGuideLink>或 1 个<McGuideLink item="/items/function/instance/zf_increase_block.html">阵法增幅块</McGuideLink> |
+| <McGuideLink npc="final_story/12">仙族盟主</McGuideLink> | 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>换 1 枚<McGuideLink item="/items/function/back_stone.html">回音玉</McGuideLink> |
+| <McGuideLink npc="final_story/2">太上老君</McGuideLink> | 1 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>换 64 瓶封喉或 5 瓶混元一气丹（均为战役限定） |
 | <McGuideLink npc="final_story/3">神农氏/陈大夫</McGuideLink> | 1 枚铜钱换 64 瓶逢木回春露或 10 瓶天神护体（均为战役限定） |
 | <McGuideLink npc="final_story/11">人皇-轩辕霹</McGuideLink> | 1 枚铜钱换 48 个战役限定包子、烤地瓜、囍饼中的一种，或 32 份战役限定牛排、猪排中的一种 |
-| <McGuideLink npc="final_story/9">战神族长</McGuideLink> | 1 枚铜钱换 64 支箭或 16 枚[退火符](/items/function/extinguish_charm.md) |
-| <McGuideLink npc="final_story/1">坚持原则的钱庄掌柜</McGuideLink> | 铜钱、金元宝与银票双向兑换（身上缺零散铜钱时先找他拆换） |
+| <McGuideLink npc="final_story/9">战神族长</McGuideLink> | 1 枚铜钱换 64 支<McGuideLink item="/items/function/arrow.html">箭</McGuideLink>或 16 枚<McGuideLink item="/items/function/extinguish_charm.html">退火符</McGuideLink> |
+| <McGuideLink npc="final_story/1">坚持原则的钱庄掌柜</McGuideLink> | 铜钱、<McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink>与<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>双向兑换（身上缺零散铜钱时先找他拆换） |
 
-[战役限定补给](/items/function/instance/final_battle_supplies.md)会在决战结束后回收。途中缺补给，右键使用回音玉，原地等约 **3 秒**返回战备营。走动、疾跑或潜行移动都会打断读条。阵亡后也会在战备营复活。
+<McGuideLink item="/items/function/instance/final_battle_supplies.html">战役限定补给</McGuideLink>会在决战结束后回收。途中缺补给，右键使用回音玉，原地等约 **3 秒**返回战备营。走动、疾跑或潜行移动都会打断读条。阵亡后也会在战备营复活。
 
 ## 五行阵位 {#positions}
 
 每阵的核心和增幅块合计要 **11 枚 NPC 对话泡泡**，回音玉另算。可让一人换核心，其他人分摊 10 个增幅块。泡泡不足时用[菜单书补领](../../basic/recovery.md#proof)，每次重置为 3 枚，先用完手里的再领。
 
-1. 每阵准备 **1 枚对应属性的核心和 10 个增幅块**。队伍在云台 `-361 199 -1462` 附近集合，触发机关后，5 格内的玩家会一起传送到战场。
-2. 找到信标光柱，把核心放在信标上方的透明玻璃上。下表列的是核心放好后所在的那一格。
+1. 每阵准备 **1 枚对应属性的核心和 10 个增幅块**。队伍在<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地" name="战备营出发云台" coords="-361 199 -1462">云台</McMapLink>附近集合，触发机关后，5 格内的玩家会一起传送到战场。
+2. 找到信标光柱，把核心放在信标上方的透明玻璃上。下表悬停可查看每处落点与核心所在位置。
 3. 看到「阵法核心已放置！可以开始搭建基础阵法。」后，从核心正上方开始，逐层往上叠增幅块。站在钻石块上无法正常起跳，可以从侧面接着放。看进度条确认数量，放满 10 个后等约 5 秒，全队会回到战备营。
 4. 在云台重新集合，等负责清怪的人到齐再触发机关。这次进场就会开始[护送死士](#escort)。
 
@@ -61,11 +61,11 @@ category:
 
 | 阵法 | 玩家落点 | 核心位置 |
 | --- | --- | --- |
-| 金阵 | `-289 155 -1520` | `-303 152 -1474` |
-| 木阵 | `-318 167 -1399` | `-387 167 -1363` |
-| 水阵 | `-289 155 -1520` | `-381 103 -1479` |
-| 火阵 | `-289 155 -1520` | `-382 107 -1528` |
-| 土阵 | `-406 200 -1595` | `-359 215 -1557` |
+| 金阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="金/水/火阵落点" coords="-289 155 -1520">北侧主落点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="金阵核心" coords="-303 152 -1474">金阵信标</McMapLink> |
+| 木阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="木阵落点" coords="-318 167 -1399">东北侧落点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="木阵核心" coords="-387 167 -1363">木阵信标</McMapLink> |
+| 水阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="金/水/火阵落点" coords="-289 155 -1520">北侧主落点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="水阵核心" coords="-381 103 -1479">下层水阵信标</McMapLink> |
+| 火阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="金/水/火阵落点" coords="-289 155 -1520">北侧主落点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵核心" coords="-382 107 -1528">下层火阵信标</McMapLink> |
+| 土阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="土阵落点" coords="-406 200 -1595">西北侧落点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="土阵核心" coords="-359 215 -1557">土阵信标</McMapLink> |
 
 核心和增幅块**放在背包里就会减速**，还会清除跳跃提升。携带核心会降低 200% 基础移动速度，并吸引部分怪物。每个增幅块降低 80% 基础移动速度，最多叠加 10 次。搬增幅块的人每趟拿 1 个，负责清怪的人不用领方块。
 
@@ -140,11 +140,11 @@ category:
 
 | 阵法 | 死士起点 | 途经点 | 死士终点 | 护送时长 |
 | --- | --- | --- | --- | --- |
-| 金阵 | `-292 155 -1520` | `-302 154 -1487` | `-300 152 -1474` | 2 分 10 秒 |
-| 木阵 | `-318 166 -1404` | `-362 160 -1381` | `-387 167 -1366` | 3 分 40 秒 |
-| 水阵 | `-292 155 -1520` | `-365 100 -1469` | `-378 103 -1479` | 3 分 3.6 秒 |
-| 火阵 | `-292 155.02 -1520` | `-374 102 -1483` | `-378 108 -1528` | 4 分 45 秒 |
-| 土阵 | `-407 200 -1591` | `-380 208 -1580` | `-362 215 -1557` | 3 分 5 秒 |
+| 金阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="金阵死士起点" coords="-292 155 -1520">北侧起点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="金阵途经点" coords="-302 154 -1487">南行中段</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="金阵死士终点" coords="-300 152 -1474">金阵旁</McMapLink> | 2 分 10 秒 |
+| 木阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="木阵死士起点" coords="-318 166 -1404">东北起点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="木阵途经点" coords="-362 160 -1381">手臂灰区</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="木阵死士终点" coords="-387 167 -1366">木阵旁</McMapLink> | 3 分 40 秒 |
+| 水阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="水阵死士起点" coords="-292 155 -1520">北侧起点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="下层接应点" coords="-365 100 -1469">下层接应点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="水阵死士终点" coords="-378 103 -1479">水阵旁</McMapLink> | 3 分 3.6 秒 |
+| 火阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵死士起点" coords="-292 155.02 -1520">北侧起点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵下层转向点" coords="-374 102 -1483">下层转向点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵死士终点" coords="-378 108 -1528">火阵旁</McMapLink> | 4 分 45 秒 |
+| 土阵 | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="土阵死士起点" coords="-407 200 -1591">西北起点</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="土阵途经点" coords="-380 208 -1580">手臂中段</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="土阵死士终点" coords="-362 215 -1557">土阵旁</McMapLink> | 3 分 5 秒 |
 
 ### 水阵与火阵的下层路线 {#lower}
 
@@ -176,7 +176,7 @@ category:
 
 ::: details 下层接应点与火阵途经点
 
-死士从 `-330 153 -1481` 快速移向下层接应点 `-365 100 -1469`。火阵随后经过 `-374 102 -1483`、`-377 104 -1503` 和 `-375 108 -1523`。
+死士从<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="上层换层点" coords="-330 153 -1481">上层换层点</McMapLink>快速移向<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="下层接应点" coords="-365 100 -1469">下层接应点</McMapLink>。火阵随后依次经过<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵下层南段" coords="-374 102 -1483">南段</McMapLink>、<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵下层中段" coords="-377 104 -1503">中段</McMapLink>和<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵下层北段" coords="-375 108 -1523">北段</McMapLink>。
 
 :::
 

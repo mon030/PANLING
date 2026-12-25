@@ -18,7 +18,7 @@ category:
 
 ## 进陵准备
 
-第一次打可以组 **3～5 人**，用五阶武器配四阶以上防具。队里至少一人带好弓和箭，第二关要射按钮，第三关也能用弓显示路线。另留两件用来压供台的杂物，要开沿途的宝箱再带上[铜钥匙](/items/function/key/copperkey.md)和[银钥匙](/items/function/key/silverkey.md)。
+第一次打可以组 **3～5 人**，用五阶武器配四阶以上防具。队里至少一人带好弓和<McGuideLink item="/items/function/arrow.html">箭</McGuideLink>，第二关要射按钮，第三关也能用弓显示路线。另留两件用来压供台的杂物，要开沿途的宝箱再带上<McGuideLink item="/items/function/key/copperkey.html">铜钥匙</McGuideLink>和<McGuideLink item="/items/function/key/silverkey.html">银钥匙</McGuideLink>。
 
 ## 副本前置 {#mausoleum}
 
@@ -77,7 +77,7 @@ category:
 
 
 
-先分好谁看羊毛。战士可以用[三宝玉如意](/equipments/weapon/warrior/axe5.md)逐只打，等同色御林军退场再开[飞仙剑阵](/equipments/weapon/warrior/sword5.md)。[日月流星弩](/equipments/weapon/archer/crossbow5.md)的附射箭会追击附近的敌人，三色混在一起时换弓点射。
+先分好谁看羊毛。战士可以用<McGuideLink item="/equipments/weapon/warrior/axe5.html">三宝玉如意</McGuideLink>逐只打，等同色御林军退场再开<McGuideLink item="/equipments/weapon/warrior/sword5.html">飞仙剑阵</McGuideLink>。<McGuideLink item="/equipments/weapon/archer/crossbow5.html">日月流星弩</McGuideLink>的附射箭会追击附近的敌人，三色混在一起时换弓点射。
 
 进陵寝后看棺木上方的羊毛。**和羊毛同色的御林军要留下**，清掉另外两色。打伤同色御林军还可以停手换目标，杀死才会重开本轮。每轮都会重新选色，打完亲卫先看一眼棺木再动手。
 
@@ -85,13 +85,13 @@ category:
 
 | 羊毛 | 留下 | 击杀 |
 | --- | --- | --- |
-| 白色 | 白衣御林军（僵尸） | 红衣、绿衣 |
-| 红色 | 红衣御林军（尸壳） | 白衣、绿衣 |
-| 绿色 | 绿衣御林军（骷髅） | 红衣、白衣 |
+| 白色 | [白衣御林军](/mobs/instance1.md#mob-instance1_boss_2_zombie)（僵尸） | 红衣、绿衣 |
+| 红色 | [红衣御林军](/mobs/instance1.md#mob-instance1_boss_1_husk)（尸壳） | 白衣、绿衣 |
+| 绿色 | [绿衣御林军](/mobs/instance1.md#mob-instance1_boss_3_skeleton)（骷髅） | 红衣、白衣 |
 
 每种颜色各刷 5 名[御林军](/mobs/instance1.md#mob-instance1_boss_1_husk)，约有 4 分钟清掉其中两色。白衣只有 80 点生命值，遇到白色羊毛时，把白衣引到一边再打，别在人堆里横扫。
 
-两色清完后，留下的御林军会退场。约 2 秒后，棺木旁会刷出两名亲卫弓兵和两名亲卫斧兵。弓兵在西边，斧兵在东边，队友可以从两侧分头打。**3 分钟内杀完四名亲卫**，棺椁耐久才会减 1。
+两色清完后，留下的御林军会退场。约 2 秒后，棺木旁会刷出两名[亲卫弓兵](/mobs/instance1.md#mob-instance1_boss_4_skeleton)和两名[亲卫斧兵](/mobs/instance1.md#mob-instance1_boss_5_wither_skeleton)。弓兵在西边，斧兵在东边，队友可以从两侧分头打。**3 分钟内杀完四名亲卫**，棺椁耐久才会减 1。
 
 <div class="pl-advanced">
 
@@ -111,7 +111,7 @@ category:
 
 ![始皇帝](https://i.111666.best/image/mCWC6f3rJOCWNA20pKQqYy.png)
 
-打完 **9 轮**后，[强力的 始皇帝亡魂](/mobs/instance1.md#mob-instance1_boss_7_wither_skeleton)会骑着[神速的 始皇帝座骑](/mobs/instance1.md#mob-instance1_boss_6_cave_spider)从 `2807 71 -414` 出现。座骑有 200 点生命值，亡魂有 800 点。先杀座骑，亡魂落地后再集中打。两只都死了才算通关。
+打完 **9 轮**后，[强力的 始皇帝亡魂](/mobs/instance1.md#mob-instance1_boss_7_wither_skeleton)会骑着[神速的 始皇帝座骑](/mobs/instance1.md#mob-instance1_boss_6_cave_spider)在<McMapLink loc-id="east:始皇陵/金砖" name="棺木前" coords="2807 71 -414">棺木前</McMapLink>出现。座骑有 200 点生命值，亡魂有 800 点。先杀座骑，亡魂落地后再集中打。两只都死了才算通关。
 
 <div class="pl-advanced">
 
@@ -127,9 +127,9 @@ category:
 
 ![奖励房](https://i.111666.best/image/x6vrpREyCfRfJFWXDAq2wa.png)
 
-通关后传送到<McMapLink loc-id="east:始皇陵/奖励房">奖励房</McMapLink>。要开[金宝箱](/loots/chests.md#loot-chests_goldchests_instance1)，先用[金钥匙](/items/function/key/goldkey.md)开箱，再按按钮领奖离开。
+通关后传送到<McMapLink loc-id="east:始皇陵/奖励房">奖励房</McMapLink>。要开[金宝箱](/loots/chests.md#loot-chests_goldchests_instance1)，先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再按按钮领奖离开。
 
-每次结算可得[皇陵信物](/items/common/instance/instance1_collection.md) 2 枚、[五阶装备原核](/items/common/acorep/acore5.md) 1 枚、木元素和土元素各 20 枚。首次领奖解锁「先皇遗留之礼」，另得[化玉血珀·帽](/items/common/forge/core_iron_armor_helmet.md) 1 枚，资历点增加 15 点，无需开箱。
+每次结算可得<McGuideLink item="/items/common/instance/instance1_collection.html">皇陵信物</McGuideLink> 2 枚、<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> 1 枚、<McGuideLink item="/items/common/element/normal/wood.html">木元素</McGuideLink>和<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>各 20 枚。首次领奖解锁「先皇遗留之礼」，另得<McGuideLink item="/items/common/forge/core_iron_armor_helmet.html">化玉血珀·帽</McGuideLink> 1 枚，资历点增加 15 点，无需开箱。
 
 常规奖励要留 4 格背包空位，首次领奖多留 1 格。空位不足时通过邮件发放。领奖后回到始皇陵内。
 

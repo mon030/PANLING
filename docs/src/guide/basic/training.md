@@ -23,7 +23,7 @@ next: ./bg-intro
 
 ### NPC对话泡泡
 
-<span style="color: #FFAA00;">接一般任务时，用 NPC 对话泡泡换取剧情书。后续交易常要交回上一本书，读完后先留在背包里。</span>
+<span style="color: #FFAA00;">接一般任务时，用 <McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink> 换取剧情书。后续交易常要交回上一本书，读完后先留在背包里。</span>
 
 ------
 
@@ -41,7 +41,7 @@ next: ./bg-intro
 
 踩上重生平台后，看到「重生石已记忆此位置」就可以离开。
 
-死亡后在奈何桥选择「返回记忆的位置」，靠近告示牌投入一枚<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。
+死亡后在<McMapLink loc-id="other:奈何桥">奈何桥</McMapLink>选择「返回记忆的位置」，靠近告示牌投入一枚<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。
 
 <span style="color: #AA00AA;">重生石只记忆最后踩过的平台。
 </span>

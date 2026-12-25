@@ -17,11 +17,11 @@ next: ./economy
 
 | 种族 | 接下来找谁 | 何时去东方 |
 | --- | --- | --- |
-| 人族 | 皇宫 <McGuideLink npc="middle/renmain5">李公公</McGuideLink>（[剧情](/stories/ren/main/05.md)） | 接到委托后去龙须镇找王卯 |
-| 仙族 | 皇宫 <McGuideLink npc="middle/xianmain5">羽罗</McGuideLink>（[剧情](/stories/xian/main/05.md)） | 去龙须镇找祭司楚兰 |
-| 战神族 | 皇宫后院月老庙 <McGuideLink npc="middle/zhanmain5">蚀日</McGuideLink>（[剧情](/stories/zhan/main/05.md)） | 去龙须镇木材堆后找左焰 |
+| 人族 | 皇宫 <McGuideLink npc="middle/renmain5">李公公</McGuideLink>（[剧情](/stories/ren/main/05.md)） | 接到委托后去龙须镇找<McGuideLink npc="east/renmain6">王卯</McGuideLink> |
+| 仙族 | 皇宫 <McGuideLink npc="middle/xianmain5">羽罗</McGuideLink>（[剧情](/stories/xian/main/05.md)） | 去龙须镇找<McGuideLink npc="east/xianmain6">祭司楚兰</McGuideLink> |
+| 战神族 | 皇宫后院<McMapLink loc-id="ImperialCity:月老庙">月老庙</McMapLink> <McGuideLink npc="middle/zhanmain5">蚀日</McGuideLink>（[剧情](/stories/zhan/main/05.md)） | 去龙须镇木材堆后找<McGuideLink npc="east/zhanmain6">左焰</McGuideLink> |
 | 妖族 | 西门出城，去镇妖塔找 <McGuideLink npc="west/yaomain6">华夭</McGuideLink>（[剧情](/stories/yao/main/06.md)） | 从[塔后入口](#妖族出城路线)找大长老，读到[华夭的后续交代](/stories/yao/main/08.md)再往东走 |
-| 神族 | 皇宫 <McGuideLink npc="middle/shenmain5">人皇</McGuideLink>（[剧情](/stories/shen/main/05.md)） → [法海](/stories/shen/main/06.md) | [与法海交易两次](#shen)，回族里接到[长老收集四兽祝福的任务](/stories/shen/main/08.md)后，可先拿青龙祝福 |
+| 神族 | 皇宫 <McGuideLink npc="middle/shenmain5">人皇</McGuideLink>（[剧情](/stories/shen/main/05.md)） → <McGuideLink npc="middle/mainx">法海</McGuideLink>（[剧情](/stories/shen/main/06.md)） | [与法海交易两次](#shen)，回族里接到[长老收集四兽祝福的任务](/stories/shen/main/08.md)后，可先拿青龙祝福 |
 
 ### 神族回昆仑前 {#shen}
 
@@ -35,7 +35,7 @@ next: ./economy
 2. 到<McMapLink loc-id="ImperialCity:南门市集">南门市集</McMapLink>买食物，带上<McGuideLink item="/items/function/potion/potionfornew.html">新手疗愈丹</McGuideLink>和<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。先记住<McMapLink loc-id="ImperialCity:铁匠铺">铁匠铺</McMapLink>的位置，打够材料再回来。
 3. 从<McMapLink loc-id="ImperialCity" name="东城门" coords="320 44 64">东城门</McMapLink>沿火把走到[龙须镇](./longxutown.md)。第一次出城先接任务、打材料，回城换装后再去森林深处。
 
-以下是[皇城](/maps/ImperialCity.md)常用设施。
+以下是<McMapLink loc-id="ImperialCity">皇城</McMapLink>常用设施。
 
 ## 收购市集
 
@@ -57,7 +57,7 @@ next: ./economy
 
 :::tip
 
-找<McGuideLink npc="middle/food1">海鲜摊贩</McGuideLink>，6 枚铜钱可以买 15 条<McGuideLink item="/items/food/cooked_cod.html">烤鱼</McGuideLink>。
+找<McGuideLink npc="middle/food1">海鲜摊贩</McGuideLink>，6 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>可以买 15 条<McGuideLink item="/items/food/cooked_cod.html">烤鱼</McGuideLink>。
 
 第一张银票可以换开买补给，也可以留给<McGuideLink item="/equipments/armor/arrowpack.html">箭袋</McGuideLink>或<McGuideLink item="/equipments/armor/shield.html">旧盾</McGuideLink>。<McGuideLink item="/items/function/feather/feather1.html">新芽之羽</McGuideLink>和<McGuideLink item="/items/function/feather/feather2.html">轻盈之羽</McGuideLink>在大陆的常驻移速加成相同，先看[各职业的开荒预算](./economy.md)再决定。
 
@@ -94,7 +94,7 @@ next: ./economy
 - 支线-[三剑意任务](/stories/sidestory/三剑意任务.md)
 - 时装附灵
 - 钱庄服务(查看个人信息、使用仓库、收取信件、提示信息设置)
-- 功勋值查询与兑换
+- <McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>查询与兑换
 - 盘灵制作组办公室
 
 ## 丹药铺
@@ -122,8 +122,8 @@ next: ./economy
 
 1. 把《大长老的求救信息》交给<McGuideLink npc="west/yaomain6">华夭</McGuideLink>，换《华夭的协助》。
 2. 绕到**塔的正后方**，从后门直达塔顶。找<McGuideLink npc="west/yaomain7">妖族大长老-蚩尤</McGuideLink>换[《被囚禁的大长老》](/stories/yao/main/07.md)。这一步不用逐层挑战[镇妖塔正塔](../advanced/instances/instance3.md)。
-3. 回去把书交给华夭，拿到《森林中的祭坛》后，去[青龙神庙](./east.md)找青龙分魂。
+3. 回去把书交给华夭，拿到[《森林中的祭坛》](/stories/yao/main/08.md)后，去[青龙神庙](./east.md)找<McGuideLink npc="east/dragonsoul">青龙分魂</McGuideLink>。
 
-途中可在地之石碑处右键告示牌，获取「地之剑意」。
+途中可在地之石碑处右键告示牌，获取<McGuideLink item="/items/task/story.html#sword_earth">地之剑意</McGuideLink>。
 
 ![地之剑意](https://s21.ax1x.com/2024/12/24/pAjCUtf.png)

@@ -12,13 +12,13 @@ next: ./north
 
 **推荐 20 级，[三阶武器和防具](../advanced/gear.md#example)。** 到 20 级时，等级提供的最大生命值加成从 2 点升到 4 点。场内三种怪物的生命值都在 25～30 点，能稳住血量比追着怪物打更重要。
 
-防具可以穿两件[三阶水系](/equipments/armor/tier3/water.md)和两件[三阶土系](/equipments/armor/tier3/earth.md)。净水触发后有 5 秒火焰防御，冷却 10 秒。厚土每 10 秒提供 8 点护盾。**下火山前仍要喝莲心的[试验丹药](/items/function/potion/southm1.md)**，净水的火焰防御有空档。
+防具可以穿两件<McGuideLink item="/equipments/armor/tier3/water.html">三阶水系</McGuideLink>和两件<McGuideLink item="/equipments/armor/tier3/earth.html">三阶土系</McGuideLink>。净水触发后有 5 秒火焰防御，冷却 10 秒。厚土每 10 秒提供 8 点护盾。**下火山前仍要喝莲心的<McGuideLink item="/items/function/potion/southm1.html">试验丹药</McGuideLink>**，净水的火焰防御有空档。
 
 ### 支线推荐
 
-在马贼窝一带做[沙漠中的恶霸](/stories/sidestory/desert.md#te20)，把<McGuideLink item="/items/task/te1.html">王员外被抢走的货物</McGuideLink>带给<McGuideLink npc="south/te20">被抢劫的富商-王员外</McGuideLink>。缺补给就用 16 个货物换 5 枚<McGuideLink item="/items/function/potion/td2.html">中级疗愈丹</McGuideLink>。已有足够丹药，可以留 20 个换四阶装备原核，或攒到 40 个换玄铁锭。
+在<McMapLink loc-id="south:马贼窝">马贼窝</McMapLink>一带做[沙漠中的恶霸](/stories/sidestory/desert.md#te20)，把<McGuideLink item="/items/task/te1.html">王员外被抢走的货物</McGuideLink>带给<McGuideLink npc="south/te20">被抢劫的富商-王员外</McGuideLink>。缺补给就用 16 个货物换 5 枚<McGuideLink item="/items/function/potion/td2.html">中级疗愈丹</McGuideLink>。已有足够丹药，可以留 20 个换<McGuideLink item="/items/common/acorep/acore4.html">四阶装备原核</McGuideLink>，或攒到 40 个换<McGuideLink item="/items/common/forge/wcore4.html">玄铁锭</McGuideLink>。
 
-走绿洲小镇到废弃村庄这条路，还能在大石碑旁做[上仙的烦恼](/stories/sidestory/errands.md#texian)。<McGuideLink npc="south/texian">篆元真人</McGuideLink>收 20 个<McGuideLink item="/items/task/texian.html">上仙被抢走的文献</McGuideLink>，可换 5 枚中级疗愈丹。
+走<McMapLink loc-id="south:绿洲小镇">绿洲小镇</McMapLink>到<McMapLink loc-id="south:废弃村庄">废弃村庄</McMapLink>这条路，还能在<McMapLink loc-id="south:大石碑">大石碑</McMapLink>旁做[上仙的烦恼](/stories/sidestory/errands.md#texian)。<McGuideLink npc="south/texian">篆元真人</McGuideLink>收 20 个<McGuideLink item="/items/task/texian.html">上仙被抢走的文献</McGuideLink>，可换 5 枚中级疗愈丹。
 
 ## 神庙供桌
 

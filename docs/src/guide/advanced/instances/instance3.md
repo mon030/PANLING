@@ -10,7 +10,7 @@ category:
   - 副本通关攻略
 ---
 
-正塔 **10 级**可进。想拿首通的[化玉血珀·裤](/items/common/forge/core_iron_armor_leggings.md)，要打到第十层并领奖。<span id="underground"></span>归偶上仙在[镇妖塔·反塔](./instance3_0.md#underground)。
+正塔 **10 级**可进。想拿首通的<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink>，要打到第十层并领奖。<span id="underground"></span>归偶上仙在[镇妖塔·反塔](./instance3_0.md#underground)。
 
 ## 进塔准备 {#tower}
 
@@ -32,16 +32,16 @@ category:
 
 | 楼层 | 怪物 | 打法 |
 | --- | --- | --- |
-| 二层 | 蜘蛛精、僵尸 | 怪物只有 16～20 点生命值，能快速击杀就多打几只缩短倒计时。 |
-| 三层 | 白骨精、蜘蛛精 | 蜘蛛精贴身时先清掉，再去追白骨精。 |
-| 四层 | 火焰妖精、燃烧的 白骨精 | 两种怪都能远攻，先清一侧，别站在中间挨打。 |
-| 五层 | 火焰妖精、巨石妖 | 快过层时先保命，倒计时走完就能解锁第六层。 |
-| 六层 | 小石妖、僵尸 | 小石妖有 30 点生命值，僵尸有 50 点。想缩短时间可以先打小石妖。 |
-| 七层 | 毒蜘蛛精、燃烧的 白骨精、僵尸 | 带上[解毒丹](/items/function/potion/td0.md)，先清贴身的毒蜘蛛精。 |
-| 八层 | 火焰妖精、傀儡妖、千斤的 巨石妖 | 近战拖住傀儡妖和巨石妖，弓箭手先处理火焰妖精。 |
-| 九层 | 燃烧的 白骨精、枯骨妖 | 两种怪都有至少 100 点生命值，清怪吃力就守住一侧等倒计时。 |
+| 二层 | [蜘蛛精](/mobs/instance3.md#mob-instance3_2_spider)、[僵尸](/mobs/instance3.md#mob-instance3_2_zombie) | 怪物只有 16～20 点生命值，能快速击杀就多打几只缩短倒计时。 |
+| 三层 | [白骨精](/mobs/instance3.md#mob-instance3_3_skeleton)、[蜘蛛精](/mobs/instance3.md#mob-instance3_3_spider) | 蜘蛛精贴身时先清掉，再去追白骨精。 |
+| 四层 | [火焰妖精](/mobs/instance3.md#mob-instance3_4_blaze)、[燃烧的 白骨精](/mobs/instance3.md#mob-instance3_4_skeleton) | 两种怪都能远攻，先清一侧，别站在中间挨打。 |
+| 五层 | [火焰妖精](/mobs/instance3.md#mob-instance3_5_blaze)、[巨石妖](/mobs/instance3.md#mob-instance3_5_magma_cube) | 快过层时先保命，倒计时走完就能解锁第六层。 |
+| 六层 | [小石妖](/mobs/instance3.md#mob-instance3_6_magma_cube)、[僵尸](/mobs/instance3.md#mob-instance3_6_zombie) | 小石妖有 30 点生命值，僵尸有 50 点。想缩短时间可以先打小石妖。 |
+| 七层 | [毒蜘蛛精](/mobs/instance3.md#mob-instance3_7_cave_spider)、[燃烧的 白骨精](/mobs/instance3.md#mob-instance3_7_skeleton)、[僵尸](/mobs/instance3.md#mob-instance3_7_zombie) | 带上<McGuideLink item="/items/function/potion/td0.html">解毒丹</McGuideLink>，先清贴身的毒蜘蛛精。 |
+| 八层 | [火焰妖精](/mobs/instance3.md#mob-instance3_8_blaze)、[傀儡妖](/mobs/instance3.md#mob-instance3_8_husk)、[千斤的 巨石妖](/mobs/instance3.md#mob-instance3_8_magma_cube) | 近战拖住傀儡妖和巨石妖，弓箭手先处理火焰妖精。 |
+| 九层 | [燃烧的 白骨精](/mobs/instance3.md#mob-instance3_9_skeleton)、[枯骨妖](/mobs/instance3.md#mob-instance3_9_wither_skeleton) | 两种怪都有至少 100 点生命值，清怪吃力就守住一侧等倒计时。 |
 
-第六、七层过关后有铜宝箱，带上[铜钥匙](/items/function/key/copperkey.md)。第八、九层的银宝箱用[银钥匙](/items/function/key/silverkey.md)。各层怪物见[镇妖塔怪物图鉴](/mobs/instance3.md)。
+第六、七层过关后有铜宝箱，带上<McGuideLink item="/items/function/key/copperkey.html">铜钥匙</McGuideLink>。第八、九层的银宝箱用<McGuideLink item="/items/function/key/silverkey.html">银钥匙</McGuideLink>。各层怪物见[镇妖塔怪物图鉴](/mobs/instance3.md)。
 
 <div class="pl-advanced">
 
@@ -55,7 +55,7 @@ category:
 
 ## 塔顶·妖族大长老-蚩尤
 
-在金砖 **10 格内**集合，最多进 5 人。塔顶还有人时，后来的队友无法补进。新一场开始时，队伍会被送到 `2715 69 -885`，背包里原有的黑白勾玉会被清掉。
+在金砖 **10 格内**集合，最多进 5 人。塔顶还有人时，后来的队友无法补进。新一场开始时，队伍会被送到<McMapLink loc-id="west:镇妖塔/正塔金砖" name="正塔塔顶中央" coords="2715 69 -885">塔顶战场中央</McMapLink>，背包里原有的黑白勾玉会被清掉。
 
 ![镇妖塔塔顶战场](https://i.111666.best/image/cJUqfbnyJS6wxJHReJKNGs.jpeg)
 
@@ -65,10 +65,10 @@ category:
 
 每轮开始时看西面长老双眼的颜色。**眼睛、勾玉和投放的阵眼三者同色**，启动的阴阳鱼才会和眼睛反色。弓箭手优先打白无常，近战负责黑无常。开场就报颜色，需要的勾玉交给同一人，凑够 8 枚一起放进箱子。
 
-| 长老双眼 | 击杀目标 | 投入的[勾玉](/items/function/instance/gouyu.md) | 阵眼与箱子位置 |
+| 长老双眼 | 击杀目标 | 投入的<McGuideLink item="/items/function/instance/gouyu.html">勾玉</McGuideLink> | 阵眼与箱子位置 |
 | --- | --- | --- | --- |
-| 白色 | 白无常 | 白色勾玉 8 枚 | 北边，阴鱼的少阳眼 `2715 67 -895` |
-| 黑色 | 黑无常 | 黑色勾玉 8 枚 | 南边，阳鱼的少阴眼 `2715 67 -875` |
+| 白色 | [白无常](/mobs/instance3.md#mob-instance3_10_skeleton) | 白色勾玉 8 枚 | 北边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="阴鱼的少阳眼箱子" coords="2715 67 -895">阴鱼的少阳眼</McMapLink> |
+| 黑色 | [黑无常](/mobs/instance3.md#mob-instance3_10_wither_skeleton) | 黑色勾玉 8 枚 | 南边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="阳鱼的少阴眼箱子" coords="2715 67 -875">阳鱼的少阴眼</McMapLink> |
 
 每轮限时 **150 秒**。箱子只检查第一格，8 枚要叠在一起。投错勾玉、启动错阵法或超时，全队都会受到伤害，下一轮重新看颜色。成功一次会清掉所有人身上剩余的勾玉，累计成功 **10 次**通关。
 
@@ -86,25 +86,25 @@ category:
 
 ## 分层奖励 {#rewards}
 
-中途领奖只结算当前层。从正塔第四层起，炼丹师领奖时额外获得 1 枚对应等级的药引。末层额外给的是[高级药引](/items/common/yy/yy3.md)。
+中途领奖只结算当前层。从正塔第四层起，炼丹师领奖时额外获得 1 枚对应等级的药引。末层额外给的是<McGuideLink item="/items/common/yy/yy3.html">高级药引</McGuideLink>。
 
 | 楼层 | 材料与药引 | 元素 | 背包空位判定 |
 | --- | --- | --- | ---: |
 | 正塔二层·坤之地 | — | 金、水各 5 | 2 格 |
 | 正塔三层·艮之山 | — | 木、水各 5 | 2 格 |
-| 正塔四层·坎之水 | [三阶装备原核](/items/common/acorep/acore3.md) ×1、[初级药引](/items/common/yy/yy1.md) ×1 | 木、火各 5 | 4 格 |
-| 正塔五层·巽之风 | [赤铜锭](/items/common/forge/wcore3.md) ×1、初级药引 ×1 | 五种各 5 | 7 格 |
+| 正塔四层·坎之水 | <McGuideLink item="/items/common/acorep/acore3.html">三阶装备原核</McGuideLink> ×1、<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink> ×1 | 木、火各 5 | 4 格 |
+| 正塔五层·巽之风 | <McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink> ×1、初级药引 ×1 | 五种各 5 | 7 格 |
 | 正塔六层·震之雷 | 三阶装备原核 ×2、赤铜锭 ×1、初级药引 ×2 | 五种各 10 | 8 格 |
-| 正塔七层·离之火 | [四阶装备原核](/items/common/acorep/acore4.md) ×1、[中级药引](/items/common/yy/yy2.md) ×1 | 五种各 15 | 7 格 |
-| 正塔八层·兑之泽 | [玄铁锭](/items/common/forge/wcore4.md) ×1、中级药引 ×2 | 五种各 15 | 7 格 |
+| 正塔七层·离之火 | <McGuideLink item="/items/common/acorep/acore4.html">四阶装备原核</McGuideLink> ×1、<McGuideLink item="/items/common/yy/yy2.html">中级药引</McGuideLink> ×1 | 五种各 15 | 7 格 |
+| 正塔八层·兑之泽 | <McGuideLink item="/items/common/forge/wcore4.html">玄铁锭</McGuideLink> ×1、中级药引 ×2 | 五种各 15 | 7 格 |
 | 正塔九层·乾之天 | 四阶装备原核 ×2、玄铁锭 ×1、中级药引 ×2 | 五种各 20 | 7 格（实占 8 格） |
-| 正塔塔顶 | [太极碎星](/items/common/instance/instance3_collection.md) ×2、[五阶装备原核](/items/common/acorep/acore5.md) ×1 | 五种各 25 | 7 格 |
+| 正塔塔顶 | <McGuideLink item="/items/common/instance/instance3_collection.html">太极碎星</McGuideLink> ×2、<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> ×1 | 五种各 25 | 7 格 |
 
 只缺赤铜锭，打到第五层就能领 1 个。已解锁第六层的玩家可以直接从第六层开打，过层就领。想拿玄铁锭，第八层就能走，打完第九层还会多给 2 枚四阶装备原核。
 
-打完末层会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用[金钥匙](/items/function/key/goldkey.md)开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
+打完末层会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
 
-**正塔第十层首次领奖**解锁「封妖之力」，另得[化玉血珀·裤](/items/common/forge/core_iron_armor_leggings.md) 1 枚，资历点增加 15 点，无需开箱。
+**正塔第十层首次领奖**解锁「封妖之力」，另得<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink> 1 枚，资历点增加 15 点，无需开箱。
 
 表中列的是系统直接发放常规奖励时检查的空位数（其中正塔九层共发放 8 种物品，但系统按 7 格判定直接发放，建议留够 8 格以免最后一组火元素掉在地上）。炼丹师额外药引和首次通关的化玉血珀·裤单独检查空位，各多留 1 格。空位不足的部分通过邮件发放。
 

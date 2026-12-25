@@ -12,11 +12,11 @@ next: ./penglai
 
 **推荐 30 级，优先换[四阶防具](../advanced/gear.md#armor)，武器用三阶或四阶。** 到 30 级时，等级提供的最大生命值加成合计 6 点。守卫的弓带冲击 V，跑跳时最怕被射偏。缺原核或玄铁锭时可去[马贼窝或温泉客栈](../advanced/leveling.md#fourth)。材料有限的话，先换防具，武器够清理迷宫里的怪物就行。
 
-三个职业的[三阶土系防具](/equipments/armor/tier3/earth.md)每件加 8% 抗击退率，[四阶土系防具](/equipments/armor/tier4/earth.md)每件加 10%。先凑两件保留厚土护盾，其余部位按职业搭配。站在边缘时，仍要避开守卫的箭。
+三个职业的<McGuideLink item="/equipments/armor/tier3/earth.html">三阶土系防具</McGuideLink>每件加 8% 抗击退率，<McGuideLink item="/equipments/armor/tier4/earth.html">四阶土系防具</McGuideLink>每件加 10%。先凑两件保留厚土护盾，其余部位按职业搭配。站在边缘时，仍要避开守卫的箭。
 
 ### 支线推荐
 
-从皇城西门出发，先找<McGuideLink npc="west/teshen">陈大夫</McGuideLink>接[陈大夫的烦恼](/stories/sidestory/errands.md#teshen)。沿途认准名字带「携带草药的」的[僵尸](/mobs/west.md#mob-west_box_zombie)、[枯骨弓箭手](/mobs/west.md#mob-west_box_skeleton)和[毒牙蜘蛛](/mobs/west.md#mob-west_box_cave_spider)。攒齐 20 个「陈大夫需要的草药束」可以换 5 枚中级疗愈丹。
+从皇城西门出发，先找<McGuideLink npc="west/teshen">陈大夫</McGuideLink>接[陈大夫的烦恼](/stories/sidestory/errands.md#teshen)。沿途认准名字带「携带草药的」的[僵尸](/mobs/west.md#mob-west_box_zombie)、[枯骨弓箭手](/mobs/west.md#mob-west_box_skeleton)和[毒牙蜘蛛](/mobs/west.md#mob-west_box_cave_spider)。攒齐 20 个<McGuideLink item="/items/task/teshen.html">陈大夫需要的草药束</McGuideLink>可以换 5 枚<McGuideLink item="/items/function/potion/td2.html">中级疗愈丹</McGuideLink>。
 
 ## 白虎神庙
 

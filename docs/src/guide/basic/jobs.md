@@ -13,9 +13,9 @@ next: ./training
 
 | 职业 | 前期武器推荐 | 后期教学 |
 | --- | --- | --- |
-| 战士 | 对付成群的怪选金钟，追击落单目标选破军 | 去千思谷用 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink>兑换[老战士的旧盾](../advanced/shield.md) |
-| 弓箭手 | 喜欢移动连射选游侠，追求单发伤害选狙击 | 攒到 1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>后，去龙须镇二层找<McGuideLink npc="east/east04">老猎户</McGuideLink>[换箭袋、开启自动补箭](../advanced/arrowpack.md) |
-| 炼丹师 | 领取<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">三阶炼丹炉</McGuideLink>，留一些普通木元素 | 在野外[右键施阵](./alchemy_skill.md)，回城后用药引[炼制第一炉治疗药](./alchemy_intro.md) |
+| 战士 | 对付成群的怪选金钟，追击落单目标选破军 | 去<McMapLink loc-id="south:千丝谷">千丝谷</McMapLink>用 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink>兑换[老战士的旧盾](../advanced/shield.md) |
+| 弓箭手 | 喜欢移动连射选游侠，追求单发伤害选狙击 | 攒到 1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>后，去<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>二层找<McGuideLink npc="east/east04">老猎户</McGuideLink>[换箭袋、开启自动补箭](../advanced/arrowpack.md) |
+| 炼丹师 | 领取<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">三阶炼丹炉</McGuideLink>，留一些普通<McGuideLink item="/items/common/element/normal/wood.html">木元素</McGuideLink> | 在野外[右键施阵](./alchemy_skill.md)，回城后用药引[炼制第一炉治疗药](./alchemy_intro.md) |
 
 ## 职业介绍
 

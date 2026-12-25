@@ -22,7 +22,7 @@ category:
 
 ## 准备丹炉和元素
 
-- **炼丹炉**　用新手装备兑换券在[本族兑换点](../basic/supplies.md)换取<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">三阶炼丹炉</McGuideLink>。如果已经用掉兑换券，也可以到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>找<McGuideLink npc="middle/tong2">武器销售员</McGuideLink>，花 **20 枚铜钱**购买。
+- **炼丹炉**　用<McGuideLink item="/items/task/story.html#newchange">新手装备兑换券</McGuideLink>在[本族兑换点](../basic/supplies.md)换取<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">三阶炼丹炉</McGuideLink>。如果已经用掉兑换券，也可以到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>找<McGuideLink npc="middle/tong2">武器销售员</McGuideLink>，花 **20 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>**购买。
 - **普通元素**　野外收集的<McGuideLink item="/items/common/element/normal/">普通五行元素</McGuideLink>可以直接使用。想换一种属性，找皇城的<McGuideLink npc="middle/tong12">元素回收员</McGuideLink>，用 3 个同种普通元素和 1 枚铜钱换 1 张<McGuideLink item="/items/function/ticket/element_tick.html">元素兑换券</McGuideLink>，再换成 3 个想要的普通元素。
 - **教学书（可选）**　到<McMapLink loc-id="ImperialCity:丹药铺">皇城丹药铺</McMapLink>找<McGuideLink npc="middle/te25">炼丹铺掌柜</McGuideLink>，用 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC 对话泡泡</McGuideLink>换取[《即时元素炼化》](../../stories/other/element-refining.md#te40)。
 

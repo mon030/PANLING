@@ -51,9 +51,9 @@ next: ./ImperialCity
 
 ## 获取基础物资
 
-**6 张券刚好换齐一套。** 主武器只换一件，战士选桃木剑，弓箭手选藤木弓，炼丹师选炼丹炉。剩下 5 张换<McGuideLink item="/equipments/weapon/dagger.html">防身短匕</McGuideLink>和<McGuideLink item="/equipments/armor/tier1/chuxinzhe.html">初心者套装</McGuideLink>。
+**6 张券刚好换齐一套。** 主武器只换一件，战士选<McGuideLink item="/equipments/weapon/warrior/sword1.html">桃木剑</McGuideLink>，弓箭手选<McGuideLink item="/equipments/weapon/archer/bow1.html">藤木弓</McGuideLink>，炼丹师选<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">炼丹炉</McGuideLink>。剩下 5 张换<McGuideLink item="/equipments/weapon/dagger.html">防身短匕</McGuideLink>和<McGuideLink item="/equipments/armor/tier1/chuxinzhe.html">初心者套装</McGuideLink>。
 
-另备两枚[种族证明](/items/task/proof/README.md)。一枚交给武器店的负责人换剧情书，一枚交给药铺店员换 5 枚<McGuideLink item="/items/function/potion/potionfornew.html">新手疗愈丹</McGuideLink>。
+另备两枚<McGuideLink item="/items/task/proof/">种族证明</McGuideLink>。一枚交给武器店的负责人换剧情书，一枚交给药铺店员换 5 枚<McGuideLink item="/items/function/potion/potionfornew.html">新手疗愈丹</McGuideLink>。
 
 ::: tabs#Races
 
@@ -115,11 +115,11 @@ next: ./ImperialCity
 
 | 种族 | 出发时携带 | 抵达后交给 |
 | --- | --- | --- |
-| 人族 | 《村长担忧的事情》 | 李公公 |
-| 仙族 | 《人界的动荡》 | 羽罗 |
-| 神族 | 《神族长老的委托》 | 人皇 |
-| 妖族 | 《大长老的求救信息》 | 镇妖塔的华夭 |
-| 战神族 | 《族长的嘱托》 | 月老庙的蚀日 |
+| 人族 | 《村长担忧的事情》 | <McGuideLink npc="middle/renmain5">李公公</McGuideLink> |
+| 仙族 | 《人界的动荡》 | <McGuideLink npc="middle/xianmain5">羽罗</McGuideLink> |
+| 神族 | 《神族长老的委托》 | <McGuideLink npc="middle/shenmain5">人皇</McGuideLink> |
+| 妖族 | 《大长老的求救信息》 | 镇妖塔的<McGuideLink npc="west/yaomain6">华夭</McGuideLink> |
+| 战神族 | 《族长的嘱托》 | 月老庙的<McGuideLink npc="middle/zhanmain5">蚀日</McGuideLink> |
 
 ::: tabs#Races
 

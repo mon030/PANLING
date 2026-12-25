@@ -30,7 +30,7 @@ next: ./east
 | 元素 | 掉落来源 |
 | --- | --- |
 | <McGuideLink item="/items/common/element/normal/wood.html">木元素</McGuideLink> | 僵尸、骷髅、蜘蛛都有机会掉落 |
-| <McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink> | 骷髅，同时可以攒木元素和铜钱 |
+| <McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink> | 骷髅，同时可以攒木元素和<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink> |
 | <McGuideLink item="/items/common/element/normal/water.html">水元素</McGuideLink> | 蜘蛛，同时可以攒木元素 |
 | <McGuideLink item="/items/common/element/normal/metal.html">金元素</McGuideLink> | 僵尸，同时可以攒木元素和铜钱 |
 
@@ -52,7 +52,7 @@ next: ./east
 
 ## 回皇城锻造二阶装备
 
-到<McMapLink loc-id="ImperialCity:铁匠铺">铁匠铺</McMapLink>，按以下顺序兑换。材料暂时不够，可以先做两件同属性防具，激活[两件套效果](/equipments/armor/armorskill.md)。
+到<McMapLink loc-id="ImperialCity:铁匠铺">铁匠铺</McMapLink>，按以下顺序兑换。材料暂时不够，可以先做两件同属性防具，激活<McGuideLink item="/equipments/armor/armorskill.html">两件套效果</McGuideLink>。
 
 1. **<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>**。按上表最后一行，换 4 枚<McGuideLink item="/items/common/element/refined/rwood.html">精炼木元素</McGuideLink>和 2 枚<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>。给武器留出 2 枚精炼木元素。
 2. **<McGuideLink npc="middle/tong9">装备锻造师</McGuideLink>**。每枚二阶防具锻核 5 铜钱，选四枚自己职业的锻核。
@@ -64,7 +64,7 @@ next: ./east
 
 上述二阶装备要求 **10 级**。第一次深入森林建议练到 **15 级左右**，带好食物、<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>和<McGuideLink item="/items/function/potion/potionfornew.html">新手疗愈丹</McGuideLink>（后两种各备 5 个）。这是沿路战斗的准备建议，青龙答题入口没有这项等级要求。
 
-回到龙须镇，按[龙鳞之森路线](./east.md)去青龙祭坛。
+回到龙须镇，按[龙鳞之森路线](./east.md)去<McMapLink loc-id="east:青龙祭坛">青龙祭坛</McMapLink>。
 
 到 20 级前可以顺路去[山神庙收集贡品](../advanced/leveling.md#third)，回城按[三阶装备清单](../advanced/gear.md#example)换装。
 

@@ -18,16 +18,16 @@ category:
 
 ![镇妖塔入口的太极阵](https://i.111666.best/image/X9UTEiVZfBC4OwBprSxSVv.jpeg)
 
-弓箭手先清仙族神射守卫和仙族焱袭守卫，近战就地拦住持剑守卫。打到太初，等珑出现后再分一个人专门杀守卫降防。
+弓箭手先清[仙族神射守卫](/mobs/instance3.md#mob-instance3_0_boss_13_skeleton)和[仙族焱袭守卫](/mobs/instance3.md#mob-instance3_0_boss_16_skeleton)，近战就地拦住[持剑守卫](/mobs/instance3.md#mob-instance3_0_boss_12_zombie)。打到太初，等珑出现后再分一个人专门杀守卫降防。
 
 每层都要在**集合点 6 格内**等齐队友。前三层没有末层的 5 人传送限制，多人一起下塔时，进无极前先分好队。
 
 | 前往楼层 | 集合点 | 进场落点 |
 | --- | --- | --- |
-| 爻阴 | `-200 52 -185` | `2791 31 -763` |
-| 爻阳 | `2744 31 -761` | `2834 31 -763` |
-| 太初 | `2744 31 -777` | `2834 31 -806` |
-| 无极 | `2761 31 -761` | `2834 31 -839` |
+| 爻阴 | <McMapLink loc-id="west:镇妖塔" name="爻阴集合点" coords="-200 52 -185">选层房反塔入口</McMapLink> | <McMapLink loc-id="west:镇妖塔/反塔金砖" name="爻阴落点" coords="2791 31 -763">爻阴战场</McMapLink> |
+| 爻阳 | <McMapLink loc-id="west:镇妖塔/反塔金砖" name="爻阳集合点" coords="2744 31 -761">一层过层房</McMapLink> | <McMapLink loc-id="west:镇妖塔/反塔金砖" name="爻阳落点" coords="2834 31 -763">爻阳战场</McMapLink> |
+| 太初 | <McMapLink loc-id="west:镇妖塔/反塔金砖" name="太初集合点" coords="2744 31 -777">二层过层房</McMapLink> | <McMapLink loc-id="west:镇妖塔/反塔金砖" name="太初落点" coords="2834 31 -806">太初战场</McMapLink> |
+| 无极 | <McMapLink loc-id="west:镇妖塔/反塔金砖">反塔金砖</McMapLink> | <McMapLink loc-id="west:镇妖塔/反塔金砖" name="无极落点" coords="2834 31 -839">无极战场</McMapLink> |
 
 出现「下层似乎有战斗正在进行，待战斗结束后再进入吧。」时，等目标楼层的玩家离场再按。**阵亡会清除个人楼层记录**，也不能从上一层补进仍有人战斗的房间。
 
@@ -39,9 +39,9 @@ category:
 
 | 楼层 | 守层核心 | 打法 |
 | --- | --- | --- |
-| 地下一层·爻阴 | 傀儡-茗 | 茗会连同周围的守卫一起回血。出现后集中打茗，别再追远处的守卫。 |
-| 地下二层·爻阳 | 傀儡-梓 | 梓发动进攻阵法时力量和速度大幅提高，被追的人先拉开距离。 |
-| 地下三层·太初 | 傀儡-珑 | 珑出场时有五级防御，免疫伤害。隔约 2 秒杀一名守卫，每次降一级。 |
+| 地下一层·爻阴 | [傀儡-茗](/mobs/instance3.md#mob-instance3_0_boss_14_zombie) | 茗会连同周围的守卫一起回血。出现后集中打茗，别再追远处的守卫。 |
+| 地下二层·爻阳 | [傀儡-梓](/mobs/instance3.md#mob-instance3_0_boss_17_zombie) | 梓发动进攻阵法时力量和速度大幅提高，被追的人先拉开距离。 |
+| 地下三层·太初 | [傀儡-珑](/mobs/instance3.md#mob-instance3_0_boss_20_skeleton) | 珑出场时有五级防御，免疫伤害。隔约 2 秒杀一名守卫，每次降一级。 |
 
 打倒傀儡后可领奖离塔，或继续往下。过了太初，到<McMapLink loc-id="west:镇妖塔/反塔金砖">反塔金砖</McMapLink>集合。
 
@@ -83,8 +83,8 @@ category:
 
 归偶上仙血量降到 **600 及以下**和 **199 及以下**时，各发动一次「定轨阴阳」。两只玄儡各有 800 点生命值，出生时分别站在对方的鱼眼上。南北各留一个人拉怪，等它们交错走到对面的鱼眼再杀。结算读条只有 **30 秒**。
 
-1. 把南边的阵法玄儡-阳拉到北眼 `2834.5 31 -858.5` 击杀，让[白色羊毛](/items/function/instance/yin_yang_wool.md)落在眼内，北眼变成末地石。
-2. 同时把北边的阵法玄儡-阴拉到南眼 `2834.5 31 -838.5` 击杀，让黑色羊毛落在眼内，南眼变成基岩。羊毛落点距离鱼眼中心不能超过 4.5 格；收尾时离玄儡退开一步，**避免贴身把羊毛吸进背包**导致地面无法正常染色。
+1. 把南边的[阵法玄儡-阳](/mobs/instance3.md#mob-instance3_0_boss_22_skeleton)拉到<McMapLink loc-id="west:镇妖塔/反塔金砖" name="无极北眼" coords="2834.5 31 -858.5">北眼</McMapLink>击杀，让<McGuideLink item="/items/function/instance/yin_yang_wool.html">白色羊毛</McGuideLink>落在眼内，北眼变成末地石。
+2. 同时把北边的[阵法玄儡-阴](/mobs/instance3.md#mob-instance3_0_boss_23_wither_skeleton)拉到<McMapLink loc-id="west:镇妖塔/反塔金砖" name="无极南眼" coords="2834.5 31 -838.5">南眼</McMapLink>击杀，让黑色羊毛落在眼内，南眼变成基岩。羊毛落点距离鱼眼中心不能超过 4.5 格；收尾时离玄儡退开一步，**避免贴身把羊毛吸进背包**导致地面无法正常染色。
 3. 确认**北白南黑**后，看归偶上仙周围的粒子。冒黑烟就进北边白眼，冒白云就进南边黑眼。全队站进鱼眼中心 **3.5 格内**，回满血等结算。
 
 两眼有一处染错就会灭团。染对后，站错眼或站得太靠外的人也会死亡，站对仍会受到伤害。
@@ -113,20 +113,20 @@ category:
 
 ## 分层奖励 {#rewards}
 
-中途领奖只结算当前层。炼丹师在反塔任一层领奖，额外获得 1 枚对应等级的药引。末层额外给的是[高级药引](/items/common/yy/yy3.md)。
+中途领奖只结算当前层。炼丹师在反塔任一层领奖，额外获得 1 枚对应等级的药引。末层额外给的是<McGuideLink item="/items/common/yy/yy3.html">高级药引</McGuideLink>。
 
 | 楼层 | 材料与药引 | 元素 | 背包空位判定 |
 | --- | --- | --- | ---: |
-| 反塔一层·爻阴 | [四阶装备原核](/items/common/acorep/acore4.md) ×1、[中级药引](/items/common/yy/yy2.md) ×1 | 五种各 5 | 7 格 |
-| 反塔二层·爻阳 | [玄铁锭](/items/common/forge/wcore4.md) ×1、中级药引 ×2 | 五种各 10 | 7 格 |
+| 反塔一层·爻阴 | <McGuideLink item="/items/common/acorep/acore4.html">四阶装备原核</McGuideLink> ×1、<McGuideLink item="/items/common/yy/yy2.html">中级药引</McGuideLink> ×1 | 五种各 5 | 7 格 |
+| 反塔二层·爻阳 | <McGuideLink item="/items/common/forge/wcore4.html">玄铁锭</McGuideLink> ×1、中级药引 ×2 | 五种各 10 | 7 格 |
 | 反塔三层·太初 | 四阶装备原核 ×2、玄铁锭 ×1、中级药引 ×2 | 五种各 10 | 8 格 |
-| 反塔无极 | [太极碎星](/items/common/instance/instance3_collection.md) ×2、[五阶装备原核](/items/common/acorep/acore5.md) ×1 | 五种各 25 | 7 格 |
+| 反塔无极 | <McGuideLink item="/items/common/instance/instance3_collection.html">太极碎星</McGuideLink> ×2、<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> ×1 | 五种各 25 | 7 格 |
 
 只缺玄铁锭时，爻阳和太初都给 1 个。选择在太初领奖会多拿 2 枚四阶装备原核，想拿太极碎星则要打完无极。
 
-打完末层会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用[金钥匙](/items/function/key/goldkey.md)开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
+打完末层会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
 
-反塔无极不计入「封妖之力」。想拿[化玉血珀·裤](/items/common/forge/core_iron_armor_leggings.md)，要去[正塔第十层](./instance3.md#rewards)首次领奖。
+反塔无极不计入「封妖之力」。想拿<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink>，要去[正塔第十层](./instance3.md#rewards)首次领奖。
 
 表中列的是系统直接发放常规奖励时检查的空位数。炼丹师的额外药引单独检查空位，再留 1 格。空位不足的部分通过邮件发放。
 

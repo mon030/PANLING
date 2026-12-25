@@ -18,9 +18,9 @@ category:
 
 首通推荐 **40 级、五阶武器和防具**，按两组破阵安排，4 人以上比较方便。打算接[真盘古](./final_battle.md#start)的队伍，要在开场前按[五族隐藏任务](../truth.md#finish)核对进度，至少五人、每族一人。圣山里还有人时，外面的队友不能再开机关进来。
 
-每人带好[高级痊愈丹](/items/function/potion/td3.md)和[重生石](/items/function/relifestone.md)。准备复活 3 次就留 7 枚，5 次留 31 枚。炼丹师带木、土元素，在破阵后全队传回同一处时用[若木露、厚土御](../element-refining.md#五行阵法效果)补血和护盾，再一起进盘古体内。
+每人带好<McGuideLink item="/items/function/potion/td3.html">高级痊愈丹</McGuideLink>和<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。准备复活 3 次就留 7 枚，5 次留 31 枚。炼丹师带<McGuideLink item="/items/common/element/normal/wood.html">木</McGuideLink>、<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>，在破阵后全队传回同一处时用[若木露、厚土御](../element-refining.md#五行阵法效果)补血和护盾，再一起进盘古体内。
 
-跑石柱和青金石块时容易被打偏，可以换[五阶土系防具](/equipments/armor/tier5/earth.md)，三个职业每件都加 12.5% 抗击退率。
+跑石柱和青金石块时容易被打偏，可以换<McGuideLink item="/equipments/armor/tier5/earth.html">五阶土系防具</McGuideLink>，三个职业每件都加 12.5% 抗击退率。
 
 ## 八卦阵 {#mountain}
 
@@ -28,13 +28,13 @@ category:
 
 | 阵法 | 破阵方法 |
 | --- | --- |
-| 震雷·风驰电掣 | 两只角上各有一只「靐」，位置在 `3153 190 -1845` 和 `3153 190 -1835`，两只都要杀。 |
-| 乾天·金乌火雨 | 杀乾天金乌拿[击退符](/items/function/instance/knockback_charm.md)，从正面把 `3126 141 -1839` 的「晶」打下云台。站在云心 `3123 141 -1839` 的 6 格范围外投符，靠得太近会被传走。 |
-| 坎水·恶水狂啸 | 到绿色的玄武石柱高处，击杀 `3063 172 -1822` 的「淼」。 |
+| 震雷·风驰电掣 | 两只角上各有一只「靐」，分别在<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="震雷北角·靐" coords="3153 190 -1845">北角</McMapLink>和<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="震雷南角·靐" coords="3153 190 -1835">南角</McMapLink>，两只都要杀。 |
+| 乾天·金乌火雨 | 杀乾天金乌拿<McGuideLink item="/items/function/instance/knockback_charm.html">击退符</McGuideLink>，从正面把<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="乾天本源·晶" coords="3126 141 -1839">云台前沿的「晶」</McMapLink>打下云台。站在<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="乾天云心" coords="3123 141 -1839">云心</McMapLink> 6 格范围外投符，靠得太近会被传走。 |
+| 坎水·恶水狂啸 | 到绿色的玄武石柱高处，击杀<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="坎水本源·淼" coords="3063 172 -1822">柱顶白砖缺口里的「淼」</McMapLink>。 |
 | 艮山·地虫倾巢 | 从白虎柱北侧的泥土缺口进去，击杀柱内的「芔」。 |
 | 离火·熔岩炼狱 | 从朱雀柱西侧有火光的窄门进去，击杀「焱」。 |
-| 坤地·地府使者 | 避开三只「垚」，从 `3132 147 -1818` 起沿青金石块往上跳，踩蓝白平台顶面的红圈踏板。 |
-| 兑泽·毒菌之潮 | 击杀沼精收集[息壤](/items/function/instance/xirang.md)，四处漏斗各补 16 枚，共 64 枚。每填平一片毒沼就少一处刷怪点。 |
+| 坤地·地府使者 | 避开三只「垚」，从<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="坤地跑酷起点" coords="3132 147 -1818">朱雀柱东侧起点</McMapLink>沿青金石块往上跳，踩蓝白平台顶面的红圈踏板。 |
+| 兑泽·毒菌之潮 | 击杀沼精收集<McGuideLink item="/items/function/instance/xirang.html">息壤</McGuideLink>，四处漏斗各补 16 枚，共 64 枚。每填平一片毒沼就少一处刷怪点。 |
 | 巽风·腐蚀之雾 | 避开毒雾，打碎盘古身边和四圣兽石柱上的 8 颗末地水晶。 |
 
 <div class="pl-advanced">
@@ -64,7 +64,7 @@ category:
 
 ### 震雷的双角
 
-从进场处朝西抬头，找黑色额头两侧的金角。画面左边是南角，右边是北角。两边各派一人盯住角根，地面的震雷魂可以绕开。
+从进场处朝西抬头，找黑色额头两侧的金角。画面左边是南角，右边是北角。两边各派一人盯住角根，地面的[震雷魂](/mobs/instance5.md#mob-instance5_boss_36_silverfish)可以绕开。
 
 ![盘古额头两侧的金角，朝西看左南右北](https://i.111666.best/image/u4BEIPfpw8zQHmhk6YOObb.jpeg)
 
@@ -78,7 +78,7 @@ category:
 
 ### 乾天的云台 {#sky}
 
-白色云台在朱雀柱旁边，头顶带黑鸟图案的金色方块是[乾天金乌](/mobs/instance5.md#mob-instance5_boss_42_ghast)。每只掉 4～8 枚击退符，别拿成杂货商卖的[退火符](/items/function/extinguish_charm.md)。
+白色云台在朱雀柱旁边，头顶带黑鸟图案的金色方块是[乾天金乌](/mobs/instance5.md#mob-instance5_boss_42_ghast)。每只掉 4～8 枚击退符，别拿成杂货商卖的<McGuideLink item="/items/function/extinguish_charm.html">退火符</McGuideLink>。
 
 ![红色朱雀柱旁的白云台，金乌在上方，晶在云台边缘](https://i.111666.best/image/mQ7oU190QDUD5RyAp66cL2.jpeg)
 
@@ -120,7 +120,7 @@ category:
 
 ### 离火 · 朱雀柱
 
-从红色朱雀柱绕到西面，朝东看白色柱身。红色方块下方有一道透出火光的窄门，门槛在 `3119 148 -1821` 附近。进门稍向右转，找站在红圈上的黑色骷髅[焱](/mobs/instance5.md#mob-instance5_boss_34_wither_skeleton)。
+从红色朱雀柱绕到西面，朝东看白色柱身。红色方块下方有一道透出火光的<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="朱雀柱窄门" coords="3119 148 -1821">窄门</McMapLink>。进门稍向右转，找站在红圈上的黑色骷髅[焱](/mobs/instance5.md#mob-instance5_boss_34_wither_skeleton)。
 
 ![朱雀柱西面，红色方块下方透出火光的入口](https://i.111666.best/image/FQ5IGrtre85bnjUiz85GhX.jpeg)
 
@@ -191,7 +191,7 @@ category:
 2. **7 → 8** 要往左下方折一下。到 **8** 后转向左上，到 **10** 再沿弧线往上跳。
 3. 从 **12** 向右依次跳到 **13、14**，再往右下跳到 **16**。最后一跳转向右上，落到蓝白平台顶面，踩正中红圈里的石质压力板。
 
-看到「坤地 被破解了」后，跑酷区域内的玩家会被送回地面。终点踏板在 `3146 164 -1819`，只靠近平台底部无法破阵。
+看到「坤地 被破解了」后，跑酷区域内的玩家会被送回地面。<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="坤地终点踏板" coords="3146 164 -1819">终点踏板</McMapLink>在平台顶面正中，只靠近平台底部无法破阵。
 
 ::: details 查看终点和无标注俯拍图
 
@@ -243,22 +243,22 @@ category:
 
 :::
 
-::: details 漏斗与水晶的精确位置
+::: details 漏斗与水晶分布速查
 
-四个漏斗分别在 `3087 127 -1794`、`3146 127 -1857`、`3173 127 -1834` 和 `3145 127 -1816`。
+四个兑泽漏斗分别在<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="兑泽漏斗·玄武柱南侧" coords="3087 127 -1794">玄武柱南侧</McMapLink>、<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="兑泽漏斗·青龙柱旁" coords="3146 127 -1857">青龙柱旁</McMapLink>、<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="兑泽漏斗·盘古正前方" coords="3173 127 -1834">盘古正前方</McMapLink>和<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="兑泽漏斗·朱雀柱旁" coords="3145 127 -1816">朱雀柱旁</McMapLink>。
 
-| 盘古周围 | 水晶坐标 | 圣兽石柱 | 水晶坐标 |
-| --- | --- | --- | --- |
-| 正面 | `3154 132 -1829` | 朱雀 | `3129 156 -1819` |
-| 背部上方 | `3143 202 -1840` | 玄武 | `3070 175 -1814` |
-| 面朝盘古的左角（南） | `3159 188 -1833` | 白虎 | `3077 132 -1865` |
-| 面朝盘古的右角（北） | `3159 188 -1847` | 青龙 | `3116 139 -1866` |
+| 盘古周围 | 圣兽石柱 |
+| --- | --- |
+| <McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="巽风水晶·盘古正面" coords="3154 132 -1829">盘古正面</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="巽风水晶·朱雀柱" coords="3129 156 -1819">朱雀柱上部</McMapLink> |
+| <McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="巽风水晶·背部上方" coords="3143 202 -1840">背部上方</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="巽风水晶·玄武柱" coords="3070 175 -1814">玄武柱高处</McMapLink> |
+| <McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="巽风水晶·左角（南）" coords="3159 188 -1833">面朝盘古的左角（南）</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="巽风水晶·白虎柱" coords="3077 132 -1865">白虎柱底部</McMapLink> |
+| <McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="巽风水晶·右角（北）" coords="3159 188 -1847">面朝盘古的右角（北）</McMapLink> | <McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="巽风水晶·青龙柱" coords="3116 139 -1866">青龙柱侧面</McMapLink> |
 
 :::
 
 ## 盘古内核
 
-本轮阵法全部破解后，队伍会被送回 `3175 133 -1839`。往西进入盘古体内，击破 `3084 131 -1840` 的[显露出的盘古内核](/mobs/instance5.md#mob-instance5_boss_40_blaze)。内核有 1024 点生命值。护核守卫会在内核被击破后一起消失，能直接打到内核就不用先清场。
+本轮阵法全部破解后，队伍会被送回<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="破阵后集合落点" coords="3175 133 -1839">战场东侧落点</McMapLink>。往西进入盘古体内，击破<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="盘古内核" coords="3084 131 -1840">体内外壳深处</McMapLink>的[显露出的盘古内核](/mobs/instance5.md#mob-instance5_boss_40_blaze)。内核有 1024 点生命值。护核守卫会在内核被击破后一起消失，能直接打到内核就不用先清场。
 
 从落点往西走，左手边是红色方块。穿过护核守卫，沿白色骨架中间的台阶往上，直到脚下变成红黑相间的地面。
 
@@ -292,7 +292,7 @@ category:
 
 ## 复活与离场
 
-阵亡后在<McMapLink loc-id="Penglai:圣山内部/假盘古复活房">复活房</McMapLink>找西侧有三个绿色「命」字的门，按牌子下方的按钮「使用重生石返回战场」。同一场战斗中，前五次分别消耗 **1、2、4、8、16** 枚[重生石](/items/function/relifestone.md)，从第六次起每次 32 枚。
+阵亡后在<McMapLink loc-id="Penglai:圣山内部/假盘古复活房">复活房</McMapLink>找西侧有三个绿色「命」字的门，按牌子下方的按钮「使用重生石返回战场」。同一场战斗中，前五次分别消耗 **1、2、4、8、16** 枚<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>，从第六次起每次 32 枚。
 
 ![复活房西侧的返回按钮，上方有三个绿色「命」字](https://i.111666.best/image/ToBpWUGjnbRxzNHR0AyoV0.jpeg)
 
@@ -304,11 +304,11 @@ category:
 
 第一次完成本族主线时，进场后可核对「真相？」进度。第八次击破内核后，留在战场等待结算，查看本族的「暂告段落」进度。之后可去做[五族隐藏任务](../truth.md#requirements)。若只拿到副本奖励，先核对[蓬莱的最后一笔主线交易](../../basic/penglai.md#岛上主线)。
 
-普通结局下，队伍会传送到<McMapLink loc-id="Penglai:圣山内部/假盘奖励房">奖励房</McMapLink>。要开[金宝箱](/loots/chests.md#loot-chests_goldchests_instance5)，先往东走到金砖上的红色宝箱，用[金钥匙](/items/function/key/goldkey.md)开箱。领完宝箱或不打算开箱时，往西走到白墙上的告示牌下，踩红圈踏板领取通关奖励并离场。
+普通结局下，队伍会传送到<McMapLink loc-id="Penglai:圣山内部/假盘奖励房">奖励房</McMapLink>。要开[金宝箱](/loots/chests.md#loot-chests_goldchests_instance5)，先往东走到金砖上的红色宝箱，用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱。领完宝箱或不打算开箱时，往西走到白墙上的告示牌下，踩红圈踏板领取通关奖励并离场。
 
 ![奖励房西侧的离场踏板，在告示牌下方的黑色凹槽里](https://i.111666.best/image/KU9NCgi3k87GreKdov5OdR.jpeg)
 
-每次结算可得[圣兽徽记](/items/common/instance/instance5_collection.md) 2 枚、[五阶装备原核](/items/common/acorep/acore5.md) 1 枚、五种元素各 20 枚。首次领奖解锁「仿冒品」，另得[九转镔铁](/items/common/forge/core_iron_weapon.md) 1 枚，资历点增加 15 点，无需开箱。
+每次结算可得<McGuideLink item="/items/common/instance/instance5_collection.html">圣兽徽记</McGuideLink> 2 枚、<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> 1 枚、五种元素各 20 枚。首次领奖解锁「仿冒品」，另得<McGuideLink item="/items/common/forge/core_iron_weapon.html">九转镔铁</McGuideLink> 1 枚，资历点增加 15 点，无需开箱。
 
 常规奖励要留 7 格背包空位，首次领奖多留 1 格。空位不足时通过邮件发放。领奖后回到圣山内部。
 

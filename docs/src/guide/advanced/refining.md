@@ -18,7 +18,7 @@ category:
 
 ## 熔铸闲置武器，取得洗炼石
 
-找<McGuideLink npc="middle/te23">铁匠铺掌柜</McGuideLink>，用 **1 枚铜钱**买 1 份<McGuideLink item="/items/function/convert_material.html">熔铸材料</McGuideLink>。清空锻造台，把闲置武器放进左中「核心」，熔铸材料放进左下「部位材料」，左上「元素」留空。按下按钮后，从右侧取走洗炼石。
+找<McGuideLink npc="middle/te23">铁匠铺掌柜</McGuideLink>，用 **1 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>**买 1 份<McGuideLink item="/items/function/convert_material.html">熔铸材料</McGuideLink>。清空锻造台，把闲置武器放进左中「核心」，熔铸材料放进左下「部位材料」，左上「元素」留空。按下按钮后，从右侧取走洗炼石。
 
 | 熔铸的武器 | 得到的洗炼石 | 能更换的位置 |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ category:
 | 四阶 | <McGuideLink item="/items/common/refine/refine_stone3.html">词条洗炼石·三</McGuideLink> | 第 3 条 |
 | 五阶 | <McGuideLink item="/items/common/refine/refine_stone4.html">词条洗炼石·四</McGuideLink> | 第 4 条 |
 
-**产量为 1 加上被熔铸武器的锻数**。例如，未强化的赤铜剑产出 1 枚「二」，二锻赤铜剑产出 3 枚「二」。初始三阶炼丹炉不能熔铸，六阶武器也没有对应的熔铸产物。
+**产量为 1 加上被熔铸武器的锻数**。例如，未强化的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>产出 1 枚「二」，二锻赤铜剑产出 3 枚「二」。初始三阶炼丹炉不能熔铸，六阶武器也没有对应的熔铸产物。
 
 注意「四」的用途。五阶武器最多三锻，熔铸它得到的「四」要留给已经四锻的六阶武器。
 
@@ -44,12 +44,12 @@ category:
 />
 
 1. 左上「元素」放 **1 枚**对应编号的洗炼石，左中「核心」放目标武器，左下和成品格留空。
-2. 按下按钮，从右侧取回武器。新特性随机产生，避开武器上已有的词条，只替换指定位置（可洗出的全部词条见[武器强化特性词条](../../equipments/weapon/enhance_affixes.md)）。
+2. 按下按钮，从右侧取回武器。新特性随机产生，避开武器上已有的词条，只替换指定位置（可洗出的全部词条见<McGuideLink item="/equipments/weapon/enhance_affixes.html">武器强化特性词条</McGuideLink>）。
 3. 查看新词条再决定是否继续。每洗一次消耗 1 枚石头，旧词条会直接被替换。想换「利刃」「强弓」等附灵效果，请改用[附灵石](./enchanting.md)。
 
 ## 更换六阶七星防具前缀 {#stars}
 
-[六阶七星圣兽防具](../../equipments/armor/tier6/README.md)锻造时会随机得到一个前缀。先看要换的是哪个部位，再到对应副本的旅行收藏家处兑换。每枚七星洗炼石需要 **16 个对应的副本信物**。
+<McGuideLink item="/equipments/armor/tier6/">六阶七星圣兽防具</McGuideLink>锻造时会随机得到一个前缀。先看要换的是哪个部位，再到对应副本的旅行收藏家处兑换。每枚七星洗炼石需要 **16 个对应的副本信物**。
 
 | 洗炼石 | 所需信物 | 旅行收藏家 |
 | --- | --- | --- |
@@ -60,4 +60,4 @@ category:
 
 把 **1 枚对应部位的七星洗炼石**放进「元素」，六阶七星防具放进「核心」，「部位材料」留空。按下按钮后，装备保留原有部位、职业、五行和附灵，换成另一个七星前缀。
 
-共有[七种传说词缀](../../equipments/armor/armorskill.md#legend_prefixes)。每次排除当前前缀，其余六种等概率出现。比如现在是「天枢」，想换成减伤 8% 的「天璇」，单次概率为 **1/6（约 16.7%）**，连续洗六次也不保证出现。
+共有<McGuideLink item="/equipments/armor/armorskill.html#legend_prefixes">七种传说词缀</McGuideLink>。每次排除当前前缀，其余六种等概率出现。比如现在是「天枢」，想换成减伤 8% 的「天璇」，单次概率为 **1/6（约 16.7%）**，连续洗六次也不保证出现。

@@ -12,14 +12,14 @@ next: ./birdtest
 
 从皇城南门出发，往西南走到<McMapLink loc-id="south:绿洲小镇">绿洲小镇</McMapLink>。朱雀祭坛藏在岩浆下面，先到镇上打听火山的事。
 
-出城前留出 **10 个<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>和 3 枚<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>**，到废弃村庄找莲心换药。缺药引的话，皇城的<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>收神秘的药酒，6 份能换齐 3 枚。
+出城前留出 **10 个<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>和 3 枚<McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>**，到废弃村庄找莲心换药。缺药引的话，皇城的<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>收<McGuideLink item="/items/common/medicinal_liquor.html">神秘的药酒</McGuideLink>，6 份能换齐 3 枚。
 
-准备接着跑玄武祭坛的，可以多留 10 个土元素。两地各用 10 个，合计 20 个。
+准备接着跑<McMapLink loc-id="north:玄武祭坛">玄武祭坛</McMapLink>的，可以多留 10 个土元素。两地各用 10 个，合计 20 个。
 
 ## 镇长与巫者红鸾
 
-1. 找<McGuideLink npc="south/southmain1">绿洲小镇的镇长</McGuideLink>，用一枚[NPC对话泡泡](./recovery.md#proof)换取《充斥着忧愁气氛的小镇》。
-2. 找<McGuideLink npc="south/southmain2">巫者红鸾</McGuideLink>，交书换取《火山之神的代言人》。红鸾要找的少女叫莲心，住在旧村庄的废墟里。
+1. 找<McGuideLink npc="south/southmain1">绿洲小镇的镇长</McGuideLink>，用一枚<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>换取[《充斥着忧愁气氛的小镇》](/stories/sidestory/south.md#绿洲小镇的镇长1)。
+2. 找<McGuideLink npc="south/southmain2">巫者红鸾</McGuideLink>，交书换取[《火山之神的代言人》](/stories/sidestory/south.md#巫者红鸾)。红鸾要找的少女叫莲心，住在旧村庄的废墟里。
 3. 从小镇往东，经过<McMapLink loc-id="south:大石碑">大石碑</McMapLink>，继续往东走到<McMapLink loc-id="south:废弃村庄">废弃村庄</McMapLink>。
 
 ## 莲心的试验丹药
@@ -45,4 +45,4 @@ next: ./birdtest
 
 ## 给镇长送信
 
-回到绿洲小镇，把信交给镇长换取《揭发真相》。读完再和镇长交易一次，用这本书换取莲心留给你的[《致无以回报的陌生人》](/stories/sidestory/south.md#莲心托你转交给镇长的信件)。
+回到绿洲小镇，把信交给<McGuideLink npc="south/southmain1">镇长</McGuideLink>换取[《揭发真相》](/stories/sidestory/south.md#绿洲小镇的镇长2)。读完再和镇长交易一次，用这本书换取莲心留给你的[《致无以回报的陌生人》](/stories/sidestory/south.md#莲心托你转交给镇长的信件)。

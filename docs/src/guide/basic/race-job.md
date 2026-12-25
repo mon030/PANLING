@@ -44,7 +44,7 @@ next: ./jobs
 
 ### 关于战神族
 
-战神族的职业强度加成需要在完成「离家出走的小少爷」支线任务后获得，并非出生时自带。
+战神族的职业强度加成需要在完成[「离家出走的小少爷」](/stories/zhan/reunion.md)支线任务后获得，并非出生时自带。
 
 三个职业分别对应不同的加成：
 
@@ -78,7 +78,7 @@ next: ./jobs
 前期制作二阶装备时，建议统一分配队伍中的元素材料。如果三名玩家各制作两件活木、两件厚土装备，战士和弓箭手再各制作一把武器，共需要：
 
 - 50 个木元素
-- 30 个土元素
-- 80 枚铜钱
+- 30 个<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>
+- 80 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>
 
 以上仅为装备制作所需的材料。由于炼丹师在战斗中还需要消耗木元素进行治疗，建议额外准备一些木元素，不要将所有材料都用于装备精炼。

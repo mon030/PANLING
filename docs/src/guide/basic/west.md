@@ -13,9 +13,9 @@ next: ./tigertest
 从皇城西门出发，找<McGuideLink npc="west/westmain1">伤心的老爷爷</McGuideLink>。他的儿子虎子失踪多年，找到虎子后还得回来一趟，记下老爷爷的位置。
 
 1. 用一枚<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>向老爷爷换取[《失踪的儿子》](/stories/sidestory/west.md#伤心的老爷爷1)。
-2. 往西南走，经过<McMapLink loc-id="west:废弃的金矿小镇">废弃的金矿小镇</McMapLink>，找<McGuideLink npc="west/westmain2">孤伶伶的小男孩</McGuideLink>，用《失踪的儿子》换《不告而别的苦衷》。
+2. 往西南走，经过<McMapLink loc-id="west:废弃的金矿小镇">废弃的金矿小镇</McMapLink>，找<McGuideLink npc="west/westmain2">孤伶伶的小男孩</McGuideLink>，用《失踪的儿子》换[《不告而别的苦衷》](/stories/sidestory/west.md#孤伶伶的小男孩1)。
 3. **再和虎子交易一次**，用《不告而别的苦衷》换取<McGuideLink item="/items/task/story.html#westm">小孩子的肚兜</McGuideLink>。老爷爷要看的是这件肚兜。
-4. 回去把肚兜交给<McGuideLink npc="west/westmain1">老爷爷</McGuideLink>，拿到《平安就好》。再把这本书带给虎子，换取[《虎子的回报》](/stories/sidestory/west.md#孤伶伶的小男孩2)。
+4. 回去把肚兜交给<McGuideLink npc="west/westmain1">老爷爷</McGuideLink>，拿到[《平安就好》](/stories/sidestory/west.md#伤心的老爷爷2)。再把这本书带给虎子，换取[《虎子的回报》](/stories/sidestory/west.md#孤伶伶的小男孩2)。
 
 ## 白虎迷宫
 

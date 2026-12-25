@@ -22,11 +22,11 @@ category:
 
 ## 试炼准备
 
-**推荐炼丹师 40 级，带五阶七煞鼎，防具沿用四阶。** 试炼期间出现的怪物属于干扰，不用为了打怪更换防具。40 级和五阶丹炉是通过后施放阵法的条件，想学完就用，可以先备好[七煞鼎](/equipments/weapon/alchemist/furnace5.md)。它提供 17.5 点阵法强度，阵法冷却缩短 5%。
+**推荐炼丹师 40 级，带五阶七煞鼎，防具沿用四阶。** 试炼期间出现的怪物属于干扰，不用为了打怪更换防具。40 级和五阶丹炉是通过后施放阵法的条件，想学完就用，可以先备好<McGuideLink item="/equipments/weapon/alchemist/furnace5.html">七煞鼎</McGuideLink>。它提供 17.5 点阵法强度，阵法冷却缩短 5%。
 
 ### 支线推荐
 
-进府后可以顺路找<McGuideLink npc="penglai/tong1a">太上老君</McGuideLink>，用 NPC 对话泡泡换取[《关于特殊药引与究极丹药》](/stories/other/elixirs.md#te28)。另用 5 条生鲑鱼可换《究极丹药药方》。
+进府后可以顺路找<McGuideLink npc="penglai/tong1a">太上老君</McGuideLink>，用<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>换取[《关于特殊药引与究极丹药》](/stories/other/elixirs.md#te28)。另用 5 条生鲑鱼可换[《究极丹药药方》](/stories/other/elixirs.md#te29)。
 
 如果进门也用生鲑鱼，连同试炼后换《秘术-元素炼化大法》的 5 条，两本都要换就带 **11 条生鲑鱼**。找药童兑换浓缩元素结晶用的鱼另算。
 

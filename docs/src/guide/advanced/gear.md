@@ -16,12 +16,12 @@ category:
 
 | 目标 | 每件锻核的价格 | 每件精炼元素 | 四件合计 |
 | --- | --- | --- | --- |
-| [二阶](../basic/longxutown.md#进阶清单) · 10 级 | 5 铜钱 | 1 个 | 20 铜钱、4 个精炼元素 |
-| [三阶](/equipments/armor/tier3/README.md) · 20 级 | [三阶装备原核](/items/common/acorep/acore3.md) × 1、10 铜钱 | 2 个 | 4 枚原核、40 铜钱、8 个精炼元素 |
-| [四阶](/equipments/armor/tier4/README.md) · 30 级 | [四阶装备原核](/items/common/acorep/acore4.md) × 1、4 金元宝 | 8 个 | 4 枚原核、16 金元宝、32 个精炼元素 |
-| [五阶](/equipments/armor/tier5/README.md) · 40 级 | [五阶装备原核](/items/common/acorep/acore5.md) × 1、2 银票 | 20 个 | 4 枚原核、8 银票、80 个精炼元素 |
+| [二阶](../basic/longxutown.md#进阶清单) · 10 级 | 5 <McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink> | 1 个 | 20 铜钱、4 个精炼元素 |
+| <McGuideLink item="/equipments/armor/tier3/">三阶</McGuideLink> · 20 级 | <McGuideLink item="/items/common/acorep/acore3.html">三阶装备原核</McGuideLink> × 1、10 铜钱 | 2 个 | 4 枚原核、40 铜钱、8 个精炼元素 |
+| <McGuideLink item="/equipments/armor/tier4/">四阶</McGuideLink> · 30 级 | <McGuideLink item="/items/common/acorep/acore4.html">四阶装备原核</McGuideLink> × 1、4 <McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink> | 8 个 | 4 枚原核、16 金元宝、32 个精炼元素 |
+| <McGuideLink item="/equipments/armor/tier5/">五阶</McGuideLink> · 40 级 | <McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> × 1、2 <McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink> | 20 个 | 4 枚原核、8 银票、80 个精炼元素 |
 
-二阶锻核分职业，三至五阶沿用原防具的职业。左上放同一种精炼元素，左中放锻核，左下放原防具。想保留[两件套效果](/equipments/armor/armorskill.md)，升阶时先核对要做的属性。
+二阶锻核分职业，三至五阶沿用原防具的职业。左上放同一种精炼元素，左中放锻核，左下放原防具。想保留<McGuideLink item="/equipments/armor/armorskill.html">两件套效果</McGuideLink>，升阶时先核对要做的属性。
 
 ## 一把新武器 {#weapon}
 
@@ -30,18 +30,18 @@ category:
 | 目标 | 一个雏形的价格 | 战士 | 弓箭手 | 炼丹师 |
 | --- | --- | --- | --- | --- |
 | 二阶 | 10 铜钱 | 木 × 2 | 木 × 2 | 沿用初始丹炉 |
-| 三阶 | [赤铜锭](/items/common/forge/wcore3.md) × 1、20 铜钱 | 土 × 4 | 火 × 4 | 初始丹炉已是三阶 |
-| 四阶 | [玄铁锭](/items/common/forge/wcore4.md) × 1、8 金元宝 | 木 × 10 | 土 × 10 | 木 × 10 |
-| 五阶 | [灵玉简](/items/common/forge/wcore5.md) × 1、4 银票 | 金 × 20 | 木 × 20 | 火 × 20 |
+| 三阶 | <McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink> × 1、20 铜钱 | 土 × 4 | 火 × 4 | 初始丹炉已是三阶 |
+| 四阶 | <McGuideLink item="/items/common/forge/wcore4.html">玄铁锭</McGuideLink> × 1、8 金元宝 | 木 × 10 | 土 × 10 | 木 × 10 |
+| 五阶 | <McGuideLink item="/items/common/forge/wcore5.html">灵玉简</McGuideLink> × 1、4 银票 | 金 × 20 | 木 × 20 | 火 × 20 |
 
-炼丹师做[锁魂炉](/equipments/weapon/alchemist/furnace4.md)要换锁魂链，做[七煞鼎](/equipments/weapon/alchemist/furnace5.md)要换七煞丹。
+炼丹师做<McGuideLink item="/equipments/weapon/alchemist/furnace4.html">锁魂炉</McGuideLink>要换<McGuideLink item="/items/common/wcorep/wcorep420.html">锁魂链</McGuideLink>，做<McGuideLink item="/equipments/weapon/alchemist/furnace5.html">七煞鼎</McGuideLink>要换<McGuideLink item="/items/common/wcorep/wcorep520.html">七煞丹</McGuideLink>。
 
 ## 朱雀试炼前换装举例 {#example}
 
-以 20 级战士为例，背包已有四件二阶防具，要做两件[净水](/equipments/armor/tier3/water.md)、两件[厚土](/equipments/armor/tier3/earth.md)和一把[赤铜剑](/equipments/weapon/warrior/axe3.md)。
+以 20 级战士为例，背包已有四件二阶防具，要做两件<McGuideLink item="/equipments/armor/tier3/water.html">净水</McGuideLink>、两件<McGuideLink item="/equipments/armor/tier3/earth.html">厚土</McGuideLink>和一把<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>。
 
-1. 准备 **4 枚三阶装备原核、1 个赤铜锭、60 铜钱**。换四枚三阶防具锻核和一个赤铜剑雏形。
-2. 找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>，用 20 个普通水元素换 4 个精炼水元素，40 个普通土元素换 8 个精炼土元素。
+1. 准备 **4 枚三阶装备原核、1 个赤铜锭、60 铜钱**。换四枚<McGuideLink item="/items/common/acorep/acorep3.html">三阶防具锻核</McGuideLink>和一个<McGuideLink item="/items/common/wcorep/wcorep300.html">赤铜剑雏形</McGuideLink>。
+2. 找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>，用 20 个普通<McGuideLink item="/items/common/element/normal/water.html">水元素</McGuideLink>换 4 个<McGuideLink item="/items/common/element/refined/rwater.html">精炼水元素</McGuideLink>，40 个普通<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>换 8 个<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>。
 3. 水、土各用 4 个精炼元素做防具。剩下 4 个精炼土元素和赤铜剑雏形一起做武器。
 
 同样的防具配三阶弓或弩时，普通元素改为水、土、火各 20 个。炼丹师只做防具，准备水、土各 20 个普通元素和 40 铜钱、4 枚三阶装备原核即可。
@@ -50,6 +50,6 @@ category:
 
 ## 五阶之后 {#legend}
 
-六阶武器雏形在圣山凉亭找<McGuideLink npc="penglai/trader_legend_forge">神匠·无名</McGuideLink>兑换，需要九转镔铁和 16 张银票，锻造时另放 16 枚圣兽徽记。
+六阶武器雏形在<McMapLink loc-id="Penglai:圣山凉亭">圣山凉亭</McMapLink>找<McGuideLink npc="penglai/trader_legend_forge">神匠·无名</McGuideLink>兑换，需要<McGuideLink item="/items/common/forge/core_iron_weapon.html">九转镔铁</McGuideLink>和 16 张银票，锻造时另放 16 枚<McGuideLink item="/items/common/instance/instance5_collection.html">圣兽徽记</McGuideLink>。
 
 七星防具要保留五阶圣兽防具，按部位收集化玉血珀和对应信物。先查[各副本首通奖励](./instances/README.md#rewards)，再按[七星锻造配方](./enhancement.md#armor)制作。

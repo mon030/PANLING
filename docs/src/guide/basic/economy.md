@@ -85,10 +85,10 @@ next: ./longxutown
 | --- | --- | --- |
 | <McGuideLink item="/equipments/armor/arrowpack.html">箭袋</McGuideLink> | 1 张银票 | 龙须镇二层的<McGuideLink npc="east/east04">退休的老猎户</McGuideLink>，详见[箭袋](../advanced/arrowpack.md) |
 | <McGuideLink item="/equipments/armor/shield.html">老战士的旧盾</McGuideLink> | 1 张银票 + 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink> | 详见[老战士的旧盾](../advanced/shield.md) |
-| <McGuideLink item="/items/function/feather/feather2.html">轻盈之羽</McGuideLink> | 1 张银票 + <McGuideLink item="/items/function/feather/feather1.html">新芽之羽</McGuideLink> | 南北杂货批发 |
+| <McGuideLink item="/items/function/feather/feather2.html">轻盈之羽</McGuideLink> | 1 张银票 + <McGuideLink item="/items/function/feather/feather1.html">新芽之羽</McGuideLink> | <McGuideLink npc="middle/tong11">南北杂货批发</McGuideLink> |
 
 弓箭手可以优先兑换箭袋，减少战斗中手动补充箭矢的次数。获得箭袋后需要存入箭矢并开启自动补箭功能。
 
-战士可以在前往千丝谷之前考虑兑换老战士的旧盾，以提高近战时的生存能力。
+战士可以在前往<McMapLink loc-id="south:千丝谷">千丝谷</McMapLink>之前考虑兑换老战士的旧盾，以提高近战时的生存能力。
 
 新芽之羽和轻盈之羽在大陆的常驻移动速度加成均为 **+20%**。如果仅考虑大陆内的移动速度，前期没有必要急于升级羽毛。

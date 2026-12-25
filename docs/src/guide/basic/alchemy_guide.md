@@ -11,7 +11,7 @@ prev: ./alchemy_intro
 next: ./alchemy_skill
 ---
 
-第一次开炉先看[炼丹入门](./alchemy_intro.md)。下面按炉子从左到右列出用量，**每炉药引只放 1 份**。点药引等级可查看该成品的效果、职业限制和摆放图。想按效果选药，打开[丹药效果速查](/items/function/potion/)。
+第一次开炉先看[炼丹入门](./alchemy_intro.md)。下面按炉子从左到右列出用量，**每炉药引只放 1 份**。点药引等级可查看该成品的效果、职业限制和摆放图。想按效果选药，打开<McGuideLink item="/items/function/potion/">丹药效果速查</McGuideLink>。
 
 药丹供单人饮用。法丹和术丹可以投掷，前者用来支援队友，后者用来对付敌人。教学书里的「逢木回春泉」在游戏中叫「逢木回春露」。
 

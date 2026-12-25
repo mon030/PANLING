@@ -10,7 +10,7 @@ category:
   - 游戏指南
 ---
 
-附灵可以给武器或防具加上自己选定的效果。比如战士给赤铜剑附上「利刃」，就能提高基础近战伤害。附灵和[强化](./enhancement.md)可以同时保留，已有的强化词条也能单独[洗炼](./refining.md)。
+附灵可以给武器或防具加上自己选定的效果。比如战士给<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>附上「利刃」，就能提高基础近战伤害。附灵和[强化](./enhancement.md)可以同时保留，已有的强化词条也能单独[洗炼](./refining.md)。
 
 ## 先看装备能用几级石头
 
@@ -23,7 +23,7 @@ category:
 | 四阶武器和防具 | 壹、贰 |
 | 五、六阶武器和防具 | 壹、贰、叁 |
 
-可以直接使用上限内的任意一级。例如，新拿到的五阶弓可以直接附「强弓·叁」，无需先用壹级和贰级。时装头饰走忠烈祠的[时装附灵](../../equipments/armor/fashion/honor_head_prefixes.md)。
+可以直接使用上限内的任意一级。例如，新拿到的五阶弓可以直接附「强弓·叁」，无需先用壹级和贰级。时装头饰走<McMapLink loc-id="ImperialCity:忠烈祠">忠烈祠</McMapLink>的<McGuideLink item="/equipments/armor/fashion/honor_head_prefixes.html">时装附灵</McGuideLink>。
 
 ## 附灵石怎么选
 
@@ -45,7 +45,7 @@ category:
 | <McGuideLink item="/items/common/enchant_stone/armor/fire_armor.html">炎铠</McGuideLink> | 火焰减伤 16%，灼烧时间减少 45% | 火焰减伤 32%，灼烧时间减少 60% | 火焰减伤 64%，灼烧时间减少 75% |
 | <McGuideLink item="/items/common/enchant_stone/armor/arrow_defense.html">落矢</McGuideLink> | 箭矢减伤 8% | 箭矢减伤 16% | 箭矢减伤 32% |
 
-经常更换副本可以先选守御，遇到持续灼烧或密集箭雨时再考虑炎铠或落矢。这三类减伤的说明都标有 **80% 上限**，可以先在[装备搭配与效果计算器](../../equipments/README.md)里比较不同组合。
+经常更换副本可以先选守御，遇到持续灼烧或密集箭雨时再考虑炎铠或落矢。这三类减伤的说明都标有 **80% 上限**，可以先在<McGuideLink item="/equipments/">装备搭配与效果计算器</McGuideLink>里比较不同组合。
 
 ## 获取碎片与兑换附灵石
 

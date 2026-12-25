@@ -16,8 +16,8 @@ category:
 
 以战士的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑［破军］</McGuideLink>为例。假设你已经有一把未强化的赤铜剑，到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>准备下一锻的材料。
 
-1. 找<McGuideLink npc="middle/tong10">武器锻造师</McGuideLink>，用 1 个<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink>和 20 枚铜钱换 1 个赤铜剑雏形。注意别换成同阶的战锤雏形。
-2. 找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>，用 20 个普通土元素换 4 个精炼土元素。已有精炼土元素就可以直接去锻造室。
+1. 找<McGuideLink npc="middle/tong10">武器锻造师</McGuideLink>，用 1 个<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink>和 20 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>换 1 个<McGuideLink item="/items/common/wcorep/wcorep300.html">赤铜剑雏形</McGuideLink>。注意别换成同阶的<McGuideLink item="/items/common/wcorep/wcorep301.html">战锤雏形</McGuideLink>。
+2. 找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>，用 20 个普通<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>换 4 个<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>。已有精炼土元素就可以直接去锻造室。
 3. 打开装备锻造台，清空成品格。按下图摆好三格，按下按钮，从右侧取回赤铜剑，查看物品说明中的「强化特性」。
 
 <McForgeRecipe
@@ -49,19 +49,19 @@ category:
 
 ### 雏形在哪里换
 
-皇城武器锻造师出售二至五阶的<McGuideLink item="/items/common/wcorep/">武器雏形</McGuideLink>。每个二阶雏形要 10 枚铜钱。三阶要 1 个赤铜锭和 20 枚铜钱，四阶要 1 个<McGuideLink item="/items/common/forge/wcore4.html">玄铁锭</McGuideLink>和 8 个金元宝，五阶要 1 个<McGuideLink item="/items/common/forge/wcore5.html">灵玉简</McGuideLink>和 4 张银票。锁魂炉和七煞鼎对应的材料分别叫<McGuideLink item="/items/common/wcorep/wcorep420.html">锁魂链</McGuideLink>和<McGuideLink item="/items/common/wcorep/wcorep520.html">七煞丹</McGuideLink>。
+皇城武器锻造师出售二至五阶的<McGuideLink item="/items/common/wcorep/">武器雏形</McGuideLink>。每个二阶雏形要 10 枚铜钱。三阶要 1 个赤铜锭和 20 枚铜钱，四阶要 1 个<McGuideLink item="/items/common/forge/wcore4.html">玄铁锭</McGuideLink>和 8 个<McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink>，五阶要 1 个<McGuideLink item="/items/common/forge/wcore5.html">灵玉简</McGuideLink>和 4 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>。<McGuideLink item="/equipments/weapon/alchemist/furnace4.html">锁魂炉</McGuideLink>和<McGuideLink item="/equipments/weapon/alchemist/furnace5.html">七煞鼎</McGuideLink>对应的材料分别叫<McGuideLink item="/items/common/wcorep/wcorep420.html">锁魂链</McGuideLink>和<McGuideLink item="/items/common/wcorep/wcorep520.html">七煞丹</McGuideLink>。
 
 六阶雏形找圣山的<McGuideLink npc="penglai/trader_legend_forge">神匠·无名</McGuideLink>，用 1 个<McGuideLink item="/items/common/forge/core_iron_weapon.html">九转镔铁</McGuideLink>和 16 张银票换取。锻造台还要另外放 16 枚圣兽徽记。
 
 ### 强化后能得到什么
 
-每一锻随机增加一条与已有特性不重复的词条。可出现的词条随武器品阶、职业和分支变化，完整列表与六阶四锻专属红色特性见[武器强化特性词条](../../equipments/weapon/enhance_affixes.md)。例如战士的「力击」使近战额外造成 1.5 点伤害，弓箭手的「张弓」提高 1 点最终箭矢强度，炼丹师的「回流」增加 5% 阵法冷却缩减。材料匹配且未满锻时，随机的是词条内容。
+每一锻随机增加一条与已有特性不重复的词条。可出现的词条随武器品阶、职业和分支变化，完整列表与六阶四锻专属红色特性见<McGuideLink item="/equipments/weapon/enhance_affixes.html">武器强化特性词条</McGuideLink>。例如战士的「力击」使近战额外造成 1.5 点伤害，弓箭手的「张弓」提高 1 点最终箭矢强度，炼丹师的「回流」增加 5% 阵法冷却缩减。材料匹配且未满锻时，随机的是词条内容。
 
 如果按下按钮没出成品，先清空右侧成品格，再检查雏形分支、元素种类和数量是否完全一致，最后核对当前锻数。满锻后仍可[洗炼指定词条](./refining.md)或[附灵](./enchanting.md)。
 
 ## 防具升阶与重锻 {#armor}
 
-普通五行防具用**防具锻核**升阶。在<McGuideLink npc="middle/tong9">装备锻造师</McGuideLink>处换取目标品阶的<McGuideLink item="/items/common/acorep/">锻核</McGuideLink>，按下表放材料。元素格只放一种精炼元素，它决定成品的[五行套装效果](../../equipments/armor/armorskill.md)。
+普通五行防具用**防具锻核**升阶。在<McGuideLink npc="middle/tong9">装备锻造师</McGuideLink>处换取目标品阶的<McGuideLink item="/items/common/acorep/">锻核</McGuideLink>，按下表放材料。元素格只放一种精炼元素，它决定成品的<McGuideLink item="/equipments/armor/armorskill.html">五行套装效果</McGuideLink>。
 
 | 目标品阶 | 元素 | 核心 | 部位材料 |
 | --- | --- | --- | --- |
@@ -72,6 +72,6 @@ category:
 
 放头盔就得到头盔，放胸甲就得到胸甲。二阶由锻核决定职业，三至五阶继承原防具的职业和已有附灵。想把三阶木系胸甲换成三阶金系，放入原胸甲、三阶锻核和 2 个精炼金元素即可。
 
-升到[六阶七星防具](../../equipments/armor/tier6/README.md)时，「部位材料」放五阶圣兽防具，「核心」放对应部位的化玉血珀，「元素」放 16 个对应秘境信物。头、衣、裤、鞋依次对应<McGuideLink item="/items/common/instance/instance1_collection.html">皇陵信物</McGuideLink>、<McGuideLink item="/items/common/instance/instance2_collection.html">燃火种</McGuideLink>、<McGuideLink item="/items/common/instance/instance3_collection.html">太极碎星</McGuideLink>、<McGuideLink item="/items/common/instance/instance4_collection.html">余泪</McGuideLink>。成品随机获得一个[可洗炼的七星前缀](./refining.md#stars)。
+升到<McGuideLink item="/equipments/armor/tier6/">六阶七星防具</McGuideLink>时，「部位材料」放五阶圣兽防具，「核心」放对应部位的化玉血珀，「元素」放 16 个对应秘境信物。头、衣、裤、鞋依次对应<McGuideLink item="/items/common/instance/instance1_collection.html">皇陵信物</McGuideLink>、<McGuideLink item="/items/common/instance/instance2_collection.html">燃火种</McGuideLink>、<McGuideLink item="/items/common/instance/instance3_collection.html">太极碎星</McGuideLink>、<McGuideLink item="/items/common/instance/instance4_collection.html">余泪</McGuideLink>。成品随机获得一个[可洗炼的七星前缀](./refining.md#stars)。
 
 另见[铁匠铺锻造设备使用说明](../../stories/other/smithing.md#te23)和[传说装备的觉醒锻造](../../stories/other/smithing.md#legend)。
