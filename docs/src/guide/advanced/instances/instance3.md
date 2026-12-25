@@ -20,7 +20,7 @@ category:
 
 ![镇妖塔入口的太极阵](https://i.111666.best/image/X9UTEiVZfBC4OwBprSxSVv.jpeg)
 
-::: details 进塔后选哪个按钮？
+::: details 镇妖塔选层按钮
 
 ![第一间选层房，正塔按钮在白墙的黑色方块上，左边是地上层告示](https://i.111666.best/image/KB9nR05ki0ChCUDQVASL00.jpeg)
 
@@ -81,7 +81,7 @@ category:
 
 每轮抬头看西墙，认准两条红眼眶**中间的方块**。面朝蚩尤时，**白眼往右去北边，黑眼往左去南边**。眼睛、勾玉、脚下小圆点三者同色，大块鱼身的颜色正好相反。
 
-::: details 怎么分辨蚩尤的白眼和黑眼？
+::: details 蚩尤的眼色与勾玉颜色
 
 ![白眼阶段，红眼眶中间的两块呈浅灰白色，去北眼](https://i.111666.best/image/uTYwCfz5twApFrolOHScAO.jpeg)
 
@@ -96,7 +96,7 @@ category:
 
 每轮限时 **150 秒**。弓箭手优先打白无常，近战负责黑无常。把本轮需要的 8 枚勾玉交给一人，走到对应红柱的东侧，面朝西，**把勾玉丢进柱脚贴着地面的灰色漏斗**。箱子埋在柱子下方，漏斗会把勾玉送进去，给它留出传输时间。
 
-::: details 北眼和南眼的漏斗长什么样？
+::: details 北眼与南眼的漏斗位置
 
 ![北眼，白色地面紧贴红柱的深灰色方口收白色勾玉](https://i.111666.best/image/7jQcYH0i8KdKtz5wwNyl2s.jpeg)
 
@@ -134,12 +134,12 @@ category:
 | 正塔九层·乾之天 | 四阶装备原核 ×2、玄铁锭 ×1、中级药引 ×2 | 五种各 20 | 7 格（实占 8 格） |
 | 正塔塔顶 | <McGuideLink item="/items/common/instance/instance3_collection.html">太极碎星</McGuideLink> ×2、<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> ×1 | 五种各 25 | 7 格 |
 
-只缺赤铜锭，打到第五层就能领 1 个。已解锁第六层的玩家可以直接从第六层开打，过层就领。想拿玄铁锭，第八层就能走，打完第九层还会多给 2 枚四阶装备原核。
+只需赤铜锭时，通过第五层后可直接领取 1 个。已解锁第六层的玩家也可从第六层开始挑战，过关后直接领奖。通过第八层可领取玄铁锭，继续通过第九层再领奖可额外获得 2 枚四阶装备原核。
 
 打完末层会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
 
 **正塔第十层首次领奖**解锁「封妖之力」，另得<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink> 1 枚，资历点增加 15 点，无需开箱。
 
-表中列的是系统直接发放常规奖励时检查的空位数（其中正塔九层共发放 8 种物品，但系统按 7 格判定直接发放，建议留够 8 格以免最后一组火元素掉在地上）。炼丹师额外药引和首次通关的化玉血珀·裤单独检查空位，各多留 1 格。空位不足的部分通过邮件发放。
+表中空位数为系统直接发放常规奖励时的判定值。**正塔九层按 7 格判定，实际发放 8 种物品**，最好留足 8 格，以免最后一组火元素掉在地上。炼丹师额外药引和首通的化玉血珀·裤单独检查空位，各多留 1 格。空位不足的部分通过邮件发放。
 
 [返回副本目录](./README.md) · [怪物与掉落](/mobs/instance3.md) · [镇妖塔·反塔](./instance3_0.md#underground)

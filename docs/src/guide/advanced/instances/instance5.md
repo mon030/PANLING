@@ -16,7 +16,7 @@ category:
 
 ## 队伍与补给
 
-首通推荐 **40 级、五阶武器和防具**，按两组破阵安排，4 人以上比较方便。打算接[真盘古](./final_battle.md#start)的队伍，要在开场前按[五族隐藏任务](../truth.md#finish)核对进度，至少五人、每族一人。圣山里还有人时，外面的队友不能再开机关进来。
+首通推荐 40 级，配五阶武器和防具。4 人以上便于分两组破阵。接续[真盘古](./final_battle.md#start)剧情至少需要五人，每族一人，开场前按[五族隐藏任务](../truth.md#finish)核对进度。圣山场内仍有玩家时，场外队员无法通过机关补进。
 
 每人带好<McGuideLink item="/items/function/potion/td3.html">高级痊愈丹</McGuideLink>和<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。准备复活 3 次就留 7 枚，5 次留 31 枚。炼丹师带<McGuideLink item="/items/common/element/normal/wood.html">木</McGuideLink>、<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>，在破阵后全队传回同一处时用[若木露、厚土御](../element-refining.md#五行阵法效果)补血和护盾，再一起进盘古体内。
 
@@ -51,7 +51,7 @@ category:
 
 ## 战场方位
 
-下图上北下南。队伍从盘古头部一侧往西看，左手是南，右手是北。找石柱时先看方块颜色，再看离头部的远近。
+下图上北下南。从盘古头部一侧面朝西，左手为南，右手为北。可根据方块颜色和与头部的距离辨认石柱。
 
 | 从头部往西走 | 先经过 | 再往西 |
 | --- | --- | --- |

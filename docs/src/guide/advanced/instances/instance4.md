@@ -15,7 +15,12 @@ category:
 
 首通可以组 **3～5 人**，防具四阶以上，负责打元神的弓箭手优先换五阶弓。下水的人带<McGuideLink item="/items/function/potion/yd2.html">洛神丹</McGuideLink>，「洛神祝福」和「飞鱼」各持续 10 分钟。第一轮水下没有远古深海水魂，等要下水再喝。
 
-打算去山神祭坛的玩家，想拿最高档生命恢复可以每人留一份<McGuideLink item="/items/food/xibing.html">囍饼</McGuideLink>或<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink>（5 分钟生命恢复 II）；想拿长效护盾则可以准备<McGuideLink item="/items/food/rabbit_stew.html">兔肉煲</McGuideLink>、<McGuideLink item="/items/food/honey.html">高级贡蜜</McGuideLink>或任意一种<McGuideLink item="/items/food/wine/">酒</McGuideLink>（100 分钟伤害吸收 III）。
+前往山神祭坛前，每人可按所需效果预留一份供品。
+
+| 供品 | 效果 | 持续时间 |
+| --- | --- | --- |
+| <McGuideLink item="/items/food/xibing.html">囍饼</McGuideLink>或<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink> | 生命恢复 II（最高档） | 5 分钟 |
+| <McGuideLink item="/items/food/rabbit_stew.html">兔肉煲</McGuideLink>、<McGuideLink item="/items/food/honey.html">高级贡蜜</McGuideLink>或任意一种<McGuideLink item="/items/food/wine/">酒</McGuideLink> | 伤害吸收 III | 100 分钟 |
 
 到北方的<McMapLink loc-id="north:哭声回荡的山谷/入口">山谷入口</McMapLink>，面向西边的蓝色石墙，踩告示牌下两块压力板中的任意一块。
 
@@ -65,7 +70,7 @@ category:
 
 ## 路线选择
 
-从祭坛岔口继续往北，等雪道第二次分开再选路。**第一次来建议走右边的怪海路线**，沿石阶上山就能通过。两条路最后都会到同一座断桥。
+从祭坛岔口继续向北，在雪道第二次分岔处选路。初次进谷可走右侧的怪海路线，沿石阶上山。两条路在断桥前汇合。
 
 ![路线选择](https://i.111666.best/image/lIae1L3pBU4LYFmBtmJOyH.png)
 
@@ -119,7 +124,7 @@ category:
 
 ## 通关奖励 {#rewards}
 
-通关后传送到<McMapLink loc-id="north:哭声回荡的山谷/哭霸奖励房">奖励房</McMapLink>，落地时面朝西。右手边金砖上是[金宝箱](/loots/chests.md#loot-chests_goldchests_instance4)，想开箱就先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>。最后走到左手边金色门框前，**踩压力板领奖离开**。
+通关后传送到<McMapLink loc-id="north:哭声回荡的山谷/哭霸奖励房">奖励房</McMapLink>，落地时面朝西。右侧金砖上的[金宝箱](/loots/chests.md#loot-chests_goldchests_instance4)用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开启。领奖出口在左侧金色门框前，**踩压力板领奖离开**。
 
 每次结算可得<McGuideLink item="/items/common/instance/instance4_collection.html">余泪</McGuideLink> 2 枚、<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> 1 枚、<McGuideLink item="/items/common/element/normal/water.html">水元素</McGuideLink> 20 枚。首次领奖解锁「浸透泪水的哭声」，另得<McGuideLink item="/items/common/forge/core_iron_armor_boots.html">化玉血珀·鞋</McGuideLink> 1 枚，资历点增加 15 点，无需开箱。
 

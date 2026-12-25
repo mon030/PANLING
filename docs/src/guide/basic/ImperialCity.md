@@ -13,7 +13,7 @@ next: ./economy
 
 ## 出城前先确认主线
 
-第一次来皇城，先核对[从本族带来的剧情书](./supplies.md#前往皇城)。对照下表找到本族的下一位 NPC，再去南门买食物。**妖族先走西门，神族先完成法海的任务**，别直接跟着队友去龙须镇。
+初到皇城，核对[从本族带来的剧情书](./supplies.md#前往皇城)，按下表找本族的下一位 NPC，再到南门买食物。前往龙须镇前，**妖族先走西门，神族先完成法海的任务**。
 
 | 种族 | 接下来找谁 | 何时去东方 |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ next: ./economy
 
 ### 神族回昆仑前 {#shen}
 
-把《神族长老的委托》交给人皇，带着《人皇的顾虑》去<McMapLink loc-id="ImperialCity:护国殿">护国殿</McMapLink>找<McGuideLink npc="middle/mainx">护国法师-法海</McGuideLink>。先换《圣山的异常状况》，再把这本书交还给法海，换到[《封闭的圣山？》](/stories/shen/main/07.md)再走。
+把《神族长老的委托》交给人皇，带《人皇的顾虑》到<McMapLink loc-id="ImperialCity:护国殿">护国殿</McMapLink>找<McGuideLink npc="middle/mainx">护国法师-法海</McGuideLink>。换得《圣山的异常状况》后，将书交还法海，换取[《封闭的圣山？》](/stories/shen/main/07.md)。
 
 回昆仑找<McGuideLink npc="shen/shenmain2">神族长老</McGuideLink>换《无法控制的圣兽们》。神族在龙须镇没有必接的主线，可以先在镇外打材料，再去[青龙祭坛](./east.md)。
 
@@ -41,7 +41,7 @@ next: ./economy
 
 ![收购市集](https://s21.ax1x.com/2024/12/23/pAXrAqU.png)
 
-- <McGuideLink npc="middle/tong16">杂物收购员</McGuideLink>、<McGuideLink npc="middle/tong15">矿物收购员</McGuideLink>、<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>。可在此回收通过战斗&钓鱼获得的物品
+- <McGuideLink npc="middle/tong16">杂物收购员</McGuideLink>、<McGuideLink npc="middle/tong15">矿物收购员</McGuideLink>、<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>收购打怪和钓鱼所得的物品。
 
   :::tip
 
@@ -59,7 +59,7 @@ next: ./economy
 
 找<McGuideLink npc="middle/food1">海鲜摊贩</McGuideLink>，6 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>可以买 15 条<McGuideLink item="/items/food/cooked_cod.html">烤鱼</McGuideLink>。
 
-第一张银票可以换开买补给，也可以留给<McGuideLink item="/equipments/armor/arrowpack.html">箭袋</McGuideLink>或<McGuideLink item="/equipments/armor/shield.html">旧盾</McGuideLink>。<McGuideLink item="/items/function/feather/feather1.html">新芽之羽</McGuideLink>和<McGuideLink item="/items/function/feather/feather2.html">轻盈之羽</McGuideLink>在大陆的常驻移速加成相同，先看[各职业的开荒预算](./economy.md)再决定。
+第一张银票可换成零钱购买补给，也可留作兑换<McGuideLink item="/equipments/armor/arrowpack.html">箭袋</McGuideLink>或<McGuideLink item="/equipments/armor/shield.html">旧盾</McGuideLink>。<McGuideLink item="/items/function/feather/feather1.html">新芽之羽</McGuideLink>和<McGuideLink item="/items/function/feather/feather2.html">轻盈之羽</McGuideLink>在大陆的常驻移速加成相同。开销见[各职业的开荒预算](./economy.md)。
 
 :::
 

@@ -10,11 +10,11 @@ category:
   - 游戏指南
 ---
 
-武器每强化一锻，就多一条随机特性，品阶不变。防具换品阶或五行属性，见[防具升阶与重锻](#armor)。更换已有的武器词条，见[装备洗炼](./refining.md)。
+武器每强化一锻，随机增加一条特性，品阶不变。已有的武器词条可通过[装备洗炼](./refining.md)更换。防具的品阶和五行属性可通过[防具升阶与重锻](#armor)调整。
 
 ## 武器强化流程 {#第一次强化武器}
 
-战士的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑［破军］</McGuideLink>从零锻升到一锻，要用赤铜剑雏形和精炼土元素。带上原剑，到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>兑换材料。
+战士的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑［破军］</McGuideLink>从零锻升至一锻需消耗赤铜剑雏形和精炼土元素。携带原剑前往<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>兑换材料。
 
 1. 在<McGuideLink npc="middle/tong10">武器锻造师</McGuideLink>处用 1 个<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink>和 20 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>换 1 个<McGuideLink item="/items/common/wcorep/wcorep300.html">赤铜剑雏形</McGuideLink>。同阶的<McGuideLink item="/items/common/wcorep/wcorep301.html">战锤雏形</McGuideLink>不能用来强化赤铜剑。
 2. 在<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>处用 20 个普通<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>换 4 个<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>。材料齐全后前往锻造室。
@@ -29,13 +29,13 @@ category:
   note="再用相同的雏形和元素强化一次，就能升到二锻。"
 />
 
-::: warning 别漏放原武器
-左上「元素」放强化材料，左中「核心」放 1 个同款雏形，**左下「部位材料」放原武器**。左下格留空会消耗雏形和元素，锻造出一把新武器。
+::: warning 材料放置与消耗
+左上「元素」格放入指定数量的强化材料，左中「核心」格放入 1 个同款雏形，**左下「部位材料」格放入原武器**。左下格留空时，锻造台会消耗雏形和元素，制成一把新武器。
 :::
 
 ## 每锻用料与强化上限 {#每一锻要准备多少材料}
 
-每锻消耗 **1 个与原武器品阶、职业、分支都相同的雏形**。二至五阶另需[精炼元素](./element-refining.md#refined)，六阶另需<McGuideLink item="/items/common/instance/instance5_collection.html">圣兽徽记</McGuideLink>。表中数量为每锻用量，锻数为该武器的上限。
+每锻消耗 1 个雏形，**品阶、职业和分支须与原武器一致**。二至五阶另需[精炼元素](./element-refining.md#refined)，六阶另需<McGuideLink item="/items/common/instance/instance5_collection.html">圣兽徽记</McGuideLink>。表中数量为每锻用量，锻数为该武器的上限。
 
 | 武器品阶 | 战士 | 弓箭手 | 炼丹师 |
 | --- | --- | --- | --- |
@@ -68,7 +68,7 @@ category:
 
 战士的「力击」使近战额外造成 1.5 点伤害，弓箭手的「张弓」提高 1 点最终箭矢强度，炼丹师的「回流」增加 5% 阵法冷却缩减。
 
-按下按钮后没有成品，先看右侧成品格是否已清空、武器是否已满锻，再核对雏形分支和元素的种类、数量。满锻后仍可[洗炼指定词条](./refining.md)或[附灵](./enchanting.md)。
+未生成成品时，检查右侧成品格是否已清空、武器是否已满锻，并核对雏形分支、元素种类和数量。满锻后仍可[洗炼指定词条](./refining.md)或[附灵](./enchanting.md)。
 
 ## 防具升阶与重锻 {#armor}
 

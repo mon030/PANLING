@@ -13,8 +13,8 @@ next: ../advanced/instances/instance5
 **第一次打圣山**，先在[蓬莱岛](./penglai.md#岛上主线)完成本族交易。大陆去蓬莱的船和巨蛋入场机关都会检查四项祝福，蓬莱北岸的小船去程不检查。结算主线时还要检查之前的剧情进度。
 
 - 首通建议 40 级、[五阶武器和防具](../advanced/gear.md)。缺<McGuideLink item="/items/common/forge/wcore5.html">灵玉简</McGuideLink>或<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink>，可先打[镇妖塔正塔](../advanced/leveling.md#fifth)。普通副本的通关顺序不影响圣山入场。
-- 每人带<McGuideLink item="/items/function/potion/td3.html">高级痊愈丹</McGuideLink>和<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。预留 3 次复活要 7 枚重生石，5 次要 31 枚。单人挑战时要自己处理同时开启的阵法，组队首通建议至少 4 人，分两组破阵。
-- 想接真盘古的队伍至少需要 5 人，五个种族都要有已完成[本族隐藏任务](../advanced/truth.md)的代表。第一次通关的玩家可以先走普通结局。
+- 每人携带<McGuideLink item="/items/function/potion/td3.html">高级痊愈丹</McGuideLink>和<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。复活 3 次共需 7 枚重生石，5 次共需 31 枚。单人需独自处理同时开启的阵法，组队首通推荐至少 4 人，分两组破阵。
+- 接续真盘古剧情至少需要 5 人，五族各有一名完成[本族隐藏任务](../advanced/truth.md)的代表。首次通关也可先走普通结局。
 
 ## 从蓬莱岛出发
 

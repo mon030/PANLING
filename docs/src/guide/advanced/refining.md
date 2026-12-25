@@ -27,9 +27,9 @@ category:
 | 四阶 | <McGuideLink item="/items/common/refine/refine_stone3.html">词条洗炼石·三</McGuideLink> | 第 3 条 |
 | 五阶 | <McGuideLink item="/items/common/refine/refine_stone4.html">词条洗炼石·四</McGuideLink> | 第 4 条 |
 
-每把武器可熔出 1 枚洗炼石，每多一锻再多 1 枚。未强化的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>熔出 1 枚「二」，二锻赤铜剑熔出 3 枚「二」。初始三阶炼丹炉不能熔铸，六阶武器也没有对应的熔铸产物。
+熔铸所得的洗炼石数量为武器锻数加 1。未强化的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>熔出 1 枚「二」，二锻赤铜剑熔出 3 枚「二」。初始三阶炼丹炉不能熔铸，六阶武器也没有对应的熔铸产物。
 
-五阶武器最多三锻，熔出的「四」用于洗炼四锻六阶武器的第四条特性。
+五阶武器最多只能强化到三锻。熔铸五阶武器所得的「四」可用于洗炼六阶武器的第四条特性，前提是该武器已达四锻。
 
 ## 武器词条洗炼 {#weapon}
 

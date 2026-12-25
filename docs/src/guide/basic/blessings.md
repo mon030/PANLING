@@ -10,7 +10,7 @@ next: ./south
 
 通过[青龙试炼](./dragontest.md#完成试炼)后，可以按 **[朱雀](./birdtest.md) → [玄武](./turtletest.md) → [白虎](./tigertest.md) → [蓬莱](./penglai.md)** 的顺序走。三座祭坛的先后可以调整。搭船去蓬莱时，每个人都要集齐四圣兽的祝福。
 
-还穿着二阶装备时，可以先去[山神庙或镇妖塔](../advanced/leveling.md#third)收集三阶材料。换装前记得留出下方两地任务要用的普通元素。
+穿二阶装备时，可在[山神庙或镇妖塔](../advanced/leveling.md#third)收集三阶材料。精炼前先留出焱砂大漠和玄水湖泊任务所需的普通元素。
 
 ## 四方祭坛
 

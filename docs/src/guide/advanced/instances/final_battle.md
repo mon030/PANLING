@@ -36,7 +36,7 @@ category:
 
 ![战备营入口，左侧白色立柱上有重听计划的按钮，右侧是补给区](https://i.111666.best/image/uPkovKWUUTjl9O7isugTE6.jpeg)
 
-::: details 重听计划的按钮和出发的踏板在哪里？
+::: details 重听计划的按钮与出发踏板位置
 
 ![战备营白色立柱的两面各有一块告示牌和一枚石按钮](https://i.111666.best/image/Om9BuWl8YR1CUwJ0aCYGSy.jpeg)
 
@@ -69,9 +69,9 @@ category:
 
 ![从战备营往云台看，白色平台边缘有一块红色方块](https://i.111666.best/image/x6nM0dLEJKX97dsUkGjG1P.jpeg)
 
-::: details 看图搭金阵，核心和增幅块该放哪一格？
+::: details 金阵核心与增幅块的摆放位置
 
-**先看脚下。** 沿白色光柱找到与地面齐平的方格。透明玻璃很难看清，瞄准方格的上表面放下金阵核心。
+沿白色光柱找到与地面齐平的方格。透明玻璃不易辨认，瞄准方格的**上表面**放置金阵核心。
 
 ![金阵未放核心时的白色光柱，底部带方框的一格是放置面](https://i.111666.best/image/PGQEzn1Rse0I3Kz8xwwmoN.jpeg)
 
@@ -119,7 +119,7 @@ category:
 
 ![金阵起点，左侧手持金锄的混沌之灵正向右侧的紫发死士靠近](https://i.111666.best/image/Spqc3UhD8T5VrvAMCyAMsY.jpeg)
 
-::: details 怎么认出死士？为什么挨打后还是满心？
+::: details 死士的外观与生命值显示
 
 ![金阵起点的死士，紫发、绿领、双手交叠](https://i.111666.best/image/JI3VtwelZGuB5JW7WL8n1K.jpeg)
 

@@ -28,7 +28,7 @@ category:
 
 进府后可以顺路找<McGuideLink npc="penglai/tong1a">太上老君</McGuideLink>，用<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>换取[《关于特殊药引与究极丹药》](/stories/other/elixirs.md#te28)。另用 5 条生鲑鱼可换[《究极丹药药方》](/stories/other/elixirs.md#te29)。
 
-进门用生鲑鱼，还要换《究极丹药药方》和《秘术-元素炼化大法》时，共需 **11 条生鲑鱼**。其中 5 条留到试炼后换秘术。找药童兑换浓缩元素结晶的鱼另算。
+若入场、兑换《究极丹药药方》和《秘术-元素炼化大法》都使用生鲑鱼，共需 **11 条生鲑鱼**，其中 5 条用于试炼后兑换秘术。向药童兑换浓缩元素结晶所需的鱼另计。
 
 ## 进入试炼之池
 

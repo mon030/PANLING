@@ -14,7 +14,7 @@ import OpCommand from "./OpCommand.vue"
 
 本页整理自梦回盘灵 **Minecraft Java 版 1.20.1** 数据包（`pld` 命名空间，版本 `1.1.0`），收录数据包中全部 **15** 项 `trigger` 类型计分板（触发器）。所有触发器均同时收录于[计分板总览](./scoreboard.md)。
 
-::: info 什么是 trigger 触发器？
+::: info trigger 触发器的作用
 在 Minecraft 中，`trigger` 是一种允许**非 OP 玩家**通过 `/trigger <触发器ID> set <值>`（或点击成书、聊天栏按钮）主动修改自身分数的计分板准则。数据包先通过 `scoreboard players enable` 开放权限，再在循环函数中检测对应数值、执行功能并重置触发器。
 
 若管理员需要在未满足前置启用条件时手动测试，可先执行 `/scoreboard players enable @s <触发器ID>`，再执行 `/trigger` 指令。

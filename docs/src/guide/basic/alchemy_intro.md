@@ -20,7 +20,7 @@ next: ./alchemy_guide
 ## 材料来源 {#一、去哪里找材料}
 
 - <McGuideLink item="/items/common/yy/yy1.html">初级药引</McGuideLink>有几率从龙鳞之森的骷髅身上掉落。也可带上<McGuideLink item="/items/common/medicinal_liquor.html">神秘的药酒</McGuideLink>，到皇城收购市集找<McGuideLink npc="middle/tong14">古董收购员</McGuideLink>，用 2 份药酒换 1 份初级药引。
-- <McGuideLink item="/items/common/element/normal/wood.html">普通木元素</McGuideLink>可在[龙须镇附近](./longxutown.md)打僵尸、骷髅或蜘蛛获得。炼丹用的木元素要单独留出，别拿去精炼。
+- <McGuideLink item="/items/common/element/normal/wood.html">普通木元素</McGuideLink>可在[龙须镇附近](./longxutown.md)打僵尸、骷髅或蜘蛛获得。炼丹只用普通木元素，精炼前需预留相应用量。
 
 ## 炼丹炉摆法 {#二、五个格子怎么放}
 
@@ -28,19 +28,19 @@ next: ./alchemy_guide
 
 <McAlchemyRecipe recipe-id="fd11" />
 
-药引后面的元素按**金 → 木 → 水 → 火 → 土**排列，配方没用到的属性直接跳过，**中间不留空格**。炼制<McGuideLink item="/items/function/potion/yd1.html">万灵丹-速</McGuideLink>只用金和水，前三格依次放初级药引 × 1、金 × 5、水 × 5。
+药引后面的元素按**金 → 木 → 水 → 火 → 土**排列，跳过配方中未使用的属性，**中间不留空格**。炼制<McGuideLink item="/items/function/potion/yd1.html">万灵丹-速</McGuideLink>只用金和水，前三格依次放初级药引 × 1、金 × 5、水 × 5。
 
 ## 开炉与取药 {#三、按下按钮后怎么判断成功}
 
 关闭容器界面，按炉前的「开始炼丹」按钮。看到「炼丹完成！」后，重新开炉取药。材料仍在原位时，按下面几项检查。
 
-1. 药引品阶与元素用量要匹配。5 个木元素够配初级药引，配中级药引则不够。
+1. 核对药引品阶和元素用量。5 个木元素可搭配初级药引，使用中级药引时，5 个木元素不足以炼出成品。
 2. 每次只放一炉的量，整组 64 个木元素要按配方拆分。
 3. 只用普通元素，同种元素放在一格，取走上一炉的成品。配方不匹配时材料不会消耗，可以取出重放。
 
 ## 丹药品阶与双倍配方 {#四、升级和双倍怎么选}
 
-每炉只放 1 份药引。用 10 个木元素配初级药引可炼一炉双倍的初级药，配<McGuideLink item="/items/common/yy/yy2.html">中级药引</McGuideLink>则炼出一炉普通用量的中级药。
+每炉只放 1 份药引。炼制逢木回春露时，10 个木元素搭配初级药引可按双倍配方炼制，搭配<McGuideLink item="/items/common/yy/yy2.html">中级药引</McGuideLink>则按普通配方炼制。
 
 | 逢木回春露 | 普通配方 | 双倍配方 |
 | --- | --- | --- |

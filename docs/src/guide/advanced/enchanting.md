@@ -10,11 +10,11 @@ category:
   - 游戏指南
 ---
 
-武器和防具的附灵效果由附灵石决定。战士给<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>附上「利刃」，能提高基础近战伤害。附灵与[强化](./enhancement.md)可以共存，强化词条仍可单独[洗炼](./refining.md)。
+武器和防具的附灵效果由附灵石决定。战士为<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>附上「利刃」后，基础近战伤害提高。附灵与[强化](./enhancement.md)可以共存，强化词条仍可单独[洗炼](./refining.md)。
 
 ## 附灵等级上限 {#先看装备能用几级石头}
 
-装备说明的「附灵」一栏标明了等级上限。武器用武器附灵石，防具用防具附灵石。下表适用于常规职业武器和五行套装，特殊装备以各自的说明为准。
+装备说明的「附灵」一栏标明了等级上限。武器和防具须使用对应类型的附灵石。下表适用于常规职业武器和五行套装，特殊装备以各自的说明为准。
 
 | 装备 | 可用附灵石 |
 | --- | --- |
@@ -23,7 +23,7 @@ category:
 | 四阶武器和防具 | 壹、贰 |
 | 五、六阶武器和防具 | 壹、贰、叁 |
 
-附灵无需逐级提升。五阶弓可以直接附「强弓·叁」，不用先附壹级和贰级。时装头饰在<McMapLink loc-id="ImperialCity:忠烈祠">忠烈祠</McMapLink>进行<McGuideLink item="/equipments/armor/fashion/honor_head_prefixes.html">时装附灵</McGuideLink>。
+装备可直接使用等级上限以内的任意一级附灵石。五阶弓可直接附上「强弓·叁」，无需先附壹级和贰级。时装头饰在<McMapLink loc-id="ImperialCity:忠烈祠">忠烈祠</McMapLink>进行<McGuideLink item="/equipments/armor/fashion/honor_head_prefixes.html">时装附灵</McGuideLink>。
 
 ## 附灵石效果 {#附灵石怎么选}
 
@@ -49,7 +49,7 @@ category:
 
 ## 附灵石来源与兑换 {#获取碎片与兑换附灵石}
 
-野外打怪、开启副本铜宝箱或银宝箱都能获得<McGuideLink item="/items/common/enchant_stone/enchant_stonepart.html">附灵石碎片</McGuideLink>。五大副本的旅行收藏家也收对应的副本信物，1 个信物换 8 枚碎片。兑换[七星洗炼石](./refining.md#stars)还需按部位另留 16 个信物。
+击杀野外怪物、开启副本铜宝箱或银宝箱均有机会获得<McGuideLink item="/items/common/enchant_stone/enchant_stonepart.html">附灵石碎片</McGuideLink>。在五大副本的旅行收藏家处，每个对应的副本信物可兑换 8 枚碎片。兑换[七星洗炼石](./refining.md#stars)还需按部位另留 16 个信物。
 
 | 等阶 | 每枚所需碎片 | 兑换地点 |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ category:
 | 皇城<McGuideLink npc="middle/tong20">竹简管理员</McGuideLink> | 1 份 | 1 枚 |
 | 叶灵谷竹简管理员 | 2 份 | 3 枚 |
 
-副本金宝箱也能开出叁级附灵石。下表区分开出任意一种和指定一种的概率，详见[副本金宝箱的附灵石掉落表](../../loots/chests.md#loot-chests_goldchests_enchant_stone)。
+副本金宝箱也能开出叁级附灵石。下表分别列出获得任意一种和指定一种叁级附灵石的概率，详见[副本金宝箱的附灵石掉落表](../../loots/chests.md#loot-chests_goldchests_enchant_stone)。
 
 | 金宝箱所在副本 | 任意叁级附灵石 | 指定一种叁级附灵石 |
 | --- | --- | --- |
@@ -73,10 +73,10 @@ category:
 
 ## 附灵步骤 {#在锻造台上附灵}
 
-给三阶赤铜剑附「利刃·壹」，用 4 枚碎片找太一兑换附灵石，再到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>的锻造室操作。
+为三阶赤铜剑附上「利刃·壹」时，先在太一处用 4 枚碎片兑换附灵石，再前往<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>的锻造室操作。
 
 1. 打开装备锻造台，清空右侧成品格。
-2. 左上「元素」放 **1 枚附灵石**，左中「核心」放装备，左下「部位材料」留空。
+2. 左上「元素」格放入 **1 枚附灵石**，左中「核心」格放入装备，左下「部位材料」格留空。
 3. 按下按钮，从右侧取回装备，查看物品说明中的「附灵」一栏。
 
 <McForgeRecipe
@@ -87,9 +87,11 @@ category:
   note="基础近战伤害增加 1.5。给防具附灵时，改用防具附灵石和对应防具。"
 />
 
-::: warning 新附灵会覆盖旧附灵
-每件装备只能保留一种附灵。已用的附灵石无法取下，覆盖时也不会退还。替换高阶附灵前，核对新石的效果和等级。
+::: warning 附灵覆盖规则
+每件装备只能保留一种附灵。再次附灵会覆盖原有效果，已使用的附灵石无法取下，也不会退还。替换高阶附灵前，核对新附灵石的效果和等级。
 :::
+
+未生成成品时，检查附灵石是否误放入「核心」格、附灵石类型是否与装备匹配，以及附灵等级是否超过装备上限。游戏内说明见[太一的《附灵系统介绍》](../../stories/other/smithing.md#tong18)。
 
 ## 附灵石回收 {#敲碎多余的附灵石}
 
@@ -101,4 +103,4 @@ category:
 | 贰 | 4 枚 |
 | 叁 | 16 枚 |
 
-附灵没有出成品时，检查附灵石是否误放进「核心」格、武器石与防具石是否用反、附灵石等级是否超过装备上限。游戏内说明见[太一的《附灵系统介绍》](../../stories/other/smithing.md#tong18)。
+敲碎 1 枚叁级附灵石返还的碎片正好可兑换 1 枚贰级附灵石。
