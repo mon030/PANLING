@@ -23,13 +23,62 @@ next: ./blessings
 
 ## 开始试炼
 
-从[青龙祭坛](./east.md)传送到<McMapLink loc-id="east:青龙祭坛/青龙神庙">青龙神庙</McMapLink>，完成本族对话后，上二楼找<McMapLink loc-id="east:青龙祭坛/青龙神庙" name="雕像" coords="1697 118 713">雕像</McMapLink>。多人同行时，轮流靠近入口。
+到[青龙祭坛](./east.md#青龙祭坛)后，从祭坛中央向东走，踩踏板传送到<McMapLink loc-id="east:青龙祭坛/青龙神庙">青龙神庙</McMapLink>。完成本族对话后，向北穿过庭院，走右侧的台阶，沿红柱往东进侧殿。
 
-**一人选错，同一房间的所有人都会回到起点。** 组队时先商量答案，再由一人操作。题号从第 7 题直接跳到第 9 题，共 19 道题。第 16 题先读题干，原版和新版问的是两件事。
+认准地上的蓝色花纹。从木栏杆右端上楼，沿楼梯向左绕回二楼大殿。
+
+<McGuideRoute>
+<svg viewBox="0 0 960 540" role="img" aria-label="青龙神庙东侧殿，从木栏右端沿阶梯向左上楼" style="display:block;width:100%;height:auto">
+  <image href="https://i.111666.best/image/97UvGrlKKRg6Vh4bfZMeaJ.jpeg" width="960" height="540"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M590 432 L496 355 L457 312 L207 164 M249 162 L207 164 L225 201" stroke="#101722" stroke-width="16"/>
+    <path d="M590 432 L496 355 L457 312 L207 164 M249 162 L207 164 L225 201" stroke="#55edff" stroke-width="7"/>
+    <circle data-route-start="" cx="590" cy="432" r="10" fill="#55edff" stroke="#101722" stroke-width="5"/>
+  </g>
+  <g fill="#fff" stroke="#101722" stroke-width="8" paint-order="stroke" font-size="35" font-weight="bold">
+    <text x="522" y="326">上楼</text>
+    <text x="70" y="127">往二楼</text>
+  </g>
+</svg>
+</McGuideRoute>
+
+在二楼面向北，走上两块告示牌之间的木阶，进<McMapLink loc-id="east:青龙祭坛/青龙神庙" name="青龙雕像入口" coords="1697 117 713">龙口</McMapLink>踩踏板。传送后向北上楼，向左折返，绕过说明牌，踩「开始试炼」下方的踏板。
+
+::: details 二楼的青龙雕像
+
+![雕像两旁有石柱，中间的木阶通向龙口](https://i.111666.best/image/rwFBui5rC3wpC87DEn5J9u.jpeg)
+
+:::
+
+## 选择答案
+
+先读红灯笼下的题牌，再看对面四扇门上方的选项。第一题选「3种」，从题牌右边绕过去，踩右数第二扇门前的红圈，沿这条通道走到底。
+
+<McGuideRoute>
+<svg viewBox="0 0 960 540" role="img" aria-label="第一题选三种，绕过中央题牌，走右数第二扇门" style="display:block;width:100%;height:auto">
+  <image href="https://i.111666.best/image/0K9lFhJS1xF0quSBcJjKVP.jpeg" width="960" height="540"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M628 486 L581 366 L564 320 M550 349 L564 320 L593 337" stroke="#101722" stroke-width="16"/>
+    <path d="M628 486 L581 366 L564 320 M550 349 L564 320 L593 337" stroke="#55edff" stroke-width="7"/>
+    <circle data-route-start="" cx="628" cy="486" r="10" fill="#55edff" stroke="#101722" stroke-width="5"/>
+  </g>
+  <g fill="#fff" stroke="#101722" stroke-width="8" paint-order="stroke" font-size="35" font-weight="bold">
+    <text x="602" y="389">第一题选「3种」</text>
+  </g>
+</svg>
+</McGuideRoute>
+
+**答对只传送一人，答错会把附近的队友一起送回起点。** 商量好答案后，每个人依次走同一扇门，等前一个人传走再踩。被送回起点后，重新踩「开始试炼」从第一题答起。
+
+题号从第 7 题直接跳到第 9 题，共 19 道题。第 16 题先读题干，原版和新版问的是两件事。全部选项见[答案速查](#答案速查)。
 
 ## 完成试炼
 
-全部答完后会收到「你获得了青龙的祝福」的提示，并回到神庙。此时可以回报任务。
+第 20 题答对后会到露天庭院。**向南上木阶，走进龙口，踩里面的踏板**，收到青龙祝福提示后才会传回神庙二楼。
+
+![答完最后一题，沿蓝白地面中央的木阶进龙口领取祝福](https://i.111666.best/image/h6xtnWBnQNJXDTAKyLt7SO.jpeg)
+
+从侧殿下楼，向南穿过庭院，踩神庙出口的踏板离开，再按种族回报任务。
 
 | 种族 | 后续剧情 |
 | --- | --- |

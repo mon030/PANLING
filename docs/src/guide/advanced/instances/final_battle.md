@@ -32,9 +32,19 @@ category:
 
 ## 战备营与补给 {#camp}
 
-进入<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地">战备基地</McMapLink>后，按下<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地" name="入口附近的按钮" coords="-342 207 -1440">入口附近的按钮</McMapLink>，可以重听战备营计划。先换好回音玉、丹药和干粮，再去领布阵用的方块。
+进入<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地">战备基地</McMapLink>后，找落点旁的白色立柱。柱子<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地" name="北面按钮" coords="-342 208 -1441">北面</McMapLink>和<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地" name="东面按钮" coords="-341 208 -1440">东面</McMapLink>各有一块告示牌，按任意一块牌子下方的石按钮都能重听计划。先换好回音玉、丹药和干粮，再去领布阵用的方块。
 
 ![战备营入口，左侧白色立柱上有重听计划的按钮，右侧是补给区](https://i.111666.best/image/uPkovKWUUTjl9O7isugTE6.jpeg)
+
+::: details 重听计划的按钮和出发的踏板在哪里？
+
+![战备营白色立柱的两面各有一块告示牌和一枚石按钮](https://i.111666.best/image/Om9BuWl8YR1CUwJ0aCYGSy.jpeg)
+
+按键只会重听计划。要进场，从补给区往西北走下白色台阶，找尽头地面上的**红色圆环**。
+
+![面朝盘古站在云台边缘，雪地中央的红色圆环就是出发踏板](https://i.111666.best/image/CHc6bk67illLudLe8ALs23.jpeg)
+
+:::
 
 | NPC | 兑换内容 |
 | --- | --- |
@@ -52,12 +62,32 @@ category:
 
 每阵的核心和增幅块合计要 **11 枚 NPC 对话泡泡**，回音玉另算。可让一人换核心，其他人分摊 10 个增幅块。泡泡不足时用[菜单书补领](../../basic/recovery.md#proof)，每次重置为 3 枚，先用完手里的再领。
 
-1. 每阵准备 **1 枚对应属性的核心和 10 个增幅块**。队伍在<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地" name="战备营出发云台" coords="-361 199 -1462">云台</McMapLink>附近集合，触发机关后，5 格内的玩家会一起传送到战场。
+1. 每阵准备 **1 枚对应属性的核心和 10 个增幅块**。到战备营西北侧的<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地" name="战备营出发云台" coords="-361 199 -1462">云台</McMapLink>集合。等队友靠拢后再踩石质压力板，5 格内的玩家会一起传送到战场。
 2. 找到信标光柱，把核心放在信标上方的透明玻璃上。下表悬停可查看每处落点与核心所在位置。
 3. 看到「阵法核心已放置！可以开始搭建基础阵法。」后，从核心正上方开始，逐层往上叠增幅块。站在钻石块上无法正常起跳，可以从侧面接着放。看进度条确认数量，放满 10 个后等约 5 秒，全队会回到战备营。
 4. 在云台重新集合，等负责清怪的人到齐再触发机关。这次进场就会开始[护送死士](#escort)。
 
 ![从战备营往云台看，白色平台边缘有一块红色方块](https://i.111666.best/image/x6nM0dLEJKX97dsUkGjG1P.jpeg)
+
+::: details 看图搭金阵，核心和增幅块该放哪一格？
+
+**先看脚下。** 沿白色光柱找到与地面齐平的方格。透明玻璃很难看清，瞄准方格的上表面放下金阵核心。
+
+![金阵未放核心时的白色光柱，底部带方框的一格是放置面](https://i.111666.best/image/PGQEzn1Rse0I3Kz8xwwmoN.jpeg)
+
+**再看颜色。** 第一格黄色玻璃是核心。等放置成功的提示出现，再把增幅块放在它的顶面。
+
+![金阵核心放在地面玻璃正上方，光柱由白转黄](https://i.111666.best/image/HuTHrCb5T90DxroTsSFW4y.jpeg)
+
+**继续向上叠。** 下图最底下一格是核心，上面三格是已经转色的增幅块，还差七块。队友分批送来时，以进度条为准。
+
+![同一列的三块增幅块已变为和核心同色的黄色玻璃](https://i.111666.best/image/sQhjKVDzlenwE5ii6e87Y2.jpeg)
+
+**看到红柱石亭就停手。** 这是布阵完成的样子。等传送回营，再次集合进场护送死士。
+
+![金阵布好后的红柱石亭，屋顶升起白色光柱](https://i.111666.best/image/ePBezZZQgMl36zxLXojt5L.jpeg)
+
+:::
 
 | 阵法 | 玩家落点 | 核心位置 |
 | --- | --- | --- |
@@ -87,6 +117,16 @@ category:
 
 留人跟在死士身边，优先清掉靠近他的混沌之灵。其余人沿路线提前清怪。护送途中还会在死士周围刷出新的混沌之灵，前面清过的路也要回头看。
 
+![金阵起点，左侧手持金锄的混沌之灵正向右侧的紫发死士靠近](https://i.111666.best/image/Spqc3UhD8T5VrvAMCyAMsY.jpeg)
+
+::: details 怎么认出死士？为什么挨打后还是满心？
+
+![金阵起点的死士，紫发、绿领、双手交叠](https://i.111666.best/image/JI3VtwelZGuB5JW7WL8n1K.jpeg)
+
+正常游玩时，死士头顶有一排红心。按 F1 隐藏界面也会隐藏红心。**每颗心代表 20 点生命的区间**，剩 181～200 点都显示十颗心。实测一只混沌之灵贴身时，结算一次从 200 降到 195，红心数量没变。看见怪物靠近就拦截，别等掉心。
+
+:::
+
 实景图按死士的移动点标线，白色圆点是起点，方块是终点或换层处。线条只表示死士的行进方向，玩家遇到高差时要另找落脚点。
 
 **金、水、火三阵**从同一处出发。下图上北下南，金阵沿黄线往南走，水阵和火阵沿紫线往西，到紫色方块附近转入[下层](#lower)。
@@ -102,7 +142,7 @@ category:
   <rect x="537" y="431" width="20" height="20" fill="#ffca28" stroke="#18222a" stroke-width="4"/>
   <path transform="translate(431 188) rotate(126)" d="M13 0L-9 -10V10Z" fill="#e393ff" stroke="#18222a" stroke-width="3"/>
   <rect x="310" y="382" width="20" height="20" fill="#e393ff" stroke="#18222a" stroke-width="4"/>
-  <circle cx="615" cy="87" r="10" fill="white" stroke="#18222a" stroke-width="4"/>
+  <circle data-route-start="" cx="615" cy="87" r="10" fill="white" stroke="#18222a" stroke-width="4"/>
 </svg>
 </McGuideRoute>
 
@@ -117,7 +157,7 @@ category:
   <polyline points="752,130 729,122 713,114 693,133 685,148 682,153 675,177 663,194 647,202 629,196 618,204 611,219 601,227 580,234 571,235 550,221 544,220 523,227 516,234 495,241 487,255 473,263 451,263 444,270 437,284 430,299 424,298 418,304 410,312 396,319 394,327 373,327 364,328 356,343 346,344 331,359 320,369 297,377 285,379 262,387 247,402 241,413 225,421 209,429" stroke="#4bffb0" stroke-width="6" fill="none" stroke-linejoin="round"/>
   <path transform="translate(451 263) rotate(166)" d="M13 0L-9 -10V10Z" fill="#4bffb0" stroke="#18222a" stroke-width="3"/>
   <rect x="199" y="419" width="20" height="20" fill="#4bffb0" stroke="#18222a" stroke-width="4"/>
-  <circle cx="752" cy="130" r="10" fill="white" stroke="#18222a" stroke-width="4"/>
+  <circle data-route-start="" cx="752" cy="130" r="10" fill="white" stroke="#18222a" stroke-width="4"/>
 </svg>
 </McGuideRoute>
 
@@ -130,7 +170,7 @@ category:
   <polyline points="319,179 340,179 354,186 359,184 380,177 385,175 393,190 398,196 404,194 419,202 426,200 441,208 448,206 464,206 464,213 480,221 488,237 504,246 513,253 523,253 531,270 540,287 557,296 566,313 577,323 588,324 600,335 604,346 617,348 637,368 642,381 662,411 666,407 676,427 686,456 706,456 702,482" stroke="#ffde7a" stroke-width="6" fill="none" stroke-linejoin="round"/>
   <path transform="translate(513 253) rotate(20)" d="M13 0L-9 -10V10Z" fill="#ffde7a" stroke="#18222a" stroke-width="3"/>
   <rect x="692" y="472" width="20" height="20" fill="#ffde7a" stroke="#18222a" stroke-width="4"/>
-  <circle cx="319" cy="179" r="10" fill="white" stroke="#18222a" stroke-width="4"/>
+  <circle data-route-start="" cx="319" cy="179" r="10" fill="white" stroke="#18222a" stroke-width="4"/>
 </svg>
 </McGuideRoute>
 
@@ -148,13 +188,11 @@ category:
 
 ### 水阵与火阵的下层路线 {#lower}
 
-两阵开场走同一段路。出发约 2 分钟后，死士会快速移向下层。提前派人到下层的绿色平台附近接应。水阵约在 2 分 13.6 秒到达，火阵约在 2 分 20 秒到达。
+两阵开场走同一段路。死士在第 2 分钟到达上层紫色方块处，约 5 秒后向西跃下。**不要照着死士的轨迹直接跳。** 提前分人去下层，守住<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="接应点旁的黏液块" coords="-364 99 -1469">绿色平台</McMapLink>西边。水阵约在 2 分 13.6 秒到达接应点，火阵约在 2 分 20 秒到达。
 
 ![从上方看水阵与火阵的下层地形，画面下方可见三处绿色平台](https://i.111666.best/image/leRzekAyaXaqQ7VQgLEtq0.jpeg)
 
-水阵往西走一小段就到终点。火阵还要继续往北，一直护送到火阵旁。
-
-下图左南右北。两阵从左侧白点出发，水阵走蓝线，火阵沿红线继续往右走。
+下图**上西、右北**。从白点沿紫色短线走过三个共用停靠点，在<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="水火下层分岔点" coords="-368 101 -1470">紫色圆点</McMapLink>分岔。**水阵**跟蓝线继续向西，守到蓝色方块。**火阵**跟红线向右转，沿北侧长路一直护送到红色方块。
 
 <McGuideRoute>
 <svg viewBox="0 0 960 540" role="img" aria-label="水阵与火阵的下层实景，蓝线到水阵，红线向北延伸至火阵" style="display:block;width:100%;height:auto">
@@ -170,11 +208,15 @@ category:
   <path transform="translate(249 261) rotate(-85)" d="M13 0L-9 -10V10Z" fill="#40dafa" stroke="#18222a" stroke-width="3"/>
   <rect x="285" y="242" width="20" height="20" fill="#40dafa" stroke="#18222a" stroke-width="4"/>
   <circle cx="229" cy="337" r="9" fill="#e393ff" stroke="#18222a" stroke-width="4"/>
-  <circle cx="227" cy="360" r="10" fill="white" stroke="#18222a" stroke-width="4"/>
+  <circle data-route-start="" cx="227" cy="360" r="10" fill="white" stroke="#18222a" stroke-width="4"/>
 </svg>
 </McGuideRoute>
 
 ::: details 下层接应点与火阵途经点
+
+![从东往西看下层接应点，黏液块外侧是悬崖，靠台阶的一侧可以站人](https://i.111666.best/image/uIZwqEMrlG2HCFqu0Kv5cH.jpeg)
+
+面向西边的台阶，让绿色黏液块留在身后。先在平地接到死士，跟他上一级台阶，再按本轮阵法选方向。
 
 死士从<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="上层换层点" coords="-330 153 -1481">上层换层点</McMapLink>快速移向<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="下层接应点" coords="-365 100 -1469">下层接应点</McMapLink>。火阵随后依次经过<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵下层南段" coords="-374 102 -1483">南段</McMapLink>、<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵下层中段" coords="-377 104 -1503">中段</McMapLink>和<McMapLink loc-id="Penglai:圣山内部/真盘古战斗" name="火阵下层北段" coords="-375 108 -1523">北段</McMapLink>。
 
@@ -182,7 +224,7 @@ category:
 
 ### 护送失败
 
-出现「死士死亡，护送失败」后，战场内的玩家会被送回战备基地。**已搭好的阵法会保留**。补给后从云台重新进场，死士会满血从本阵起点出发，不用再搬一次核心和增幅块。
+出现「死士死亡，护送失败」后，战场内的玩家会被送回<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地" name="护送失败返回点" coords="-347 206 -1450">战备营补给区</McMapLink>。**已搭好的阵法会保留**。补给后往西北下到云台，等队友到齐再踩压力板。死士会满血从本阵起点出发，不用再搬一次核心和增幅块。
 
 <div class="pl-advanced">
 

@@ -10,7 +10,7 @@ next: ../advanced/instances/instance5
 
 ## 进山前的准备 {#party}
 
-**第一次打圣山**，先在[蓬莱岛](./penglai.md#岛上主线)完成本族交易。登船和圣山传送只查四项祝福，但结算主线还要检查之前的剧情进度。队友能进场，不代表每个人都已经补齐剧情。
+**第一次打圣山**，先在[蓬莱岛](./penglai.md#岛上主线)完成本族交易。大陆去蓬莱的船和巨蛋入场机关都会检查四项祝福，蓬莱北岸的小船去程不检查。结算主线时还要检查之前的剧情进度。
 
 - 首通建议 40 级、[五阶武器和防具](../advanced/gear.md)。缺<McGuideLink item="/items/common/forge/wcore5.html">灵玉简</McGuideLink>或<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink>，可先打[镇妖塔正塔](../advanced/leveling.md#fifth)。普通副本的通关顺序不影响圣山入场。
 - 每人带<McGuideLink item="/items/function/potion/td3.html">高级痊愈丹</McGuideLink>和<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。预留 3 次复活要 7 枚重生石，5 次要 31 枚。单人挑战时要自己处理同时开启的阵法，组队首通建议至少 4 人，分两组破阵。
@@ -18,7 +18,9 @@ next: ../advanced/instances/instance5
 
 ## 从蓬莱岛出发
 
-在[蓬莱岛](./penglai.md#岛上主线)完成本族对话后，到<McMapLink loc-id="Penglai:北边渡口（前往圣山）">北边渡口</McMapLink>搭船。抵达圣山后，往西走到<McMapLink loc-id="Penglai:圣山凉亭">圣山凉亭</McMapLink>。
+从<McMapLink loc-id="Penglai:北边渡口（前往圣山）">北边渡口</McMapLink>的[小木船](./penglai.md#换船去圣山)出发。抵达后面向西，从船头上岸，沿火把旁的石阶上坡，右手边的红柱亭子就是<McMapLink loc-id="Penglai:圣山凉亭">圣山凉亭</McMapLink>。身后的船上踏板通回蓬莱，返程需要集齐四项祝福。
+
+![从圣山船头向西看，石阶右上方是红柱凉亭](https://i.111666.best/image/yZkt0WGyt6uA9ggpoJsvw9.jpeg)
 
 凉亭旁有<McGuideLink npc="penglai/trader_instance5">旅行收藏家-圣山</McGuideLink>和<McGuideLink npc="penglai/trader_legend_forge">神匠-无名</McGuideLink>。
 

@@ -10,7 +10,6 @@ category:
   - 副本通关攻略
 ---
 
-
 ## 进谷准备
 **40 级**可进，哭霸的巢穴最多进 **5 人**。
 
@@ -18,31 +17,33 @@ category:
 
 打算去山神祭坛的玩家，想拿最高档生命恢复可以每人留一份<McGuideLink item="/items/food/xibing.html">囍饼</McGuideLink>或<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink>（5 分钟生命恢复 II）；想拿长效护盾则可以准备<McGuideLink item="/items/food/rabbit_stew.html">兔肉煲</McGuideLink>、<McGuideLink item="/items/food/honey.html">高级贡蜜</McGuideLink>或任意一种<McGuideLink item="/items/food/wine/">酒</McGuideLink>（100 分钟伤害吸收 III）。
 
+到北方的<McMapLink loc-id="north:哭声回荡的山谷/入口">山谷入口</McMapLink>，面向西边的蓝色石墙，踩告示牌下两块压力板中的任意一块。
 
-从<McMapLink loc-id="north:哭声回荡的山谷/入口">山谷入口</McMapLink> 进入回荡着哭声的山谷
+![蓝墙前的山谷入口](https://i.111666.best/image/eRnUkWsqyCmF9IR7CS7qdo.png)
 
-![入口](https://i.111666.best/image/eRnUkWsqyCmF9IR7CS7qdo.png)
+进谷后沿溪流往北走。雪道尽头有一座长着青苔的石门，水道和石路上横排着四块压力板。
 
 ![山谷入口后的雪道](https://i.111666.best/image/dM56vmBmeUTVJrVjQSnpzU.jpeg)
 
-
-
 ## 妖鸟之门与山神祭坛 {#valley}
 
-#### 妖鸟之门
+### 妖鸟之门
 
-沿入口后的雪道往北走到<McMapLink loc-id="north:哭声回荡的山谷/入口" name="雪道尽头传送点" coords="1200 84 1421">雪道尽头</McMapLink>，会被传送到<McMapLink loc-id="north:哭声回荡的山谷/妖鸟之门" name="妖鸟区落点" coords="990 67 1545">妖鸟区</McMapLink>。击杀[金乌妖鸟](/mobs/instance4.md#mob-instance4_ghast1)有 50% 概率掉落<McGuideLink item="/items/function/instance/bird_tear.html">妖鸟之泪</McGuideLink>，每人留一枚。
+踩上<McMapLink loc-id="north:哭声回荡的山谷/入口" name="雪道尽头传送点" coords="1200 86 1421">石门下的压力板</McMapLink>，传送到<McMapLink loc-id="north:哭声回荡的山谷/妖鸟之门" name="妖鸟区落点" coords="990 67 1545">妖鸟区</McMapLink>。
+
+击杀[金乌妖鸟](/mobs/instance4.md#mob-instance4_ghast1)有 50% 概率掉落<McGuideLink item="/items/function/instance/bird_tear.html">妖鸟之泪</McGuideLink>，每人留一枚。
 
 ![击杀金乌妖鸟后有概率掉落妖鸟之泪](https://i.111666.best/image/51YXKav5lK67pVrmM59xqP.png)
 
-到<McMapLink loc-id="north:哭声回荡的山谷/妖鸟之门">妖鸟之门</McMapLink>，把泪投进 <McMapLink loc-id="north:哭声回荡的山谷/妖鸟之门" name="漏斗" coords="991 67 1478">漏斗</McMapLink>。**一次只投一枚**，每次只传送门前 5 格内最近的一人，漏斗里多投的也会被清空。
+继续往北走到<McMapLink loc-id="north:哭声回荡的山谷/妖鸟之门">妖鸟之门</McMapLink>。上两级石阶，把泪投进正中告示牌下的<McMapLink loc-id="north:哭声回荡的山谷/妖鸟之门" name="漏斗" coords="991 68 1478">漏斗</McMapLink>。**一次只投一枚**，每次只传送门前 5 格内最近的一人，漏斗里多投的也会被清空。其他人先退开，等前一人传走再上台。
 
-#### 山神祭坛
+### 山神祭坛
 
-传送到后，可以先往右边(东)去<McMapLink loc-id="north:哭声回荡的山谷/山神祭坛">山神祭坛</McMapLink>。把食物丢进漏斗喂给山神，每人每次进本只有一次投食机会。
+过门后先认准北边，沿雪道向东北走到**第一个岔口**。要去<McMapLink loc-id="north:哭声回荡的山谷/山神祭坛">山神祭坛</McMapLink>就右转向东，再顺着山壁往南拐，走进两道金色矮墙之间，把食物丢进黑墙前的漏斗。赶时间可以跳过祭坛，直接往北。
 
 ![山神祭坛](https://i.111666.best/image/nPC7QXMuQBkKnpfN1MFGso.png)
-山神祭坛可以跳过。多人投食时轮流靠近漏斗，投食后效果就开始计时，别在祭坛旁等太久。
+
+每人每次进谷只能投食一次。祝福给附近还有投食机会、离漏斗最近的人。队友轮流靠近，拿到效果就退开。**别投普通箭或剧毒·鹤顶丹**，这两种会造成伤害。投完沿原路回到第一个岔口。
 
 | 投给山神的食物 | 获得效果 | 持续时间 |
 | --- | --- | --- |
@@ -51,22 +52,6 @@ category:
 | <McGuideLink item="/items/food/food0.html">琼浆鲑鱼</McGuideLink>、<McGuideLink item="/items/food/job2food2.html">秘制·碳烤鲑鱼</McGuideLink>、<McGuideLink item="/items/food/job1food1.html">碳烤兔肉</McGuideLink> | 生命恢复 II | 3 分 20 秒 |
 | <McGuideLink item="/items/food/xibing.html">囍饼</McGuideLink>、<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink> | 生命恢复 II | 5 分钟 |
 | <McGuideLink item="/items/food/rabbit_stew.html">兔肉煲</McGuideLink>、<McGuideLink item="/items/food/honey.html">高级贡蜜</McGuideLink>、<McGuideLink item="/items/food/wine/">四种酒</McGuideLink>（绍兴酒、烧刀子、茅台、二锅头）及其他未列出的普通物品 | 伤害吸收 III | 100 分钟 |
-
-
-#### 路线选择
-
-在山谷入口后的雪道有三条岔路，一条为前往山神祭坛，往左边是跑酷路线，往右边是怪海路线。
-建议选择右边的怪海路线，往前往上冲刺即可。
-
-![路线选择](https://i.111666.best/image/lIae1L3pBU4LYFmBtmJOyH.png)
-
-![跑酷路线](https://i.111666.best/image/cjjyq1EIwYAdSWtuVMqaY1.png)
-
-![怪海路线](https://i.111666.best/image/ftfprV1mipFcSWoj3JY8J7.png)
-
-漏在外面的人不能中途补进。战场清空后重新进场，哭霸恢复到 7 格进度。
-
-
 
 <div class="pl-advanced">
 
@@ -78,11 +63,38 @@ category:
 
 </div>
 
+## 路线选择
+
+从祭坛岔口继续往北，等雪道第二次分开再选路。**第一次来建议走右边的怪海路线**，沿石阶上山就能通过。两条路最后都会到同一座断桥。
+
+![路线选择](https://i.111666.best/image/lIae1L3pBU4LYFmBtmJOyH.png)
+
+### 右路 · 怪海
+
+往右沿东北方向走，踩下三块压力板中的一块。传送后从冰柱之间往北走，沿石阶逐层往上。到高处向左转，朝西北走到一排五块压力板。传出去后沿雪谷向西北走。
+
+![怪海路线](https://i.111666.best/image/ftfprV1mipFcSWoj3JY8J7.png)
+
+### 左路 · 跑酷
+
+往左沿山壁向西绕，在尽头踩单块压力板。传到木桥后先看左下方的大块绿色黏液平台，落地时松开潜行，借反弹靠向左侧岩壁的梯子。爬上去后沿岩壁找下一段跳台。出口在北边，踩过并排的三块压力板，再沿雪道往北走，转向东北。
+
+![跑酷路线](https://i.111666.best/image/cjjyq1EIwYAdSWtuVMqaY1.png)
+
+### 断桥与集合点
+
+两条雪道在<McMapLink loc-id="north:哭声回荡的山谷/哭霸金砖" name="断桥前传送点" coords="1216 65 1216">石墙下的黑色洞口</McMapLink>汇合。踩下洞口的三块压力板之一，落在断桥上。先看清对面木桥后方的火把，那里是上层入口。
+
+桥面中间缺了约十格，普通冲刺跳够不到对岸。落水后游到中央石柱东侧，从贴近水面的石台上岸。沿外圈石阶和红石火把向上绕，遇到断层就回看身后高一级的落脚点。绕回上层木桥后，进火把旁的小门，向右找梯子。爬到中段正前方被石头挡住时，退到侧面那列梯子继续爬，越过石头再换回来。
+
+出梯井后往北，到<McMapLink loc-id="north:哭声回荡的山谷/哭霸金砖">金砖</McMapLink>上等齐队友。**最多 5 人，都要靠近北墙金块上的石按钮，站在它的 5 格内**。由一人按下按钮，漏在外面的人不能中途补进。等场内无人后再开，哭霸恢复到 7 格进度。
+
 ## 妖鸟之王-哭霸
 
-哭霸有 **7 格**进度，每轮 **120 秒**。开场先打空中的[金乌妖鸟的元神](/mobs/instance4.md#mob-instance4_boss_29_ghast)。第二轮起，<McMapLink loc-id="north:哭声回荡的山谷/哭霸金砖" name="远古深海水魂刷新点" coords="944 59 1225">水下北侧</McMapLink>还会刷出远古深海水魂，分一个人下水找它。每过一轮，场外水位上升 2 格。远古深海水魂和元神各有 500 点生命值，别等天上的元神全死了才下潜。
+哭霸有 **7 格**进度，每轮 **120 秒**。进场后面朝北墙的蓝色哭脸，先抬头找空中的三只金色方块。集中火力逐只击杀[金乌妖鸟的元神](/mobs/instance4.md#mob-instance4_boss_29_ghast)。第二轮起，<McMapLink loc-id="north:哭声回荡的山谷/哭霸金砖" name="远古深海水魂刷新点" coords="944 59 1225">水下北侧</McMapLink>还会刷出远古深海水魂，分一个人下水找它。每过一轮，哭霸体内的水位下降，战场水位上升 2 格，能站的地方越来越少。远古深海水魂和元神各有 500 点生命值，别等天上的元神全死了才下潜。
 
-![哭露与元神的战场](https://i.111666.best/image/4Z2thBxYpFD4p6iX1vVW0B.png)
+![哭霸与元神的战场](https://i.111666.best/image/4Z2thBxYpFD4p6iX1vVW0B.png)
+
 | 场上剩余目标 | 结果 |
 | --- | --- |
 | 元神和远古深海水魂都已清光 | 直接过轮，不用等倒计时 |
@@ -107,7 +119,7 @@ category:
 
 ## 通关奖励 {#rewards}
 
-通关后传送到<McMapLink loc-id="north:哭声回荡的山谷/哭霸奖励房">奖励房</McMapLink>。要开[金宝箱](/loots/chests.md#loot-chests_goldchests_instance4)，先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再按按钮领奖离开。
+通关后传送到<McMapLink loc-id="north:哭声回荡的山谷/哭霸奖励房">奖励房</McMapLink>，落地时面朝西。右手边金砖上是[金宝箱](/loots/chests.md#loot-chests_goldchests_instance4)，想开箱就先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>。最后走到左手边金色门框前，**踩压力板领奖离开**。
 
 每次结算可得<McGuideLink item="/items/common/instance/instance4_collection.html">余泪</McGuideLink> 2 枚、<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> 1 枚、<McGuideLink item="/items/common/element/normal/water.html">水元素</McGuideLink> 20 枚。首次领奖解锁「浸透泪水的哭声」，另得<McGuideLink item="/items/common/forge/core_iron_armor_boots.html">化玉血珀·鞋</McGuideLink> 1 枚，资历点增加 15 点，无需开箱。
 

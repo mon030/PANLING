@@ -20,15 +20,45 @@ next: ./north
 
 走<McMapLink loc-id="south:绿洲小镇">绿洲小镇</McMapLink>到<McMapLink loc-id="south:废弃村庄">废弃村庄</McMapLink>这条路，还能在<McMapLink loc-id="south:大石碑">大石碑</McMapLink>旁做[上仙的烦恼](/stories/sidestory/errands.md#texian)。<McGuideLink npc="south/texian">篆元真人</McGuideLink>收 20 个<McGuideLink item="/items/task/texian.html">上仙被抢走的文献</McGuideLink>，可换 5 枚中级疗愈丹。
 
+## 从红叶路上神庙
+
+从[火山内部的祭坛](./south.md#跳进火山口)传送出来，会落在巨树下方的红叶平台。先看脚下，**往西走连续的红叶台阶**。东边的压力板会把人送回火山。
+
+<McGuideRoute>
+<svg viewBox="0 0 960 540" role="img" aria-label="从右下方落点向西，踏连续红叶到左侧宽平台，再向北绕树上行。图中只标出树冠下可见的一段。" style="display:block;width:100%;height:auto">
+  <image href="https://i.111666.best/image/cTx7yLXzrEHTnm12o1Qk00.jpeg" width="960" height="540"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M759 437 L715 413 L667 377 L612 343 L556 320 L507 303 L469 313 L447 304 L395 254 L352 251 M376 234 L352 251 L374 272" stroke="#101722" stroke-width="15"/>
+    <path d="M759 437 L715 413 L667 377 L612 343 L556 320 L507 303 L469 313 L447 304 L395 254 L352 251 M376 234 L352 251 L374 272" stroke="#55edff" stroke-width="7"/>
+    <path d="M343 230 L306 194 L286 167 M281 190 L286 167 L313 173" stroke="#101722" stroke-width="14"/>
+    <path d="M343 230 L306 194 L286 167 M281 190 L286 167 L313 173" stroke="#ffd35c" stroke-width="7"/>
+    <circle data-route-start="" cx="759" cy="437" r="12" fill="#55edff" stroke="#101722" stroke-width="6"/>
+  </g>
+  <g fill="#fff" stroke="#101722" stroke-width="8" paint-order="stroke" font-size="34" font-weight="bold">
+    <text x="782" y="439">落点</text>
+    <text x="458" y="377">向西上阶</text>
+    <text x="55" y="202">右转向北</text>
+  </g>
+</svg>
+</McGuideRoute>
+
+走到图左的宽平台，右转向北，跟着两侧的火焰继续绕树上行。钻进树冠后，转向东走上白石阶，就到了<McMapLink loc-id="south:朱雀祭坛/朱雀神庙">朱雀神庙</McMapLink>。
+
 ## 神庙供桌
 
-从[火山内部的祭坛](./south.md#跳进火山口)传送到<McMapLink loc-id="south:朱雀祭坛/朱雀神庙">朱雀神庙</McMapLink>，上到神庙后，用一枚<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>向<McGuideLink npc="south/birdsoul">朱雀分魂</McGuideLink>换取[《朱雀的试炼》](/stories/sidestory/south.md#southm7)。
+穿过门楼，白石路右侧就是朱雀分魂。用一枚<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>向<McGuideLink npc="south/birdsoul">朱雀分魂</McGuideLink>换取[《朱雀的试炼》](/stories/sidestory/south.md#southm7)。
 
-从分魂处往东走，踏上**供桌上的传送阵**。
+::: details 朱雀分魂和正殿的位置
+
+![分魂站在门楼后的白石路上，前方台阶通往正殿](https://i.111666.best/image/YQGuG3GYZEFanh5Y8XC1cy.jpeg)
+
+:::
+
+继续沿白石路向东，穿过两座火盆之间的台阶进正殿，踏上**供桌上的<McMapLink loc-id="south:朱雀祭坛/朱雀神庙" name="供桌传送阵" coords="3273 151 -800">传送阵</McMapLink>**。
 
 ![朱雀试炼传送阵](https://i.111666.best/image/gbDefcVhjipduaPVGXDWK1.jpeg)
 
-传送后沿红毯向北走约 6 格，就会被送到场地中央。留在入口不会开始倒计时。
+传送后沿红毯向北走约 6 格，踩过横排三块压力板中的一块，就会被送到场地中央。留在入口不会开始倒计时。
 
 ![朱雀试炼入口](https://i.111666.best/image/oMcaSAg4PhArFCsorbW9t1.png)
 
@@ -42,7 +72,7 @@ next: ./north
 
 倒计时只在距离<McMapLink loc-id="south:朱雀祭坛/朱雀副本" name="场地中心" coords="2471 33 38">场地中心</McMapLink>不超过 19 格时推进。组队时每个人单独计时。队友先传回神庙，留在场内的人继续看自己的倒计时。
 
-试炼结束后会回到神庙，收到提示「你获得了朱雀的祝福-生命火种,祝福化为一道光芒被你吸收了.」。
+试炼结束后会回到神庙正殿，面朝西边来时的路，收到提示「你获得了朱雀的祝福-生命火种,祝福化为一道光芒被你吸收了.」。
 
 ## 重新挑战
 

@@ -10,11 +10,11 @@ category:
   - 游戏指南
 ---
 
-附灵可以给武器或防具加上自己选定的效果。比如战士给<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>附上「利刃」，就能提高基础近战伤害。附灵和[强化](./enhancement.md)可以同时保留，已有的强化词条也能单独[洗炼](./refining.md)。
+武器和防具的附灵效果由附灵石决定。战士给<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>附上「利刃」，能提高基础近战伤害。附灵与[强化](./enhancement.md)可以共存，强化词条仍可单独[洗炼](./refining.md)。
 
-## 先看装备能用几级石头
+## 附灵等级上限 {#先看装备能用几级石头}
 
-查看装备说明里的「附灵」一栏，再选武器石或防具石。下表适用于常规职业武器和五行套装，特殊装备以各自的说明为准。
+装备说明的「附灵」一栏标明了等级上限。武器用武器附灵石，防具用防具附灵石。下表适用于常规职业武器和五行套装，特殊装备以各自的说明为准。
 
 | 装备 | 可用附灵石 |
 | --- | --- |
@@ -23,13 +23,13 @@ category:
 | 四阶武器和防具 | 壹、贰 |
 | 五、六阶武器和防具 | 壹、贰、叁 |
 
-可以直接使用上限内的任意一级。例如，新拿到的五阶弓可以直接附「强弓·叁」，无需先用壹级和贰级。时装头饰走<McMapLink loc-id="ImperialCity:忠烈祠">忠烈祠</McMapLink>的<McGuideLink item="/equipments/armor/fashion/honor_head_prefixes.html">时装附灵</McGuideLink>。
+附灵无需逐级提升。五阶弓可以直接附「强弓·叁」，不用先附壹级和贰级。时装头饰在<McMapLink loc-id="ImperialCity:忠烈祠">忠烈祠</McMapLink>进行<McGuideLink item="/equipments/armor/fashion/honor_head_prefixes.html">时装附灵</McGuideLink>。
 
-## 附灵石怎么选
+## 附灵石效果 {#附灵石怎么选}
 
 ### 武器附灵
 
-| 效果 | 壹 | 贰 | 叁 | 适用场景 |
+| 效果 | 壹 | 贰 | 叁 | 加成属性 |
 | --- | --- | --- | --- | --- |
 | <McGuideLink item="/items/common/enchant_stone/weapon/blade.html">利刃</McGuideLink> | +1.5 | +3 | +4.5 | 战士提高基础近战伤害 |
 | <McGuideLink item="/items/common/enchant_stone/weapon/bow.html">强弓</McGuideLink> | +1 | +2 | +3 | 弓箭手提高基础箭矢强度 |
@@ -45,11 +45,11 @@ category:
 | <McGuideLink item="/items/common/enchant_stone/armor/fire_armor.html">炎铠</McGuideLink> | 火焰减伤 16%，灼烧时间减少 45% | 火焰减伤 32%，灼烧时间减少 60% | 火焰减伤 64%，灼烧时间减少 75% |
 | <McGuideLink item="/items/common/enchant_stone/armor/arrow_defense.html">落矢</McGuideLink> | 箭矢减伤 8% | 箭矢减伤 16% | 箭矢减伤 32% |
 
-经常更换副本可以先选守御，遇到持续灼烧或密集箭雨时再考虑炎铠或落矢。这三类减伤的说明都标有 **80% 上限**，可以先在<McGuideLink item="/equipments/">装备搭配与效果计算器</McGuideLink>里比较不同组合。
+守御适合通用配装。持续受灼烧伤害时可换炎铠，箭矢密集的场合可换落矢。三种附灵的说明都标有 **80% 的减伤上限**。不同搭配的效果可在<McGuideLink item="/equipments/">装备搭配与效果计算器</McGuideLink>中比较。
 
-## 获取碎片与兑换附灵石
+## 附灵石来源与兑换 {#获取碎片与兑换附灵石}
 
-野外打怪、开副本铜宝箱或银宝箱都能获得<McGuideLink item="/items/common/enchant_stone/enchant_stonepart.html">附灵石碎片</McGuideLink>。五大副本的旅行收藏家也接受对应信物，**1 个信物换 8 枚碎片**。如果还要换[七星洗炼石](./refining.md#stars)，记得为相应部位留出 16 个信物。
+野外打怪、开启副本铜宝箱或银宝箱都能获得<McGuideLink item="/items/common/enchant_stone/enchant_stonepart.html">附灵石碎片</McGuideLink>。五大副本的旅行收藏家也收对应的副本信物，1 个信物换 8 枚碎片。兑换[七星洗炼石](./refining.md#stars)还需按部位另留 16 个信物。
 
 | 等阶 | 每枚所需碎片 | 兑换地点 |
 | --- | --- | --- |
@@ -57,13 +57,27 @@ category:
 | 贰 | 16 枚 | 皇城<McGuideLink npc="middle/tong19">高阶附灵师</McGuideLink> |
 | 叁 | 64 枚 | 叶灵谷<McGuideLink npc="yao/tong20">竹简管理员</McGuideLink> |
 
-三位 NPC 都提供上表中的八种效果。如果有<McGuideLink item="/items/task/enchanted_book.html">古老的竹简</McGuideLink>，皇城的<McGuideLink npc="middle/tong20">竹简管理员</McGuideLink>收 1 份换 1 枚碎片，叶灵谷的竹简管理员收 2 份换 3 枚碎片。
+三位 NPC 都能兑换八种附灵石。用<McGuideLink item="/items/task/enchanted_book.html">古老的竹简</McGuideLink>换碎片时，皇城和叶灵谷的兑换比例不同。
 
-想直接开出叁级石，可以查[副本金宝箱的附灵石掉落表](../../loots/chests.md#loot-chests_goldchests_enchant_stone)。始皇陵、火焰魔王巢穴、镇妖塔地上层和哭声回荡山谷的金宝箱有 20% 概率开出任意一枚叁级石，指定一种为 2.5%。圣山分别为 19.5% 和约 2.44%。
+| 兑换地点 | 古老的竹简 | 附灵石碎片 |
+| --- | --- | --- |
+| 皇城<McGuideLink npc="middle/tong20">竹简管理员</McGuideLink> | 1 份 | 1 枚 |
+| 叶灵谷竹简管理员 | 2 份 | 3 枚 |
 
-## 在锻造台上附灵
+副本金宝箱也能开出叁级附灵石。下表区分开出任意一种和指定一种的概率，详见[副本金宝箱的附灵石掉落表](../../loots/chests.md#loot-chests_goldchests_enchant_stone)。
 
-以三阶赤铜剑为例，带 4 枚碎片找太一换「利刃·壹」，再去<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>的锻造室。先清空成品格，把 **1 枚附灵石放在左上「元素」**，装备放在左中「核心」，左下「部位材料」留空。按下按钮，在右侧取回装备并检查「附灵」一栏。
+| 金宝箱所在副本 | 任意叁级附灵石 | 指定一种叁级附灵石 |
+| --- | --- | --- |
+| 始皇陵、火焰魔王巢穴、镇妖塔地上层、哭声回荡山谷 | 20% | 2.5% |
+| 圣山 | 19.5% | 约 2.44% |
+
+## 附灵步骤 {#在锻造台上附灵}
+
+给三阶赤铜剑附「利刃·壹」，用 4 枚碎片找太一兑换附灵石，再到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>的锻造室操作。
+
+1. 打开装备锻造台，清空右侧成品格。
+2. 左上「元素」放 **1 枚附灵石**，左中「核心」放装备，左下「部位材料」留空。
+3. 按下按钮，从右侧取回装备，查看物品说明中的「附灵」一栏。
 
 <McForgeRecipe
   title="给赤铜剑附上利刃"
@@ -74,11 +88,17 @@ category:
 />
 
 ::: warning 新附灵会覆盖旧附灵
-每件装备只保留一种附灵。附灵石用过后不能取下，换成新石也不会退回旧石。已有高阶附灵时，先确认新石的效果和等级再按按钮。
+每件装备只能保留一种附灵。已用的附灵石无法取下，覆盖时也不会退还。替换高阶附灵前，核对新石的效果和等级。
 :::
 
-## 敲碎多余的附灵石
+## 附灵石回收 {#敲碎多余的附灵石}
 
-只有还没用在装备上的石头才能敲碎。清空锻造台，**只在「核心」放 1 枚附灵石**，按下按钮。壹、贰、叁级分别返还 **1、4、16 枚碎片**，只有兑换价的四分之一。例如，敲碎 1 枚叁级石只够换 1 枚贰级石。
+未使用的附灵石可以敲碎，返还兑换所需碎片的四分之一。清空锻造台，**只在「核心」格放 1 枚附灵石**，按下按钮。
 
-附灵时如果没有成品，先检查石头是否误放在「核心」，再检查武器石、防具石有没有拿反，以及装备能否承受该等级。游戏内的说明见[太一的《附灵系统介绍》](../../stories/other/smithing.md#tong18)。
+| 附灵石等级 | 每枚返还的碎片 |
+| --- | --- |
+| 壹 | 1 枚 |
+| 贰 | 4 枚 |
+| 叁 | 16 枚 |
+
+附灵没有出成品时，检查附灵石是否误放进「核心」格、武器石与防具石是否用反、附灵石等级是否超过装备上限。游戏内说明见[太一的《附灵系统介绍》](../../stories/other/smithing.md#tong18)。

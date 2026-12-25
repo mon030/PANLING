@@ -8,7 +8,11 @@ async function toggle(event: MouseEvent) {
   const box = frame.value;
   if (!box) return;
   const rect = box.getBoundingClientRect();
-  const fraction = box.contains(event.target as Node) ? (event.clientX - rect.left) / rect.width : .5;
+  const start = box.querySelector("[data-route-start]")?.getBoundingClientRect();
+  const focus = box.contains(event.target as Node)
+    ? event.clientX
+    : start ? start.left + start.width / 2 : rect.left + rect.width / 2;
+  const fraction = (focus - rect.left) / rect.width;
   enlarged.value = !enlarged.value;
   await nextTick();
   box.scrollLeft = enlarged.value ? fraction * box.scrollWidth - box.clientWidth / 2 : 0;

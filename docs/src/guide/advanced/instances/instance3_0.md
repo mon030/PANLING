@@ -14,9 +14,11 @@ category:
 
 ## 入口与集合点 {#underground}
 
-从<McMapLink loc-id="west:镇妖塔">镇妖塔</McMapLink>往西走，站到<McMapLink loc-id="west:镇妖塔" name="太极阵" coords="-202 65 -180">太极阵</McMapLink>上，进入选层房后选「前往地下一层-爻阴」。打到末层要分开接阴、阳两剑，阳剑就占 3 人，算上单独接阴剑的队友，按 **4～5 人**组队比较合适。
+从<McMapLink loc-id="west:镇妖塔">镇妖塔</McMapLink>往西走，站到<McMapLink loc-id="west:镇妖塔" name="太极阵" coords="-202 65 -180">太极阵</McMapLink>上。落地时正对正塔入口，**转身朝南**，按<McMapLink loc-id="west:镇妖塔" name="地下一层入口" coords="-200 53 -180">黑墙白底的按钮</McMapLink>前往地下一层「爻阴」。打到末层要分开接阴、阳两剑，阳剑就占 3 人，算上单独接阴剑的队友，按 **4～5 人**组队比较合适。
 
 ![镇妖塔入口的太极阵](https://i.111666.best/image/X9UTEiVZfBC4OwBprSxSVv.jpeg)
+
+![反塔入口在南墙，按钮下衬白色方块，两边各有一块告示牌](https://i.111666.best/image/zVUnfCl4z6inktjEONPulb.jpeg)
 
 弓箭手先清[仙族神射守卫](/mobs/instance3.md#mob-instance3_0_boss_13_skeleton)和[仙族焱袭守卫](/mobs/instance3.md#mob-instance3_0_boss_16_skeleton)，近战就地拦住[持剑守卫](/mobs/instance3.md#mob-instance3_0_boss_12_zombie)。打到太初，等珑出现后再分一个人专门杀守卫降防。
 
@@ -43,7 +45,15 @@ category:
 | 地下二层·爻阳 | [傀儡-梓](/mobs/instance3.md#mob-instance3_0_boss_17_zombie) | 梓发动进攻阵法时力量和速度大幅提高，被追的人先拉开距离。 |
 | 地下三层·太初 | [傀儡-珑](/mobs/instance3.md#mob-instance3_0_boss_20_skeleton) | 珑出场时有五级防御，免疫伤害。隔约 2 秒杀一名守卫，每次降一级。 |
 
-打倒傀儡后可领奖离塔，或继续往下。过了太初，到<McMapLink loc-id="west:镇妖塔/反塔金砖">反塔金砖</McMapLink>集合。
+打倒傀儡进过层房后，**北墙继续下塔，南墙领奖离塔**。要继续就站到黑白地面交界的发光砖附近。等全队靠拢，再让一人按北墙按钮。
+
+::: details 过层房的三个按钮位置
+
+依次找<McMapLink loc-id="west:镇妖塔/反塔金砖" name="进入爻阳" coords="2744 32 -766">爻阳入口</McMapLink>、<McMapLink loc-id="west:镇妖塔/反塔金砖" name="进入太初" coords="2744 32 -782">太初入口</McMapLink>和<McMapLink loc-id="west:镇妖塔/反塔金砖" name="进入无极" coords="2761 32 -766">无极入口</McMapLink>。和第一间选层房不同，过层房朝白墙走才是继续下塔。
+
+![太初过关后，队友留在中央发光砖附近，一人去前方按无极按钮](https://i.111666.best/image/9rRiRePTX2phS87tuq2uB0.jpeg)
+
+:::
 
 <div class="pl-advanced">
 
@@ -77,17 +87,48 @@ category:
 
 ### 定轨阴阳
 
-从场地西侧往东看，左边是北眼，右边是南眼。开打前先分好两边的接应人。
+归偶上仙血量降到 **600 及以下**和 **199 及以下**时，各发动一次「定轨阴阳」。两只玄儡各有 800 点生命值，出现后只有 **30 秒**。南北各安排一人拉怪，**先换边，再击杀**。
 
-![无极层从西向东看，左侧是黑底白眼，右侧是白底黑眼](https://i.111666.best/image/pdoTUhA6JRfVNSUsJ4Zhtg.jpeg)
+从场地西侧往东看，左北右南。看玄儡头顶的方块，黑头是阴，白头是阳。下图用圆圈标出出生位置，箭头指向击杀位置。
 
-归偶上仙血量降到 **600 及以下**和 **199 及以下**时，各发动一次「定轨阴阳」。两只玄儡各有 800 点生命值，出生时分别站在对方的鱼眼上。南北各留一个人拉怪，等它们交错走到对面的鱼眼再杀。结算读条只有 **30 秒**。
+<McGuideRoute>
+<svg viewBox="0 0 960 540" role="img" aria-label="面朝东。左侧北眼的黑头玄儡沿蓝线拉到南眼，右侧南眼的白头玄儡沿黄线拉到北眼。" style="display:block;width:100%;height:auto">
+  <image href="https://i.111666.best/image/zl5UuMY3IwUbsM50batkVB.jpeg" width="960" height="540"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M227 244 Q480 87 737 247 M700 247 L737 247 L721 214 M735 318 Q480 474 224 318 M260 317 L224 318 L238 351" stroke="#101722" stroke-width="14"/>
+    <path d="M227 244 Q480 87 737 247 M700 247 L737 247 L721 214" stroke="#48dfff" stroke-width="7"/>
+    <path d="M735 318 Q480 474 224 318 M260 317 L224 318 L238 351" stroke="#ffd35c" stroke-width="7"/>
+    <circle cx="184" cy="278" r="51" stroke="#101722" stroke-width="10"/>
+    <circle cx="777" cy="278" r="51" stroke="#101722" stroke-width="10"/>
+    <circle cx="184" cy="278" r="51" stroke="#48dfff" stroke-width="5"/>
+    <circle cx="777" cy="278" r="51" stroke="#ffd35c" stroke-width="5"/>
+  </g>
+  <g text-anchor="middle" font-size="32" font-weight="bold" stroke="#101722" stroke-width="8" paint-order="stroke" stroke-linejoin="round">
+    <text x="480" y="141" fill="#48dfff">阴 → 南眼</text>
+    <text x="480" y="448" fill="#ffd35c">北眼 ← 阳</text>
+    <text x="184" y="204" fill="white">北 · 阴</text>
+    <text x="777" y="204" fill="white">南 · 阳</text>
+  </g>
+</svg>
+</McGuideRoute>
 
 1. 把南边的[阵法玄儡-阳](/mobs/instance3.md#mob-instance3_0_boss_22_skeleton)拉到<McMapLink loc-id="west:镇妖塔/反塔金砖" name="无极北眼" coords="2834.5 31 -858.5">北眼</McMapLink>击杀，让<McGuideLink item="/items/function/instance/yin_yang_wool.html">白色羊毛</McGuideLink>落在眼内，北眼变成末地石。
 2. 同时把北边的[阵法玄儡-阴](/mobs/instance3.md#mob-instance3_0_boss_23_wither_skeleton)拉到<McMapLink loc-id="west:镇妖塔/反塔金砖" name="无极南眼" coords="2834.5 31 -838.5">南眼</McMapLink>击杀，让黑色羊毛落在眼内，南眼变成基岩。羊毛落点距离鱼眼中心不能超过 4.5 格；收尾时离玄儡退开一步，**避免贴身把羊毛吸进背包**导致地面无法正常染色。
 3. 确认**北白南黑**后，看归偶上仙周围的粒子。冒黑烟就进北边白眼，冒白云就进南边黑眼。全队站进鱼眼中心 **3.5 格内**，回满血等结算。
 
 两眼有一处染错就会灭团。染对后，站错眼或站得太靠外的人也会死亡，站对仍会受到伤害。
+
+::: details 换边后和染色成功时分别是什么样？
+
+**换边到位**　左边黑色鱼身上站白头的阳，右边白色鱼身上站黑头的阴。两只都踩稳木板后再收尾。
+
+![北眼的阳和南眼的阴都已就位，脚下仍是木板](https://i.111666.best/image/ZOyWLUMMDj5bhW8AddhAhL.jpeg)
+
+**染色成功**　两处木板都要变色。左边是白眼，右边是黑眼。看归偶上仙身边的粒子决定全队去哪一边。
+
+![北眼变成末地石，南眼变成基岩](https://i.111666.best/image/2v2E8Mttp6zRjwSWsl1l5N.jpeg)
+
+:::
 
 第一次「定轨阴阳」结束后，踩基岩算黑，踩末地石算白。普通处决和双剑也开始判定脚下的颜色。
 

@@ -8,7 +8,7 @@ category:
   - 游戏指南
 ---
 
-等级分段按换装时间安排。已经有足够材料时可以直接推进主线，四圣兽试炼的推荐等级见各试炼页。回城前按[装备清单](./gear.md)核对原核、货币和元素。
+以下按换装等级划分练级路线。材料够用就能继续主线，四圣兽试炼的推荐等级见各试炼页。回城前可对照[装备清单](./gear.md)清点原核、货币和元素。
 
 ## 1～10 级 · 龙须镇 {#east}
 
@@ -27,11 +27,11 @@ category:
 | 一个<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink> | 60 份 |
 | 四枚原核和一个赤铜锭 | 180 份 |
 
-也可以先打[镇妖塔正塔](./instances/instance3.md#rewards)，第五层过关后选择领奖就有 1 个赤铜锭。只缺赤铜锭时无需打到塔顶。去[青龙祭坛](../basic/east.md)答题可先穿二阶装备。
+缺赤铜锭也可打[镇妖塔正塔](./instances/instance3.md#rewards)。第五层过关后选领奖就能拿到 1 个，不必打到塔顶。穿二阶装备就能去[青龙祭坛](../basic/east.md)答题。
 
 ## 20～30 级 · 焱砂大漠 {#fourth}
 
-准备三阶装备后，从以下两条路线任选一条。任务物品分别交给对应 NPC，不能混在一起计数。
+换上三阶装备后，两条路线任选其一。任务物品交给各自的 NPC，数量不能合并。
 
 | 地点 | 目标 | 交给谁 |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ category:
 
 ## 30～40 级 · 镇妖塔正塔 {#fifth}
 
-穿四阶装备挑战[镇妖塔正塔](./instances/instance3.md)。过层后按缺少的材料决定是否继续。下表是各层单独领奖的结果。
+穿四阶装备挑战[镇妖塔正塔](./instances/instance3.md)。下表列出在各层选择领奖时的收益，按缺少的材料决定在哪一层离塔。
 
 | 领奖位置 | 主要换装材料 |
 | --- | --- |
@@ -52,7 +52,7 @@ category:
 | 第九层 | 玄铁锭 × 1、四阶装备原核 × 2 |
 | 塔顶 | <McGuideLink item="/items/common/instance/instance3_collection.html">太极碎星</McGuideLink> × 2、<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink> × 1 |
 
-要做五阶武器，可以先组队打两次塔顶，拿 4 枚太极碎星向<McGuideLink npc="west/trader_instance3">旅行收藏家</McGuideLink>换 1 个<McGuideLink item="/items/common/forge/wcore5.html">灵玉简</McGuideLink>。两次结算还会拿到两枚五阶装备原核，够升两件防具。只缺原核时，2 枚太极碎星可再换 1 枚。
+组队打两次塔顶可得 4 枚太极碎星，找<McGuideLink npc="west/trader_instance3">旅行收藏家</McGuideLink>换 1 个<McGuideLink item="/items/common/forge/wcore5.html">灵玉简</McGuideLink>做五阶武器。两次结算另有两枚五阶装备原核，够升两件防具。只缺原核时，每 2 枚太极碎星可换 1 枚。
 
 ## 40 级以后 · 副本与圣山 {#late}
 

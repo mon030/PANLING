@@ -12,15 +12,19 @@ next: ./sacred-mountain
 
 集齐四圣兽的祝福后，先找[本族的任务 NPC](./blessings.md#集齐祝福后回报)换取下一本剧情书。上岛后还要用这本书继续主线。
 
-从皇城往北走，前往<McMapLink loc-id="north:前往蓬莱的港口(渡口)">北方渡口</McMapLink>，走到码头尽头登船。组队时轮流上船，传送时会逐人检查青龙、朱雀、玄武和白虎四项祝福。
+从皇城往北到<McMapLink loc-id="north:前往蓬莱的港口(渡口)">北方渡口</McMapLink>。从地图标记处往东北走约 30 格，沿木栈桥登上白帆船，踩桅杆旁的<McMapLink loc-id="north:前往蓬莱的港口(渡口)" name="白帆船登船踏板" coords="345 33 -541">两块红圈踏板</McMapLink>中的任意一块。组队时轮流登船，每人都要有青龙、朱雀、玄武和白虎四项祝福。
 
-看到「悄悄对你说:已经集齐四圣兽的祝福,蓬莱使者允许你前往蓬莱」后，会传送到<McMapLink loc-id="Penglai:渡口">蓬莱岛渡口</McMapLink>。
+![大陆北方渡口，沿两支火把之间的栈桥登上白帆船](https://i.111666.best/image/UsoeqkirZnMKxdHVrrhwOG.jpeg)
+
+### 抵达蓬莱
+
+蓬莱使者允许通行后会传送到<McMapLink loc-id="Penglai:渡口">蓬莱岛渡口</McMapLink>，眩晕持续 8 秒。沿栈桥向北上岸，再向西进村。要回大陆，沿这座栈桥向南返回船上踩踏板。
 
 ![蓬莱岛渡口](https://i.111666.best/image/Kirpxuqt25oOqiUf9H2ZP6.jpeg)
 
 ## 岛上主线
 
-从渡口往西进村。人族和仙族都找凯歌，妖族继续往西找墨雨。战神族和神族往西北走，到<McMapLink loc-id="Penglai:蓬莱客栈">蓬莱客栈</McMapLink>附近找人。
+人族和仙族都找凯歌，妖族继续往西找墨雨。战神族和神族往西北走，到<McMapLink loc-id="Penglai:蓬莱客栈">蓬莱客栈</McMapLink>附近找人。
 
 | 种族 | 带上岛的剧情书 | 交给 | 换取 |
 | --- | --- | --- | --- |
@@ -34,4 +38,8 @@ next: ./sacred-mountain
 
 <McMapLink loc-id="Penglai:公用炼丹房">公用炼丹房</McMapLink>往西就是<McMapLink loc-id="Penglai:蓬莱钱庄">蓬莱钱庄</McMapLink>。要买杂货，到客栈附近找<McGuideLink npc="penglai/tong6">杂货铺掌柜</McGuideLink>。
 
-去[圣山](./sacred-mountain.md)要从<McMapLink loc-id="Penglai:北边渡口（前往圣山）">岛北的渡口</McMapLink>出发。从客栈往北走，不用原路返回上岛的渡口。
+## 换船去圣山
+
+从客栈往北走到<McMapLink loc-id="Penglai:北边渡口（前往圣山）">岛北的渡口</McMapLink>。下到山脚的窄沙滩，找贴岸停靠的小木船。逐个踩船中央白色方块上的红圈，传送到[圣山脚下](./sacred-mountain.md#从蓬莱岛出发)。
+
+![蓬莱北岸的小木船，船中央只有一块红圈踏板](https://i.111666.best/image/cvzoa021XXFj3ajNNu17tC.jpeg)

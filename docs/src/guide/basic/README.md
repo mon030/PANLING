@@ -7,9 +7,9 @@ category:
   - 游戏指南
 ---
 
-**遇到问题？** [奈何桥怎么选、重生石怎么投、菜单书和道具怎么补领](./recovery.md)
+[奈何桥怎么选、重生石怎么投、菜单书和道具怎么补领](./recovery.md)
 
-## 从哪里开始？
+## 主线流程 {#从哪里开始}
 
 | 当前进度 | 下一步 |
 | --- | --- |
@@ -26,8 +26,8 @@ category:
 | 已集齐四项祝福 | [回报本族主线](./blessings.md#集齐祝福后回报)，搭船[前往蓬莱](./penglai.md)，从岛北渡口[进入圣山](./sacred-mountain.md) |
 | 已通关圣山 | 核对本族主线进度，完成[五族隐藏任务](../advanced/truth.md)，组队挑战[真盘古](../advanced/instances/final_battle.md) |
 
-## 选完职业后学什么？
+## 职业专用装备与技能 {#选完职业后学什么}
 
 - **战士**：[旧盾的兑换材料与正面格挡](../advanced/shield.md)。
 - **弓箭手**：[龙须镇换箭袋、存箭和自动补箭](../advanced/arrowpack.md)。
-- **炼丹师**：第一次开炉先看[炼丹入门](./alchemy_intro.md)。按丹药名称查[炼丹集注](./alchemy_guide.md)，战斗中使用元素技能看[即时元素炼化](./alchemy_skill.md)。
+- **炼丹师**的开炉步骤见[炼丹入门](./alchemy_intro.md)，药方和产量见[炼丹集注](./alchemy_guide.md)，战斗中施阵见[即时元素炼化](./alchemy_skill.md)。

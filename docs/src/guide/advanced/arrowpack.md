@@ -10,11 +10,11 @@ category:
   - 游戏指南
 ---
 
-**弓箭手**可以用<McGuideLink item="/equipments/armor/arrowpack.html">老猎户特制的箭袋</McGuideLink>收纳最多 **640 支箭（10 组）**。装好箭后，把箭袋留在背包里，开启自动补箭就能在战斗中随时补充箭支。
+弓箭手的<McGuideLink item="/equipments/armor/arrowpack.html">老猎户特制的箭袋</McGuideLink>最多能装 **640 支箭（10 组）**。开启自动补箭后，把装好箭的箭袋留在背包里就能在战斗中补箭。
 
-## 去龙须镇换箭袋
+## 箭袋兑换 {#去龙须镇换箭袋}
 
-1. 准备 **1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>**。如果只有<McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink>，可以到皇城找<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>，用 10 个金元宝兑换。
+1. 备好 1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>。用<McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink>兑换时，到皇城找<McGuideLink npc="middle/rentong7">钱庄掌柜</McGuideLink>，每张银票需 10 个金元宝。
 2. 从皇城东门出发，沿火把指引前往<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>。到镇上后上到**二层**，找<McGuideLink npc="east/east04">退休的老猎户</McGuideLink>，用银票换取箭袋。老猎户的故事见[茶馆情报](../../stories/other/tea/tea1.md)。
 
 ![老猎户传送点](https://i.111666.best/image/kDGFqk9HP6tEHrUIdggs1k.jpeg)
@@ -32,8 +32,8 @@ category:
 
 ## 自动补箭
 
-主手拿着箭袋，**潜行时按右键**即可切换自动补箭，也可以在系统菜单里切换。看到「自动补充箭支已开启」后，就可以把箭袋放回背包。
+主手持箭袋，**潜行时按右键**切换自动补箭，也可在系统菜单里切换。看到「自动补充箭支已开启」后，把箭袋放回背包。
 
-当背包里的散箭剩 **16 支或更少**，且袋内至少还有 32 支时，箭袋会自动取出 32 支。例如，射到只剩 16 支时，补完就有 48 支。
+背包里的散箭剩 **16 支或更少**、袋内至少还有 32 支时，箭袋会自动补出 32 支。剩 16 支时触发，补完为 48 支。
 
-如果已经射到 **0 支**，背包里还要有 **1 个空格**才能补箭。背包已满时，先腾出一格，再检查袋内余量。
+散箭剩 **0 支**时，背包里还要有 **1 个空格**。满背包时先腾出一格，再检查袋内余量。

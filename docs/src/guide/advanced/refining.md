@@ -10,13 +10,13 @@ category:
   - 游戏指南
 ---
 
-洗炼可以保留装备，重新随机一条特性。**武器按词条位置选石，六阶七星防具按部位选石。** 两种洗炼都在<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>等地的装备锻造台上进行。
+洗炼只更换指定的特性或前缀，保留原装备。武器按词条位置选石，六阶七星防具按部位选石。两种洗炼都在<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>等地的装备锻造台上进行。
 
 ::: warning 熔铸会消耗整把武器
-做洗炼石时，「核心」放准备拆掉的闲置武器。给主力武器洗词条时，先取走熔铸材料，确认「部位材料」为空，再放入主力武器。已有洗炼石可以直接跳到[洗炼步骤](#weapon)。
+熔铸时，「核心」格中的武器会被消耗。洗炼主力武器前，**取走熔铸材料，确认「部位材料」格为空**。已有洗炼石的，见[洗炼步骤](#weapon)。
 :::
 
-## 熔铸闲置武器，取得洗炼石
+## 熔铸武器 {#熔铸闲置武器-取得洗炼石}
 
 找<McGuideLink npc="middle/te23">铁匠铺掌柜</McGuideLink>，用 **1 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>**买 1 份<McGuideLink item="/items/function/convert_material.html">熔铸材料</McGuideLink>。清空锻造台，把闲置武器放进左中「核心」，熔铸材料放进左下「部位材料」，左上「元素」留空。按下按钮后，从右侧取走洗炼石。
 
@@ -27,13 +27,13 @@ category:
 | 四阶 | <McGuideLink item="/items/common/refine/refine_stone3.html">词条洗炼石·三</McGuideLink> | 第 3 条 |
 | 五阶 | <McGuideLink item="/items/common/refine/refine_stone4.html">词条洗炼石·四</McGuideLink> | 第 4 条 |
 
-**产量为 1 加上被熔铸武器的锻数**。例如，未强化的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>产出 1 枚「二」，二锻赤铜剑产出 3 枚「二」。初始三阶炼丹炉不能熔铸，六阶武器也没有对应的熔铸产物。
+每把武器可熔出 1 枚洗炼石，每多一锻再多 1 枚。未强化的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑</McGuideLink>熔出 1 枚「二」，二锻赤铜剑熔出 3 枚「二」。初始三阶炼丹炉不能熔铸，六阶武器也没有对应的熔铸产物。
 
-注意「四」的用途。五阶武器最多三锻，熔铸它得到的「四」要留给已经四锻的六阶武器。
+五阶武器最多三锻，熔出的「四」用于洗炼四锻六阶武器的第四条特性。
 
-## 指定武器词条洗炼 {#weapon}
+## 武器词条洗炼 {#weapon}
 
-假设二锻赤铜剑的第一条特性很合适，第二条想换掉，就选 **词条洗炼石·二**。无论要洗的武器是几阶，都按「强化特性」下的顺序从上往下数。还没有第二条时，先去[强化武器](./enhancement.md)。
+洗炼石的编号对应「强化特性」从上往下的顺序，与武器品阶无关。二锻赤铜剑用**词条洗炼石·二**只更换第二条，第一条保留。没有第二条特性时，需先[强化武器](./enhancement.md)。
 
 <McForgeRecipe
   title="只更换二锻赤铜剑的第二条特性"
@@ -44,12 +44,12 @@ category:
 />
 
 1. 左上「元素」放 **1 枚**对应编号的洗炼石，左中「核心」放目标武器，左下和成品格留空。
-2. 按下按钮，从右侧取回武器。新特性随机产生，避开武器上已有的词条，只替换指定位置（可洗出的全部词条见<McGuideLink item="/equipments/weapon/enhance_affixes.html">武器强化特性词条</McGuideLink>）。
-3. 查看新词条再决定是否继续。每洗一次消耗 1 枚石头，旧词条会直接被替换。想换「利刃」「强弓」等附灵效果，请改用[附灵石](./enchanting.md)。
+2. 按下按钮，从右侧取回武器。指定位置会换成一条随机特性，不与已有词条重复。可洗出的特性见<McGuideLink item="/equipments/weapon/enhance_affixes.html">武器强化特性词条</McGuideLink>。
+3. 核对新词条。每次洗炼消耗 1 枚洗炼石，直接覆盖旧词条。更换「利刃」「强弓」等附灵效果要用[附灵石](./enchanting.md)。
 
 ## 更换六阶七星防具前缀 {#stars}
 
-<McGuideLink item="/equipments/armor/tier6/">六阶七星圣兽防具</McGuideLink>锻造时会随机得到一个前缀。先看要换的是哪个部位，再到对应副本的旅行收藏家处兑换。每枚七星洗炼石需要 **16 个对应的副本信物**。
+<McGuideLink item="/equipments/armor/tier6/">六阶七星圣兽防具</McGuideLink>在锻造时随机获得一个前缀。各部位的七星洗炼石由对应副本的旅行收藏家兑换，每枚需 **16 个对应的副本信物**。
 
 | 洗炼石 | 所需信物 | 旅行收藏家 |
 | --- | --- | --- |
@@ -60,4 +60,4 @@ category:
 
 把 **1 枚对应部位的七星洗炼石**放进「元素」，六阶七星防具放进「核心」，「部位材料」留空。按下按钮后，装备保留原有部位、职业、五行和附灵，换成另一个七星前缀。
 
-共有<McGuideLink item="/equipments/armor/armorskill.html#legend_prefixes">七种传说词缀</McGuideLink>。每次排除当前前缀，其余六种等概率出现。比如现在是「天枢」，想换成减伤 8% 的「天璇」，单次概率为 **1/6（约 16.7%）**，连续洗六次也不保证出现。
+<McGuideLink item="/equipments/armor/armorskill.html#legend_prefixes">七种传说词缀</McGuideLink>中，每次洗炼都会排除当前前缀，其余六种出现的概率相同。从「天枢」洗到减伤 8% 的「天璇」，单次概率为 **1/6（约 16.7%）**，连续洗六次也不保证出现。

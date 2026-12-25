@@ -7,7 +7,6 @@ author: "Len"
 category:
   - 使用指南
   - 基础教程
-sidebar: heading
 next: ./start
 ---
 

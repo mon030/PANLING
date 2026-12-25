@@ -14,11 +14,19 @@ category:
 
 ## 进塔准备 {#tower}
 
-从<McMapLink loc-id="west:镇妖塔">镇妖塔</McMapLink>往西走，站到<McMapLink loc-id="west:镇妖塔" name="太极阵" coords="-202 65 -180">太极阵</McMapLink>上进塔。进副本后选「前往镇妖塔地上层」。
+从<McMapLink loc-id="west:镇妖塔">镇妖塔</McMapLink>往西走，站到<McMapLink loc-id="west:镇妖塔" name="太极阵" coords="-202 65 -180">太极阵</McMapLink>上进塔。落地后朝正前方走，按<McMapLink loc-id="west:镇妖塔" name="地上层入口" coords="-200 53 -190">北墙黑色方块上的按钮</McMapLink>，牌子写着「前往镇妖塔地上层」。身后的白底按钮通往反塔。
 
 妖族只做[华夭的协助](/stories/yao/main/06.md)时，改走[塔后入口](../../basic/ImperialCity.md#妖族出城路线)，不用进选层房。
 
 ![镇妖塔入口的太极阵](https://i.111666.best/image/X9UTEiVZfBC4OwBprSxSVv.jpeg)
+
+::: details 进塔后选哪个按钮？
+
+![第一间选层房，正塔按钮在白墙的黑色方块上，左边是地上层告示](https://i.111666.best/image/KB9nR05ki0ChCUDQVASL00.jpeg)
+
+进第二间房后，初次挑战按<McMapLink loc-id="west:镇妖塔" name="正塔二层入口" coords="-200 53 -174">北侧按钮</McMapLink>。已通过第五层的玩家可以转身按<McMapLink loc-id="west:镇妖塔" name="正塔六层入口" coords="-200 53 -164">南侧按钮</McMapLink>跳到第六层。选错塔就踩西侧木踏板退回上一间房。
+
+:::
 
 二至五层可以用二阶武器和防具单人挑战，先打通第五层，解锁第六层入口。准备上塔顶时，推荐 **30 级、四阶武器和防具，3～5 人同行**。第九层的枯骨妖有 120 点生命值，塔顶还要在限时内反复收集勾玉。
 
@@ -28,7 +36,7 @@ category:
 
 ![镇妖塔正塔第二层坤之地](https://i.111666.best/image/9PMcQXN89wJqvKjo72lqGY.jpeg)
 
-阵亡后要重新进塔，已解锁第六层的玩家可以从第六层再打。过层后可以继续往上走，也可以按当前层数领奖离塔。**通过第五层「巽之风」后**，下次进塔能直接选第六层「震之雷」。想拿太极碎星，要在第九层「乾之天」过关后到<McMapLink loc-id="west:镇妖塔/正塔金砖">正塔金砖</McMapLink>等齐队友，一起上塔顶。
+倒计时结束会自动传到过层房，不必在战场找楼梯。**北墙继续，南墙领奖离塔**。普通楼层的按钮会选取最近的玩家，队友要分别靠近操作。通过第五层「巽之风」后，即使阵亡也能在下次进塔时直接选第六层「震之雷」。
 
 | 楼层 | 怪物 | 打法 |
 | --- | --- | --- |
@@ -55,7 +63,13 @@ category:
 
 ## 塔顶·妖族大长老-蚩尤
 
-在金砖 **10 格内**集合，最多进 5 人。塔顶还有人时，后来的队友无法补进。新一场开始时，队伍会被送到<McMapLink loc-id="west:镇妖塔/正塔金砖" name="正塔塔顶中央" coords="2715 69 -885">塔顶战场中央</McMapLink>，背包里原有的黑白勾玉会被清掉。
+想拿太极碎星，第九层过关后先在黑白地面交界的<McMapLink loc-id="west:镇妖塔/正塔金砖" name="九层过层房发光砖" coords="2664 70 -939">发光砖</McMapLink>旁集合。等队友都在 **10 格内**，再由一人按<McMapLink loc-id="west:镇妖塔/正塔金砖" name="上塔顶按钮" coords="2664 71 -944">北墙按钮</McMapLink>。最多进 5 人，塔顶有人时不能补进。开场传到<McMapLink loc-id="west:镇妖塔/正塔金砖" name="正塔塔顶中央" coords="2715 69 -885">战场中央</McMapLink>，背包里原有的黑白勾玉会被清掉。
+
+::: details 第九层等队友的位置
+
+![九层过层房，近处发光砖是集合中心，正对的黑底按钮通往塔顶](https://i.111666.best/image/Ff8u0g7O94jKMkIas8Y10T.jpeg)
+
+:::
 
 ![镇妖塔塔顶战场](https://i.111666.best/image/cJUqfbnyJS6wxJHReJKNGs.jpeg)
 
@@ -63,14 +77,34 @@ category:
 
 ![正塔塔顶俯视图，上方白眼和下方黑眼各有一处投放点](https://i.111666.best/image/ekwjOIS0qAmKT2HFAN3B7y.jpeg)
 
-每轮开始时看西面长老双眼的颜色。**眼睛、勾玉和投放的阵眼三者同色**，启动的阴阳鱼才会和眼睛反色。弓箭手优先打白无常，近战负责黑无常。开场就报颜色，需要的勾玉交给同一人，凑够 8 枚一起放进箱子。
+### 看眼色投勾玉 {#tower-eyes}
 
-| 长老双眼 | 击杀目标 | 投入的<McGuideLink item="/items/function/instance/gouyu.html">勾玉</McGuideLink> | 阵眼与箱子位置 |
+每轮抬头看西墙，认准两条红眼眶**中间的方块**。面朝蚩尤时，**白眼往右去北边，黑眼往左去南边**。眼睛、勾玉、脚下小圆点三者同色，大块鱼身的颜色正好相反。
+
+::: details 怎么分辨蚩尤的白眼和黑眼？
+
+![白眼阶段，红眼眶中间的两块呈浅灰白色，去北眼](https://i.111666.best/image/uTYwCfz5twApFrolOHScAO.jpeg)
+
+![黑眼阶段，相同位置的两块变成黑色，去南眼](https://i.111666.best/image/rKkIoRCzqXdjHMPqPzIsX5.jpeg)
+
+:::
+
+| 长老双眼 | 击杀目标 | 投入的<McGuideLink item="/items/function/instance/gouyu.html">勾玉</McGuideLink> | 柱脚投放口 |
 | --- | --- | --- | --- |
-| 白色 | [白无常](/mobs/instance3.md#mob-instance3_10_skeleton) | 白色勾玉 8 枚 | 北边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="阴鱼的少阳眼箱子" coords="2715 67 -895">阴鱼的少阳眼</McMapLink> |
-| 黑色 | [黑无常](/mobs/instance3.md#mob-instance3_10_wither_skeleton) | 黑色勾玉 8 枚 | 南边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="阳鱼的少阴眼箱子" coords="2715 67 -875">阳鱼的少阴眼</McMapLink> |
+| 白色 | [白无常](/mobs/instance3.md#mob-instance3_10_skeleton) | 白色勾玉 8 枚 | 北边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="少阳眼东侧漏斗" coords="2716 68 -895">阴鱼的少阳眼</McMapLink> |
+| 黑色 | [黑无常](/mobs/instance3.md#mob-instance3_10_wither_skeleton) | 黑色勾玉 8 枚 | 南边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="少阴眼东侧漏斗" coords="2716 68 -875">阳鱼的少阴眼</McMapLink> |
 
-每轮限时 **150 秒**。箱子只检查第一格，8 枚要叠在一起。投错勾玉、启动错阵法或超时，全队都会受到伤害，下一轮重新看颜色。成功一次会清掉所有人身上剩余的勾玉，累计成功 **10 次**通关。
+每轮限时 **150 秒**。弓箭手优先打白无常，近战负责黑无常。把本轮需要的 8 枚勾玉交给一人，走到对应红柱的东侧，面朝西，**把勾玉丢进柱脚贴着地面的灰色漏斗**。箱子埋在柱子下方，漏斗会把勾玉送进去，给它留出传输时间。
+
+::: details 北眼和南眼的漏斗长什么样？
+
+![北眼，白色地面紧贴红柱的深灰色方口收白色勾玉](https://i.111666.best/image/7jQcYH0i8KdKtz5wwNyl2s.jpeg)
+
+![南眼，黑色地面紧贴红柱的灰边方口收黑色勾玉](https://i.111666.best/image/Wd0plDcZcX0SjT87HnSkFE.jpeg)
+
+:::
+
+投错勾玉、启动错阵法或超时，全队都会受到伤害。下一轮重新看颜色。成功一次会清掉场内玩家身上剩余的勾玉，累计成功 **10 次**通关。
 
 <div class="pl-advanced">
 

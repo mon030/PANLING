@@ -20,7 +20,9 @@ next: ./turtletest
 
 ## 五行祭台
 
-拿到《玄武的认可》后，还要在洛禾附近的五座祭台上供奉元素。打开每座祭台的漏斗，把对应的**普通元素恰好 10 个放在正中间的第三格**。放在第一格、分成两叠或多放都不能通过。如果在焱砂大漠用土元素换过药，先补足 10 个再来。
+拿到《玄武的认可》后，还要在洛禾附近的五座祭台上供奉元素。打开每座祭台的漏斗，把对应的**普通元素恰好 10 个放在正中间的第三格**。放在第一格、分成两叠或多放都不能通过。
+
+在焱砂大漠用土元素换过药的，先补足 10 个再来。手里只剩精炼土元素时，到皇城铁匠铺找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>，用 2 个<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>换回 10 个普通土元素。
 
 ![五行祭台](https://i.111666.best/image/SLvbfm6jsvuQFBjq3rkw1k.jpeg)
 

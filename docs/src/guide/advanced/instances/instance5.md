@@ -146,7 +146,7 @@ category:
   <path d="M601 391 L593 371 L571 362 L535 366 L494 356 L465 330 L433 301 L382 319 L345 287 L316 233 L326 174 L357 127 L416 118 L480 130 L554 171 L640 216 L744 153" stroke="#101e29" stroke-width="9" fill="none" stroke-linejoin="round"/>
   <path d="M601 391 L593 371 L571 362 L535 366 L494 356 L465 330 L433 301 L382 319 L345 287 L316 233 L326 174 L357 127 L416 118 L480 130 L554 171 L640 216 L744 153" stroke="#ffe66b" stroke-width="4" fill="none" stroke-linejoin="round"/>
   <g stroke="#101e29" stroke-width="3" fill="#ffe66b">
-    <circle cx="601" cy="391" r="6"/>
+    <circle data-route-start="" cx="601" cy="391" r="6"/>
     <circle cx="593" cy="371" r="6"/>
     <circle cx="571" cy="362" r="6"/>
     <circle cx="535" cy="366" r="6"/>

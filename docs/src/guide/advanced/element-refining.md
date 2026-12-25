@@ -10,7 +10,7 @@ category:
   - 游戏指南
 ---
 
-**炼丹师**一手拿炼丹炉，另一手拿元素，按右键即可施阵。主副手可以互换。普通元素和精炼元素用初始的三阶炉就能施放，浓缩元素需要先通过[太上老君的试炼](./laojun-trial.md)。
+炼丹师一手持炉，另一手持元素，右键施阵，主副手可以互换。初始的三阶炉能用普通元素和精炼元素。使用浓缩元素前需通过[太上老君的试炼](./laojun-trial.md)。
 
 | 元素 | 最低要求 | 基础冷却 | 成功施放所得经验 |
 | --- | --- | --- | --- |
@@ -18,19 +18,19 @@ category:
 | [精炼元素](#refined) | 三阶炼丹炉 | 约 8 秒 | 10 点 |
 | [浓缩元素](#concentrated) | 通过试炼，40 级，五阶丹炉 | 约 30 秒 | 20 点 |
 
-**同一属性的三种元素共用冷却。** 例如，刚用浓缩木元素治疗全队，就要等木阵冷却后才能再用普通木元素。此时仍可以换土元素给队友加盾。装备的阵法冷却缩减会缩短等待时间。
+**同一属性的三种元素共用冷却。** 用浓缩木元素治疗后，冷却期间普通木阵也无法施放，仍可切换土元素为队友加盾。装备的阵法冷却缩减能缩短这段时间。
 
 ## 准备丹炉和元素
 
-- **炼丹炉**　用<McGuideLink item="/items/task/story.html#newchange">新手装备兑换券</McGuideLink>在[本族兑换点](../basic/supplies.md)换取<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">三阶炼丹炉</McGuideLink>。如果已经用掉兑换券，也可以到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>找<McGuideLink npc="middle/tong2">武器销售员</McGuideLink>，花 **20 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>**购买。
-- **普通元素**　野外收集的<McGuideLink item="/items/common/element/normal/">普通五行元素</McGuideLink>可以直接使用。想换一种属性，找皇城的<McGuideLink npc="middle/tong12">元素回收员</McGuideLink>，用 3 个同种普通元素和 1 枚铜钱换 1 张<McGuideLink item="/items/function/ticket/element_tick.html">元素兑换券</McGuideLink>，再换成 3 个想要的普通元素。
+- **炼丹炉**　用<McGuideLink item="/items/task/story.html#newchange">新手装备兑换券</McGuideLink>在[本族兑换点](../basic/supplies.md)换取<McGuideLink item="/equipments/weapon/alchemist/furnace3.html">三阶炼丹炉</McGuideLink>。兑换券用完后，可在<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>找<McGuideLink npc="middle/tong2">武器销售员</McGuideLink>购买，售价 20 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>。
+- **普通元素**　野外收集的<McGuideLink item="/items/common/element/normal/">普通五行元素</McGuideLink>可直接施阵。更换属性时，找皇城的<McGuideLink npc="middle/tong12">元素回收员</McGuideLink>，用 3 个同种普通元素和 1 枚铜钱换 1 张<McGuideLink item="/items/function/ticket/element_tick.html">元素兑换券</McGuideLink>，再兑换所需属性的普通元素 3 个。
 - **教学书（可选）**　到<McMapLink loc-id="ImperialCity:丹药铺">皇城丹药铺</McMapLink>找<McGuideLink npc="middle/te25">炼丹铺掌柜</McGuideLink>，用 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC 对话泡泡</McGuideLink>换取[《即时元素炼化》](../../stories/other/element-refining.md#te40)。
 
 ## 第一次施放
 
 把炼丹炉放在副手，主手拿一个**普通木元素**，按右键就能治疗自己和附近的队友。成功施放通常消耗 1 个手持的元素，触发武器的免消耗效果时会保留该元素。
 
-离开职业教学区后，首次成功施放普通元素阵法可解锁成就 **「基本功」**，获得 **10 点资历**。如果在教学区里练过，离开后再施放一次即可。
+离开职业教学区后，首次成功施放普通元素阵法可解锁成就「基本功」，获得 10 点资历。教学区内的施放不计入该成就。
 
 ## 普通元素的五行阵法效果 {#五行阵法效果}
 
@@ -48,11 +48,11 @@ category:
 
 ## 精炼元素与元素弹射技法 {#refined}
 
-### 在哪里精炼
+### 元素精炼与换回 {#在哪里精炼}
 
-到<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>找<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>，用 **5 个同属性普通元素换 1 个精炼元素**。例如，5 个普通木元素可换 1 个精炼木元素。这里还能把 1 个精炼元素换回 5 个对应的普通元素。
+<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>的<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>收 5 个同属性普通元素，换 1 个精炼元素。反过来，1 个精炼元素也能换回 5 个对应的普通元素。
 
-还没到皇城时，也可以在本族领地按相同比例精炼。人族找<McGuideLink npc="ren/renmain3">铁匠铺掌柜</McGuideLink>，妖族找<McGuideLink npc="yao/yaomain3">铁匠铺掌柜</McGuideLink>，仙族找<McGuideLink npc="xian/xianmain3">仙器铺掌柜</McGuideLink>，战神族找<McGuideLink npc="zhan/zhanmain3">战备资源部负责人</McGuideLink>，神族找<McGuideLink npc="shen/shenmain3">资源中心负责人</McGuideLink>。
+本族领地的精炼比例相同。人族找<McGuideLink npc="ren/renmain3">铁匠铺掌柜</McGuideLink>，妖族找<McGuideLink npc="yao/yaomain3">铁匠铺掌柜</McGuideLink>，仙族找<McGuideLink npc="xian/xianmain3">仙器铺掌柜</McGuideLink>，战神族找<McGuideLink npc="zhan/zhanmain3">战备资源部负责人</McGuideLink>，神族找<McGuideLink npc="shen/shenmain3">资源中心负责人</McGuideLink>。
 
 ### 精炼阵法效果
 
@@ -66,7 +66,7 @@ category:
 | <McGuideLink item="/items/common/element/refined/rfire.html">火</McGuideLink> | 炎帝激烈印 | 自身阵法强度提高 20%，持续约 10 秒。身边掉落 3 枚<McGuideLink item="/items/function/zf_fire_mark.html">烈火印</McGuideLink>，约 10 秒后消失。拾取者对应职业的攻击属性提高 20%，每多拾取一枚延长约 5 秒，增幅不叠加。 |
 | <McGuideLink item="/items/common/element/refined/rearth.html">土</McGuideLink> | 厚土震岩荡 | 为 5 格内最近的 5 名玩家（含自己）提供可吸收 8 点伤害的护盾，持续 30 秒。三段震荡波从施法处向外扩至 5 格，命中造成阵法强度 100% 的伤害，并眩晕非副本首领约 2 秒。 |
 
-独自冒险时，身边没有队友就无法用精炼木元素连线，想给自己回血可以改用普通木元素。[《炼丹炉的另一种用法》](../../stories/other/element-refining.md#te6)中提到的「沙尘迷眼界」，施放时显示为「厚土震岩荡」。
+精炼木元素需要队友才能连线，单人回血用普通木元素。[《炼丹炉的另一种用法》](../../stories/other/element-refining.md#te6)中的「沙尘迷眼界」在施放时显示为「厚土震岩荡」。
 
 ## 浓缩元素与元素炼化大法 {#concentrated}
 
@@ -79,7 +79,7 @@ category:
 | 48 个普通元素和 1 条生鲑鱼 | 1 个同属性浓缩元素 | 48 个 |
 | 64 个普通元素和 2 条生鲑鱼 | 2 个同属性浓缩元素 | 32 个 |
 
-要换两个结晶时，选第二种能省 **32 个普通元素**。想读[《秘术-元素炼化大法》](../../stories/other/element-mastery.md#te31)，可以另带 5 条生鲑鱼找旁边的<McGuideLink npc="penglai/tong1c">太上老君</McGuideLink>换书。
+一次换两个结晶，第二种配方能省 **32 个普通元素**。[《秘术-元素炼化大法》](../../stories/other/element-mastery.md#te31)可另用 5 条生鲑鱼向旁边的<McGuideLink npc="penglai/tong1c">太上老君</McGuideLink>兑换。
 
 ### 浓缩阵法效果
 
