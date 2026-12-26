@@ -41,6 +41,12 @@ export default navbar([
           { text: "全部进阶指南", icon: "solar:arrow-right-linear", link: "" },
         ],
       },
+      {
+        text: "试炼祝福",
+        icon: "solar:shield-star-bold-duotone",
+        prefix: "advanced/blessing/",
+        children: ["shen", "zhan", "ren"],
+      },
     ],
   },
   {
