@@ -43,6 +43,7 @@ export default defineClientConfig({
     app.component("McMaterialPlanner", defineAsyncComponent(() => import("./components/McMaterialPlanner.vue")));
     app.component("McGuideLink", defineAsyncComponent(() => import("./components/McGuideLink.vue")));
     app.component("McGuideRoute", defineAsyncComponent(() => import("./components/McGuideRoute.vue")));
+    app.component("McHeartRoute", defineAsyncComponent(() => import("./components/McHeartRoute.vue")));
     app.component("McMobCard", defineAsyncComponent(() => import("./components/McMobCard.vue")));
     app.component("McModelViewer", defineAsyncComponent(() => import("./components/McModelViewer.vue")));
     app.component("McNpcTrades", defineAsyncComponent(() => import("./components/McNpcTrades.vue")));

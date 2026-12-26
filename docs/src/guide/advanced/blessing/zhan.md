@@ -49,21 +49,39 @@ category:
 
 ![心之关的元素房，四角有火焰，按物品展示框下方的按钮传送](https://i.111666.best/image/9fciJKsp279RBoroEdwfGS.jpg)
 
+### 心之关路线记录
+
+每次传送后，先选刚按下的图案，再选到达的房间。沿已知路线折返时，可直接点「已按……，到达……」确认这一步。中途开始记录或被队友传走时，点「调整位置」选当前房间。
+
+<McHeartRoute />
+
+::: details 推荐路线的依据
+
+- **已知路线**沿本轮记录折返。若已能确定通关路线，优先显示按键次数最少的一条。
+- **排除推定**表示其他三个按钮的去向都已确定，只剩一个去向。花草房按组排除，例如「兰」通往证明房后，其他按钮也不会再通往挂画房、钥匙房或葫芦房。
+- **建议试按**表示尚不能确定去向。工具优先带路到能抵达且更接近出口的房间，再按北、东、南、西的顺序推荐未试过的按钮。实际按了其他按钮也能照常记录。
+
+:::
+
 ### 房间与按钮图案
 
-下表按墙上的图案给房间取简称。站在房间中央，面向北时，右侧为东，背后为南，左侧为西。传送后保留原来的朝向。
+下表按墙上的图案为房间取简称。面朝北时，右侧为东，背后为南，左侧为西。房间之间传送时朝向不变。
+
+<div class="pl-heart-walls">
 
 | 房间 | 北墙 | 东墙 | 南墙 | 西墙 |
 | --- | --- | --- | --- | --- |
-| 元素（起点） | <McGuideLink item="/items/common/element/normal/wood.html">木元素</McGuideLink> | <McGuideLink item="/items/common/element/normal/fire.html">火元素</McGuideLink> | <McGuideLink item="/items/common/element/normal/metal.html">金元素</McGuideLink> | <McGuideLink item="/items/common/element/normal/water.html">水元素</McGuideLink> |
+| 元素 | <McGuideLink item="/items/common/element/normal/wood.html">木元素</McGuideLink> | <McGuideLink item="/items/common/element/normal/fire.html">火元素</McGuideLink> | <McGuideLink item="/items/common/element/normal/metal.html">金元素</McGuideLink> | <McGuideLink item="/items/common/element/normal/water.html">水元素</McGuideLink> |
 | 挂画 | <img src="/assets/panling/minecraft/textures/painting/aztec2.png" alt="北墙挂画" width="40" height="40" style="image-rendering:pixelated"> | <img src="/assets/panling/minecraft/textures/painting/wasteland.png" alt="东墙挂画" width="40" height="40" style="image-rendering:pixelated"> | <img src="/assets/panling/minecraft/textures/painting/bomb.png" alt="南墙挂画" width="40" height="40" style="image-rendering:pixelated"> | <img src="/assets/panling/minecraft/textures/painting/plant.png" alt="西墙挂画" width="40" height="40" style="image-rendering:pixelated"> |
 | 证明 | <McGuideLink item="/items/task/proof/zm4.html">人族证明</McGuideLink> | <McGuideLink item="/items/task/proof/zm0.html">神族证明</McGuideLink> | <McGuideLink item="/items/task/proof/zm2.html">仙族证明</McGuideLink> | <McGuideLink item="/items/task/proof/zm1.html">妖族证明</McGuideLink> |
 | 钥匙 | <McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink> | <McGuideLink item="/items/function/key/silverkey.html">银钥匙</McGuideLink> | <McGuideLink item="/items/function/key/copperkey.html">铜钥匙</McGuideLink> | <McGuideLink item="/items/function/convert_material.html">熔铸材料</McGuideLink> |
 | 葫芦 | 红葫芦 | 黑葫芦 | 木葫芦 | 金葫芦 |
 | 钱币 | <McGuideLink item="/items/function/convert_material.html">熔铸材料</McGuideLink> | <McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink> | <McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink> | <McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink> |
-| 食物 | <McGuideLink item="/items/food/xibing.html">囍饼</McGuideLink> | <McGuideLink item="/items/food/baozi.html">包子</McGuideLink> | <McGuideLink item="/items/food/food2.html">万春羹</McGuideLink>／<McGuideLink item="/items/food/ftq.html">佛跳墙</McGuideLink> | 猪排 |
+| 食物 | <McGuideLink item="/items/food/xibing.html">囍饼</McGuideLink> | <McGuideLink item="/items/food/baozi.html">包子</McGuideLink> | <McGuideLink item="/items/food/food2.html">万春羹</McGuideLink><br><McGuideLink item="/items/food/ftq.html">佛跳墙</McGuideLink> | 猪排 |
 | 树木 | 松 | 柏 | 柳 | 榕 |
 | 花草 | 梅 | 兰 | 菊 | 竹 |
+
+</div>
 
 钥匙房西墙和钱币房北墙都有熔铸材料，记路线时要写明房间。食物房南墙的汤碗是万春羹和佛跳墙共用的图案，对应同一个按钮。
 
@@ -71,7 +89,7 @@ category:
 
 从大厅进入心之关时，九间房的按钮去向会为每位玩家单独打乱。**同一次挑战中，回到起点或重访房间都不会改变按钮的去向。** 每间房的四个按钮各通往一个不同的目的地。
 
-1. 在元素房任选一个按钮。到挂画房或证明房就找通往钱币房的按钮，到钥匙房或葫芦房就找通往食物房的按钮。走到另一条路线时可直接沿那条路继续。
+1. 在元素房任选一个按钮，记下图案和到达的房间。每到一间新房，按北、东、南、西的顺序试按钮，重访时跳过已试过的岔路。若从挂画房到了钥匙房，可直接改走食物房这条路。
 2. 进入钱币房或食物房后，记下通往树木房的按钮。若回到元素房，沿已知路线折返，在还没找到出路的房间换一个按钮。
 3. 在树木房找到通往花草房的按钮。若本轮按「柏」到了花草房，便记下「树木·柏 → 花草」。以后回到树木房，直接按「柏」。
 4. 在花草房依次排除走过的按钮。例如按「梅」回到起点，沿记录返回花草房后只试兰、菊、竹。若三个不同的按钮都没能通关，剩下的一个必定通关。

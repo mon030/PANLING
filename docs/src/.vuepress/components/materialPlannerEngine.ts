@@ -1,3 +1,4 @@
+import { cores, effectiveRate, exchangeStep, planRoutes, type ExchangeStep, type RouteStrategy } from "./materialPlannerRoutes.ts";
 import {
   ARMOR_ENCHANTS,
   ARMOR_ITEMS,
@@ -168,7 +169,8 @@ export const PLANNING_FOCUS_OPTIONS: { id: PlanningFocus; label: string; group: 
 /** 支持在缺口计算器中手动追加的常用目标材料清单 */
 export const CUSTOM_TARGET_MATERIAL_OPTIONS: { group: string; ids: string[] }[] = [
   { group: "五行元素（普通）", ids: ["metal", "wood", "water", "fire", "earth"] },
-  { group: "装备原核与武器核心", ids: ["acore3", "wcore3", "acore4", "wcore4", "acore5", "wcore5", "core_iron_weapon"] },
+  { group: "浓缩元素（含生鲑鱼）", ids: Object.values(ELEMENT_CONCENTRATED_IDS) },
+  { group: "装备原核与武器核心", ids: ["acore3", "wcore3", "acore4", "wcore4", "acore5", "wcore5", ...cores] },
   { group: "副本信物（七星锻造/洗炼/羽枝）", ids: ["instance1_collection", "instance2_collection", "instance3_collection", "instance4_collection", "instance5_collection"] },
   { group: "附灵与炼丹药材", ids: ["enchant_stonepart", "yy1", "yy2", "yy3", "yy40", "yy41", "salmon", "relifestone"] },
   { group: "流通货币", ids: ["copper", "gold", "silver"] },
@@ -1606,6 +1608,8 @@ export interface SpotSimulationOptions {
   includeAreaBoss: boolean;
   fishingRodId: string;
   useChestKeys: boolean;
+  hasFourBlessings?: boolean;
+  measuredMinutes?: Record<string, number>;
   focus: PlanningFocus;
 }
 
@@ -1615,6 +1619,8 @@ export interface SimulatedSpotResult {
   safetyLabel: string;
   safetyDetail: string;
   expectedActions: number;
+  runMinutes?: number;
+  chestsEnabled: boolean;
   actionUnit: "只怪" | "竿" | "趟";
   actionsPerHour: number;
   activeSpawnersCount: number;
@@ -1924,7 +1930,8 @@ function buildSmartConversions(
   }
   if (bestElQty >= 10) {
     const refId = ELEMENT_REFINED_IDS[bestEl];
-    const concCount = (bestElQty / 32).toFixed(1);
+    const pairs = Math.floor(bestElQty / 64);
+    const concCount = pairs * 2 + (bestElQty - pairs * 64 >= 48 ? 1 : 0);
     hints.push({
       key: `el_${bestEl}_refined`,
       npcName: "元素精炼师 / 试炼之池药童",
@@ -1933,7 +1940,7 @@ function buildSmartConversions(
       toItemId: refId,
       toMeta: getMaterialMeta(refId),
       convertedCount: Math.round((bestElQty / 5) * 10) / 10,
-      remainderText: `五系合 ${(totalElQty / 5).toFixed(1)} 精炼；按 64+2 生鲑鱼换 2 浓缩可换约 ${concCount} 个`,
+      remainderText: `五系合 ${(totalElQty / 5).toFixed(1)} 精炼；${concCount ? `另备 ${concCount} 条生鲑鱼可换 ${concCount} 个浓缩元素` : "不足 48 个，暂不能兑换浓缩元素"}`,
       highlight: spot.kind === "wild",
     });
   }
@@ -2056,7 +2063,7 @@ function resolvePrimaryMetric(
           perHr("instance5_collection")) *
         8;
       const bookShards = perHr("enchanted_book") * 1.5;
-      const t3Stones = perHr("enchant_stone_t3_any") * 64;
+      const t3Stones = perHr("enchant_stone_t3_any") * 16;
       const totalShards = perHr("enchant_stonepart") + tokenShards + bookShards + t3Stones;
       return {
         label: "碎片等效",
@@ -2122,6 +2129,7 @@ export function simulateSpotYield(
   let safetyLabel = "适中";
   let safetyDetail = "";
   let expectedActions = 0;
+  let runMinutes: number | undefined;
   let actionUnit: "只怪" | "竿" | "趟" = "只怪";
   let activeSpawnersCount = 0;
   let spawnerBottlenecked = false;
@@ -2130,6 +2138,10 @@ export function simulateSpotYield(
     safety = "locked";
     safetyLabel = `需 ${spot.minLevelReq} 级`;
     safetyDetail = `未达该副本 ${spot.minLevelReq} 级入场条件。`;
+  } else if (spot.dungeonConfig?.requiresFourBlessings && opts.hasFourBlessings === false) {
+    safety = "locked";
+    safetyLabel = "需四圣兽祝福";
+    safetyDetail = "集齐四圣兽祝福后才可进入圣山。";
   }
 
   if (spot.kind === "wild" && spot.mobSlices) {
@@ -2249,7 +2261,9 @@ export function simulateSpotYield(
     const baseMin = isParty ? cfg.baseClearMinutesParty : cfg.baseClearMinutesSolo;
     const dpsRatio = (profile.sustainedDps * affinity * (isParty ? 1.35 : 1.0)) / Math.max(1, cfg.benchmarkDps);
     const speedFactor = Math.max(0.45, Math.min(1.45, Math.pow(dpsRatio, 0.55)));
-    const estClearMin = baseMin / speedFactor;
+    const measured = opts.measuredMinutes?.[spot.id];
+    const estClearMin = measured && measured > 0 && Number.isFinite(measured) ? measured : baseMin / speedFactor;
+    runMinutes = estClearMin;
 
     if (safety !== "locked") {
       if (profile.effectiveArmorTier < spot.recommendedTier - 1 || dpsRatio < 0.58) {
@@ -2301,7 +2315,7 @@ export function simulateSpotYield(
   const hourFactor = 60 / mins;
 
   for (const [itemId, { total, alchBonus }] of dropAcc.entries()) {
-    if (total < 0.01) continue;
+    if (total <= 0) continue;
     if (
       ["instance3_0", "instance3_1", "in3_0_black", "in3_0_white", "instance5_dirt", "instance5_snowball", "bird_tear"].includes(
         itemId,
@@ -2369,6 +2383,8 @@ export function simulateSpotYield(
     safety,
     safetyLabel,
     safetyDetail,
+    runMinutes,
+    chestsEnabled: opts.useChestKeys,
     expectedActions: Math.round(expectedActions * 10) / 10,
     actionUnit,
     actionsPerHour: Math.round(expectedActions * hourFactor * 10) / 10,
@@ -2376,7 +2392,7 @@ export function simulateSpotYield(
     spawnerBottlenecked,
     encounteredMobs,
     primaryMetricLabel: metric.label,
-    primaryMetricValue: safety === "locked" ? "等级未达" : metric.value,
+    primaryMetricValue: safety === "locked" ? safetyLabel : metric.value,
     drops,
     conversions,
     liquidCopperTotal: Math.round(liquidCopperTotal),
@@ -2417,41 +2433,9 @@ export function evaluateAllFarmingSpots(
 export function getSpotEffectiveMaterialRatePerMin(
   res: SimulatedSpotResult,
   targetId: string,
-  simDurationMinutes = 60,
+  _simDurationMinutes = 60,
 ): number {
-  const hourFactor = 60 / Math.max(1, simDurationMinutes);
-  const qtyPerMin = (id: string) => {
-    const found = res.drops.find((d) => d.itemId === id);
-    return found ? found.perHourRate / 60 : 0;
-  };
-  if (targetId === "copper") return (res.liquidCopperTotal * hourFactor) / 60;
-  if (targetId === "gold") return (res.liquidCopperTotal * hourFactor) / 600;
-  if (targetId === "silver") return (res.liquidCopperTotal * hourFactor) / 6000;
-  if (targetId === "acore3") return qtyPerMin("acore3") + qtyPerMin("teren") / 30 + qtyPerMin("old_lock");
-  if (targetId === "wcore3") return qtyPerMin("wcore3") + qtyPerMin("teren") / 60;
-  if (targetId === "acore4") return qtyPerMin("acore4") + qtyPerMin("tezhan") / 20 + qtyPerMin("te1") / 20;
-  if (targetId === "wcore4") return qtyPerMin("wcore4") + qtyPerMin("tezhan") / 40 + qtyPerMin("te1") / 40;
-  const allTokensPerMin =
-    qtyPerMin("instance1_collection") +
-    qtyPerMin("instance2_collection") +
-    qtyPerMin("instance3_collection") +
-    qtyPerMin("instance4_collection") +
-    qtyPerMin("instance5_collection");
-  if (targetId === "acore5") return qtyPerMin("acore5") + allTokensPerMin / 2;
-  if (targetId === "wcore5") return qtyPerMin("wcore5") + allTokensPerMin / 4;
-  if (targetId === "enchant_stonepart") {
-    return (
-      qtyPerMin("enchant_stonepart") +
-      qtyPerMin("enchanted_book") * 1.5 +
-      allTokensPerMin * 8 +
-      qtyPerMin("enchant_stone_t3_any") * 16
-    );
-  }
-  if (targetId === "yy1") return qtyPerMin("yy1") + (qtyPerMin("teren") / 30) * 2 + qtyPerMin("medicinal_liquor") / 2;
-  if (targetId === "yy2") return qtyPerMin("yy2") + ((qtyPerMin("texian") + qtyPerMin("teyao")) / 20) * 3 + allTokensPerMin * 4;
-  if (targetId === "yy3") return qtyPerMin("yy3") + ((qtyPerMin("te2") + qtyPerMin("te3") * 8) / 20) * 2 + allTokensPerMin / 2;
-  if (targetId === "yy40" || targetId === "yy41") return qtyPerMin(targetId) + (qtyPerMin("teshen") / 20) * 4;
-  return qtyPerMin(targetId);
+  return effectiveRate(res, targetId);
 }
 
 /* ============================================================================
@@ -2484,6 +2468,8 @@ export interface UpgradeGoalConfig {
   weaponEnhanceLevel: 0 | 1 | 2 | 3 | 4;
   enchantLevel: 0 | 1 | 2 | 3;
   claimFirstClearCores?: boolean;
+  clearedCoreIds?: string[];
+  strategy?: RouteStrategy;
   /** 玩家手动追加的额外目标材料数量（如生鲑鱼 ×10、太极碎星 ×32 洗词缀、人参 ×16 炼丹） */
   extraMaterials?: Record<string, number>;
 }
@@ -2495,6 +2481,9 @@ export interface UpgradeBillItem {
   owned: number;
   deficit: number;
   isExtraCustom?: boolean;
+  exchangeCredit: number;
+  firstClear: boolean;
+  status: "owned" | "exchange" | "first" | "farm" | "along" | "locked" | "unknown";
   usageNote: string;
   recommendedSpotName: string;
   recommendedSpotId: string;
@@ -2506,6 +2495,7 @@ export interface UpgradeActionStep {
   title: string;
   detail: string;
   spotOrNpcUrl: string;
+  spotId?: string;
   estimatedMinutes?: number;
 }
 
@@ -2517,6 +2507,8 @@ export interface UpgradePlanSummary {
   effectiveEnchantLevel: number;
   bill: UpgradeBillItem[];
   completedItemCount: number;
+  unavailableCount: number;
+  trades: ExchangeStep[];
   currencyFeeNote: string;
   totalEstimatedMinutes: number;
   steps: UpgradeActionStep[];
@@ -2569,10 +2561,12 @@ export function computeUpgradeGapPlan(
   goal: UpgradeGoalConfig,
   ownedInventory: Record<string, number>,
   rankedSpots: SimulatedSpotResult[],
-  simDurationMinutes: number,
+  _simDurationMinutes: number,
 ): UpgradePlanSummary {
   const tier = goal.targetTier;
-  const useFirstClear = goal.claimFirstClearCores ?? true;
+  const useFirstClear = goal.claimFirstClearCores ?? false;
+  const inventory = Object.fromEntries(Object.entries(ownedInventory).map(([id, n]) =>
+    [id, Number.isFinite(n) ? Math.max(0, Math.floor(n)) : 0]));
   const { maxAllowedWeaponEnhance, maxAllowedEnchant } = getUpgradeTierLimits(tier, profile.job);
   const effectiveEnhanceLevel = Math.min(goal.weaponEnhanceLevel, maxAllowedWeaponEnhance);
   const enhanceStart = goal.includeWeapon
@@ -2605,22 +2599,23 @@ export function computeUpgradeGapPlan(
   let goldFee = 0;
   let silverFee = 0;
 
+  const counts = { ...goal.armorElements };
+  let slotsLeft = 4;
+  for (const id of Object.keys(ELEMENT_LABELS) as ElementId[]) {
+    counts[id] = Math.max(0, Math.min(slotsLeft, Math.floor(counts[id] || 0)));
+    slotsLeft -= counts[id];
+  }
   const totalArmorPieces =
     goal.includeArmor && tier === 6
       ? activeSlotCount
-      : goal.includeArmor
-        ? Math.max(
-            0,
-            Object.values(goal.armorElements).reduce((s, n) => s + Math.max(0, Math.floor(n || 0)), 0),
-          )
-        : 0;
+      : goal.includeArmor ? 4 - slotsLeft : 0;
 
   if (goal.includeArmor && totalArmorPieces > 0) {
     if (tier >= 2 && tier <= 5) {
       const t = tier as 2 | 3 | 4 | 5;
       const refPerPiece = ARMOR_REFINED_PER_PIECE[t];
       for (const el of ["metal", "wood", "water", "fire", "earth"] as ElementId[]) {
-        const pcs = Math.max(0, Math.floor(goal.armorElements[el] || 0));
+        const pcs = counts[el];
         if (pcs > 0) {
           const refTotal = pcs * refPerPiece;
           addReq(el, refTotal * 5, `${pcs} 件${tier}阶${ELEMENT_LABELS[el]}系防具（精炼${ELEMENT_LABELS[el]} ×${refTotal}）`);
@@ -2691,7 +2686,7 @@ export function computeUpgradeGapPlan(
         "core_iron_weapon",
         weaponPrototypesCount,
         `六阶武器雏形 ×${weaponPrototypesCount}（圣山首通 / 金宝箱 12.5%）`,
-        useFirstClear && goal.includeWeapon ? 1 : 0,
+        useFirstClear ? 1 : 0,
       );
       addReq("instance5_collection", 16 * weaponPrototypesCount, `六阶武器锻造与强化（每把/每锻 16 枚）`);
       silverFee += 16 * weaponPrototypesCount;
@@ -2722,8 +2717,8 @@ export function computeUpgradeGapPlan(
   if (goal.extraMaterials) {
     for (const [id, qty] of Object.entries(goal.extraMaterials)) {
       const n = Math.max(0, Math.floor(Number(qty) || 0));
-      if (n > 0) {
-        addReq(id, n, "自定义追加目标", 0, true);
+      if (n > 0 && Number.isFinite(n)) {
+        addReq(id, n, "自定义追加目标", useFirstClear && cores.includes(id) ? 1 : 0, true);
       }
     }
   }
@@ -2738,120 +2733,50 @@ export function computeUpgradeGapPlan(
       ? `${feeParts.join(" + ")}（合 ${totalFeeCopper} 铜钱）`
       : "无货币开销";
 
-  const accessibleSpots = rankedSpots.filter((r) => r.safety !== "locked");
-
+  // 试炼之池药童的两种配方都要生鲑鱼。已持有的浓缩元素只能抵扣自身目标。
+  const concentration: ExchangeStep[] = [];
+  for (const [el, id] of Object.entries(ELEMENT_CONCENTRATED_IDS)) {
+    const target = reqMap.get(id);
+    if (!target) continue;
+    const qty = Math.max(0, target.count - (inventory[id] || 0));
+    if (!qty) continue;
+    reqMap.delete(id);
+    const amount = Math.floor(qty / 2) * 64 + (qty % 2) * 48;
+    const note = "兑换" + getMaterialMeta(id).name + " ×" + qty;
+    addReq(el, amount, note);
+    addReq("salmon", qty, note);
+    concentration.push(exchangeStep("药童", getMaterialMeta(el).name + " ×" + amount + " + 生鲑鱼 ×" + qty + " → " + getMaterialMeta(id).name + " ×" + qty));
+  }
   const bill: UpgradeBillItem[] = [];
-  const sharedExchangePoolIds = new Set(["acore3", "wcore3", "acore4", "wcore4", "wcore5"]);
-  const minutesBySpot = new Map<
-    string,
-    { spot: SimulatedSpotResult; poolMins: number; maxByproductMins: number; items: string[] }
-  >();
-
-  let completedItemCount = 0;
-
-  for (const [itemId, { count: required, notes, firstClearFree = 0, isCustom = false }] of reqMap.entries()) {
-    const userOwned = Math.max(0, Math.floor(Number(ownedInventory[itemId]) || 0));
-    const effectiveOwned = userOwned + (userOwned === 0 ? firstClearFree : 0);
-    const deficit = Math.max(0, required - effectiveOwned);
-    if (deficit === 0) completedItemCount++;
-    const meta = getMaterialMeta(itemId);
-
-    let bestSpot: SimulatedSpotResult | null = null;
-    let bestSelectionScore = 0;
-    let chosenActualRate = 0;
-
-    for (const cand of accessibleSpots) {
-      const rate = getSpotEffectiveMaterialRatePerMin(cand, itemId, simDurationMinutes);
-      if (rate <= 0) continue;
-      const safetyWeight = cand.safety === "hard" ? 0.12 : cand.safety === "easy" ? 1.08 : 1.0;
-      const selScore = rate * safetyWeight;
-      if (selScore > bestSelectionScore) {
-        bestSelectionScore = selScore;
-        bestSpot = cand;
-        chosenActualRate = rate;
-      }
-    }
-    if (!bestSpot) {
-      for (const cand of rankedSpots) {
-        const rate = getSpotEffectiveMaterialRatePerMin(cand, itemId, simDurationMinutes);
-        if (rate > chosenActualRate) {
-          chosenActualRate = rate;
-          bestSpot = cand;
-        }
-      }
-    }
-
-    const estMins = deficit <= 0 ? 0 : chosenActualRate > 0 ? Math.ceil(deficit / chosenActualRate) : 0;
-    const noteWithBonus =
-      userOwned === 0 && firstClearFree > 0
-        ? `${notes.join("；")}（已扣首通 ×${firstClearFree}）`
-        : notes.join("；");
-
+  for (const [itemId, { count: required, notes, firstClearFree, isCustom }] of reqMap) {
+    const owned = inventory[itemId] || 0;
+    const deficit = Math.max(0, required - owned);
+    const firstClear = !!firstClearFree && !owned && !goal.clearedCoreIds?.includes(itemId) &&
+      rankedSpots.some(s => s.safety !== "locked" && s.spot.dungeonConfig?.firstClearCoreId === itemId);
     bill.push({
-      itemId,
-      meta,
-      required,
-      owned: effectiveOwned,
-      deficit,
-      isExtraCustom: isCustom,
-      usageNote: noteWithBonus,
-      recommendedSpotName:
-        deficit === 0 && firstClearFree > 0
-          ? "首通领取"
-          : bestSpot?.spot.shortName ?? "副本首通 / NPC兑换",
-      recommendedSpotId: bestSpot?.spot.id ?? "",
-      estimatedMinutes: estMins,
-    });
-
-    if (deficit > 0 && bestSpot && estMins > 0) {
-      const entry = minutesBySpot.get(bestSpot.spot.id) ?? {
-        spot: bestSpot,
-        poolMins: 0,
-        maxByproductMins: 0,
-        items: [],
-      };
-      if (sharedExchangePoolIds.has(itemId) && bestSpot.spot.kind === "wild") {
-        entry.poolMins += estMins;
-      } else {
-        entry.maxByproductMins = Math.max(entry.maxByproductMins, estMins);
-      }
-      entry.items.push(`${meta.name} ×${deficit}`);
-      minutesBySpot.set(bestSpot.spot.id, entry);
-    }
-  }
-
-  let totalEstimatedMinutes = 0;
-  const spotGroups = [...minutesBySpot.values()]
-    .map((g) => ({
-      ...g,
-      effectiveMins: Math.max(g.poolMins, g.maxByproductMins),
-    }))
-    .sort((a, b) => b.effectiveMins - a.effectiveMins);
-
-  for (const g of spotGroups) {
-    totalEstimatedMinutes += g.effectiveMins;
-  }
-
-  const steps: UpgradeActionStep[] = [];
-  let stepNo = 1;
-  for (const g of spotGroups) {
-    steps.push({
-      step: stepNo++,
-      title: g.spot.spot.name,
-      detail: `缺口：${g.items.join("、")}。${g.spot.spot.exchangeNpc ? `刷齐后找「${g.spot.spot.exchangeNpc.name}」兑换。` : ""}`,
-      spotOrNpcUrl: g.spot.spot.mapUrl,
-      estimatedMinutes: g.effectiveMins,
+      itemId, meta: getMaterialMeta(itemId), required, owned, deficit, firstClear,
+      exchangeCredit: 0, status: deficit ? "farm" : "owned", isExtraCustom: isCustom,
+      usageNote: notes.join("；"), recommendedSpotName: "", recommendedSpotId: "", estimatedMinutes: 0,
     });
   }
-  if (goal.includeArmor || goal.includeWeapon || netEnhanceDelta > 0 || effectiveEnchantLevel > 0) {
+  const { steps, totalEstimatedMinutes, trades } = planRoutes(
+    bill, inventory, rankedSpots, goal.strategy ?? "safe", id => getMaterialMeta(id).name,
+  );
+  trades.push(...concentration);
+  let stepNo = steps.length + 1;
+  if (trades.length) steps.push({
+    step: stepNo++, title: "材料兑换", detail: trades.map(t => t.npc + " · " + t.detail).join("；"), spotOrNpcUrl: "/npcs/",
+  });
+  if (totalArmorPieces || (weaponPrototypesCount && maxAllowedWeaponEnhance)) {
     steps.push({
       step: stepNo++,
-      title: tier === 6 ? "圣山凉亭与皇城铁匠铺锻造" : "皇城铁匠铺精炼与锻造",
-      detail:
-        tier === 6
-          ? "六阶武器在圣山凉亭找神匠·无名换雏形，配 16 枚圣兽徽记锻造；七星防具用五阶圣兽防具作底材，配对应血珀与 16 枚副本信物。"
-          : `找元素精炼师 5:1 换精炼元素，找装备锻造师和武器锻造师换锻核与雏形（费用：${currencyFeeNote}）。防具升阶需把上一阶同部位防具放入左下格。`,
-      spotOrNpcUrl: tier === 6 ? "/npcs/penglai.html" : "/npcs/middle.html",
+      title: tier === 6 ? "七星锻造" : "皇城铁匠铺精炼与锻造",
+      detail: tier === 6 ? [
+        weaponPrototypesCount ? "在圣山凉亭找神匠·无名换雏形，每把配 16 枚圣兽徽记。" : "",
+        totalArmorPieces ? "用五阶圣兽防具作底材，每件配对应血珀与 16 枚副本信物。" : "",
+      ].join("") : "每 5 个普通元素换 1 个精炼元素，按清单兑换锻核或雏形。" +
+        (totalArmorPieces ? "防具升阶时把上一阶同部位防具放入左下格。" : ""),
+      spotOrNpcUrl: tier === 6 && weaponPrototypesCount ? "/npcs/penglai.html#npc-trader_legend_forge" : "/npcs/middle.html#npc-tong8",
     });
   }
 
@@ -2862,7 +2787,9 @@ export function computeUpgradeGapPlan(
     effectiveEnhanceLevel,
     effectiveEnchantLevel,
     bill,
-    completedItemCount,
+    completedItemCount: bill.filter(row => row.status === "owned").length,
+    unavailableCount: bill.filter(row => row.status === "locked" || row.status === "unknown").length,
+    trades,
     currencyFeeNote,
     totalEstimatedMinutes,
     steps,
