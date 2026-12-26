@@ -1,5 +1,12 @@
 import { ref } from "vue";
-import type { AdvancementFrame } from "./advancementUtils.js";
+import { FRAME_DEFAULTS, type AdvancementFrame, type AdvancementNode } from "./advancementUtils.js";
+
+export type ToastNode = Pick<AdvancementNode, "id" | "title" | "icon" | "frame">;
+
+export function triggerMcToastFromNode({ frame, title, icon }: ToastNode) {
+  const { header, headerColor } = FRAME_DEFAULTS[frame] ?? FRAME_DEFAULTS.task;
+  fireToast({ frame, title, icon, header, headerColor });
+}
 
 // Floating Minecraft Toast queue
 interface ActiveToast {

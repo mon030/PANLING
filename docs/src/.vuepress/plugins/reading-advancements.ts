@@ -1,75 +1,81 @@
 import type { PluginObject } from "vuepress";
 import dataset from "../data/advancements.json" with { type: "json" };
-import type { ReadingAward, ReadingEntry } from "../components/readingProgress.js";
+import type { ToastNode } from "../components/advancementToast.js";
+import type { AdvancementDataset } from "../components/advancementUtils.js";
 
-// 只在构建端查进度表。普通攻略页只携带自己的一条提示。
-const nodes = new Map(dataset.nodes.map(node => [node.id, node]));
-const item = "/assets/panling/minecraft/textures/item/";
-const guideNodes = new Map([
-  ["basic/races", "exploration/race"],
-  ["basic/jobs", "experience/job/root"],
-  ["basic/alchemy_intro", "experience/job/2/ld"],
-  ["basic/alchemy_guide", "experience/job/2/ld_book"],
-  ["basic/alchemy_skill", "experience/job/2/zf1"],
-  ["advanced/element-refining", "experience/job/2/zf3"],
-  ["advanced/arrowpack", "experience/job/1/arrowpack"],
-  ["advanced/shield", "experience/job/0/shield"],
+// 只在构建时查成就页的内置节点。未对应到节点的页面不生成提示。
+const nodes = new Map((dataset as AdvancementDataset).nodes
+  .filter(node => node.showToast)
+  .map(node => [node.id, node]));
+
+const pages = new Map([
+  ["stories/ren/rabbit", "exploration/side_ren"],
+  ["stories/shen/lovers", "exploration/side_shen"],
+  ["stories/yao/tree", "exploration/side_yao"],
+  ["stories/xian/weaver", "exploration/side_xian"],
+  ["stories/zhan/reunion", "exploration/side_zhan"],
+  ["stories/sidestory/north", "exploration/main_north"],
+  ["stories/sidestory/south", "exploration/main_south"],
+  ["stories/sidestory/west", "exploration/main_west"],
+  ["stories/sidestory/gravekeeper", "exploration/ex_doctor"],
+  ["stories/sidestory/Sunday", "exploration/ex_sunday"],
+  ["stories/sidestory/欢乐果园", "exploration/ex_murder"],
+  ["stories/sidestory/三剑意任务", "exploration/ex_sword"],
+  ["stories/sidestory/yuzhu", "exploration/ex_te32"],
+  ["guide/basic/races", "exploration/race"],
+  ["guide/basic/alchemy_intro", "experience/job/2/ld"],
+  ["guide/basic/alchemy_guide", "experience/job/2/ld_book"],
+  ["guide/basic/alchemy_skill", "experience/job/2/zf1"],
+  ["guide/advanced/element-refining", "experience/job/2/zf3"],
+  ["guide/advanced/arrowpack", "experience/job/1/arrowpack"],
+  ["guide/advanced/shield", "experience/job/0/shield"],
+  ["guide/advanced/instances/instance3_0", "instance3/finish"],
 ]);
 
-export function readingAward(path: string, pageTitle: string, content: string): ReadingAward | undefined {
-  const match = /^\/(stories|equipments|guide)\/(.+)\.html$/.exec(path);
-  if (!match || !pageTitle || /(?:^|\/)index$/.test(match[2])) return;
-  const [, section, slug] = match;
-  const group = section as ReadingEntry["group"];
-  let title = pageTitle;
-  let frame: ReadingAward["frame"] = "task";
-  let icon: string;
-  if (group === "stories") {
-    const [, race, chapter] = /^(\w+)\/main\/(\d+|end)$/.exec(slug) ?? [];
-    const owner = dataset.races.find(r => r.id === race);
-    const stage = chapter === "end" ? "finished" : "main" + Number(chapter);
-    const node = owner && nodes.get(`pld:mission/${race}/main/${stage}`);
-    if (owner && node) {
-      title = chapter === "end" ? node.title : owner.name + " · " + node.title;
-      if (chapter === "end") frame = "challenge";
-    }
-    icon = node?.icon ?? item + "written_book.png";
-  } else if (group === "equipments") {
-    const id = slug.split("/").pop();
-    const job = ["warrior", "archer", "alchemist"].indexOf(slug.split("/")[1]);
-    const node = nodes.get(`pld:experience/job/${job}/${id}`);
-    if (node) title = node.title.includes(pageTitle) ? node.title : node.title + " · " + pageTitle.replace(/\[.+\]$/, "");
-    if (slug.startsWith("armor/legend/") || nodes.has("pld:l6/" + id)) frame = "challenge";
-    icon = content.match(/^!\[[^\]]*\]\((\/assets\/panling\/[^\s)]+\.(?:png|webp))\)/m)?.[1]
-      ?? node?.icon ?? item + "diamond_chestplate.png";
+for (const [index, race] of ["shen", "yao", "xian", "zhan", "ren"].entries()) {
+  pages.set(`stories/${race}/hidden`, `truth/truth${index}`);
+}
+for (const race of ["ren", "shen", "zhan"]) {
+  pages.set(`guide/advanced/blessing/${race}`, `other/test_${race}`);
+}
+for (const n of [1, 2, 3, 4, 5]) {
+  pages.set(`guide/advanced/instances/instance${n}`, `instance${n}/finish`);
+}
+
+// 只匹配单件装备。传说胸甲、护腿的第一个物品 ID 与成就文件名不同。
+const equipment = new Map([
+  ["chestplate6", "pld:l6/chestplate61"],
+  ["leggings6", "pld:l6/leggings61"],
+]);
+for (const id of nodes.keys()) {
+  const match = /^pld:(?:experience\/job\/[012]|l6)\/(shield|arrowpack|(?:sword|axe|bow|crossbow|furnace|helmet|chestplate|leggings|boots)\d+)$/.exec(id);
+  if (match) equipment.set(match[1], id);
+}
+
+export function pageAdvancement(file: string, itemIds?: unknown): ToastNode | undefined {
+  if (!file.endsWith(".md")) return;
+  const slug = file.replaceAll("\\", "/").slice(0, -3);
+  const main = /^stories\/(ren|shen|xian|yao|zhan)\/main\/(\d{2}|end)$/.exec(slug);
+  let id: string | undefined;
+  if (main) {
+    const stage = main[2] === "end" ? "finished" : "main" + Number(main[2]);
+    id = `pld:mission/${main[1]}/main/${stage}`;
+  } else if (slug.startsWith("equipments/")) {
+    if (Array.isArray(itemIds)) id = equipment.get(itemIds[0]);
   } else {
-    const instance = /^advanced\/instances\/(instance[1-5])(?:_0)?$/.exec(slug);
-    const trial = /^advanced\/blessing\/(ren|shen|zhan)$/.exec(slug);
-    const id = instance ? instance[1] + "/finish" : trial ? "other/test_" + trial[1] : guideNodes.get(slug);
-    const node = id ? nodes.get("pld:" + id) : undefined;
-    if (node && !pageTitle.includes(node.title)) title = node.title + " · " + pageTitle;
-    if (slug === "basic/start") title = "初入盘灵 · " + pageTitle;
-    frame = instance || trial ? "challenge" : "goal";
-    icon = node?.icon ?? item + (slug.startsWith("advanced/") ? "enchanted_book.png" : "book.png");
+    const mapped = pages.get(slug);
+    if (mapped) id = "pld:" + mapped;
   }
-  return { path, group, title, icon, frame };
+  const node = id && nodes.get(id);
+  if (!node) return;
+  return { id: node.id, title: node.title, icon: node.icon, frame: node.frame };
 }
 
 export default {
   name: "panling-reading-advancements",
   extendsPage(page) {
-    if (!page.filePathRelative || page.filePathRelative.endsWith("README.md")) return;
-    const award = readingAward(page.path, page.title, page.content);
-    if (award) page.data.readingAward = award;
-  },
-  onInitialized(app) {
-    const viewer = app.pages.find(p => p.path === "/other/achievement.html");
-    if (!viewer) return;
-    const entries: ReadingEntry[] = [];
-    for (const page of app.pages) {
-      const award = page.data.readingAward as ReadingAward | undefined;
-      if (award) entries.push({ path: award.path, group: award.group, title: award.title });
-    }
-    viewer.data.readingCatalog = entries.sort((a, b) => a.path.localeCompare(b.path));
+    if (!page.filePathRelative) return;
+    const node = pageAdvancement(page.filePathRelative, page.frontmatter.itemIds);
+    if (node) page.data.pageAdvancement = node;
   },
 } satisfies PluginObject;

@@ -3,8 +3,7 @@ import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } 
 import rawDataset from "../data/advancements.json";
 import { hdTexture, texturePreview } from "../hdTextures.js";
 import { prefs, readTabs, saveTabs, useAdvancedTips } from "../preferences.js";
-import { fireToast } from "./advancementToast.js";
-import ReadingAchievements from "./ReadingAchievements.vue";
+import { fireToast, triggerMcToastFromNode } from "./advancementToast.js";
 import McAdvFrame from "./McAdvFrame.vue";
 import McFormattedText from "./McFormattedText.vue";
 import {
@@ -686,17 +685,6 @@ function jumpToNode(nodeId: string) {
   }, 2400);
 }
 
-function triggerMcToastFromNode(node: AdvancementNode) {
-  const def = FRAME_DEFAULTS[node.frame] ?? FRAME_DEFAULTS.task;
-  fireToast({
-    frame: node.frame,
-    header: def.header,
-    headerColor: def.headerColor,
-    title: node.title,
-    icon: node.icon,
-  });
-}
-
 // Toast Generator functions
 function loadNodeIntoToastStudio(node: AdvancementNode) {
   const def = FRAME_DEFAULTS[node.frame] ?? FRAME_DEFAULTS.task;
@@ -1173,7 +1161,6 @@ onBeforeUnmount(() => {
         >{{ ioStatus }}</span>
         <span v-if="copiedHint" class="pl-io-msg" role="status">{{ copiedHint }}</span>
       </div>
-      <ReadingAchievements />
     </section>
 
     <!-- 2. Minecraft Java Edition Advancement Window -->

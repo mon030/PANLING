@@ -3,31 +3,25 @@ import { onMounted, ref, watch } from "vue";
 import { usePageData } from "vuepress/client";
 import { prefs } from "../preferences.js";
 import { withArchiveLock } from "./advancementStore.js";
-import { activeToasts, dismissToast, fireToast } from "./advancementToast.js";
-import { FRAME_DEFAULTS } from "./advancementUtils.js";
-import { readingGroups, unlockReading, type ReadingAward } from "./readingProgress.js";
+import { activeToasts, dismissToast, triggerMcToastFromNode, type ToastNode } from "./advancementToast.js";
+import { markToastShown } from "./readingProgress.js";
 import McFormattedText from "./McFormattedText.vue";
 
 const mounted = ref(false);
-const page = usePageData<{ readingAward?: ReadingAward }>();
+const page = usePageData<{ pageAdvancement?: ToastNode }>();
 
 onMounted(() => {
   mounted.value = true;
   // 以静态页面为单位，切换锚点和查询参数都不会重新触发。
   watch(() => page.value.path, async (path) => {
     activeToasts.value = [];
-    const award = page.value.readingAward;
-    if (!award || !prefs.readingAchievements) return;
+    const node = page.value.pageAdvancement;
+    if (!node || !prefs.readingAchievements) return;
     try {
-      const unlocked = await withArchiveLock(() =>
-        page.value.path === path && prefs.readingAchievements && unlockReading(localStorage, path),
+      const firstVisit = await withArchiveLock(() =>
+        page.value.path === path && prefs.readingAchievements && markToastShown(localStorage, node.id),
       );
-      if (!unlocked || page.value.path !== path) return;
-      fireToast({
-        ...award,
-        header: readingGroups[award.group] + " · 阅读成就达成！",
-        headerColor: FRAME_DEFAULTS[award.frame].headerColor,
-      });
+      if (firstVisit && page.value.path === path) triggerMcToastFromNode(node);
     } catch {
       // 存储受限或记录损坏时不覆盖旧数据，也不影响正文。
     }
