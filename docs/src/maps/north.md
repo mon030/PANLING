@@ -1,7 +1,7 @@
 ---
 title: 玄水湖泊
 index: true
-icon: tabler:navigation-north
+icon: solar:snowflake-bold-duotone
 author: Len
 category:
   - 新手教程	

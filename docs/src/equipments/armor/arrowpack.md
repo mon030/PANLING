@@ -2,7 +2,7 @@
 title: "老猎户特制的箭袋"
 index: true
 order: 12
-icon: solar:backpack-bold-duotone
+icon: game-icons:quiver
 editLink: false
 redirectFrom:
   - /items/function/arrowpack.html

@@ -1,5 +1,6 @@
 ---
 title: 练级与材料路线
+icon: solar:route-bold-duotone
 description: 从龙须镇到镇妖塔，按等级和换装需求选择练级地点，列出贡品、货物、原核与武器材料的兑换数量。
 index: true
 order: 3

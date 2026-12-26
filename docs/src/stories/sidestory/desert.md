@@ -2,7 +2,7 @@
 title: 沙漠中的恶霸与凶神太岁
 index: true
 order: 35
-icon: solar:notebook-bookmark-line-duotone
+icon: solar:sun-2-bold-duotone
 editLink: false
 author: false
 category:

@@ -2,7 +2,7 @@
 title: 逆天计划
 index: true
 order: 42
-icon: solar:notebook-bookmark-line-duotone
+icon: ph:sword-duotone
 editLink: false
 author: false
 category:

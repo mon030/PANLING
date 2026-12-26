@@ -1,7 +1,7 @@
 ---
 title: 茶馆情报-老战士的旧盾
 index: true
-icon: solar:shield-bold
+icon: solar:shield-minimalistic-bold-duotone
 editLink: false
 author: "泊浪道人"
 category:

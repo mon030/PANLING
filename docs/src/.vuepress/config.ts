@@ -6,6 +6,7 @@ import mapButtons from "./plugins/map-buttons.js";
 import hdTextures from "./plugins/hd-textures.js";
 import chineseVariant from "./plugins/chinese-variant.js";
 import pwa from "./plugins/pwa.js";
+import readingAdvancements from "./plugins/reading-advancements.js";
 import theme from "./theme.js";
 
 export default defineUserConfig({
@@ -17,7 +18,7 @@ export default defineUserConfig({
   description: "盘灵古域WIKI&攻略站",
 
   theme,
-  plugins: [minecraftLore, advancedTips, mapButtons, hdTextures, chineseVariant, pwa],
+  plugins: [minecraftLore, advancedTips, mapButtons, hdTextures, chineseVariant, readingAdvancements, pwa],
   shouldPrefetch: false,
   head: [
     ["link", { rel: "manifest", href: "/manifest.webmanifest" }],

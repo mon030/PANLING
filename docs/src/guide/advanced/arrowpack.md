@@ -3,7 +3,7 @@ title: 老猎户特制的箭袋
 description: 在龙须镇找到退休的老猎户，换取弓箭手专用箭袋，学会存箭、取箭和自动补箭。
 index: true
 order: 2
-icon: solar:backpack-bold-duotone
+icon: game-icons:quiver
 editLink: false
 category:
   - 进阶指南

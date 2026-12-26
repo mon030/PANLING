@@ -2,29 +2,26 @@ import { navbar } from "vuepress-theme-hope";
 
 export default navbar([
   "/",
-  "/other/download/",
-  "/portfolio",
   {
     text: "指南",
     icon: "solar:book-bookmark-bold-duotone",
     prefix: "/guide/",
     children: [
       {
-        text: "基础指南",
-        icon: "solar:compass-bold-duotone",
+        text: "新手入门",
         prefix: "basic/",
         children: [
-          "install",
+          { text: "地图与资源包安装", icon: "grommet-icons:install", link: "install" },
           "start",
+          "race-job",
           "economy",
           "recovery",
           "alchemy_intro",
-          { text: "全部基础指南", icon: "solar:arrow-right-linear", link: "" },
+          { text: "全部基础指南", icon: "solar:compass-bold-duotone", link: "" },
         ],
       },
       {
-        text: "进阶指南",
-        icon: "solar:flame-bold-duotone",
+        text: "练级与装备",
         prefix: "advanced/",
         children: [
           "leveling",
@@ -33,26 +30,18 @@ export default navbar([
           "refining",
           "enchanting",
           "element-refining",
-          { text: "副本通关攻略", icon: "ph:castle-turret-duotone", link: "instances/" },
-          { text: "战役玩法介绍", icon: "ph:sword-duotone", link: "campaign/" },
-          "truth",
-          { text: "管理员工具书", icon: "solar:document-text-bold-duotone", link: "op/" },
-          { text: "自定义武器装备", icon: "ph:sword-duotone", link: "op/custom-equipment" },
-          { text: "自定义物品与道具", icon: "ph:package-duotone", link: "op/custom-item" },
-          { text: "全部进阶指南", icon: "solar:arrow-right-linear", link: "" },
+          { text: "全部进阶指南", icon: "solar:flame-bold-duotone", link: "" },
         ],
       },
       {
-        text: "试炼祝福",
-        icon: "solar:shield-star-bold-duotone",
-        prefix: "advanced/blessing/",
-        children: ["shen", "zhan", "ren"],
-      },
-      {
-        text: "战役",
-        icon: "ph:sword-duotone",
-        prefix: "advanced/campaign/",
-        children: [{ text: "战役玩法介绍", link: "" }, "rebellion", "demons", "tower"],
+        text: "副本与挑战",
+        prefix: "advanced/",
+        children: [
+          "instances/",
+          "blessing/",
+          { text: "战役玩法介绍", icon: "ph:sword-duotone", link: "campaign/" },
+          "truth",
+        ],
       },
     ],
   },
@@ -61,30 +50,53 @@ export default navbar([
     icon: "solar:library-bold-duotone",
     children: [
       {
-        text: "资料图鉴",
+        text: "物品与掉落",
         children: [
-          { text: "装备与配装计算器", icon: "solar:shield-star-bold-duotone", link: "/equipments/" },
-          { text: "道具图鉴", icon: "solar:backpack-bold-duotone", link: "/items/" },
-          { text: "材料刷取规划器", icon: "solar:calculator-bold-duotone", link: "/items/planner.html" },
-          { text: "NPC 交易", icon: "solar:shop-bold-duotone", link: "/npcs/" },
-          { text: "怪物图鉴", icon: "solar:ghost-bold-duotone", link: "/mobs/" },
-          { text: "宝箱与特殊掉落", icon: "solar:box-bold-duotone", link: "/loots/" },
-          { text: "地图与坐标", icon: "solar:map-point-bold-duotone", link: "/maps/" },
+          "/items/",
+          { text: "武器与装备图鉴", icon: "solar:shield-star-bold-duotone", link: "/equipments/#装备目录" },
+          "/mobs/",
+          "/loots/",
         ],
       },
       {
-        text: "剧情与工具",
+        text: "地图与剧情",
         children: [
-          { text: "剧情记录", icon: "solar:book-2-bold-duotone", link: "/stories/" },
-          { text: "进度与成就", icon: "solar:cup-star-bold-duotone", link: "/other/achievement.html" },
+          { text: "地图与坐标", icon: "solar:map-bold-duotone", link: "/maps/" },
+          "/npcs/",
+          "/stories/",
         ],
       },
     ],
   },
   {
+    text: "工具",
+    icon: "solar:widget-5-bold-duotone",
+    children: [
+      {
+        text: "玩家工具",
+        children: [
+          { text: "配装计算器", icon: "solar:shield-star-bold-duotone", link: "/equipments/#装备搭配与效果计算器" },
+          "/items/planner",
+          { text: "进度与成就", icon: "solar:cup-bold-duotone", link: "/other/achievement" },
+        ],
+      },
+      {
+        text: "管理员工具",
+        prefix: "/guide/advanced/op/",
+        children: [
+          { text: "OP 指令与工具书", icon: "mdi:console", link: "" },
+          "custom-equipment",
+          "custom-item",
+        ],
+      },
+    ],
+  },
+  "/other/download/",
+  {
     text: "服务器列表",
     icon: "solar:server-minimalistic-bold-duotone",
     link: "https://servers.panling.link/",
   },
+  "/portfolio",
   { text: "设置", icon: "mdi:cog-outline", link: "/other/setting.html" },
 ]);

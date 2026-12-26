@@ -1,7 +1,7 @@
 ---
 title: 人族主线
 order: 1
-icon: solar:notebook-bookmark-line-duotone
+icon: solar:home-2-bold-duotone
 editLink: false
 author: false
 category:

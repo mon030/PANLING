@@ -1,7 +1,7 @@
 ---
 title: 北部主线
 index: true
-icon: solar:notebook-bookmark-line-duotone
+icon: solar:snowflake-bold-duotone
 editLink: false
 author: "Len"
 category:

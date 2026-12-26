@@ -38,6 +38,8 @@ category:
 
 [服务器入驻申请表单](https://tally.so/r/woKKWX)
 
+[图标署名与许可声明](./LICENSE.md#icon-credits)
+
 ## 友情链接
 
 [MCNav | MC导航网 | Minecraft 网址导航站 | MC工具大全](https://www.mcnav.net/)

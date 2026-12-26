@@ -1,7 +1,7 @@
 ---
 title: 妖族任务记录
 index: false
-icon: solar:notebook-bookmark-line-duotone
+icon: solar:leaf-bold-duotone
 editLink: false
 author: "Len"
 category:

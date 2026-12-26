@@ -2,7 +2,7 @@
 title: "圣山"
 index: true
 order: 9
-icon: solar:stars-bold-duotone
+icon: solar:mountains-bold-duotone
 editLink: false
 redirectFrom:
   - /loots/instance5.html

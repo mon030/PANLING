@@ -1,5 +1,5 @@
 ---
-title: 种族与职业怎么搭配
+title: 种族与职业搭配
 index: true
 icon: solar:users-group-rounded-bold-duotone
 category:

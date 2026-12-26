@@ -1,5 +1,6 @@
 ---
 title: 深入焱砂大漠
+icon: solar:sun-2-bold-duotone
 index: true
 category:
   - 基础教程

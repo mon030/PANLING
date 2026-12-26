@@ -1,7 +1,7 @@
 ---
 title: 其他地区地图
 index: true
-icon: ph:island-duotone
+icon: solar:map-point-wave-bold-duotone
 author: Len
 category:
   - 进阶指南	

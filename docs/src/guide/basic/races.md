@@ -1,7 +1,7 @@
 ---
 title: 种族介绍
 index: false
-icon: grommet-icons:install
+icon: solar:users-group-rounded-bold-duotone
 editLink: false
 author: "Len"
 category:

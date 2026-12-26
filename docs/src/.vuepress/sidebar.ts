@@ -10,11 +10,11 @@ export default sidebar({
     },
     "portfolio",
     {
-      text: "战役",
-      icon: "ph:sword-duotone",
-      prefix: "guide/advanced/campaign/",
-      link: "guide/advanced/campaign/",
-      children: [{ text: "战役玩法介绍", link: "" }, "rebellion", "demons", "tower"],
+      text: "游戏指南",
+      icon: "solar:book-bookmark-bold-duotone",
+      prefix: "guide/",
+      link: "guide/",
+      children: ["basic/start", "basic/recovery", "advanced/leveling", "advanced/gear"],
     },
     {
       text: "剧情记录",

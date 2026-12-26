@@ -109,6 +109,10 @@ async function reset() {
         <select v-model="prefs.spacing"><option v-for="spacing in ['紧凑', '标准', '宽松']" :key="spacing" :value="spacing">{{ spacing }}</option></select>
       </label>
       <label>
+        <span>阅读成就<small>首次浏览任务剧情、装备介绍和游戏指南时，在右上角提示。关闭后暂停记录，保留已有成就。</small></span>
+        <input v-model="prefs.readingAchievements" type="checkbox" role="switch" aria-label="阅读成就">
+      </label>
+      <label>
         <span>高级提示<small>显示内部 ID、触发详情和资源路径，支持复制物品、进度、音效和 NPC 传送命令。</small></span>
         <input v-model="prefs.advancedTips" type="checkbox" role="switch" aria-label="高级提示">
       </label>

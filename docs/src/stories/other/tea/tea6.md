@@ -1,7 +1,7 @@
 ---
 title: 茶馆情报-沙漠中的凶神
 index: true
-icon: uil:desert
+icon: solar:sun-2-bold-duotone
 editLink: false
 author: "泊浪道人"
 category:

@@ -1,5 +1,6 @@
 ---
 title: 朱雀试炼
+icon: solar:bird-bold-duotone
 index: true
 category:
   - 基础教程

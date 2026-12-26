@@ -1,5 +1,6 @@
 ---
 title: 玄武试炼
+icon: mdi:turtle
 index: true
 category:
   - 基础教程

@@ -1,5 +1,6 @@
 ---
 title: 进入圣山
+icon: solar:mountains-bold-duotone
 index: true
 category:
   - 基础教程

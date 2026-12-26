@@ -1,5 +1,6 @@
 ---
 title: 深入玄水湖泊
+icon: solar:snowflake-bold-duotone
 index: true
 category:
   - 基础教程

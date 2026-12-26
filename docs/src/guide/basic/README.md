@@ -1,7 +1,7 @@
 ---
 title: 基础指南
 index: true
-icon: solar:book-bookmark-bold-duotone
+icon: solar:compass-bold-duotone
 category:
   - 基础教程
   - 游戏指南

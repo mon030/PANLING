@@ -1,3 +1,14 @@
+import animations from "./data/animatedTextures.json" with { type: "json" };
+
+// 保留原始 PNG 路径作为交易、存档与模型索引的键，只在预览时替换帧图。
+const previews = new Map<string, string>(Object.entries(animations).map(([source, target]) =>
+  [`/assets/panling/${source}`, `/assets/panling/${target}`] as const,
+));
+
+export function texturePreview(src: string) {
+  return previews.get(src) ?? src;
+}
+
 // 按完整站内路径匹配。不同等级共用同一张原图时，只需保存一份重绘图。
 const textures = new Map<string, string>();
 const minecraft = "minecraft/textures/item";

@@ -1,7 +1,7 @@
 ---
 title: 编辑借物表
 index: false
-icon: grommet-icons:install
+icon: solar:clipboard-list-bold-duotone
 editLink: false
 author: "Len"
 category:

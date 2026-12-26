@@ -1,8 +1,10 @@
 ---
 title: 战役指南
 index: true
+dir:
+  index: false
 order: 9
-icon: solar:notebook-bookmark-line-duotone
+icon: ph:sword-duotone
 editLink: false
 author: false
 category:

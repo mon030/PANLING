@@ -1,7 +1,7 @@
 ---
 title: 名人堂
 index: true
-icon: flat-color-icons:about
+icon: solar:user-block-bold-duotone
 category:
   - 联合黑名单
   - 其他

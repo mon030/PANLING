@@ -1,5 +1,6 @@
 ---
 title: 深入虎爪山脉
+icon: coolicons:paw
 index: true
 category:
   - 基础教程

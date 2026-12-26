@@ -2,7 +2,7 @@
 title: 进攻镇妖塔
 index: true
 order: 44
-icon: solar:notebook-bookmark-line-duotone
+icon: game-icons:pagoda
 editLink: false
 author: false
 category:

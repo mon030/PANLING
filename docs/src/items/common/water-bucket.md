@@ -1,7 +1,7 @@
 ---
 title: 水桶
 index: true
-icon: mdi:bucket-water
+icon: tabler:bucket-droplet
 editLink: false
 category:
   - 道具图鉴

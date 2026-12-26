@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from "vue";
 import McTexture from "../../../.vuepress/components/McTexture.vue";
+import { texturePreview } from "../../../.vuepress/hdTextures.js";
 import gallery from "../../../.vuepress/data/propGallery.json" with { type: "json" };
 import { skins, newItem, generate, positions, fits, statuses, attributes, feathers, type Skin } from "./customItem.js";
 
@@ -137,7 +138,7 @@ async function copy(text: string) {
           :aria-pressed="row.skin ? skinKey(row.skin) === skinKey(plan.skin) : inspected === row.path"
           @click="row.skin ? choose(row.skin) : inspected = row.path">
           <McTexture v-if="row.skin" class="icon" :src="imageUrl(row.path)" alt="" />
-          <img v-else class="raw" :src="imageUrl(row.path)" alt="">
+          <img v-else class="raw" :src="texturePreview(imageUrl(row.path))" alt="">
           <span>{{ row.name }}</span>
           <small v-if="!row.skin">{{ byPath.has(row.path) ? "有对应物品" : "仅浏览" }}</small>
         </button>
@@ -154,7 +155,7 @@ async function copy(text: string) {
         <button v-if="!filtered.length" @click="resetSearch">清空筛选</button>
       </div>
       <div v-if="galleryMode && inspected" class="inspect">
-        <a :href="imageUrl(inspected)" target="_blank" rel="noopener"><img :src="imageUrl(inspected)" alt="查看原图"></a>
+        <a :href="imageUrl(inspected)" target="_blank" rel="noopener"><img :src="texturePreview(imageUrl(inspected))" alt="查看原图"></a>
         <div>
           <code>assets/{{ inspected.replace(/^original\//, '') }}</code>
           <button @click="copy('assets/' + inspected.replace(/^original\//, ''))">{{ copied.startsWith('assets/') ? "已复制" : "复制路径" }}</button>

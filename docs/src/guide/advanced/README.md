@@ -1,7 +1,7 @@
 ---
 title: 进阶指南
 index: true
-icon: solar:magic-stick-3-bold-duotone
+icon: solar:flame-bold-duotone
 category:
   - 进阶指南
 ---

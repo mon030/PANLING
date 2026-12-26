@@ -1,5 +1,6 @@
 ---
 title: 前往蓬莱
+icon: ph:island-duotone
 index: true
 category:
   - 基础教程

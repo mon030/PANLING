@@ -1,7 +1,7 @@
 ---
 title: 皇城
 index: false
-icon: solar:stars-minimalistic-bold
+icon: solar:buildings-2-bold-duotone
 editLink: false
 author: "Len"
 category:

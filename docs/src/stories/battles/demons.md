@@ -2,7 +2,7 @@
 title: 斩妖除魔
 index: true
 order: 43
-icon: solar:notebook-bookmark-line-duotone
+icon: ph:sword-duotone
 editLink: false
 author: false
 category:

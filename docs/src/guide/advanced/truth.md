@@ -1,5 +1,6 @@
 ---
 title: 五族隐藏任务
+icon: solar:book-lock-bold-duotone
 description: 圣山通关后如何开启真相任务、领取关键道具、进入最后的房间并取得五族隐藏成就。
 index: true
 order: 9

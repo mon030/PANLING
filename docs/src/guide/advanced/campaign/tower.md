@@ -3,7 +3,7 @@ title: 进攻镇妖塔
 description: 妖族游击队从塔顶空降，仙族守备队轮换两处阵眼。含守卫属性、逃脱计时与战后封塔条件。
 index: true
 order: 3
-icon: ph:sword-duotone
+icon: game-icons:pagoda
 editLink: false
 category:
   - 进阶指南

@@ -1,7 +1,7 @@
 ---
 title: 进入盘灵大陆
 index: false
-icon: grommet-icons:install
+icon: solar:flag-bold-duotone
 editLink: false
 author: "Len"
 category:

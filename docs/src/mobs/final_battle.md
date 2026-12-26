@@ -2,7 +2,7 @@
 title: "真盘古"
 index: true
 order: 10
-icon: solar:chef-hat-minimalistic-bold-duotone
+icon: ph:yin-yang-duotone
 editLink: false
 category:
   - 怪物图鉴

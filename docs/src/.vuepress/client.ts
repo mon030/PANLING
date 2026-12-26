@@ -5,6 +5,7 @@ import McItemTips from "./components/McItemTips.vue";
 import McQuickCommand from "./components/McQuickCommand.vue";
 import McTexture from "./components/McTexture.vue";
 import PwaUpdate from "./components/PwaUpdate.vue";
+import McAdvancementToasts from "./components/McAdvancementToasts.vue";
 import { setupPreferences } from "./preferences.js";
 import { setupPwa, visit } from "./pwa/client.js";
 
@@ -15,7 +16,7 @@ import { setupPwa, visit } from "./pwa/client.js";
  * 避免所有页面首屏都加载 1 MB 以上的主包。VuePress SSR 会在构建期解析异步组件，不影响静态 HTML 输出。
  */
 export default defineClientConfig({
-  rootComponents: [PwaUpdate],
+  rootComponents: [PwaUpdate, McAdvancementToasts],
   enhance({ app, router }) {
     if (typeof window !== "undefined") {
       setupPreferences();

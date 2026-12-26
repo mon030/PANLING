@@ -1,7 +1,7 @@
 ---
 title: 即时元素炼化
 index: true
-icon: cuida:medicine-outline
+icon: solar:jar-of-pills-2-bold-duotone
 editLink: false
 author: "丹药铺掌柜"
 category:

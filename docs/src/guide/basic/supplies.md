@@ -1,7 +1,7 @@
 ---
 title: 新手上路
 index: false
-icon: grommet-icons:install
+icon: solar:backpack-bold-duotone
 editLink: false
 author: "Len"
 category:

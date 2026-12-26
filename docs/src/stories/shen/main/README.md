@@ -1,7 +1,7 @@
 ---
 title: 神族主线
 order: 1
-icon: solar:notebook-bookmark-line-duotone
+icon: solar:crown-bold-duotone
 editLink: false
 author: false
 category:

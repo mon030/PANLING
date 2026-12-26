@@ -1,7 +1,7 @@
 ---
 title: 皇城
 index: true
-icon: solar:map-bold-duotone
+icon: solar:buildings-2-bold-duotone
 author: Len
 category:
   - 新手教程	

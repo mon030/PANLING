@@ -1,7 +1,7 @@
 ---
 title: 开始游戏
 index: true
-icon: grommet-icons:install
+icon: solar:play-circle-bold-duotone
 editLink: false
 author: "Len"
 category:

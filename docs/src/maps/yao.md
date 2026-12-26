@@ -1,7 +1,7 @@
 ---
 title: 妖族地图
 index: true
-icon: solar:map-bold-duotone
+icon: solar:leaf-bold-duotone
 author: Len
 category:
   - 新手教程	

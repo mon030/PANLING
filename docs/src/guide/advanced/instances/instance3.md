@@ -3,7 +3,7 @@ title: 镇妖塔·正塔
 description: 正塔各层怪物、第六层入口、塔顶勾玉与阵眼、分层领奖和首通奖励。
 index: true
 order: 3
-icon: ph:castle-turret-duotone
+icon: game-icons:pagoda
 category:
   - 进阶指南
   - 游戏指南

@@ -2,7 +2,7 @@
 title: "镇妖塔"
 index: true
 order: 7
-icon: solar:buildings-2-bold-duotone
+icon: game-icons:pagoda
 editLink: false
 redirectFrom:
   - /loots/instance3.html

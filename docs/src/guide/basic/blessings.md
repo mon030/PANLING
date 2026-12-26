@@ -1,5 +1,6 @@
 ---
 title: 四圣兽的祝福
+icon: solar:hand-stars-bold-duotone
 index: true
 category:
   - 基础教程

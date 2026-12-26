@@ -1,7 +1,7 @@
 ---
 title: 职业介绍
 index: false
-icon: grommet-icons:install
+icon: mdi:shield-sword
 editLink: false
 author: "Len"
 category:

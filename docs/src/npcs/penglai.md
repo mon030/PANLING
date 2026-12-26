@@ -2,7 +2,7 @@
 title: "蓬莱岛"
 index: true
 order: 11
-icon: solar:star-rings-bold-duotone
+icon: ph:island-duotone
 editLink: false
 category:
   - NPC 交易图鉴

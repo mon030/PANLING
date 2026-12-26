@@ -1,7 +1,7 @@
 ---
 title: 妖族主线
 order: 1
-icon: solar:notebook-bookmark-line-duotone
+icon: solar:leaf-bold-duotone
 editLink: false
 author: false
 category:

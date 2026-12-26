@@ -1,7 +1,7 @@
 ---
 title: 仙族任务记录
 index: false
-icon: solar:notebook-bookmark-line-duotone
+icon: solar:cloud-sun-2-bold-duotone
 editLink: false
 author: "Len"
 category:

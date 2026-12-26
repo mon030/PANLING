@@ -1,7 +1,7 @@
 ---
 title: 龙须镇
 index: false
-icon: fluent-emoji:dragon-face
+icon: game-icons:village
 editLink: false
 author: "Len"
 category:

@@ -1,7 +1,7 @@
 ---
 title: 虎爪山脉
 index: true
-icon: tabler:navigation-west
+icon: coolicons:paw
 author: Len
 category:
   - 新手教程	

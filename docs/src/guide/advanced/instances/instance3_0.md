@@ -3,7 +3,7 @@ title: 镇妖塔·反塔
 description: 反塔四层的集合点、守层傀儡、归偶上仙的处决、双剑、定轨阴阳和分层奖励。
 index: true
 order: 3.5
-icon: ph:castle-turret-duotone
+icon: game-icons:pagoda
 category:
   - 进阶指南
   - 游戏指南

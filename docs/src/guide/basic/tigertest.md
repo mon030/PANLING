@@ -1,5 +1,6 @@
 ---
 title: 白虎试炼
+icon: game-icons:tiger-head
 index: true
 category:
   - 基础教程

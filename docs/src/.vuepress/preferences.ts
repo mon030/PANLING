@@ -23,6 +23,7 @@ export const defaults = {
   spacing: "标准",
   wide: false,
   advancedTips: false,
+  readingAchievements: true,
   blueMap: false,
   mapView: "free" as MapView,
   hdTextures: false,

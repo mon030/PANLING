@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
 index: false
-icon: setting
+icon: mdi:shield-lock-outline
 editLink: false
 author: "Len"
 category:

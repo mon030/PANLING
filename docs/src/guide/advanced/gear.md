@@ -1,5 +1,6 @@
 ---
 title: 二至五阶装备清单
+icon: hugeicons:body-armor
 description: 按职业计算一把新武器和四件防具的费用、精炼元素与原核用量，附升阶实例和六阶装备入口。
 index: true
 order: 4

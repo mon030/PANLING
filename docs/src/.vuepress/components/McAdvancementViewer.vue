@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from "vue";
 import rawDataset from "../data/advancements.json";
-import { hdTexture } from "../hdTextures.js";
+import { hdTexture, texturePreview } from "../hdTextures.js";
 import { prefs, readTabs, saveTabs, useAdvancedTips } from "../preferences.js";
+import { fireToast } from "./advancementToast.js";
+import ReadingAchievements from "./ReadingAchievements.vue";
 import McAdvFrame from "./McAdvFrame.vue";
 import McFormattedText from "./McFormattedText.vue";
 import {
@@ -80,19 +82,6 @@ const tableScope = ref<"tab" | "all">("tab");
 const searchQuery = ref("");
 const statusFilter = ref<"all" | "done" | "todo" | "custom">("all");
 const copiedHint = ref("");
-
-// Floating Minecraft Toast queue
-interface ActiveToast {
-  uid: number;
-  frame: AdvancementFrame;
-  header: string;
-  headerColor: string;
-  title: string;
-  icon: string;
-  leaving: boolean;
-}
-const activeToasts = ref<ActiveToast[]>([]);
-let toastUid = 1;
 
 // Toast Generator state
 const showToastStudio = ref(false);
@@ -284,8 +273,7 @@ const editorParentChoices = computed(() => {
 function resolveIconForDisplay(src: string): string {
   if (!src) return "";
   if (src.startsWith("data:") || src.startsWith("blob:")) return src;
-  if (mounted.value && prefs.hdTextures) return hdTexture(src) || src;
-  return src;
+  return (mounted.value && prefs.hdTextures && hdTexture(src)) || texturePreview(src);
 }
 
 /**
@@ -698,39 +686,6 @@ function jumpToNode(nodeId: string) {
   }, 2400);
 }
 
-// Floating Minecraft Toast system
-function fireToast(opts: {
-  frame: AdvancementFrame;
-  header: string;
-  headerColor: string;
-  title: string;
-  icon: string;
-}) {
-  const uid = toastUid++;
-  activeToasts.value.push({
-    uid,
-    frame: opts.frame,
-    header: opts.header,
-    headerColor: opts.headerColor,
-    title: opts.title,
-    icon: opts.icon,
-    leaving: false,
-  });
-  if (activeToasts.value.length > 4) {
-    activeToasts.value.shift();
-  }
-  window.setTimeout(() => dismissToast(uid), 4200);
-}
-
-function dismissToast(uid: number) {
-  const item = activeToasts.value.find((t) => t.uid === uid);
-  if (!item || item.leaving) return;
-  item.leaving = true;
-  window.setTimeout(() => {
-    activeToasts.value = activeToasts.value.filter((t) => t.uid !== uid);
-  }, 320);
-}
-
 function triggerMcToastFromNode(node: AdvancementNode) {
   const def = FRAME_DEFAULTS[node.frame] ?? FRAME_DEFAULTS.task;
   fireToast({
@@ -1126,36 +1081,6 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="pl-adv-root">
-    <!-- Floating Minecraft Advancement Toast Overlay (top-right, just like in-game) -->
-    <Teleport v-if="mounted" to="body">
-      <div class="mc-toast-stack" aria-live="polite">
-        <div
-          v-for="t in activeToasts"
-          :key="t.uid"
-          class="mc-toast-banner"
-          :class="{ 'is-leaving': t.leaving }"
-          role="status"
-          title="点击关闭提示"
-          @click="dismissToast(t.uid)"
-        >
-          <McTexture
-            class="mc-toast-icon"
-            :src="t.icon"
-            alt=""
-            draggable="false"
-          />
-          <div class="mc-toast-text">
-            <div class="mc-toast-header" :style="{ color: t.headerColor }">
-              <McFormattedText :text="t.header" surface="mc" :default-color="t.headerColor" />
-            </div>
-            <div class="mc-toast-title">
-              <McFormattedText :text="t.title" surface="mc" default-color="#ffffff" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </Teleport>
-
     <!-- 1. Race Selector & Progress Dashboard -->
     <section class="pl-adv-dashboard">
       <div v-if="corruptReport" class="pl-corrupt-banner" role="alert">
@@ -1248,6 +1173,7 @@ onBeforeUnmount(() => {
         >{{ ioStatus }}</span>
         <span v-if="copiedHint" class="pl-io-msg" role="status">{{ copiedHint }}</span>
       </div>
+      <ReadingAchievements />
     </section>
 
     <!-- 2. Minecraft Java Edition Advancement Window -->
@@ -3060,94 +2986,6 @@ onBeforeUnmount(() => {
   }
   .mc-viewport {
     height: 380px;
-  }
-}
-</style>
-
-<!-- Global styles for Teleported Minecraft Floating Toasts -->
-<style>
-.mc-toast-stack {
-  position: fixed;
-  top: 72px;
-  right: 16px;
-  z-index: 9999;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  pointer-events: none;
-}
-
-.mc-toast-banner {
-  pointer-events: auto;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 300px;
-  max-width: min(420px, calc(100vw - 32px));
-  padding: 9px 14px 9px 12px;
-  background: #212121;
-  border: 2px solid #000000;
-  border-radius: 4px;
-  box-shadow:
-    inset 0 0 0 2px #555555,
-    inset 0 0 0 4px #181818,
-    0 10px 24px rgba(0, 0, 0, 0.55);
-  cursor: pointer;
-  animation: mc-toast-slide-in 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.mc-toast-banner.is-leaving {
-  animation: mc-toast-slide-out 0.3s ease-in forwards;
-}
-
-.mc-toast-icon {
-  width: 32px;
-  height: 32px;
-  flex-shrink: 0;
-  object-fit: contain;
-  image-rendering: pixelated;
-}
-
-.mc-toast-text {
-  min-width: 0;
-  display: grid;
-  gap: 2px;
-  line-height: 1.3;
-}
-
-.mc-toast-header {
-  font-size: 0.84rem;
-  font-weight: 700;
-}
-
-.mc-toast-title {
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: #ffffff;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-@keyframes mc-toast-slide-in {
-  from {
-    opacity: 0;
-    transform: translateX(115%);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes mc-toast-slide-out {
-  from {
-    opacity: 1;
-    transform: translateX(0);
-  }
-  to {
-    opacity: 0;
-    transform: translateX(115%);
   }
 }
 </style>

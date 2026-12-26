@@ -1,7 +1,7 @@
 ---
 title: 焱砂大漠
 index: true
-icon: tabler:navigation-south
+icon: solar:sun-2-bold-duotone
 author: Len
 category:
   - 新手教程	

@@ -3,7 +3,7 @@ title: 圣山
 description: 假盘古八卦阵的破阵方法、本源坐标、内核战和重生石消耗。
 index: true
 order: 5
-icon: solar:stars-bold-duotone
+icon: solar:mountains-bold-duotone
 category:
   - 进阶指南
   - 游戏指南

@@ -2,7 +2,7 @@
 title: "龙鳞之森"
 index: true
 order: 7
-icon: solar:compass-bold-duotone
+icon: andrsrxn:forest
 editLink: false
 category:
   - NPC 交易图鉴

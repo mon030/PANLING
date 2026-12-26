@@ -1,7 +1,7 @@
 ---
 title: 战神族地图
 index: true
-icon: solar:map-bold-duotone
+icon: solar:shield-bold-duotone
 author: Len
 category:
   - 新手教程	

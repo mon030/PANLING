@@ -318,3 +318,18 @@ $minecraft-lore-colors: (
 .vp-nav-links .vp-nav-item:has(> a[href$="/other/setting.html"]) {
   display: none;
 }
+
+// 窄屏桌面可通过站标回首页，搜索按钮沿用手机端的图标样式。
+@media (min-width: 769px) and (max-width: 1099px) {
+  .vp-nav-links .vp-nav-item:has(> a[href="/"]),
+  .vp-navbar .DocSearch-Button-Placeholder,
+  .vp-navbar .DocSearch-Button-Keys {
+    display: none;
+  }
+
+  .vp-navbar #docsearch-container,
+  .vp-navbar .DocSearch-Button {
+    min-width: 36px !important;
+    width: auto;
+  }
+}

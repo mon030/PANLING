@@ -1,7 +1,7 @@
 ---
 title: 西部主线
 index: true
-icon: solar:notebook-bookmark-line-duotone
+icon: coolicons:paw
 editLink: false
 author: "Len"
 category:

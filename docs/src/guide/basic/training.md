@@ -1,7 +1,7 @@
 ---
 title: 设施&道具使用说明
 index: false
-icon: grommet-icons:install
+icon: solar:book-2-bold-duotone
 editLink: false
 author: "Len"
 category:

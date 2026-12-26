@@ -1,7 +1,7 @@
 ---
 title: 龙鳞之森
 index: true
-icon: tabler:navigation-east
+icon: andrsrxn:forest
 author: Len
 category:
   - 新手教程	

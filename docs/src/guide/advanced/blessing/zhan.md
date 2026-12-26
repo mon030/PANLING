@@ -3,7 +3,7 @@ title: 蚩尤试炼
 description: 战神族隐居地入口、心之关九间房的按钮图案与传送路线、失明路段、体之关倒计时、矿车开门和战神之力回血条件。
 index: true
 order: 2
-icon: solar:sword-bold-duotone
+icon: mdi:sword-cross
 editLink: false
 category:
   - 进阶指南
