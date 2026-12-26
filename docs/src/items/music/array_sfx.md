@@ -23,28 +23,28 @@ category:
 
 - **音效 ID**：`se_metal`｜**字幕**：阵法：金元素｜**时长**：0:02
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/se_metal.ogg', type: 'audio/ogg' }" title="阵法：金元素" :player="{ viewType: 'audio', load: 'play', duration: 2 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/se_metal.ogg" />
 
 ## 木元素阵法
 
 - **音效 ID**：`se_wood`｜**字幕**：阵法：木元素｜**时长**：0:02
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/se_wood.ogg', type: 'audio/ogg' }" title="阵法：木元素" :player="{ viewType: 'audio', load: 'play', duration: 2 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/se_wood.ogg" />
 
 ## 水元素阵法
 
 - **音效 ID**：`se_water`｜**字幕**：阵法：水元素｜**时长**：0:03
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/se_water.ogg', type: 'audio/ogg' }" title="阵法：水元素" :player="{ viewType: 'audio', load: 'play', duration: 3 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/se_water.ogg" />
 
 ## 火元素阵法
 
 - **音效 ID**：`se_fire`｜**字幕**：阵法：火元素｜**时长**：0:03
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/se_fire.ogg', type: 'audio/ogg' }" title="阵法：火元素" :player="{ viewType: 'audio', load: 'play', duration: 3 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/se_fire.ogg" />
 
 ## 土元素阵法
 
 - **音效 ID**：`se_earth`｜**字幕**：阵法：土元素｜**时长**：0:03
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/se_earth.ogg', type: 'audio/ogg' }" title="阵法：土元素" :player="{ viewType: 'audio', load: 'play', duration: 3 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/se_earth.ogg" />

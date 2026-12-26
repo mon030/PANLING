@@ -59,7 +59,7 @@ export default {
       }
     }
 
-    // 解析异步全局组件（defineAsyncComponent / VidStack / ChartJS 等）的传递依赖包映射，
+    // 解析异步全局组件（defineAsyncComponent / AudioPlayer / ChartJS 等）的传递依赖包映射，
     // 供 Service Worker 在按需访问与版本升级迁移时成套缓存新版 HTML + JS/CSS + 异步组件。
     const directDeps = (entryUrl: string): string[] => {
       if (/^\/assets\/app-[\w-]+\.js$/.test(entryUrl)) return [];
@@ -92,7 +92,8 @@ export default {
     };
 
     const asyncChunks: Record<string, string[]> = {};
-    const vidstackSeeds: string[] = [];
+    // AudioPlayer（@vuepress/plugin-media）由 app 动态加载 Video.js 分包
+    const videojsSeeds: string[] = [];
     const chartSeeds: string[] = [];
     const itemCmdSeeds: string[] = [];
 
@@ -103,15 +104,15 @@ export default {
         asyncChunks[compName] = collectClosure([...(asyncChunks[compName] ?? []), url]);
         continue;
       }
-      if (/^\/assets\/vidstack-[\w-]+\.js$/.test(url)) {
-        vidstackSeeds.push(url);
+      if (/^\/assets\/videojs-[\w-]+\.js$/.test(url)) {
+        videojsSeeds.push(url);
       } else if (/^\/assets\/auto-[\w-]+\.js$/.test(url)) {
         chartSeeds.push(url);
       } else if (/^\/assets\/itemCommands-[\w-]+\.js$/.test(url)) {
         itemCmdSeeds.push(url);
       }
     }
-    if (vidstackSeeds.length) asyncChunks.VidStack = collectClosure(vidstackSeeds);
+    if (videojsSeeds.length) asyncChunks.AudioPlayer = collectClosure(videojsSeeds);
     if (chartSeeds.length) asyncChunks.ChartJS = collectClosure(chartSeeds);
     if (itemCmdSeeds.length) asyncChunks.__itemCommands = collectClosure(itemCmdSeeds);
 

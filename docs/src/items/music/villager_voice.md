@@ -30,19 +30,19 @@ category:
 
 - **文件**：`mob/villager/idle1.ogg`｜**时长**：2.0s
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/mob/villager/idle1.ogg', type: 'audio/ogg' }" title="村民闲置配音 1" :player="{ viewType: 'audio', load: 'play', duration: 2 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/mob/villager/idle1.ogg" />
 
 ### 村民闲置配音 2
 
 - **文件**：`mob/villager/idle2.ogg`｜**时长**：1.1s
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/mob/villager/idle2.ogg', type: 'audio/ogg' }" title="村民闲置配音 2" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/mob/villager/idle2.ogg" />
 
 ### 村民闲置配音 3
 
 - **文件**：`mob/villager/idle3.ogg`｜**时长**：0.9s
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/mob/villager/idle3.ogg', type: 'audio/ogg' }" title="村民闲置配音 3" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/mob/villager/idle3.ogg" />
 
 ## 受击配音
 
@@ -50,25 +50,25 @@ category:
 
 - **文件**：`mob/villager/hit1.ogg`｜**时长**：0.3s
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/mob/villager/hit1.ogg', type: 'audio/ogg' }" title="村民受击配音 1" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/mob/villager/hit1.ogg" />
 
 ### 村民受击配音 2
 
 - **文件**：`mob/villager/hit2.ogg`｜**时长**：0.2s
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/mob/villager/hit2.ogg', type: 'audio/ogg' }" title="村民受击配音 2" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/mob/villager/hit2.ogg" />
 
 ### 村民受击配音 3
 
 - **文件**：`mob/villager/hit3.ogg`｜**时长**：0.2s
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/mob/villager/hit3.ogg', type: 'audio/ogg' }" title="村民受击配音 3" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/mob/villager/hit3.ogg" />
 
 ### 村民受击配音 4
 
 - **文件**：`mob/villager/hit4.ogg`｜**时长**：0.2s
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/mob/villager/hit4.ogg', type: 'audio/ogg' }" title="村民受击配音 4" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/mob/villager/hit4.ogg" />
 
 ## 死亡配音
 
@@ -76,4 +76,4 @@ category:
 
 - **文件**：`mob/villager/death.ogg`｜**时长**：0.6s
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/mob/villager/death.ogg', type: 'audio/ogg' }" title="村民死亡配音" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/mob/villager/death.ogg" />

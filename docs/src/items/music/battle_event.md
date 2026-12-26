@@ -23,25 +23,25 @@ category:
 - **音效 ID**：`pl.final_story.battle1`｜**时长**：3:44
 - **说明**：终章主线战斗阶段背景音乐（第一段）。
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/battle1.ogg', type: 'audio/ogg' }" title="终章战斗曲 1" :player="{ viewType: 'audio', load: 'play', duration: 224 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/battle1.ogg" />
 
 ## 终章战斗曲 2
 
 - **音效 ID**：`pl.final_story.battle2`｜**时长**：1:58
 - **说明**：终章主线战斗阶段背景音乐（第二段）。
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/battle2.ogg', type: 'audio/ogg' }" title="终章战斗曲 2" :player="{ viewType: 'audio', load: 'play', duration: 118 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/battle2.ogg" />
 
 ## 事件配乐 1
 
 - **音效 ID**：`pl.event_1`｜**时长**：0:03
 - **说明**：剧情/场景触发短音效。
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/event_1.ogg', type: 'audio/ogg' }" title="事件配乐 1" :player="{ viewType: 'audio', load: 'play', duration: 3 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/event_1.ogg" />
 
 ## 事件配乐 2
 
 - **音效 ID**：`pl.event_2`｜**时长**：1:09
 - **说明**：特殊事件场景配乐。
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/event_2.ogg', type: 'audio/ogg' }" title="事件配乐 2" :player="{ viewType: 'audio', load: 'play', duration: 69 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/event_2.ogg" />

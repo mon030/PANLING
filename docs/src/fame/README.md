@@ -91,7 +91,7 @@ footer: <p xmlns:cc="http://creativecommons.org/ns#" >We are licensed under <a h
 
 世界第一大的东方风格RPG地图-“盘灵古域”-诞生了！
 
-<BiliBili bvid="BV1uW41177Lh" />
+<BiliBiliEmbed bvid="BV1uW41177Lh" />
 
 经过[御龙九秋](https://search.mcbbs.net/home.php?mod=space&uid=2592696)大佬的多年修改，已经将原本仅兼容1.8.3的地图以数据包的形式升级到1.19+。
 

@@ -314,38 +314,6 @@ $minecraft-lore-colors: (
 }
 .pl-mc-s { text-decoration-line: line-through; }
 
-.vds-audio-layout {
-  margin-block: 8px 16px;
-
-  &,
-  &.light,
-  &.dark {
-    --audio-bg: var(--vp-c-bg-alt);
-    --audio-border: 1px solid var(--vp-c-border);
-    --audio-controls-color: var(--vp-c-text);
-    --default-color: var(--vp-c-text);
-    --default-controls-color: var(--vp-c-text);
-    --audio-play-button-color: #fff;
-    --audio-slider-track-bg: var(--vp-c-control-hover);
-    --audio-slider-progress-bg: var(--vp-c-border-hard);
-    --audio-slider-chapter-title-color: var(--vp-c-text);
-    --audio-volume-bg: var(--vp-c-bg-elv);
-    --audio-volume-border: 1px solid var(--vp-c-border);
-    --media-menu-bg: var(--vp-c-bg-elv);
-    --media-menu-border: 1px solid var(--vp-c-border);
-    --media-menu-text-color: var(--vp-c-text);
-    --media-menu-text-secondary-color: var(--vp-c-text-mute);
-    --media-tooltip-bg-color: var(--vp-c-bg-elv);
-    --media-tooltip-border: 1px solid var(--vp-c-border);
-    --media-tooltip-color: var(--vp-c-text);
-  }
-
-  .vds-title,
-  .vds-time {
-    color: var(--vp-c-text);
-  }
-}
-
 // 桌面端顶栏隐藏「设置」（左侧边栏已有入口），仅在移动端导航菜单保留
 .vp-nav-links .vp-nav-item:has(> a[href$="/other/setting.html"]) {
   display: none;

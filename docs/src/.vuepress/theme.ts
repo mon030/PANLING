@@ -139,7 +139,14 @@ export default hopeTheme({
     },
 
     components: {
-      components: ["Badge", "VPBanner", "BiliBili", "VPCard", "VidStack"],
+      components: ["Badge", "VPBanner", "VPCard"],
+    },
+
+    // 媒体组件自 Hope rc.112 起迁至 @vuepress/plugin-media：
+    // B 站视频用 <BiliBiliEmbed />，音频用 Video.js 驱动的 <AudioPlayer />（需安装 @videojs/html）
+    media: {
+      embeds: ["bilibili"],
+      videojsAudio: true,
     },
 
     copyright: {

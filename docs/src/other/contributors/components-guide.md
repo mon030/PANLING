@@ -36,7 +36,7 @@ category:
 | `<McLootTable />` | 展示单个怪物、动物、钓鱼（含钓竿模拟）或宝箱（含子池折叠）的战利品掉落表 | `.vuepress/data/lootTables.ts` |
 | `<McItemDrops />` | 在物品/装备页按 `itemIds` 反向展示所有掉落来源与概率 | `.vuepress/data/lootTables.ts` |
 | `~~~minecraft-lore` | 按原版 `§` 颜色与格式码渲染物品描述框 | 内置插件 `minecraft-lore.ts` |
-| `<VidStack />` | 播放盘灵古域 `.ogg` 背景音乐、音效与剧情/村民配音 | `vuepress-theme-hope` 内置 |
+| `<AudioPlayer />` | 播放盘灵古域 `.ogg` 背景音乐、音效与剧情/村民配音 | `@vuepress/plugin-media`（Video.js） |
 
 ---
 
@@ -491,29 +491,23 @@ category:
 
 ---
 
-## 13. 音频播放器 `<VidStack />`
+## 13. 音频播放器 `<AudioPlayer />`
 
-全站已通过 `vuepress-theme-hope` 启用 `VidStack` 音频播放组件，用于播放盘灵古域资源包内的 `.ogg` 原音文件。
+全站通过主题的 `plugins.media.videojsAudio` 启用 `@vuepress/plugin-media` 提供的 `AudioPlayer`（Video.js 驱动），用于播放盘灵古域资源包内的 `.ogg` 原音文件。
 
-> **性能提示**：务必传入 `:player="{ viewType: 'audio', load: 'play', duration: 秒数 }"`，避免页面包含多条音频时在加载阶段并发拉取所有音频流。
+> **迁移说明**：旧版 `<VidStack />` 已随 `vuepress-theme-hope` rc.112 移除，不再渲染。组件没有标题属性，曲名、时长等信息写在上方的标题或列表中。
 
 ### Markdown 写法
 
 ```html
-<VidStack
-  :src="{ src: '/assets/panling/minecraft/sounds/custom/bgm/penglai.ogg', type: 'audio/ogg' }"
-  title="背景音乐：蓬莱"
-  :player="{ viewType: 'audio', load: 'play', duration: 120 }"
-/>
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/bgm/penglai.ogg" />
 ```
+
+可选属性：`loop`（循环）、`muted`（静音）、`autoplay`（自动播放，浏览器通常会拦截）、`width`、`height`。
 
 **交互 Demo：**
 
-<VidStack
-  :src="{ src: '/assets/panling/minecraft/sounds/custom/bgm/penglai.ogg', type: 'audio/ogg' }"
-  title="背景音乐：蓬莱"
-  :player="{ viewType: 'audio', load: 'play', duration: 120 }"
-/>
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/bgm/penglai.ogg" />
 
 ---
 

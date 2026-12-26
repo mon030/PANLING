@@ -15,190 +15,190 @@ category:
 
 - **音效 ID**：`pl.final_story.01`｜**时长**：0:07
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/01.ogg', type: 'audio/ogg' }" title="终章剧情语音 #01" :player="{ viewType: 'audio', load: 'play', duration: 7 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/01.ogg" />
 
 ### 终章语音 #02
 
 - **音效 ID**：`pl.final_story.02`｜**时长**：0:08
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/02.ogg', type: 'audio/ogg' }" title="终章剧情语音 #02" :player="{ viewType: 'audio', load: 'play', duration: 8 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/02.ogg" />
 
 ### 终章语音 #03
 
 - **音效 ID**：`pl.final_story.03`｜**时长**：0:21
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/03.ogg', type: 'audio/ogg' }" title="终章剧情语音 #03" :player="{ viewType: 'audio', load: 'play', duration: 21 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/03.ogg" />
 
 ### 终章语音 #04
 
 - **音效 ID**：`pl.final_story.04`｜**时长**：0:09
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/04.ogg', type: 'audio/ogg' }" title="终章剧情语音 #04" :player="{ viewType: 'audio', load: 'play', duration: 9 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/04.ogg" />
 
 ### 终章语音 #05
 
 - **音效 ID**：`pl.final_story.05`｜**时长**：0:22
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/05.ogg', type: 'audio/ogg' }" title="终章剧情语音 #05" :player="{ viewType: 'audio', load: 'play', duration: 22 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/05.ogg" />
 
 ### 终章语音 #06
 
 - **音效 ID**：`pl.final_story.06`｜**时长**：0:08
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/06.ogg', type: 'audio/ogg' }" title="终章剧情语音 #06" :player="{ viewType: 'audio', load: 'play', duration: 8 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/06.ogg" />
 
 ### 终章语音 #07
 
 - **音效 ID**：`pl.final_story.07`｜**时长**：0:05
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/07.ogg', type: 'audio/ogg' }" title="终章剧情语音 #07" :player="{ viewType: 'audio', load: 'play', duration: 5 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/07.ogg" />
 
 ### 终章语音 #08
 
 - **音效 ID**：`pl.final_story.08`｜**时长**：0:01
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/08.ogg', type: 'audio/ogg' }" title="终章剧情语音 #08" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/08.ogg" />
 
 ### 终章语音 #09
 
 - **音效 ID**：`pl.final_story.09`｜**时长**：0:14
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/09.ogg', type: 'audio/ogg' }" title="终章剧情语音 #09" :player="{ viewType: 'audio', load: 'play', duration: 14 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/09.ogg" />
 
 ### 终章语音 #10
 
 - **音效 ID**：`pl.final_story.10`｜**时长**：0:17
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/10.ogg', type: 'audio/ogg' }" title="终章剧情语音 #10" :player="{ viewType: 'audio', load: 'play', duration: 17 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/10.ogg" />
 
 ### 终章语音 #11
 
 - **音效 ID**：`pl.final_story.11`｜**时长**：0:07
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/11.ogg', type: 'audio/ogg' }" title="终章剧情语音 #11" :player="{ viewType: 'audio', load: 'play', duration: 7 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/11.ogg" />
 
 ### 终章语音 #12
 
 - **音效 ID**：`pl.final_story.12`｜**时长**：0:34
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/12.ogg', type: 'audio/ogg' }" title="终章剧情语音 #12" :player="{ viewType: 'audio', load: 'play', duration: 34 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/12.ogg" />
 
 ### 终章语音 #13
 
 - **音效 ID**：`pl.final_story.13`｜**时长**：0:01
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/13.ogg', type: 'audio/ogg' }" title="终章剧情语音 #13" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/13.ogg" />
 
 ### 终章语音 #14
 
 - **音效 ID**：`pl.final_story.14`｜**时长**：0:19
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/14.ogg', type: 'audio/ogg' }" title="终章剧情语音 #14" :player="{ viewType: 'audio', load: 'play', duration: 19 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/14.ogg" />
 
 ### 终章语音 #15
 
 - **音效 ID**：`pl.final_story.15`｜**时长**：0:22
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/15.ogg', type: 'audio/ogg' }" title="终章剧情语音 #15" :player="{ viewType: 'audio', load: 'play', duration: 22 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/15.ogg" />
 
 ### 终章语音 #16
 
 - **音效 ID**：`pl.final_story.16`｜**时长**：0:16
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/16.ogg', type: 'audio/ogg' }" title="终章剧情语音 #16" :player="{ viewType: 'audio', load: 'play', duration: 16 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/16.ogg" />
 
 ### 终章语音 #17
 
 - **音效 ID**：`pl.final_story.17`｜**时长**：0:03
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/17.ogg', type: 'audio/ogg' }" title="终章剧情语音 #17" :player="{ viewType: 'audio', load: 'play', duration: 3 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/17.ogg" />
 
 ### 终章语音 #18
 
 - **音效 ID**：`pl.final_story.18`｜**时长**：0:02
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/18.ogg', type: 'audio/ogg' }" title="终章剧情语音 #18" :player="{ viewType: 'audio', load: 'play', duration: 2 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/18.ogg" />
 
 ### 终章语音 #19
 
 - **音效 ID**：`pl.final_story.19`｜**时长**：0:08
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/19.ogg', type: 'audio/ogg' }" title="终章剧情语音 #19" :player="{ viewType: 'audio', load: 'play', duration: 8 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/19.ogg" />
 
 ### 终章语音 #20
 
 - **音效 ID**：`pl.final_story.20`｜**时长**：0:13
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/20.ogg', type: 'audio/ogg' }" title="终章剧情语音 #20" :player="{ viewType: 'audio', load: 'play', duration: 13 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/20.ogg" />
 
 ### 终章语音 #21
 
 - **音效 ID**：`pl.final_story.21`｜**时长**：0:10
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/21.ogg', type: 'audio/ogg' }" title="终章剧情语音 #21" :player="{ viewType: 'audio', load: 'play', duration: 10 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/21.ogg" />
 
 ### 终章语音 #22
 
 - **音效 ID**：`pl.final_story.22`｜**时长**：0:04
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/22.ogg', type: 'audio/ogg' }" title="终章剧情语音 #22" :player="{ viewType: 'audio', load: 'play', duration: 4 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/22.ogg" />
 
 ### 终章语音 #23
 
 - **音效 ID**：`pl.final_story.23`｜**时长**：0:07
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/23.ogg', type: 'audio/ogg' }" title="终章剧情语音 #23" :player="{ viewType: 'audio', load: 'play', duration: 7 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/23.ogg" />
 
 ### 终章语音 #24
 
 - **音效 ID**：`pl.final_story.24`｜**时长**：0:06
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/24.ogg', type: 'audio/ogg' }" title="终章剧情语音 #24" :player="{ viewType: 'audio', load: 'play', duration: 6 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/24.ogg" />
 
 ### 终章语音 #25
 
 - **音效 ID**：`pl.final_story.25`｜**时长**：0:09
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/25.ogg', type: 'audio/ogg' }" title="终章剧情语音 #25" :player="{ viewType: 'audio', load: 'play', duration: 9 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/25.ogg" />
 
 ### 终章语音 #26
 
 - **音效 ID**：`pl.final_story.26`｜**时长**：0:08
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/26.ogg', type: 'audio/ogg' }" title="终章剧情语音 #26" :player="{ viewType: 'audio', load: 'play', duration: 8 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/26.ogg" />
 
 ### 终章语音 #27
 
 - **音效 ID**：`pl.final_story.27`｜**时长**：0:14
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/27.ogg', type: 'audio/ogg' }" title="终章剧情语音 #27" :player="{ viewType: 'audio', load: 'play', duration: 14 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/27.ogg" />
 
 ### 终章语音 #28
 
 - **音效 ID**：`pl.final_story.28`｜**时长**：0:03
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/28.ogg', type: 'audio/ogg' }" title="终章剧情语音 #28" :player="{ viewType: 'audio', load: 'play', duration: 3 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/28.ogg" />
 
 ### 终章语音 #29
 
 - **音效 ID**：`pl.final_story.29`｜**时长**：0:04
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/29.ogg', type: 'audio/ogg' }" title="终章剧情语音 #29" :player="{ viewType: 'audio', load: 'play', duration: 4 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/29.ogg" />
 
 ### 终章语音 #30
 
 - **音效 ID**：`pl.final_story.30`｜**时长**：0:07
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/30.ogg', type: 'audio/ogg' }" title="终章剧情语音 #30" :player="{ viewType: 'audio', load: 'play', duration: 7 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/30.ogg" />
 
 ### 终章语音 #31
 
 - **音效 ID**：`pl.final_story.31`｜**时长**：0:01
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/31.ogg', type: 'audio/ogg' }" title="终章剧情语音 #31" :player="{ viewType: 'audio', load: 'play', duration: 1 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/31.ogg" />
 
 ### 终章语音 #32
 
 - **音效 ID**：`pl.final_story.32`｜**时长**：0:06
 
-<VidStack :src="{ src: '/assets/panling/minecraft/sounds/custom/final_story/32.ogg', type: 'audio/ogg' }" title="终章剧情语音 #32" :player="{ viewType: 'audio', load: 'play', duration: 6 }" />
+<AudioPlayer src="/assets/panling/minecraft/sounds/custom/final_story/32.ogg" />
