@@ -97,3 +97,15 @@ category:
 成品随机获得一个[可洗炼的七星前缀](./refining.md#stars)。
 
 另见[铁匠铺锻造设备使用说明](../../stories/other/smithing.md#te23)和[传说装备的觉醒锻造](../../stories/other/smithing.md#legend)。
+
+<div class="pl-advanced">
+
+::: info 锻造台槽位编号与词条抽取判定
+
+装备锻造台实为九宫格发射器（`minecraft:dispenser`）：左上「元素」、左中「核心」、左下「部位材料」与右侧「成品」分别对应 `Slot:0b`、`Slot:3b`、`Slot:6b`、`Slot:5b`（仅当 `Slot:5b` 为空时才会执行 `#pld:dzmain` 配方）。
+
+武器强化（`pld:system/dz/dzweapon/enhance`）校验 `Slot:3b` 雏形与 `Slot:6b` 原武器的 `rare`（品阶）、`limit`（职业）、`branch`（分支）一致且 `enhance_lvl < enhance_lvl_max`，按权重抽取不与已有 `enhance1_id`～`enhance4_id` 重复的词条；仅当目标锻数 `dzenhance_lvl=4`（六阶四锻）时才将编号 `36`～`41` 的红色特性纳入抽取池。炼丹师丹炉的点燃、击退类特性由 `limit2_enhance` 直接写入原版 `Enchantments`。
+
+:::
+
+</div>

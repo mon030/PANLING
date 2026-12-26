@@ -1,6 +1,8 @@
 <script setup lang="ts">
-import { prefs } from "../preferences.js";
+import { prefs, useAdvancedTips } from "../preferences.js";
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from "vue";
+
+const advancedTips = useAdvancedTips();
 
 type ArmorSlot = "head" | "chest" | "legs" | "feet";
 type ArmorMaterial = "leather" | "iron" | "gold" | "chainmail" | "diamond";
@@ -1029,8 +1031,8 @@ onBeforeUnmount(() => {
         @pointercancel="onPointerUp"
         @wheel="onWheel"
       />
-      <div v-else class="mc-armor-viewer__error">{{ prefs.advancedTips ? fatalError : fatalError?.split("：")[0] }}</div>
-      <span v-if="textureError && !fatalError" class="mc-armor-viewer__warn">{{ prefs.advancedTips ? textureError : "材质加载失败" }}</span>
+      <div v-else class="mc-armor-viewer__error">{{ advancedTips ? fatalError : fatalError?.split("：")[0] }}</div>
+      <span v-if="textureError && !fatalError" class="mc-armor-viewer__warn">{{ advancedTips ? textureError : "材质加载失败" }}</span>
       <span class="mc-armor-viewer__badge">拖拽旋转</span>
     </div>
 

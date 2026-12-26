@@ -20,7 +20,7 @@ itemIds:
 - **限制职业**：炼丹师｜**等级限制**：40 级
 - **基础属性**：阵法强度 17.5、阵法冷却 -5%
 - **强化与附灵**：强化上限：三锻｜附灵上限：叁级及以下
-- **锻造方式**：铁匠铺锻造台使用 [七煞鼎雏形](../../../items/common/wcorep/wcorep520.md) + 20 枚 [精炼火元素](../../../items/common/element/refined/rfire.md) 锻造
+- **锻造方式**：铁匠铺锻造台使用 <McGuideLink item="/items/common/wcorep/wcorep520.html">七煞鼎雏形</McGuideLink> + 20 枚 <McGuideLink item="/items/common/element/refined/rfire.html">精炼火元素</McGuideLink> 锻造
 
 ## 锻造配方
 

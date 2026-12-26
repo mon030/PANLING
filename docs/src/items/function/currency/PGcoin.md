@@ -27,7 +27,7 @@ itemIds:
 
 ## 获取方式
 
-在忠烈祠使用 5 银票或 **300 点[功勋值](./honor.md)** 兑换。
+在忠烈祠使用 5 银票或 **300 点<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>** 兑换。
 
 ## NPC 交易
 

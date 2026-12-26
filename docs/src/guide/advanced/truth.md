@@ -91,3 +91,15 @@ category:
 | 对话完成但没拿到钥匙 | 打开更新后的任务书，查看领取选项。已消耗的道具需要再领时，用原来的领取选项。 |
 | 仙族在戒忍上仙处无法继续 | 核对背包里的蓝图，走到仙器铺的<McMapLink loc-id="xian:仙器铺&锻造房" name="鉴定位置" coords="3241 67 881">鉴定位置</McMapLink>附近再交谈。 |
 | 退出房间时提示先交谈 | 完成房内 NPC 的最后一段对话，等书本更新，再按按钮。 |
+
+<div class="pl-advanced">
+
+::: info 开启判据、阶段触发器与结算属性
+
+首次交谈调用各族 `check_criteria`，依次校验 `achievement_point ≥ #system ach_pt_need_<race>`（默认 `300`）、本族主线通关进度 `pld:mission/<race>/main/finished=true`，以及本族友好度 `racefriend* ≥ #system race_fd_need_<race>`（默认 `50`）。
+
+任务阶段记在 `process_<race>_hide`。书中交谈与领取按钮分别调用触发器 `trigger_<race>_hide` 与 `trigger_<race>_hide_item`，并在对应 NPC 或鉴定坐标（如仙族仙器铺 `3241 67 881`）半径 `5` 格内生效。最终按按钮离房时执行 `reward`：为角色添加 `generic.max_health +2` 属性修饰符，将 `finish_<race>_hide` 设为 `1`（圣山触发真盘古的五族代表判据），并授予 `pld:truth/truth0`～`truth4`（依次对应神、妖、仙、战神、人）。
+
+:::
+
+</div>

@@ -26,6 +26,16 @@ category:
 
 人族本身有抗性提升 I，神族本身有生命提升 III。两族选择女娲守护或[盘古命脉](./shen.md)都能同时获得这两项效果，区别在于结晶的用法。
 
+<div class="pl-advanced">
+
+::: info 谷息效果与冷却
+
+右键使用胡萝卜钓竿基底的 `panling:ren_test_bless` 触发 `pld:system/test_bless/ren/main`，赋予 5 秒 `saturation` 等级 2（饱和 III），并将共用冷却 `bless_cool` 设为 `1500`（按每 4 刻减 1 合 5 分钟）。被动效果由 `pld:test/raceeffect_check` 在 `raceeffect=1` 且 `test_bless_act=4` 期间维持。
+
+:::
+
+</div>
+
 ## 试炼准备
 
 推荐 **30 级、[四阶武器和防具](../gear.md#armor)**。火之关有击退和远程攻击，防具可穿两件<McGuideLink item="/equipments/armor/tier4/earth.html">四阶土系</McGuideLink>，每 10 秒获得 8 点护盾。另带几枚<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>，供跳台失足或溺水后重返大厅。
@@ -83,11 +93,23 @@ category:
 
 | 怪物 | 生命值 | 刷新位置 | 攻击特点 |
 | --- | ---: | --- | --- |
-| [试炼木偶](/mobs/trials.md#mob-test_ren_skeleton) | 35 | 东、西各 1 处 | 弓带力量 XII、冲击 III，优先击杀 |
-| [试炼黑偶](/mobs/trials.md#mob-test_ren_wither_skeleton) | 80 | 西南、东北各 1 处 | 攻击 11，金剑带击退 II |
-| [试炼金偶](/mobs/trials.md#mob-test_ren_zombie) | 52 | 四周共 4 处 | 护甲 2，持石剑，攻击 12 |
+| <McGuideLink mob="test_ren/skeleton">试炼木偶</McGuideLink> | 35 | 东、西各 1 处 | 弓带力量 XII、冲击 III，优先击杀 |
+| <McGuideLink mob="test_ren/wither_skeleton">试炼黑偶</McGuideLink> | 80 | 西南、东北各 1 处 | 攻击 11，金剑带击退 II |
+| <McGuideLink mob="test_ren/zombie">试炼金偶</McGuideLink> | 52 | 四周共 4 处 | 护甲 2，持石剑，攻击 12 |
 
 各刷怪点独立刷新，每次 1 只，间隔约 5～30 秒。黑偶、金偶的刷新点周围 20 格内已有 10 只以上怪物时暂停生成，木偶仍能刷新。
+
+<div class="pl-advanced">
+
+::: info 关卡标记与火之关计时
+
+金、木、水、火、土五关通过时分别置位 `ren_test_metal`、`ren_test_wood`、`ren_test_water`、`ren_test_fire`、`ren_test_earth`。
+
+火之关入场将个人 `test_firetick` 设为 `1550`（每 4 刻减 1，合 310 秒），每次击杀试炼怪物（`test_firecheck`）额外扣 `25`（5 秒），倒计时归零时须位于 `1764 26 -168` 半径 `20` 格内才判定过关。东西两侧试炼木偶刷怪笼的 `MaxNearbyEntities` 上限高于场内常规驻留量，而黑偶与金偶刷怪笼限制 20 格内最多 10 只同类实体。
+
+:::
+
+</div>
 
 ## 土之关
 

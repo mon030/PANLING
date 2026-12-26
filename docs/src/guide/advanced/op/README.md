@@ -79,10 +79,10 @@ import MissionPicker from "./MissionPicker.vue"
 
 | 用途 | 指令 |
 | --- | --- |
-| [铜钱](../../../items/function/currency/copper.md) | <OpCommand command="/loot give @s loot pld:items/copper_cash" /> |
-| [金元宝](../../../items/function/currency/gold.md) | <OpCommand command="/loot give @s loot pld:items/gold_ingot" /> |
-| [银票](../../../items/function/currency/silver.md) | <OpCommand command="/loot give @s loot pld:items/silver_ticket" /> |
-| 查询[功勋值](../../../items/function/currency/honor.md) | <OpCommand command="/scoreboard players get @s honor" /> |
+| <McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink> | <OpCommand command="/loot give @s loot pld:items/copper_cash" /> |
+| <McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink> | <OpCommand command="/loot give @s loot pld:items/gold_ingot" /> |
+| <McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink> | <OpCommand command="/loot give @s loot pld:items/silver_ticket" /> |
+| 查询<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink> | <OpCommand command="/scoreboard players get @s honor" /> |
 | 增加 100 点功勋值 | <OpCommand command="/scoreboard players add @s honor 100" /> |
 
 ### 批量获取货币

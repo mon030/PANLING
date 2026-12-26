@@ -20,7 +20,7 @@ itemIds:
 - **限制职业**：炼丹师｜**等级限制**：30 级
 - **基础属性**：阵法强度 12.5
 - **强化与附灵**：强化上限：二锻｜附灵上限：贰级及以下
-- **锻造方式**：铁匠铺锻造台使用 [锁魂炉雏形](../../../items/common/wcorep/wcorep420.md) + 10 枚 [精炼木元素](../../../items/common/element/refined/rwood.md) 锻造
+- **锻造方式**：铁匠铺锻造台使用 <McGuideLink item="/items/common/wcorep/wcorep420.html">锁魂炉雏形</McGuideLink> + 10 枚 <McGuideLink item="/items/common/element/refined/rwood.html">精炼木元素</McGuideLink> 锻造
 
 ## 锻造配方
 

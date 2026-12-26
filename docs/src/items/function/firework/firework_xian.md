@@ -28,4 +28,4 @@ itemIds:
 
 ## 功勋兑换
 
-在皇城南方忠烈祠消耗 **100 点[功勋值](../currency/honor.md)** 兑换（每次获得 **64** 枚）。
+在皇城南方忠烈祠消耗 **100 点<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>** 兑换（每次获得 **64** 枚）。

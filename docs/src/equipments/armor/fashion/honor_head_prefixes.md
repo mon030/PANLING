@@ -17,11 +17,11 @@ itemIds:
   - honor_head_prefix7
 ---
 
-这些词缀会在皇城南方忠烈祠的「时装专用附灵祭台」消耗[功勋值](../../../items/function/currency/honor.md)附灵后加在时装头饰的名称前（每件时装仅可附灵一次，不可更换或移除）。每种词缀的消耗与效果如下：
+这些词缀会在皇城南方忠烈祠的「时装专用附灵祭台」消耗<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>附灵后加在时装头饰的名称前（每件时装仅可附灵一次，不可更换或移除）。每种词缀的消耗与效果如下：
 
 ## 感知的
 
-- **祭台名称**：夜枭之眼｜**消耗**：**400 点[功勋值](../../../items/function/currency/honor.md)**
+- **祭台名称**：夜枭之眼｜**消耗**：**400 点<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>**
 
 ~~~minecraft-lore
 §9持续夜视效果,并能标记周围的敌对怪物.
@@ -29,7 +29,7 @@ itemIds:
 
 ## 不屈的
 
-- **祭台名称**：不屈｜**消耗**：**800 点[功勋值](../../../items/function/currency/honor.md)**
+- **祭台名称**：不屈｜**消耗**：**800 点<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>**
 
 ~~~minecraft-lore
 §9缓缓回复生命值
@@ -39,7 +39,7 @@ itemIds:
 
 ## 命脉的
 
-- **祭台名称**：命脉激流｜**消耗**：**800 点[功勋值](../../../items/function/currency/honor.md)**
+- **祭台名称**：命脉激流｜**消耗**：**800 点<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>**
 
 ~~~minecraft-lore
 §9最大生命值 +5
@@ -49,7 +49,7 @@ itemIds:
 
 ## 迅捷的
 
-- **祭台名称**：迅捷之风｜**消耗**：**500 点[功勋值](../../../items/function/currency/honor.md)**
+- **祭台名称**：迅捷之风｜**消耗**：**500 点<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>**
 
 ~~~minecraft-lore
 §9移动速度 +20%
@@ -58,7 +58,7 @@ itemIds:
 
 ## 战斗的
 
-- **祭台名称**：战魂精髓｜**消耗**：**800 点[功勋值](../../../items/function/currency/honor.md)**
+- **祭台名称**：战魂精髓｜**消耗**：**800 点<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>**
 
 ~~~minecraft-lore
 §9增加使用者的力量
@@ -67,7 +67,7 @@ itemIds:
 
 ## 掠夺的
 
-- **祭台名称**：掠夺者｜**消耗**：**1000 点[功勋值](../../../items/function/currency/honor.md)**
+- **祭台名称**：掠夺者｜**消耗**：**1000 点<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>**
 
 ~~~minecraft-lore
 §9击杀野外怪物有低概率额外掉落战利品
@@ -75,7 +75,7 @@ itemIds:
 
 ## 铁壁的
 
-- **祭台名称**：刀枪不入｜**消耗**：**1000 点[功勋值](../../../items/function/currency/honor.md)**
+- **祭台名称**：刀枪不入｜**消耗**：**1000 点<McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>**
 
 ~~~minecraft-lore
 §9为使用者提供持续时间较短的护盾,

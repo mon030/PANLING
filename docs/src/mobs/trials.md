@@ -23,7 +23,7 @@ category:
 | [公孙王府武师](#mob-trials_ex_zhan_ze_zombie) | 僵尸 | 75 | 15 | 13 | 2 处召唤点 |
 | [公孙王府护卫](#mob-trials_ex_zhan_ze_skeleton) | 骷髅 | 50 | 9 | 约 6 | 2 处召唤点 |
 
-## 人族入门试炼（火之关）
+## 女娲试炼（火之关）
 
 ### 火之关的试炼黑偶 {#mob-test_ren_wither_skeleton}
 
@@ -37,7 +37,7 @@ category:
 
 <McMobCard mob-id="test_ren/skeleton" />
 
-## 战神族入门试炼（体之关）
+## 蚩尤试炼（体之关）
 
 ### 体之关的巨石傀儡 {#mob-test_zhan_magma_cube}
 

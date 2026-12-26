@@ -49,35 +49,35 @@ category:
 
 | 物品 | 功勋消耗 | 备注 |
 | --- | --- | --- |
-| [易容眼镜](../../../equipments/armor/fashion/honor_head1.md) | 200 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [拳击头带](../../../equipments/armor/fashion/honor_head2.md) | 350 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [金箍护额](../../../equipments/armor/fashion/honor_head3.md) | 400 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [血色面罩](../../../equipments/armor/fashion/honor_head4.md) | 450 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [单眼眼罩](../../../equipments/armor/fashion/honor_head5.md) | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [神族易容面具](../../../equipments/armor/fashion/honor_head9.md) | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [妖族易容面具](../../../equipments/armor/fashion/honor_head10.md) | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [仙族易容面具](../../../equipments/armor/fashion/honor_head11.md) | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [战神族易容面具](../../../equipments/armor/fashion/honor_head12.md) | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [人族易容面具](../../../equipments/armor/fashion/honor_head13.md) | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [得道高僧](../../../equipments/armor/fashion/honor_head6.md) | 550 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [诈尸面具](../../../equipments/armor/fashion/honor_head7.md) | 600 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [耍酷行头](../../../equipments/armor/fashion/honor_head8.md) | 650 点 | 可在忠烈祠时装附灵祭台附灵 |
-| [花冠](../../../equipments/armor/fashion/flower_helmet.md) | 1000 点 | 佩戴时定时放烟花；不可附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head1.html">易容眼镜</McGuideLink> | 200 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head2.html">拳击头带</McGuideLink> | 350 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head3.html">金箍护额</McGuideLink> | 400 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head4.html">血色面罩</McGuideLink> | 450 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head5.html">单眼眼罩</McGuideLink> | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head9.html">神族易容面具</McGuideLink> | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head10.html">妖族易容面具</McGuideLink> | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head11.html">仙族易容面具</McGuideLink> | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head12.html">战神族易容面具</McGuideLink> | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head13.html">人族易容面具</McGuideLink> | 500 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head6.html">得道高僧</McGuideLink> | 550 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head7.html">诈尸面具</McGuideLink> | 600 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/honor_head8.html">耍酷行头</McGuideLink> | 650 点 | 可在忠烈祠时装附灵祭台附灵 |
+| <McGuideLink item="/equipments/armor/fashion/flower_helmet.html">花冠</McGuideLink> | 1000 点 | 佩戴时定时放烟花；不可附灵 |
 
 ### 烟火、道具与宅邸（10 项）
 
 | 物品 | 每次兑换数量 | 功勋消耗 | 备注 |
 | --- | --- | --- | --- |
-| [妖族烟火](../firework/firework_yao.md) | 64 | 100 点 | 妖族魅火 |
-| [战神族烟火](../firework/firework_zhan.md) | 64 | 100 点 | 战神狼烟 |
-| [人族烟火](../firework/firework_ren.md) | 64 | 100 点 | 人族烟花 |
-| [仙族烟火](../firework/firework_xian.md) | 64 | 100 点 | 仙族真火 |
-| [神族烟火](../firework/firework_shen.md) | 64 | 100 点 | 神族灵气 |
-| [七彩烟火](../firework/firework_all.md) | 64 | 150 点 | 七色宝莲 |
-| [PG纪念币](./PGcoin.md) | 1 | 300 点 | 可在神秘地点兑换纪念小物 |
-| [金钥匙](../key/goldkey.md) | 1 | 400 点 | 开启秘境金宝箱 |
-| [城东乾府宅邸钥匙](../key/housekey_sky.md) | 5 | 2000 点 | 购买城东乾府空屋，限售 1 幢 |
-| [城东坤府宅邸钥匙](../key/housekey_earth.md) | 5 | 2000 点 | 购买城东坤府空屋，限售 1 幢 |
+| <McGuideLink item="/items/function/firework/firework_yao.html">妖族烟火</McGuideLink> | 64 | 100 点 | 妖族魅火 |
+| <McGuideLink item="/items/function/firework/firework_zhan.html">战神族烟火</McGuideLink> | 64 | 100 点 | 战神狼烟 |
+| <McGuideLink item="/items/function/firework/firework_ren.html">人族烟火</McGuideLink> | 64 | 100 点 | 人族烟花 |
+| <McGuideLink item="/items/function/firework/firework_xian.html">仙族烟火</McGuideLink> | 64 | 100 点 | 仙族真火 |
+| <McGuideLink item="/items/function/firework/firework_shen.html">神族烟火</McGuideLink> | 64 | 100 点 | 神族灵气 |
+| <McGuideLink item="/items/function/firework/firework_all.html">七彩烟火</McGuideLink> | 64 | 150 点 | 七色宝莲 |
+| <McGuideLink item="/items/function/currency/PGcoin.html">PG纪念币</McGuideLink> | 1 | 300 点 | 可在神秘地点兑换纪念小物 |
+| <McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink> | 1 | 400 点 | 开启秘境金宝箱 |
+| <McGuideLink item="/items/function/key/housekey_sky.html">城东乾府宅邸钥匙</McGuideLink> | 5 | 2000 点 | 购买城东乾府空屋，限售 1 幢 |
+| <McGuideLink item="/items/function/key/housekey_earth.html">城东坤府宅邸钥匙</McGuideLink> | 5 | 2000 点 | 购买城东坤府空屋，限售 1 幢 |
 
 ### 时装专用附灵祭台（7 种）
 

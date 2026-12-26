@@ -1,6 +1,8 @@
 <script setup lang="ts">
-import { prefs } from "../preferences.js";
+import { prefs, useAdvancedTips } from "../preferences.js";
 import { onBeforeUnmount, onMounted, ref } from "vue";
+
+const advancedTips = useAdvancedTips();
 
 interface FaceDef {
   uv?: [number, number, number, number];
@@ -660,8 +662,8 @@ onBeforeUnmount(() => {
         @pointercancel="onPointerUp"
         @wheel="onWheel"
       />
-      <div v-else-if="!poster" class="mc-model-viewer__error">{{ prefs.advancedTips ? loadError : loadError?.split("：")[0] }}</div>
-      <span v-if="ready || poster" class="mc-model-viewer__badge" :title="prefs.advancedTips && loadError || undefined">
+      <div v-else-if="!poster" class="mc-model-viewer__error">{{ advancedTips ? loadError : loadError?.split("：")[0] }}</div>
+      <span v-if="ready || poster" class="mc-model-viewer__badge" :title="advancedTips && loadError || undefined">
         {{ loadError ? "静态预览" : ready ? "3D 模型 · 拖拽旋转" : "正在加载模型…" }}
       </span>
     </div>

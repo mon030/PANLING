@@ -12,7 +12,7 @@ heroText: 盘灵古域攻略站
 tagline: 盘灵古域WIKI&攻略站
 actions:
   - text: 新手教程 💡
-    link: /basic/start/
+    link: /guide/basic/start.html
     type: primary
 
   - text: 公开服务器
@@ -27,17 +27,17 @@ features:
   - title: 新手教程
     icon: mdi:teach
     details: 适合第一次接触盘灵古域的萌新
-    link: /basic/start/
+    link: /guide/basic/start.html
 
   - title: 进阶内容
     icon: mdi:one-up
     details: 提供各种技巧给玩家
-    link: /advanced/
+    link: /guide/advanced/
 
   - title: 武器&装备图鉴
     icon: ph:sword-duotone
     details: 了解各种武器和装备
-    link: /equipment/
+    link: /equipments/
 
   - title: 道具图鉴
     icon: solar:box-bold-duotone
@@ -67,7 +67,7 @@ features:
   - title: 贡献列表
     icon: pajamas:first-contribution
     details: 看看有哪些大佬贡献了内容
-    link: /other/contribution
+    link: /other/contributors/
 
   - title: 关于我们
     icon: solar:info-circle-broken

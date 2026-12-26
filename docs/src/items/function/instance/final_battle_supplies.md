@@ -27,7 +27,7 @@ itemIds:
 ## 基本信息
 
 - **产出副本**：[真盘古](../../../mobs/final_battle.md)（真盘战备营）
-- **获取方式**：在真盘战备营使用 1 枚[铜钱](../currency/copper.md)即可向[太上老君](../../../npcs/final_story.md#npc-2)、[神农氏/陈大夫](../../../npcs/final_story.md#npc-3)与[人皇-轩辕霹](../../../npcs/final_story.md#npc-11)大批量换取补给。
+- **获取方式**：在<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地">真盘战备营</McMapLink>使用 1 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>即可向<McGuideLink npc="final_story/2">太上老君</McGuideLink>、<McGuideLink npc="final_story/3">神农氏/陈大夫</McGuideLink>与<McGuideLink npc="final_story/11">人皇-轩辕霹</McGuideLink>大批量换取补给。
 - **使用限制**：所有带有 `[战役限定]` 标记<span class="pl-advanced">（`final_battle:1`）</span>的丹药与食物仅限在真盘古决战期间使用，战役结束后离开战备区时会被系统统一回收。
 
 ## 补给明细
@@ -36,20 +36,20 @@ itemIds:
 
 | 名称 | 兑换 NPC | 单次兑换量 | 职业限制 | 药水效果 |
 | --- | --- | :---: | :---: | --- |
-| **逢木回春露(高级\[法\])\[战役限定\]** | [神农氏/陈大夫](../../../npcs/final_story.md#npc-3) | 64 瓶 / 1 铜钱 | 仅炼丹师 | 喷溅：瞬间治疗 IV + 生命恢复 IV（10 秒），效果同[逢木回春露(高级\[法\])](../potion/fd13.md) |
-| **天神护体(高级\[法\])\[战役限定\]** | [神农氏/陈大夫](../../../npcs/final_story.md#npc-3) | 10 瓶 / 1 铜钱 | 仅炼丹师 | 喷溅：伤害吸收 IV（10 分钟）+ 力量 III（5 分钟），效果同[天神护体(高级\[法\])](../potion/fd23.md) |
-| **封喉(高级\[术\])\[战役限定\]** | [太上老君](../../../npcs/final_story.md#npc-2) | 64 瓶 / 1 铜钱 | 仅炼丹师 | 喷溅：瞬间伤害 VI（对非亡灵造成高额魔法伤害），效果同[封喉(高级\[术\])](../potion/sd13.md) |
-| **混元一气丹(高级\[药\])\[战役限定\]** | [太上老君](../../../npcs/final_story.md#npc-2) | 5 瓶 / 1 铜钱 | 全职业可用 | 饮用：抗性提升 I + 防火 I + 伤害吸收 I（均持续 25 分钟），效果同[混元一气丹(高级\[药\])](../potion/yd33.md) |
+| **逢木回春露(高级\[法\])\[战役限定\]** | <McGuideLink npc="final_story/3">神农氏/陈大夫</McGuideLink> | 64 瓶 / 1 铜钱 | 仅炼丹师 | 喷溅：瞬间治疗 IV + 生命恢复 IV（10 秒），效果同<McGuideLink item="/items/function/potion/fd13.html">逢木回春露(高级)</McGuideLink> |
+| **天神护体(高级\[法\])\[战役限定\]** | <McGuideLink npc="final_story/3">神农氏/陈大夫</McGuideLink> | 10 瓶 / 1 铜钱 | 仅炼丹师 | 喷溅：伤害吸收 IV（10 分钟）+ 力量 III（5 分钟），效果同<McGuideLink item="/items/function/potion/fd23.html">天神护体(高级)</McGuideLink> |
+| **封喉(高级\[术\])\[战役限定\]** | <McGuideLink npc="final_story/2">太上老君</McGuideLink> | 64 瓶 / 1 铜钱 | 仅炼丹师 | 喷溅：瞬间伤害 VI（对非亡灵造成高额魔法伤害），效果同<McGuideLink item="/items/function/potion/sd13.html">封喉(高级)</McGuideLink> |
+| **混元一气丹(高级\[药\])\[战役限定\]** | <McGuideLink npc="final_story/2">太上老君</McGuideLink> | 5 瓶 / 1 铜钱 | 全职业可用 | 饮用：抗性提升 I + 防火 I + 伤害吸收 I（均持续 25 分钟），效果同<McGuideLink item="/items/function/potion/yd33.html">混元一气丹(高级)</McGuideLink> |
 
 ### 战役限定干粮
 
-均在[人皇-轩辕霹](../../../npcs/final_story.md#npc-11)（`-350, 206, -1445`）处以 **1 枚铜钱** 兑换：
+均在<McGuideLink npc="final_story/11">人皇-轩辕霹</McGuideLink>处以 **1 枚铜钱** 兑换：
 
 | 名称 | 单次兑换量 | 饱食度 / 饱和度 | 对应常规食物 |
 | --- | :---: | :---: | --- |
-| **包子\[战役限定\]** | 48 个 | 5 点饱食度 / 6.0 饱和度 | [包子(5)](../../food/baozi.md) |
-| **烤地瓜\[战役限定\]** | 48 个 | 5 点饱食度 / 6.0 饱和度 | [烤地瓜(5)](../../food/baked_potato.md) |
-| **囍饼\[战役限定\]** | 48 个 | 8 点饱食度 / 4.8 饱和度 | [囍饼(8)](../../food/xibing.md) |
+| **包子\[战役限定\]** | 48 个 | 5 点饱食度 / 6.0 饱和度 | <McGuideLink item="/items/food/baozi.html">包子(5)</McGuideLink> |
+| **烤地瓜\[战役限定\]** | 48 个 | 5 点饱食度 / 6.0 饱和度 | <McGuideLink item="/items/food/baked_potato.html">烤地瓜(5)</McGuideLink> |
+| **囍饼\[战役限定\]** | 48 个 | 8 点饱食度 / 4.8 饱和度 | <McGuideLink item="/items/food/xibing.html">囍饼(8)</McGuideLink> |
 | **牛排\[战役限定\]** | 32 个 | 8 点饱食度 / 12.8 饱和度 | 原版熟牛排 |
 | **猪排\[战役限定\]** | 32 个 | 8 点饱食度 / 12.8 饱和度 | 原版熟猪排 |
 

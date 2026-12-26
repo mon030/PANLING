@@ -20,7 +20,7 @@ itemIds:
 - **限制职业**：战士｜**等级限制**：40 级
 - **基础属性**：近战伤害 +14.2、攻击速度 2.0
 - **强化与附灵**：强化上限：三锻｜附灵上限：叁级及以下
-- **锻造方式**：铁匠铺锻造台使用 [玉如意雏形[破军]](../../../items/common/wcorep/wcorep500.md) + 20 枚 [精炼金元素](../../../items/common/element/refined/rmetal.md) 锻造
+- **锻造方式**：铁匠铺锻造台使用 [玉如意雏形[破军]](../../../items/common/wcorep/wcorep500.md) + 20 枚 <McGuideLink item="/items/common/element/refined/rmetal.html">精炼金元素</McGuideLink> 锻造
 
 ## 锻造配方
 

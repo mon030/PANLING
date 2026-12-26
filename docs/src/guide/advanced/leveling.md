@@ -12,13 +12,13 @@ category:
 
 ## 1～10 级 · 龙须镇 {#east}
 
-从[龙须镇](../basic/longxutown.md#刷材料)沿火把往皇城方向走。先打[蜘蛛](/mobs/east.md#mob-east_spider)和[僵尸](/mobs/east.md#mob-east_zombie)，两者分别有 8 点和 18 点生命值。需要土元素时找[枯骨弓箭手](/mobs/east.md#mob-east_skeleton)，利用树干挡箭。
+从[龙须镇](../basic/longxutown.md#刷材料)沿火把往皇城方向走。先打<McGuideLink mob="east/spider">蜘蛛</McGuideLink>和<McGuideLink mob="east/zombie">僵尸</McGuideLink>，两者分别有 8 点和 18 点生命值。需要土元素时找<McGuideLink mob="east/skeleton">枯骨弓箭手</McGuideLink>，利用树干挡箭。
 
 按两件活木、两件厚土准备，四件防具要普通<McGuideLink item="/items/common/element/normal/wood.html">木</McGuideLink>、<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>各 10 个。战士和弓箭手做武器再留 10 个木元素。算上基础补给，战士准备 36 <McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>，弓箭手 40 铜钱，炼丹师 26 铜钱。详见[新手预算](../basic/economy.md#前期预算)。
 
 ## 10～20 级 · 山神庙与正塔 {#third}
 
-前往<McMapLink loc-id="east:茶点铺">茶点铺</McMapLink>记忆重生点，再去<McMapLink loc-id="east:山神庙">山神庙</McMapLink>附近找名字带「携带供品的」的[弓箭手](/mobs/east.md#mob-east_box_skeleton)、[蜘蛛](/mobs/east.md#mob-east_box_spider)和[僵尸](/mobs/east.md#mob-east_box_zombie)。打到的<McGuideLink item="/items/task/teren.html">贡品</McGuideLink>交给<McGuideLink npc="east/teren">庙公</McGuideLink>。
+前往<McMapLink loc-id="east:茶点铺">茶点铺</McMapLink>记忆重生点，再去<McMapLink loc-id="east:山神庙">山神庙</McMapLink>附近找名字带「携带供品的」的<McGuideLink mob="east/box_skeleton">弓箭手</McGuideLink>、<McGuideLink mob="east/box_spider">蜘蛛</McGuideLink>和<McGuideLink mob="east/box_zombie">僵尸</McGuideLink>。打到的<McGuideLink item="/items/task/teren.html">贡品</McGuideLink>交给<McGuideLink npc="east/teren">庙公</McGuideLink>。
 
 | 还缺什么 | 需要的贡品 |
 | --- | --- |
@@ -35,10 +35,10 @@ category:
 
 | 地点 | 目标 | 交给谁 |
 | --- | --- | --- |
-| <McMapLink loc-id="south:马贼窝">马贼窝</McMapLink> | [马贼团射手](/mobs/south.md#mob-south_skeleton)、[战士](/mobs/south.md#mob-south_wither_skeleton)和[士兵](/mobs/south.md#mob-south_zombie)，收集<McGuideLink item="/items/task/te1.html">王员外被抢走的货物</McGuideLink> | <McGuideLink npc="south/te20">王员外</McGuideLink> |
-| <McMapLink loc-id="south:温泉客栈">温泉客栈</McMapLink> | 名字带「携带补给品的」的[火焰魔](/mobs/south.md#mob-south_box2_blaze)、[兵马俑傀儡](/mobs/south.md#mob-south_box2_husk)和[恶土之魂](/mobs/south.md#mob-south_box2_magma_cube)，收集<McGuideLink item="/items/task/tezhan.html">补给品</McGuideLink> | <McGuideLink npc="south/tezhan">温泉客栈的大老板</McGuideLink> |
+| <McMapLink loc-id="south:马贼窝">马贼窝</McMapLink> | <McGuideLink mob="south/skeleton">马贼团射手</McGuideLink>、<McGuideLink mob="south/wither_skeleton">战士</McGuideLink>和<McGuideLink mob="south/zombie">士兵</McGuideLink>，收集<McGuideLink item="/items/task/te1.html">王员外被抢走的货物</McGuideLink> | <McGuideLink npc="south/te20">王员外</McGuideLink> |
+| <McMapLink loc-id="south:温泉客栈">温泉客栈</McMapLink> | 名字带「携带补给品的」的<McGuideLink mob="south/box2_blaze">火焰魔</McGuideLink>、<McGuideLink mob="south/box2_husk">兵马俑傀儡</McGuideLink>和<McGuideLink mob="south/box2_magma_cube">恶土之魂</McGuideLink>，收集<McGuideLink item="/items/task/tezhan.html">补给品</McGuideLink> | <McGuideLink npc="south/tezhan">温泉客栈的大老板</McGuideLink> |
 
-两处都是 **20 份换一枚<McGuideLink item="/items/common/acorep/acore4.html">四阶装备原核</McGuideLink>，40 份换一个<McGuideLink item="/items/common/forge/wcore4.html">玄铁锭</McGuideLink>**。四件防具加一把武器共需 120 份。马贼团射手和战士各有 35 点生命值，士兵有 52 点。只为换装收集货物时可以绕开 700 点生命值的[团长](/mobs/south.md#mob-south_bosshusk)。
+两处都是 **20 份换一枚<McGuideLink item="/items/common/acorep/acore4.html">四阶装备原核</McGuideLink>，40 份换一个<McGuideLink item="/items/common/forge/wcore4.html">玄铁锭</McGuideLink>**。四件防具加一把武器共需 120 份。马贼团射手和战士各有 35 点生命值，士兵有 52 点。只为换装收集货物时可以绕开 700 点生命值的<McGuideLink mob="south/bosshusk">团长</McGuideLink>。
 
 去玄武前，经过<McMapLink loc-id="north:枯木林-乱葬岗(墓园)">墓园</McMapLink>可顺路收集<McGuideLink item="/items/task/teyao.html">怨气的结晶</McGuideLink>。去白虎前，在<McMapLink loc-id="west:陈大夫的草药寨">草药寨</McMapLink>附近收集<McGuideLink item="/items/task/teshen.html">陈大夫需要的草药束</McGuideLink>。两种材料各自攒够 20 份，可以分别找<McGuideLink npc="north/teyao">墓园的白骨精</McGuideLink>或<McGuideLink npc="west/teshen">陈大夫</McGuideLink>换 5 枚<McGuideLink item="/items/function/potion/td2.html">中级疗愈丹</McGuideLink>。
 

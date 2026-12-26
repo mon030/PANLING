@@ -38,9 +38,9 @@ category:
 
 ## 钥匙条目
 
-- [古老的钥匙](./old_key.md)
-- [铜钥匙](./copperkey.md)
-- [银钥匙](./silverkey.md)
-- [金钥匙](./goldkey.md)
-- [城东乾府的钥匙](./housekey_sky.md)
-- [城东坤府的钥匙](./housekey_earth.md)
+- <McGuideLink item="/items/function/key/old_key.html">古老的钥匙</McGuideLink>
+- <McGuideLink item="/items/function/key/copperkey.html">铜钥匙</McGuideLink>
+- <McGuideLink item="/items/function/key/silverkey.html">银钥匙</McGuideLink>
+- <McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>
+- <McGuideLink item="/items/function/key/housekey_sky.html">城东乾府的钥匙</McGuideLink>
+- <McGuideLink item="/items/function/key/housekey_earth.html">城东坤府的钥匙</McGuideLink>

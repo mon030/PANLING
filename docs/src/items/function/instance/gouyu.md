@@ -21,8 +21,8 @@ itemIds:
 
 - **产出副本**：[镇妖塔](../../../mobs/instance3.md)（地上第 10 层 · 镇妖塔塔顶）
 - **获取方式**：
-  - [白无常](../../../mobs/instance3.md#mob-instance3_10_skeleton)必掉 1 枚白色勾玉。
-  - [黑无常](../../../mobs/instance3.md#mob-instance3_10_wither_skeleton)必掉 1 枚黑色勾玉。
+  - <McGuideLink mob="instance3/10_skeleton">白无常</McGuideLink>必掉 1 枚白色勾玉。
+  - <McGuideLink mob="instance3/10_wither_skeleton">黑无常</McGuideLink>必掉 1 枚黑色勾玉。
 - **机制用途**：
   - 看西墙上蚩尤的双眼，**每轮只交一种颜色**。白眼时把 8 枚白色勾玉投进北边少阳眼，黑眼时把 8 枚黑色勾玉投进南边少阴眼。
   - 找到对应红柱，往柱脚东侧的灰色漏斗丢勾玉。漏斗会把勾玉送入地下的箱子，读条结束前要留出传输时间。可对照[塔顶双眼和投放口实景](../../../guide/advanced/instances/instance3.md#tower-eyes)。

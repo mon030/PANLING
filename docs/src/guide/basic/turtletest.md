@@ -12,7 +12,7 @@ next: ./west
 
 **推荐 20 级，沿用朱雀试炼的三阶武器和防具。** 进入祭坛要先完成[五行供奉](./north.md#五行祭台)，不用特意练到 30 级再来。
 
-玄水湖泊的[枯骨弓箭手](/mobs/north.md#mob-north_skeleton)有 35 点生命值，弓带力量 VII 和冲击 I。两件<McGuideLink item="/equipments/armor/tier3/earth.html">三阶土系防具</McGuideLink>能提供 8 点护盾，另外两件留给<McGuideLink item="/equipments/armor/tier3/water.html">水系</McGuideLink>，遇到[毒牙蜘蛛](/mobs/north.md#mob-north_cave_spider)时能用上净水的毒素抗性。赶路时先找掩体挡箭，再处理追上来的蜘蛛。
+玄水湖泊的<McGuideLink mob="north/skeleton">枯骨弓箭手</McGuideLink>有 35 点生命值，弓带力量 VII 和冲击 I。两件<McGuideLink item="/equipments/armor/tier3/earth.html">三阶土系防具</McGuideLink>能提供 8 点护盾，另外两件留给<McGuideLink item="/equipments/armor/tier3/water.html">水系</McGuideLink>，遇到<McGuideLink mob="north/cave_spider">毒牙蜘蛛</McGuideLink>时能用上净水的毒素抗性。赶路时先找掩体挡箭，再处理追上来的蜘蛛。
 
 ### 支线推荐
 

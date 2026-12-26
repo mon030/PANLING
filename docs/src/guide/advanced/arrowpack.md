@@ -37,3 +37,15 @@ category:
 背包里的散箭剩 **16 支或更少**、袋内至少还有 32 支时，箭袋会自动补出 32 支。若触发时剩余 16 支，补充后共有 48 支。
 
 散箭剩 **0 支**时，背包里还要有 **1 个空格**。满背包时先腾出一格，再检查袋内余量。
+
+<div class="pl-advanced">
+
+::: info 箭袋余量计分板与自动补箭判定
+
+袋内箭矢数量保存在玩家个人的 `arrowinpack` 计分项中（上限 `640`），而非写入箭袋物品本身的 NBT；因此更换另一只箭袋仍沿用原余量，也无法通过转交箭袋转移箭支。
+
+自动补箭开关记在 `arrowpack_auto`（`1` 为开启）。`pld:system/arrowpack/arrowpack_5ticks_player` 每 4 刻检查一次：当 `job=1`、背包内含 `panling:arrowpack`、`arrowinpack ≥ 32` 且身上 `minecraft:arrow` 总数 `arrowcount ≤ 16` 时触发补箭；若 `arrowcount=0`，还需 `inv_remain ≥ 1`（背包与快捷栏 36 格内至少留有 1 格空位）才会发放 32 支箭。
+
+:::
+
+</div>

@@ -96,3 +96,15 @@ category:
 | <McGuideLink item="/items/common/element/concentrated/arearth.html">土</McGuideLink> | 气脉封锁 | 玩家获得 30 分钟伤害吸收 IV 和 120 秒抗性提升 I。周围生物受到 120 秒虚弱 X 和缓慢 X。 | 伤害吸收升至 V，抗性提升升至 II。虚弱和缓慢延长至 240 秒。 |
 
 队友中了多种负面效果时，让他们靠到 **20 格内**再放生机领域。它能一次清除中毒、凋零、虚弱、饥饿、反胃和缓慢。如果敌人会反复施毒，再用毒潮汹涌持续抗毒。
+
+<div class="pl-advanced">
+
+::: info 五行冷却计分板与阵法强度档位
+
+金、木、水、火、土分别使用个人冷却计分项 `zf_cool_metal`、`zf_cool_wood`、`zf_cool_water`、`zf_cool_fire`、`zf_cool_earth`（每刻减 1）。普通、精炼、浓缩阵法的基础冷却分别为 `50`、`160`、`600` 刻，施放时按阵法冷却缩减 `zf_cool_reduce` 折算实际刻数，并按不消耗率 `zf_consume_reduce` 掷骰决定是否保留手持元素。
+
+手持丹炉品阶记在 `zf_hold_ldl`（主手为正、副手为负，绝对值 `1`～`4` 依次对应三至六阶丹炉）；阵法强度 `zf_str` 先以十分之一点为单位汇总基础值与百分比乘区，末尾整除 `10`。浓缩金阵仅按 `|zf_hold_ldl|` 为 `3` 或 `4` 区分 20 格与 50 格半径；浓缩木、水、火、土阵则在 `zf_str ≥ 35` 时切换为 50 格强化档位。
+
+:::
+
+</div>

@@ -13,7 +13,6 @@ interface FishingRodOption {
   name: string;
   url: string;
   lure: number;
-  luck: number;
   enchantText: string;
   waitText: string;
 }
@@ -24,7 +23,6 @@ const FISHING_RODS: FishingRodOption[] = [
     name: "一般钓竿",
     url: "/equipments/fishingrod/fishing_rod1.html",
     lure: 0,
-    luck: 0,
     enchantText: "无附魔",
     waitText: "5~30 秒",
   },
@@ -33,7 +31,6 @@ const FISHING_RODS: FishingRodOption[] = [
     name: "快速咬饵钓竿",
     url: "/equipments/fishingrod/fishing_rod2.html",
     lure: 2,
-    luck: 0,
     enchantText: "饵钓 II",
     waitText: "5~20 秒",
   },
@@ -42,7 +39,6 @@ const FISHING_RODS: FishingRodOption[] = [
     name: "顾小汉的旧钓竿",
     url: "/equipments/fishingrod/fishing_rod0.html",
     lure: 1,
-    luck: 1,
     enchantText: "饵钓 I · 海之眷顾 I",
     waitText: "5~25 秒",
   },
@@ -51,7 +47,6 @@ const FISHING_RODS: FishingRodOption[] = [
     name: "高级钓竿",
     url: "/equipments/fishingrod/fishing_rod4.html",
     lure: 2,
-    luck: 1,
     enchantText: "饵钓 II · 海之眷顾 I",
     waitText: "5~20 秒",
   },
@@ -60,7 +55,6 @@ const FISHING_RODS: FishingRodOption[] = [
     name: "好运钓竿",
     url: "/equipments/fishingrod/fishing_rod3.html",
     lure: 0,
-    luck: 2,
     enchantText: "海之眷顾 II",
     waitText: "5~30 秒",
   },
@@ -69,13 +63,11 @@ const FISHING_RODS: FishingRodOption[] = [
     name: "愿者上钩",
     url: "/equipments/fishingrod/fishing_rod5.html",
     lure: 3,
-    luck: 3,
     enchantText: "饵钓 III · 海之眷顾 III",
     waitText: "5~15 秒",
   },
 ];
 
-const FISH_POOL_NAMES = new Set(["生鱼", "生鲑鱼", "神秘的药酒", "奇特的鱼"]);
 
 const isFishing = computed(() => props.sourceId === "minecraft:gameplay/fishing");
 const selectedRodId = ref<string>("fishing_rod1");
@@ -285,22 +277,10 @@ const rows = computed<DropRow[]>(() => {
     }));
   }
 
-  const luck = activeRod.value.luck;
-  const wf = Math.max(0, 85 - luck);
-  const wj = Math.max(0, 10 - 2 * luck);
-  const wt = openWater.value ? Math.max(0, 5 + 2 * luck) : 0;
-  const tot = wf + wj + wt || 1;
-
+  // 本地图没有 quality 权重，非开阔水域排除 5% 宝藏池后重新归一化。
   const list = source.value.drops.map(([idx, baseProb, lo, hi, conds], i) => {
     const item = items[idx];
-    let prob = baseProb;
-    if (conds.includes("需开阔水域")) {
-      prob = openWater.value ? (baseProb / 0.05) * (wt / tot) : 0;
-    } else if (FISH_POOL_NAMES.has(item.n)) {
-      prob = (baseProb / 0.85) * (wf / tot);
-    } else {
-      prob = (baseProb / 0.1) * (wj / tot);
-    }
+    const prob = openWater.value ? baseProb : conds.includes("需开阔水域") ? 0 : baseProb / 0.95;
     return {
       key: `${item.n}-${i}`,
       item,
@@ -384,6 +364,7 @@ const figure = computed(() => {
           <input v-model="openWater" type="checkbox" />
           <span>开阔水域</span>
         </label>
+        <span>各钓竿单竿概率相同，只有开阔水域能钓到宝藏。</span>
       </div>
     </div>
 

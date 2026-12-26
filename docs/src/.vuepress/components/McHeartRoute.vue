@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, ref } from "vue";
+import { useAdvancedTips } from "../preferences.js";
 import McTexture from "./McTexture.vue";
 import { choices, directions, EXIT, iconPath, replay, roomName, rooms, suggest, type Move } from "./heartRoute.js";
 
+const advancedTips = useAdvancedTips();
 const storageKey = "panling:heart-route:v1";
 const tracker = ref<HTMLElement>();
 const moves = ref<Move[]>([]);
@@ -82,7 +84,7 @@ function confirmKnown() {
     <div class="heading">
       <div>
         <strong>{{ roomName(current) }}</strong>
-        <small v-if="room">{{ room.clue }} · {{ room.position }}（X，Z）</small>
+        <small v-if="room">{{ room.clue }} · {{ room.position }}（X，Z）<code v-if="advancedTips"> · room{{ current }}</code></small>
       </div>
       <span>已按 {{ pressed }} 次 · 已知 {{ discovered }} 个去向</span>
     </div>
@@ -145,6 +147,7 @@ function confirmKnown() {
             <McTexture v-if="room.icons[i]" :src="iconPath(room.icons[i])" alt="" no-view data-no-view />
             <b>{{ item }}</b>
             <small>{{ wallNote(i) }}</small>
+            <code v-if="advancedTips" class="scb-key">test_room{{ current }}_{{ i }}</code>
           </button>
         </div>
         <div class="label">2　选择到达的房间<span v-if="wall !== null"> · {{ room.walls[wall] }}</span></div>
@@ -249,6 +252,7 @@ function confirmKnown() {
   }
   .label { margin: .95rem 0 .45rem; font-weight: 600; }
   .direction { color: var(--muted); font-size: .78rem; }
+  .scb-key { font-size: .72rem; opacity: .82; }
   .grid, .locations {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));

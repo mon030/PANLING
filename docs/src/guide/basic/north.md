@@ -37,3 +37,13 @@ next: ./turtletest
 面朝北，金祭台在左后方。从金祭台顺时针走，依次是木、水、火、土。放齐后，到<McMapLink loc-id="north:水族村庄" name="五座祭台中间" coords="-340 19 -696">五座祭台中间</McMapLink>确认供奉。看到「你向玄武神供奉了祭品,获得了进入祭坛和神庙的许可」，再从村庄东侧的出口前往[玄武祭坛](./turtletest.md)。
 
 **组队时轮流供奉。** 每次只给一人许可，成功后五座祭台的供品都会清空。确认前取出多余物品，让还没拿到许可的队友单独站到中央。
+
+<div class="pl-advanced">
+
+::: info 漏斗槽位判定
+
+`pld:system/altars/turtle/turtlecheck` 直接用 `hopper{Items:[{Slot:2b,Count:10b,...}]}` 校验五座漏斗的中间格（`Slot:2b`）是否恰有 10 个对应普通元素；放在其他格位、数量不等于 10 或混入其他物品均不匹配。五座同时通过后清空全部漏斗，并将该玩家的 `turtle_incheck` 设为 `1`。
+
+:::
+
+</div>

@@ -36,7 +36,7 @@ category:
 
 踩上<McMapLink loc-id="north:哭声回荡的山谷/入口" name="雪道尽头传送点" coords="1200 86 1421">石门下的压力板</McMapLink>，传送到<McMapLink loc-id="north:哭声回荡的山谷/妖鸟之门" name="妖鸟区落点" coords="990 67 1545">妖鸟区</McMapLink>。
 
-击杀[金乌妖鸟](/mobs/instance4.md#mob-instance4_ghast1)有 50% 概率掉落<McGuideLink item="/items/function/instance/bird_tear.html">妖鸟之泪</McGuideLink>，每人留一枚。
+击杀<McGuideLink mob="instance4/ghast1">金乌妖鸟</McGuideLink>有 50% 概率掉落<McGuideLink item="/items/function/instance/bird_tear.html">妖鸟之泪</McGuideLink>，每人留一枚。
 
 ![击杀金乌妖鸟后有概率掉落妖鸟之泪](https://i.111666.best/image/51YXKav5lK67pVrmM59xqP.png)
 
@@ -96,7 +96,7 @@ category:
 
 ## 妖鸟之王-哭霸
 
-哭霸有 **7 格**进度，每轮 **120 秒**。进场后面朝北墙的蓝色哭脸，先抬头找空中的三只金色方块。集中火力逐只击杀[金乌妖鸟的元神](/mobs/instance4.md#mob-instance4_boss_29_ghast)。第二轮起，<McMapLink loc-id="north:哭声回荡的山谷/哭霸金砖" name="远古深海水魂刷新点" coords="944 59 1225">水下北侧</McMapLink>还会刷出远古深海水魂，分一个人下水找它。每过一轮，哭霸体内的水位下降，战场水位上升 2 格，能站的地方越来越少。远古深海水魂和元神各有 500 点生命值，别等天上的元神全死了才下潜。
+哭霸有 **7 格**进度，每轮 **120 秒**。进场后面朝北墙的蓝色哭脸，先抬头找空中的三只金色方块。集中火力逐只击杀<McGuideLink mob="instance4/boss_29_ghast">金乌妖鸟的元神</McGuideLink>。第二轮起，<McMapLink loc-id="north:哭声回荡的山谷/哭霸金砖" name="远古深海水魂刷新点" coords="944 59 1225">水下北侧</McMapLink>还会刷出<McGuideLink mob="instance4/boss_26_elder_guardian">远古深海水魂</McGuideLink>，分一个人下水找它。每过一轮，哭霸体内的水位下降，战场水位上升 2 格，能站的地方越来越少。远古深海水魂和元神各有 500 点生命值，别等天上的元神全死了才下潜。
 
 ![哭霸与元神的战场](https://i.111666.best/image/4Z2thBxYpFD4p6iX1vVW0B.png)
 
@@ -108,7 +108,7 @@ category:
 | 时间到，剩 3 只元神 | 元神回满血，哭霸恢复一格，水位回落，最多回到开场状态 |
 | 时间到，剩 0～1 只元神，远古深海水魂还活着 | 远古深海水魂回血，重新召唤元神 |
 
-快到时间时，天上只剩一只就先帮水下的队友。认准[远古深海水魂](/mobs/instance4.md#mob-instance4_boss_26_elder_guardian)，普通深海水魂不影响过轮。
+快到时间时，天上只剩一只就先帮水下的队友。认准<McGuideLink mob="instance4/boss_26_elder_guardian">远古深海水魂</McGuideLink>，普通<McGuideLink mob="instance4/boss_25_guardian">深海水魂</McGuideLink>不影响过轮。
 
 <div class="pl-advanced">
 

@@ -15,7 +15,7 @@ next: ./blessings
 
 二阶防具的穿戴等级为 **10 级**。初次穿越森林，推荐练到 15 级左右再出发，便于应付沿途的怪物。进入神庙后只需答题，穿初心者装备也可参加。
 
-二阶防具可以穿两件<McGuideLink item="/equipments/armor/tier2/huomu.html">活木</McGuideLink>和两件<McGuideLink item="/equipments/armor/tier2/houtu.html">厚土</McGuideLink>，受伤后能回血，厚土的护盾还能吸收 8 点伤害。<McMapLink loc-id="east:废弃村庄">废弃村庄</McMapLink>的[蜘蛛女王](/mobs/east.md#mob-east_bossspider)有 240 点生命值，普通僵尸只有 18 点。领取祝福无需击杀蜘蛛女王，绕过后继续向南走。
+二阶防具可以穿两件<McGuideLink item="/equipments/armor/tier2/huomu.html">活木</McGuideLink>和两件<McGuideLink item="/equipments/armor/tier2/houtu.html">厚土</McGuideLink>，受伤后能回血，厚土的护盾还能吸收 8 点伤害。<McMapLink loc-id="east:废弃村庄">废弃村庄</McMapLink>的<McGuideLink mob="east/bossspider">蜘蛛女王</McGuideLink>有 240 点生命值，普通<McGuideLink mob="east/zombie">僵尸</McGuideLink>只有 18 点。领取祝福无需击杀蜘蛛女王，绕过后继续向南走。
 
 ### 支线推荐
 

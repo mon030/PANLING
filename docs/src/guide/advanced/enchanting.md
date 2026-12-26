@@ -104,3 +104,15 @@ category:
 | 叁 | 16 枚 |
 
 敲碎 1 枚叁级附灵石返还的碎片正好可兑换 1 枚贰级附灵石。
+
+<div class="pl-advanced">
+
+::: info 附灵上限校验与属性生效方式
+
+`pld:system/dz/enchant` 先校验 `Slot:0b` 附灵石与 `Slot:3b` 装备同属 `type:1`（武器）或 `type:2`（防具），且附灵石 `lvl`（`1`～`3`）不超过装备自身的 `canenchant` 上限，通过后直接覆写 `enchant_id`、`enchant_lvl` 及倒数第 3 行附灵说明（自定义装备须保留末尾制作者行以确保倒数行号对齐）。
+
+战士与弓箭手武器的附灵属性由 `equipment_lock` 在武器处于激活槽位时动态汇总；炼丹师丹炉无激活位限制，由 `enchant/furnace` 直接向物品写入主副手 `AttributeModifiers`。防具附灵的减伤比例在 `pld:pre/damage` 伤害结算中统一截断在 `80%` 上限。
+
+:::
+
+</div>

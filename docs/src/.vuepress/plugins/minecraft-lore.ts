@@ -12,7 +12,7 @@ function renderStoryText(text: string, escapeHtml: (text: string) => string): st
   const literal = (value: string) => value.includes("{{")
     ? `<span v-pre>${escapeHtml(value)}</span>`
     : escapeHtml(value);
-  const links = /<(McMapLink loc-id|McGuideLink npc|McGuideLink item)="([^"<>\n]+)">([^<>\n]+)<\/(McMapLink|McGuideLink)>/g;
+  const links = /<(McMapLink loc-id|McGuideLink npc|McGuideLink item|McGuideLink mob)="([^"<>\n]+)">([^<>\n]+)<\/(McMapLink|McGuideLink)>/g;
   let output = "";
   let offset = 0;
   for (const match of text.matchAll(links)) {

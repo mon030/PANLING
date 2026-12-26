@@ -16,7 +16,7 @@ itemIds:
 ## 基本信息
 
 - **产出副本**：[真盘古](../../mobs/final_battle.md)
-- **获取方式**：在真盘战备营（`-348, 206, -1444`）与[仙族盟主](../../npcs/final_story.md#npc-12)使用 1 个[NPC对话泡泡](./npc_bubble.md)兑换。
+- **获取方式**：在<McMapLink loc-id="Penglai:圣山内部/真盘古战备基地">真盘战备营</McMapLink>与<McGuideLink npc="final_story/12">仙族盟主</McGuideLink>使用 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC对话泡泡</McGuideLink>兑换。
 - **主要用途**：右键使用后经过 3 秒读条即可从战场任意位置传送返回真盘战备营补给或更换阶段道具；战役结束后自动回收。
 
 ## 描述

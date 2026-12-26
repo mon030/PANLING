@@ -36,10 +36,10 @@ category:
 
 ![从进场一侧往南看，白色骨架之间是心脏区](https://i.111666.best/image/Oy2YO2fXBaDkpYNv7yzvRF.jpeg)
 
-1. 每轮开始先杀 4 只[火焰魔王的部下](/mobs/instance2.md#mob-instance2_boss_10_blaze)。只要还有一只活着，开场 5 秒后就会触发灼焰，之后每 10 秒伤害全队一次，越拖越痛。
-2. 清掉两只[火焰魔王的宠物](/mobs/instance2.md#mob-instance2_boss_11_magma_cube)，拟造的心脏就会消失。队里有人负责杀宠物时，其他人可以直接去找护心侍卫。
-3. 清掉 8 名[护心侍卫](/mobs/instance2.md#mob-instance2_boss_9_skeleton)，心脏区 6 名，北侧两个角各 1 名。看到「火焰魔王的心脏不再受到其他力量保护了！」再集中攻击心脏。
-4. 击破剩下的[火焰魔王的心脏](/mobs/instance2.md#mob-instance2_boss_8_blaze)。两颗心脏头顶同名，各有 1000 点生命值。看屏幕上方的血条，打中时若掉血的是带「拟造」的那条，就换另一处打。
+1. 每轮开始先杀 4 只<McGuideLink mob="instance2/boss_10_blaze">火焰魔王的部下</McGuideLink>。只要还有一只活着，开场 5 秒后就会触发灼焰，之后每 10 秒伤害全队一次，越拖越痛。
+2. 清掉两只<McGuideLink mob="instance2/boss_11_magma_cube">火焰魔王的宠物</McGuideLink>，拟造的心脏就会消失。队里有人负责杀宠物时，其他人可以直接去找护心侍卫。
+3. 清掉 8 名<McGuideLink mob="instance2/boss_9_skeleton">护心侍卫</McGuideLink>，心脏区 6 名，北侧两个角各 1 名。看到「火焰魔王的心脏不再受到其他力量保护了！」再集中攻击心脏。
+4. 击破剩下的<McGuideLink mob="instance2/boss_8_blaze">火焰魔王的心脏</McGuideLink>。两颗心脏头顶同名，各有 1000 点生命值。看屏幕上方的血条，打中时若掉血的是带「拟造」的那条，就换另一处打。
 
 两只宠物沿场地中央的白线跳动。落地时像白色的大方块，跳起来时会分成上下几层，别把它们当成台阶。
 

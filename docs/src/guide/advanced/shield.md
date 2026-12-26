@@ -30,3 +30,13 @@ category:
 旧盾不消耗耐久。弓箭手和炼丹师无法举盾，使用时会看到「这面盾太重了,举不起来」。
 
 战士首次获得旧盾时，会解锁成就 **「固若金汤」**，获得 **10 点资历**。
+
+<div class="pl-advanced">
+
+::: info 职业锁定的基底替换机制
+
+旧盾通过每秒执行的 `pld:system/shield_1s_player` 动态切换原版基底物品来限制职业：邵斌售出及非战士持有的未激活形态实为棕色染料基底（`minecraft:brown_dye{id:"panling:shield",acts:0}`），无法按右键举盾。战士（`job=0`）持有 `acts:0` 形态时，系统自动将其替换为带 `Unbreakable:1b` 的原版盾牌基底（`minecraft:shield{id:"panling:shield",acts:1}`）；弓箭手或炼丹师（`job ≥ 1`）拿到 `acts:1` 盾牌时则会立即被换回 `acts:0` 并收到举不起来的提示。
+
+:::
+
+</div>

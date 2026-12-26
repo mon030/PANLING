@@ -17,7 +17,7 @@ itemIds:
 ## 基本信息
 
 - **限制职业**：弓箭手｜**存储上限**：640 支箭（10 组）
-- **获取方式**：在<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>二层 [退休的老猎户](../../npcs/east.md#npc-east04)（`508 51 33`）处以 1 张银票兑换；首次持有后可解锁弓箭手资历成就 **「箭袋是个好东西」**（+10 资历点），相关线索见 [茶馆情报-老猎户的箭袋](../../stories/other/tea/tea1.md)。
+- **获取方式**：在<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>二层 <McGuideLink npc="east/east04">退休的老猎户</McGuideLink>处以 1 张<McGuideLink item="/items/function/currency/silver.html">银票</McGuideLink>兑换；首次持有后可解锁弓箭手资历成就 **「箭袋是个好东西」**（+10 资历点），相关线索见 [茶馆情报-老猎户的箭袋](../../stories/other/tea/tea1.md)。
 - **使用方法**：
   - **存箭**：箭袋置于**副手**、主手持至少 32 支箭右键使用，每次存入 32 支。
   - **取箭**：箭袋置于**主手**右键使用，每次取出 32 支；手持时快捷栏上方实时显示箭袋剩余箭数。

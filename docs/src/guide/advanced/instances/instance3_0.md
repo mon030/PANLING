@@ -20,7 +20,7 @@ category:
 
 ![反塔入口在南墙，按钮下衬白色方块，两边各有一块告示牌](https://i.111666.best/image/zVUnfCl4z6inktjEONPulb.jpeg)
 
-弓箭手先清[仙族神射守卫](/mobs/instance3.md#mob-instance3_0_boss_13_skeleton)和[仙族焱袭守卫](/mobs/instance3.md#mob-instance3_0_boss_16_skeleton)，近战就地拦住[持剑守卫](/mobs/instance3.md#mob-instance3_0_boss_12_zombie)。打到太初，等珑出现后再分一个人专门杀守卫降防。
+弓箭手先清<McGuideLink mob="instance3_0/boss_13_skeleton">仙族神射守卫</McGuideLink>和<McGuideLink mob="instance3_0/boss_16_skeleton">仙族焱袭守卫</McGuideLink>，近战就地拦住<McGuideLink mob="instance3_0/boss_12_zombie">持剑守卫</McGuideLink>。打到太初，等珑出现后再分一个人专门杀守卫降防。
 
 每层都要在**集合点 6 格内**等齐队友。前三层没有末层的 5 人传送限制，多人一起下塔时，进无极前先分好队。
 
@@ -41,9 +41,9 @@ category:
 
 | 楼层 | 守层核心 | 打法 |
 | --- | --- | --- |
-| 地下一层·爻阴 | [傀儡-茗](/mobs/instance3.md#mob-instance3_0_boss_14_zombie) | 茗会连同周围的守卫一起回血。茗出现后优先集火，停止追击远处的守卫。 |
-| 地下二层·爻阳 | [傀儡-梓](/mobs/instance3.md#mob-instance3_0_boss_17_zombie) | 梓发动进攻阵法时力量和速度大幅提高，被追的人先拉开距离。 |
-| 地下三层·太初 | [傀儡-珑](/mobs/instance3.md#mob-instance3_0_boss_20_skeleton) | 珑出场时有五级防御，免疫伤害。隔约 2 秒杀一名守卫，每次降一级。 |
+| 地下一层·爻阴 | <McGuideLink mob="instance3_0/boss_14_zombie">傀儡-茗</McGuideLink> | 茗会连同周围的守卫一起回血。茗出现后优先集火，停止追击远处的守卫。 |
+| 地下二层·爻阳 | <McGuideLink mob="instance3_0/boss_17_zombie">傀儡-梓</McGuideLink> | 梓发动进攻阵法时力量和速度大幅提高，被追的人先拉开距离。 |
+| 地下三层·太初 | <McGuideLink mob="instance3_0/boss_20_skeleton">傀儡-珑</McGuideLink> | 珑出场时有五级防御，免疫伤害。隔约 2 秒杀一名守卫，每次降一级。 |
 
 打倒傀儡进过层房后，**北墙继续下塔，南墙领奖离塔**。要继续就站到黑白地面交界的发光砖附近。等全队靠拢，再让一人按北墙按钮。
 
@@ -67,7 +67,7 @@ category:
 
 ## 无极·归偶上仙
 
-末层最多进 **5 人**，限时 **10 分钟**，超时全队死亡。[归偶上仙](/mobs/instance3.md#mob-instance3_0_boss_21_zombie)常驻抗性提升 IV（80% 减伤）并免疫缓慢，场内不会刷新普通守卫，全程围绕「处决」「无极双剑」和两次「定轨阴阳」循环作战。
+末层最多进 **5 人**，限时 **10 分钟**，超时全队死亡。<McGuideLink mob="instance3_0/boss_21_zombie">归偶上仙</McGuideLink>常驻抗性提升 IV（80% 减伤）并免疫缓慢，场内不会刷新普通守卫，全程围绕「处决」「无极双剑」和两次「定轨阴阳」循环作战。
 
 四人队可以让两名近战轮流接处决，双剑点名时和第三人一起接阳剑，留一名弓箭手或炼丹师在外围接阴剑。点名后按实际剑的位置换位。五人队多出的一人可以补阳剑人数，避开阴剑的 3 格范围。
 
@@ -112,8 +112,8 @@ category:
 </svg>
 </McGuideRoute>
 
-1. 把南边的[阵法玄儡-阳](/mobs/instance3.md#mob-instance3_0_boss_22_skeleton)拉到<McMapLink loc-id="west:镇妖塔/反塔金砖" name="无极北眼" coords="2834.5 31 -858.5">北眼</McMapLink>击杀，让<McGuideLink item="/items/function/instance/yin_yang_wool.html">白色羊毛</McGuideLink>落在眼内，北眼变成末地石。
-2. 同时把北边的[阵法玄儡-阴](/mobs/instance3.md#mob-instance3_0_boss_23_wither_skeleton)拉到<McMapLink loc-id="west:镇妖塔/反塔金砖" name="无极南眼" coords="2834.5 31 -838.5">南眼</McMapLink>击杀，让黑色羊毛落在眼内，南眼变成基岩。羊毛落点距离鱼眼中心不能超过 4.5 格；收尾时离玄儡退开一步，**避免贴身把羊毛吸进背包**导致地面无法正常染色。
+1. 把南边的<McGuideLink mob="instance3_0/boss_22_skeleton">阵法玄儡-阳</McGuideLink>拉到<McMapLink loc-id="west:镇妖塔/反塔金砖" name="无极北眼" coords="2834.5 31 -858.5">北眼</McMapLink>击杀，让<McGuideLink item="/items/function/instance/yin_yang_wool.html">白色羊毛</McGuideLink>落在眼内，北眼变成末地石。
+2. 同时把北边的<McGuideLink mob="instance3_0/boss_23_wither_skeleton">阵法玄儡-阴</McGuideLink>拉到<McMapLink loc-id="west:镇妖塔/反塔金砖" name="无极南眼" coords="2834.5 31 -838.5">南眼</McMapLink>击杀，让黑色羊毛落在眼内，南眼变成基岩。羊毛落点距离鱼眼中心不能超过 4.5 格；收尾时离玄儡退开一步，**避免贴身把羊毛吸进背包**导致地面无法正常染色。
 3. 确认**北白南黑**后，看归偶上仙周围的粒子。冒黑烟就进北边白眼，冒白云就进南边黑眼。全队站进鱼眼中心 **3.5 格内**，回满血等结算。
 
 两眼有一处染错就会灭团。染对后，站错眼或站得太靠外的人也会死亡，站对仍会受到伤害。

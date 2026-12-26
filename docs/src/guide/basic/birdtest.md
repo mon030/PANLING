@@ -68,11 +68,21 @@ next: ./north
 
 ![朱雀试炼场](https://i.111666.best/image/wOxE7LXQVj0nfEbnxI4vJi.jpeg)
 
-场内有[燃火之力](/mobs/south.md#mob-south_bird_blaze)（烈焰人）、[穿火之力](/mobs/south.md#mob-south_bird_zombie)（僵尸）和[炬火之力](/mobs/south.md#mob-south_bird_magma_cube)（岩浆怪）。燃火之力有 25 点生命值，会远程发射火球，可以优先打掉。血量吃紧时先保命，不必清场。
+场内有<McGuideLink mob="south/bird_blaze">燃火之力</McGuideLink>（烈焰人）、<McGuideLink mob="south/bird_zombie">穿火之力</McGuideLink>（僵尸）和<McGuideLink mob="south/bird_magma_cube">炬火之力</McGuideLink>（岩浆怪）。燃火之力有 25 点生命值，会远程发射火球，可以优先打掉。血量吃紧时先保命，不必清场。
 
 倒计时只在距离<McMapLink loc-id="south:朱雀祭坛/朱雀副本" name="场地中心" coords="2471 33 38">场地中心</McMapLink>不超过 19 格时推进。组队时每个人单独计时。队友先传回神庙，留在场内的人继续看自己的倒计时。
 
 试炼结束后会回到神庙正殿，面朝西边来时的路，收到提示「你获得了朱雀的祝福-生命火种,祝福化为一道光芒被你吸收了.」。
+
+<div class="pl-advanced">
+
+::: info 个人计时与中心范围
+
+踩过入口踏板时，`pld:system/altars/bird/intobirdtest` 将 `bird=0` 玩家的 `birdtime` 设为 `1050`（每 4 刻减 1，合 210 秒），每次击杀场内怪物（`bird_kill`）额外扣 `10`（2 秒）。倒计时仅在距离场地中心 `2471 33 38` 不超过 `19` 格时递减，减至 `-1` 时将 `bird` 设为 `1` 并传回神庙。
+
+:::
+
+</div>
 
 ## 重新挑战
 

@@ -20,7 +20,7 @@ itemIds:
 - **限制职业**：战士｜**等级限制**：10 级
 - **基础属性**：近战伤害 +2.6、攻击速度 1.6
 - **强化与附灵**：强化上限：一锻｜附灵上限：不可附灵
-- **锻造方式**：铁匠铺锻造台使用 [青铜剑雏形[金钟]](../../../items/common/wcorep/wcorep201.md) + 2 枚 [精炼木元素](../../../items/common/element/refined/rwood.md) 锻造
+- **锻造方式**：铁匠铺锻造台使用 [青铜剑雏形[金钟]](../../../items/common/wcorep/wcorep201.md) + 2 枚 <McGuideLink item="/items/common/element/refined/rwood.html">精炼木元素</McGuideLink> 锻造
 
 ## 锻造配方
 

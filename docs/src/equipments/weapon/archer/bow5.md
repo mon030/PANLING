@@ -20,7 +20,7 @@ itemIds:
 - **限制职业**：弓箭手｜**等级限制**：40 级
 - **基础属性**：箭矢强度 10.1
 - **强化与附灵**：强化上限：三锻｜附灵上限：叁级及以下
-- **锻造方式**：铁匠铺锻造台使用 [灭神弓雏形[狙击]](../../../items/common/wcorep/wcorep510.md) + 20 枚 [精炼木元素](../../../items/common/element/refined/rwood.md) 锻造
+- **锻造方式**：铁匠铺锻造台使用 [灭神弓雏形[狙击]](../../../items/common/wcorep/wcorep510.md) + 20 枚 <McGuideLink item="/items/common/element/refined/rwood.html">精炼木元素</McGuideLink> 锻造
 
 ## 锻造配方
 

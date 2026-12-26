@@ -28,3 +28,9 @@ itemIds:
   :initial-pitch="0.78"
   :size="340"
 />
+
+<div class="pl-advanced">
+
+资源包模型 `minecraft/models/block/wet_sponge.json` 将第三人称右手缩放设为 `0.42`，而将 `thirdperson_lefthand` 的缩放放大为 `[2, 2, 2.0005]` 并平移 `[-6, -2, 4]`。该效果仅依赖原版 `minecraft:wet_sponge` 方块模型，无需自定义 NBT。
+
+</div>

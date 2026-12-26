@@ -29,7 +29,7 @@ next: ./east
 
 | 元素 | 掉落来源 |
 | --- | --- |
-| <McGuideLink item="/items/common/element/normal/wood.html">木元素</McGuideLink> | 僵尸、骷髅、蜘蛛都有机会掉落 |
+| <McGuideLink item="/items/common/element/normal/wood.html">木元素</McGuideLink> | <McGuideLink mob="east/zombie">僵尸</McGuideLink>、<McGuideLink mob="east/skeleton">骷髅</McGuideLink>、<McGuideLink mob="east/spider">蜘蛛</McGuideLink>都有机会掉落 |
 | <McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink> | 骷髅，同时可以攒木元素和<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink> |
 | <McGuideLink item="/items/common/element/normal/water.html">水元素</McGuideLink> | 蜘蛛，同时可以攒木元素 |
 | <McGuideLink item="/items/common/element/normal/metal.html">金元素</McGuideLink> | 僵尸，同时可以攒木元素和铜钱 |

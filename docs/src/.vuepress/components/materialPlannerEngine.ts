@@ -9,7 +9,7 @@ import {
   type ElementId,
   type JobId,
 } from "../data/equipments.ts";
-import { LOOT_TABLES } from "../data/lootTables.ts";
+import { LOOT_TABLES, type LootChannel, type PlannerRoll } from "../data/lootTables.ts";
 import { MOBS_DATA, type MobDef, type MobEntityType, type MobTrait } from "../data/mobs.ts";
 
 export type { ArmorSlot, ElementId, JobId, MobEntityType, MobTrait };
@@ -49,7 +49,6 @@ export interface FishingRodMeta {
   name: string;
   url: string;
   lure: number;
-  luck: number;
   enchantText: string;
   avgCycleSec: number;
   minRecommendedLevel: number;
@@ -61,7 +60,6 @@ export const FISHING_ROD_OPTIONS: FishingRodMeta[] = [
     name: "一般钓竿",
     url: "/equipments/fishingrod/fishing_rod1.html",
     lure: 0,
-    luck: 0,
     enchantText: "无附魔",
     avgCycleSec: 20.5,
     minRecommendedLevel: 1,
@@ -71,7 +69,6 @@ export const FISHING_ROD_OPTIONS: FishingRodMeta[] = [
     name: "顾小汉的旧钓竿",
     url: "/equipments/fishingrod/fishing_rod0.html",
     lure: 1,
-    luck: 1,
     enchantText: "饵钓 I · 海之眷顾 I",
     avgCycleSec: 18.0,
     minRecommendedLevel: 10,
@@ -81,7 +78,6 @@ export const FISHING_ROD_OPTIONS: FishingRodMeta[] = [
     name: "快速咬饵钓竿",
     url: "/equipments/fishingrod/fishing_rod2.html",
     lure: 2,
-    luck: 0,
     enchantText: "饵钓 II",
     avgCycleSec: 15.5,
     minRecommendedLevel: 15,
@@ -91,7 +87,6 @@ export const FISHING_ROD_OPTIONS: FishingRodMeta[] = [
     name: "好运钓竿",
     url: "/equipments/fishingrod/fishing_rod3.html",
     lure: 0,
-    luck: 2,
     enchantText: "海之眷顾 II",
     avgCycleSec: 20.5,
     minRecommendedLevel: 20,
@@ -101,7 +96,6 @@ export const FISHING_ROD_OPTIONS: FishingRodMeta[] = [
     name: "高级钓竿",
     url: "/equipments/fishingrod/fishing_rod4.html",
     lure: 2,
-    luck: 1,
     enchantText: "饵钓 II · 海之眷顾 I",
     avgCycleSec: 15.5,
     minRecommendedLevel: 25,
@@ -111,7 +105,6 @@ export const FISHING_ROD_OPTIONS: FishingRodMeta[] = [
     name: "愿者上钩",
     url: "/equipments/fishingrod/fishing_rod5.html",
     lure: 3,
-    luck: 3,
     enchantText: "饵钓 III · 海之眷顾 III",
     avgCycleSec: 13.0,
     minRecommendedLevel: 35,
@@ -683,7 +676,7 @@ export function computePlayerCombatProfile(input: PlayerInputState): PlayerComba
     aoeEfficiency = canConcentrated ? 1.45 : input.branch === "burst" ? 1.2 : 1.06;
     branchLabel = input.branch === "burst" ? "金阵输出" : "普阵续航";
     jobAdvantageNote =
-      "四大野外区域与破庙击杀怪物额外掉 1～2 个主属性元素，镇妖塔分层结算多给 1 枚药引；可用若木露与厚土御维持血线。";
+      "多数野外怪物按区域额外掉 1 或 2 个元素，镇妖塔分层结算多给 1 枚药引；可用若木露与厚土御维持血线。";
   }
 
   const minCurrentTier =
@@ -730,6 +723,7 @@ export interface SpawnerMobSlice {
   standSpawners: number;
   patrolSpawners: number;
   optionalBoss?: boolean;
+  detourDistance?: number;
 }
 
 export interface DungeonRewardItem {
@@ -760,7 +754,6 @@ export interface FarmingSpotDef {
   mobSlices?: SpawnerMobSlice[];
   /** 副本路线中遭遇的代表怪物与首领 ID（来自 mobs.ts） */
   encounterMobIds?: string[];
-  totalLandmarkSpawners?: number;
   dungeonConfig?: {
     baseClearMinutesSolo: number;
     baseClearMinutesParty: number;
@@ -783,7 +776,7 @@ export interface FarmingSpotDef {
   };
 }
 
-export const FARMING_SPOTS: FarmingSpotDef[] = [
+const spotDefinitions: FarmingSpotDef[] = [
   {
     id: "east_teashop",
     name: "龙鳞之森 · 茶点铺至龙须镇",
@@ -802,12 +795,6 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     prepChecklist: "茶点铺踩踏板记重生点；携带新手口粮（烤鱼/包子），弓箭手备 1 组箭",
     jobAffinity: { warrior: 1.05, archer: 1.05, alchemist: 1.15 },
     tacticsNote: "蜘蛛 8 血、僵尸 18 血；打枯骨弓箭手可借树干挡箭。前期攒二阶防具与武器所需的木、土元素和铜钱主要在此处完成。",
-    totalLandmarkSpawners: 37,
-    mobSlices: [
-      { mobId: "east/spider", standSpawners: 2, patrolSpawners: 5 },
-      { mobId: "east/zombie", standSpawners: 2, patrolSpawners: 5 },
-      { mobId: "east/skeleton", standSpawners: 1, patrolSpawners: 5 },
-    ],
     exchangeNpc: {
       id: "middle/tong8",
       name: "皇城铁匠铺 · 元素精炼师 / 锻造师",
@@ -833,13 +820,6 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     prepChecklist: "先在茶点铺记重生点；预留背包格放贡品与五系元素，满 30/60 份贡品直接找庙公兑换",
     jobAffinity: { warrior: 1.08, archer: 1.04, alchemist: 1.18 },
     tacticsNote: "专打名字带「携带供品的」三种怪（单只期望 0.8 份贡品），30 份换三阶装备原核、60 份换赤铜锭；赤铜锭也可去镇妖塔正塔过第五层直接领取。",
-    totalLandmarkSpawners: 30,
-    mobSlices: [
-      { mobId: "east/box_zombie", standSpawners: 3, patrolSpawners: 5 },
-      { mobId: "east/box_spider", standSpawners: 2, patrolSpawners: 5 },
-      { mobId: "east/box_skeleton", standSpawners: 2, patrolSpawners: 4 },
-      { mobId: "east/zombie", standSpawners: 0, patrolSpawners: 1 },
-    ],
     exchangeNpc: {
       id: "east/teren",
       name: "山神庙的庙公",
@@ -861,17 +841,10 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     recommendedLevel: [15, 25],
     recommendedTier: 2,
     convenienceScore: 7.8,
-    convenienceNote: "18 格内含 1 个蜘蛛女王刷怪笼与 6 个精英怪刷怪笼",
+    convenienceNote: "驻点范围含蜘蛛女王和 5 个精英怪刷怪笼，巡逻可多覆盖 1 个",
     prepChecklist: "备一般疗伤丹；女王移速 0.4 且可攀爬，近战注意拉扯回血",
     jobAffinity: { warrior: 1.0, archer: 1.12, alchemist: 1.08 },
-    tacticsNote: "蜘蛛女王 240 血、0 护甲；击杀必掉重生石，另有 20% 概率直掉三阶装备原核、10% 掉赤铜锭、20.9% 掉附灵石碎片。",
-    totalLandmarkSpawners: 10,
-    mobSlices: [
-      { mobId: "east/bossspider", standSpawners: 1, patrolSpawners: 1 },
-      { mobId: "east/zombie2", standSpawners: 2, patrolSpawners: 2 },
-      { mobId: "east/skeleton2", standSpawners: 2, patrolSpawners: 2 },
-      { mobId: "east/spider2", standSpawners: 1, patrolSpawners: 2 },
-    ],
+    tacticsNote: "蜘蛛女王 240 血、0 护甲；击杀必掉重生石，另有 20% 概率直掉三阶装备原核、10% 掉赤铜锭、基础概率 20% 掉附灵石碎片。",
   },
   {
     id: "dungeon_tower_5f",
@@ -918,6 +891,9 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
         { lootSourceId: "pld:instance3/3_skeleton", count: 12 },
         { lootSourceId: "pld:instance3/4_blaze", count: 12 },
         { lootSourceId: "pld:instance3/5_magma_cube", count: 10 },
+        { lootSourceId: "pld:instance3/3_spider", count: 0 },
+        { lootSourceId: "pld:instance3/4_skeleton", count: 0 },
+        { lootSourceId: "pld:instance3/5_blaze", count: 0 },
       ],
     },
   },
@@ -939,12 +915,6 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     prepChecklist: "在温泉客栈记重生点；备中级疗愈丹或防火手段，满 20/40 份补给品就地兑换",
     jobAffinity: { warrior: 1.04, archer: 1.15, alchemist: 1.24 },
     tacticsNote: "收集「温泉客栈需要的补给品」，20 份换四阶装备原核、40 份换玄铁锭或 1 张银票；炼丹师每杀一只额外掉 2 个火元素。",
-    totalLandmarkSpawners: 15,
-    mobSlices: [
-      { mobId: "south/box2_blaze", standSpawners: 2, patrolSpawners: 5 },
-      { mobId: "south/box2_magma_cube", standSpawners: 2, patrolSpawners: 5 },
-      { mobId: "south/box2_husk", standSpawners: 1, patrolSpawners: 4 },
-    ],
     exchangeNpc: {
       id: "south/tezhan",
       name: "温泉客栈的大老板",
@@ -966,17 +936,10 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     recommendedLevel: [20, 34],
     recommendedTier: 3,
     convenienceScore: 8.8,
-    convenienceNote: "马贼窝与王员外周边共 42 笼，王员外处可换四阶原核、玄铁锭、疗愈丹与银票",
+    convenienceNote: "36 格巡逻覆盖马贼窝 11 个刷怪笼，王员外处可换四阶原核、玄铁锭、疗愈丹与银票",
     prepChecklist: "绿洲小镇记重生点；应对火矢与凋零建议备盾牌或炎铠/落矢附灵",
     jobAffinity: { warrior: 1.05, archer: 1.12, alchemist: 1.22 },
     tacticsNote: "马贼射手带火矢（伤害约 12），战士带凋零；只刷换装货物时可绕开 700 血的马贼团团长。王员外货物与温泉客栈补给品不能混交。",
-    totalLandmarkSpawners: 42,
-    mobSlices: [
-      { mobId: "south/skeleton", standSpawners: 2, patrolSpawners: 4 },
-      { mobId: "south/zombie", standSpawners: 2, patrolSpawners: 5 },
-      { mobId: "south/wither_skeleton", standSpawners: 1, patrolSpawners: 2 },
-      { mobId: "south/bosshusk", standSpawners: 0, patrolSpawners: 1, optionalBoss: true },
-    ],
     exchangeNpc: {
       id: "south/te20",
       name: "被抢劫的富商-王员外",
@@ -998,16 +961,10 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     recommendedLevel: [20, 34],
     recommendedTier: 3,
     convenienceScore: 8.2,
-    convenienceNote: "15 笼「携带文献的」怪物，文献交给篆元真人换中级药引或中级疗愈丹",
+    convenienceNote: "36 格内有 6 笼「携带文献的」怪物和 3 笼普通怪物，文献交给篆元真人换中级药引或中级疗愈丹",
     prepChecklist: "沙漠客栈或绿洲小镇记重生点；满 20 份文献找大石碑附近篆元真人兑换",
     jobAffinity: { warrior: 1.03, archer: 1.1, alchemist: 1.26 },
     tacticsNote: "怪物血量 35～52，无区域 Boss，适合刷火元素时顺路攒中级药引。",
-    totalLandmarkSpawners: 15,
-    mobSlices: [
-      { mobId: "south/box_blaze", standSpawners: 1, patrolSpawners: 3 },
-      { mobId: "south/box_husk", standSpawners: 1, patrolSpawners: 3 },
-      { mobId: "south/box_magma_cube", standSpawners: 1, patrolSpawners: 3 },
-    ],
     exchangeNpc: {
       id: "south/texian",
       name: "篆元真人",
@@ -1029,17 +986,10 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     recommendedLevel: [24, 42],
     recommendedTier: 3,
     convenienceScore: 8.1,
-    convenienceNote: "周边共 54 个刷怪笼，36 格巡逻圈覆盖 14～15 笼，主产金元素",
+    convenienceNote: "36 格巡逻圈覆盖 10 笼，主产金元素",
     prepChecklist: "备解毒丹（毒牙蜘蛛）；打焦骨战士时收起盾牌让其近战命中一次以破除抗性 V 无敌",
     jobAffinity: { warrior: 1.06, archer: 1.1, alchemist: 1.25 },
     tacticsNote: "战士五阶武器锻造与每锻强化各需 100 个普通金元素，野外刷金元素主要来此；焦骨战士带击退 III 与凋零，注意背靠掩体。",
-    totalLandmarkSpawners: 54,
-    mobSlices: [
-      { mobId: "west/zombie", standSpawners: 2, patrolSpawners: 6 },
-      { mobId: "west/skeleton", standSpawners: 2, patrolSpawners: 4 },
-      { mobId: "west/cave_spider", standSpawners: 1, patrolSpawners: 4 },
-      { mobId: "west/boss_wither_skeleton", standSpawners: 0, patrolSpawners: 1, optionalBoss: true },
-    ],
   },
   {
     id: "west_herb",
@@ -1059,12 +1009,6 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     prepChecklist: "备解毒丹；草药束满 20 份找寨内陈大夫兑换人参×4、灵芝×4 或中级疗愈丹×5",
     jobAffinity: { warrior: 1.05, archer: 1.08, alchemist: 1.26 },
     tacticsNote: "炼制中高级增益丹药缺人参、灵芝，或去白虎试炼前备中级疗愈丹可在此顺路刷齐。",
-    totalLandmarkSpawners: 13,
-    mobSlices: [
-      { mobId: "west/box_skeleton", standSpawners: 2, patrolSpawners: 4 },
-      { mobId: "west/box_zombie", standSpawners: 1, patrolSpawners: 3 },
-      { mobId: "west/box_cave_spider", standSpawners: 1, patrolSpawners: 2 },
-    ],
     exchangeNpc: {
       id: "west/teshen",
       name: "陈大夫",
@@ -1080,22 +1024,16 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     regionName: "虎爪山脉",
     kind: "wild",
     mapUrl: "/maps/west.html#废弃的金矿小镇",
-    coords: "-680 105 480",
+    coords: "-506 107 169",
     mobPageUrl: "/mobs/west.html",
     minLevelReq: 1,
     recommendedLevel: [22, 36],
     recommendedTier: 3,
     convenienceScore: 8.7,
-    convenienceNote: "靠近千丝谷补给点与杂物收购商，无焦骨战士干扰",
+    convenienceNote: "从废弃的金矿小镇往西，到三种刷怪笼相邻的位置驻点",
     prepChecklist: "在千丝谷记重生点；备解毒丹，背包杂物满后就近回千丝谷杂货铺变现",
     jobAffinity: { warrior: 1.06, archer: 1.1, alchemist: 1.22 },
     tacticsNote: "刷金元素、铜钱及皮革、蜘蛛眼的平稳点位。",
-    totalLandmarkSpawners: 18,
-    mobSlices: [
-      { mobId: "west/zombie", standSpawners: 2, patrolSpawners: 4 },
-      { mobId: "west/skeleton", standSpawners: 1, patrolSpawners: 3 },
-      { mobId: "west/cave_spider", standSpawners: 1, patrolSpawners: 3 },
-    ],
   },
   {
     id: "north_graveyard",
@@ -1115,12 +1053,6 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     prepChecklist: "骷髅密集（单发约 12 伤），近战备老战士的旧盾或穿戴「落矢」附灵防具",
     jobAffinity: { warrior: 1.08, archer: 1.08, alchemist: 1.28 },
     tacticsNote: "水元素、铜钱与中级药引产量高；20 份怨气的结晶可就地找墓园白骨精换 3 个中级药引或 5 枚中级疗愈丹。",
-    totalLandmarkSpawners: 41,
-    mobSlices: [
-      { mobId: "north/box_zombie", standSpawners: 3, patrolSpawners: 8 },
-      { mobId: "north/box_skeleton", standSpawners: 2, patrolSpawners: 7 },
-      { mobId: "north/box_spider", standSpawners: 2, patrolSpawners: 5 },
-    ],
     exchangeNpc: {
       id: "north/teyao",
       name: "墓园的白骨精",
@@ -1142,16 +1074,10 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     recommendedLevel: [30, 50],
     recommendedTier: 4,
     convenienceScore: 8.6,
-    convenienceNote: "18 格驻点即覆盖 13～18 个刷怪笼，山魅可就地找雨竹换四阶特殊防具与高级药引",
+    convenienceNote: "18 格驻点覆盖 18 个刷怪笼，山魅可就地找雨竹换四阶特殊防具与高级药引",
     prepChecklist: "穿四阶以上防具并备足疗愈丹；魑魅伤害高达约 20，优先清理",
     jobAffinity: { warrior: 1.1, archer: 1.06, alchemist: 1.3 },
-    tacticsNote: "全图刷怪笼最密点位，主产土元素（炼丹师每只多掉 2 土）、重生石（10%）及山魅、山魅晶铁。",
-    totalLandmarkSpawners: 42,
-    mobSlices: [
-      { mobId: "te17/zombie", standSpawners: 4, patrolSpawners: 8 },
-      { mobId: "te17/skeleton", standSpawners: 5, patrolSpawners: 10 },
-      { mobId: "te17/wither_skeleton", standSpawners: 4, patrolSpawners: 8 },
-    ],
+    tacticsNote: "刷怪笼密集，主产土元素（炼丹师每只多掉 2 土）、重生石（10%）及山魅、山魅晶铁。",
     exchangeNpc: {
       id: "north/te16",
       name: "破庙 · 雨竹",
@@ -1231,6 +1157,11 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
         { lootSourceId: "pld:instance3/7_cave_spider", count: 10 },
         { lootSourceId: "pld:instance3/8_blaze", count: 10 },
         { lootSourceId: "pld:instance3/9_wither_skeleton", count: 8 },
+        { lootSourceId: "pld:instance3/7_skeleton", count: 0 },
+        { lootSourceId: "pld:instance3/7_zombie", count: 0 },
+        { lootSourceId: "pld:instance3/8_husk", count: 0 },
+        { lootSourceId: "pld:instance3/8_magma_cube", count: 0 },
+        { lootSourceId: "pld:instance3/9_skeleton", count: 0 },
       ],
       copperChests: 2,
       silverChests: 2,
@@ -1281,6 +1212,12 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
         { lootSourceId: "pld:instance3/7_skeleton", count: 10 },
         { lootSourceId: "pld:instance3/8_husk", count: 10 },
         { lootSourceId: "pld:instance3/9_wither_skeleton", count: 8 },
+        { lootSourceId: "pld:instance3/6_zombie", count: 0 },
+        { lootSourceId: "pld:instance3/7_cave_spider", count: 0 },
+        { lootSourceId: "pld:instance3/7_zombie", count: 0 },
+        { lootSourceId: "pld:instance3/8_blaze", count: 0 },
+        { lootSourceId: "pld:instance3/8_magma_cube", count: 0 },
+        { lootSourceId: "pld:instance3/9_skeleton", count: 0 },
       ],
       copperChests: 2,
       silverChests: 2,
@@ -1361,7 +1298,7 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     recommendedTier: 5,
     convenienceScore: 8.8,
     convenienceNote: "产出六阶七星头饰所需的化玉血珀·帽与皇陵信物，通关另给木、土元素各 20",
-    prepChecklist: "40 级、3～5 人、金钥匙 ×1（首通领血珀免钥匙，开金箱另备）、高级痊愈丹；背包留 ≥6 格空位",
+    prepChecklist: "40 级、3～5 人、铜钥匙和银钥匙各 1 把、金钥匙 ×1（首通领血珀免钥匙，开金箱另备）、高级痊愈丹；背包留 ≥6 格空位",
     jobAffinity: { warrior: 1.1, archer: 1.08, alchemist: 1.08 },
     tacticsNote: "一人报羊毛颜色击杀对应御林军，亲卫出场分守东西两侧，末阶段先杀始皇帝座骑降其移速。",
     encounterMobIds: [
@@ -1388,6 +1325,8 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
         { lootSourceId: "pld:instance1/skeleton", count: 12 },
         { lootSourceId: "pld:instance1/husk", count: 10 },
       ],
+      copperChests: 1,
+      silverChests: 1,
       goldChestLootId: "pld:chests/goldchests/instance1",
       firstClearCoreId: "core_iron_armor_helmet",
       firstClearBonusNote: "首次通关领奖必得化玉血珀·帽 ×1（不耗金钥匙）",
@@ -1466,7 +1405,7 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
     recommendedTier: 5,
     convenienceScore: 8.6,
     convenienceNote: "产出六阶七星战靴所需的化玉血珀·鞋与余泪，通关另给水元素 20",
-    prepChecklist: "40 级、3～5 人（必配五阶远程武器对空）、金钥匙 ×1、足量箭矢与高级痊愈丹；背包留 ≥5 格空位",
+    prepChecklist: "40 级、3～5 人（必配五阶远程武器对空）、铜钥匙和银钥匙各 1 把、金钥匙 ×1、足量箭矢与高级痊愈丹；背包留 ≥5 格空位",
     jobAffinity: { warrior: 0.96, archer: 1.2, alchemist: 1.06 },
     tacticsNote: "金乌妖鸟与元神悬空发射爆炸火球，一人下水处理深海水魂与水位机关，其余人远程集火空中目标。",
     encounterMobIds: [
@@ -1490,6 +1429,8 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
         { lootSourceId: "pld:instance4/ghast", count: 10 },
         { lootSourceId: "pld:instance4/skeleton", count: 12 },
       ],
+      copperChests: 1,
+      silverChests: 1,
       goldChestLootId: "pld:chests/goldchests/instance4",
       firstClearCoreId: "core_iron_armor_boots",
       firstClearBonusNote: "首次通关领奖必得化玉血珀·鞋 ×1（不耗金钥匙）",
@@ -1559,8 +1500,34 @@ export const FARMING_SPOTS: FarmingSpotDef[] = [
 ];
 
 const mobById = new Map<string, MobDef>(MOBS_DATA.mobs.map((m) => [m.id, m]));
+// 以推荐方块中心为基准，保留高度差。绕路首领不算作驻点或常规巡逻范围。
+function nearbySpawners(spot: FarmingSpotDef): SpawnerMobSlice[] {
+  const [x, y, z] = spot.coords.split(" ").map(Number);
+  const slices: SpawnerMobSlice[] = [];
+  for (const mob of MOBS_DATA.mobs) {
+    if (!mob.spawnRule || !mob.lootId || (!mob.lootId.includes("/entity/") && mob.lootId !== "pld:te17")) continue;
+    const distances = mob.spawners.map(([a,b,c]) => Math.hypot(a - x, b - y, c - z));
+    const standSpawners = distances.filter(d => d <= mob.spawnRule!.triggerRange).length;
+    const patrolSpawners = distances.filter(d => d <= 36).length;
+    const nearest = Math.min(...distances);
+    const detour = !patrolSpawners && mob.isBoss && nearest <= 64;
+    if (!patrolSpawners && !detour) continue;
+    slices.push({ mobId: mob.id, standSpawners, patrolSpawners,
+      optionalBoss: detour, detourDistance: detour ? Math.ceil(nearest) : undefined });
+  }
+  return slices;
+}
+
+export const FARMING_SPOTS = spotDefinitions.map(spot =>
+  spot.kind === "wild" ? { ...spot, mobSlices: nearbySpawners(spot) } : spot,
+);
+
+function sliceCount(slice: SpawnerMobSlice, pace: FarmingPaceMode) {
+  if (pace === "stand") return slice.standSpawners;
+  return slice.optionalBoss ? 1 : slice.patrolSpawners;
+}
+
 const lootSourceById = new Map(LOOT_TABLES.sources.map((s) => [s.id, s]));
-const FISH_POOL_NAMES = new Set(["生鱼", "生鲑鱼", "神秘的药酒", "奇特的鱼"]);
 
 export interface EncounteredMobSummary {
   mobId: string;
@@ -1587,6 +1554,7 @@ export interface DirectDropYield {
   meta: MaterialMeta;
   expectedCount: number;
   alchemistBonusCount: number;
+  equipmentBonusCount: number;
   perHourRate: number;
 }
 
@@ -1606,6 +1574,10 @@ export interface SpotSimulationOptions {
   durationMinutes: number;
   paceMode: FarmingPaceMode;
   includeAreaBoss: boolean;
+  lootHead?: boolean;
+  earthBonus?: boolean;
+  includeAlongWay?: boolean;
+  killsPerRun?: Record<string, number>;
   fishingRodId: string;
   useChestKeys: boolean;
   hasFourBlessings?: boolean;
@@ -1624,6 +1596,8 @@ export interface SimulatedSpotResult {
   actionUnit: "只怪" | "竿" | "趟";
   actionsPerHour: number;
   activeSpawnersCount: number;
+  standCount: number;
+  patrolCount: number;
   spawnerBottlenecked: boolean;
   /** 该地点会遇到的怪物清单（含像素头像、属性与实战测算） */
   encounteredMobs: EncounteredMobSummary[];
@@ -1631,6 +1605,7 @@ export interface SimulatedSpotResult {
   primaryMetricLabel: string;
   primaryMetricValue: string;
   drops: DirectDropYield[];
+  origins: LootOrigin[];
   conversions: SmartConversionHint[];
   liquidCopperTotal: number;
   totalValueEquivCopper: number;
@@ -1690,9 +1665,9 @@ function buildEncounteredMobs(
       if (slice.optionalBoss && !opts.includeAreaBoss) continue;
       const mob = mobById.get(slice.mobId);
       if (!mob) continue;
-      const count = opts.paceMode === "stand" ? slice.standSpawners : slice.patrolSpawners;
+      const count = sliceCount(slice, opts.paceMode);
       if (count <= 0) continue;
-      pushMob(mob, `${count} 处刷怪笼`, !!slice.optionalBoss);
+      pushMob(mob, slice.optionalBoss ? "绕路约 " + slice.detourDistance + " 格" : count + " 处刷怪笼", !!slice.optionalBoss);
     }
   } else if (spot.kind === "dungeon" && spot.encounterMobIds) {
     for (const id of spot.encounterMobIds) {
@@ -1711,44 +1686,62 @@ function buildEncounteredMobs(
   return list;
 }
 
-function accumulateLootSource(
-  lootId: string,
-  kills: number,
-  isAlchemist: boolean,
-  acc: Map<string, { total: number; alchBonus: number }>,
-) {
-  if (kills <= 0) return;
-  const src = lootSourceById.get(lootId);
-  if (!src) return;
-  for (const [itemIdx, prob, minC, maxC, conds] of src.drops) {
-    const it = LOOT_TABLES.items[itemIdx];
-    const alchOnly = conds.includes("仅炼丹师");
-    if (alchOnly && !isAlchemist) continue;
-    if (conds.includes("火焰击杀")) continue;
+export function alongWayName(id: string) {
+  if (id === "pld:instance5/core") return "掉落重生石的阵眼怪物";
+  const floor = id.match(/instance3\/(\d+)_/)?.[1];
+  const mob = MOBS_DATA.mobs.find(m => m.lootId === id);
+  return (floor ? floor + " 层 · " : "") + (mob?.name ?? id);
+}
 
-    let rolls = 1;
-    for (const c of conds) {
-      const m = /抽取 (\d+) 次/.exec(c);
-      if (m) rolls = Number(m[1]);
-    }
-    const avgPerKill = prob * ((minC + maxC) / 2) * rolls;
-    const addCount = kills * avgPerKill;
-    if (addCount <= 0) continue;
+export interface LootOrigin {
+  name: string;
+  actions: number;
+  unit: string;
+  rolls: PlannerRoll[];
+  sourceId?: string;
+}
 
-    let canonicalId = it.id ?? "";
-    if (!canonicalId) {
-      if (it.n === "附灵石·武器" || it.n === "附灵石·防具" || it.n === "附灵石") {
-        canonicalId = "enchant_stone_t3_any";
+const CONDITION_CHANNEL: Record<string, LootChannel> = {
+  "仅炼丹师": "alchemy",
+  "「掠夺的」头饰": "honor",
+  "土系传说套装加成": "earth",
+};
+
+export function sourceRolls(id: string, isAlchemist: boolean, opts: SpotSimulationOptions): PlannerRoll[] {
+  const src = lootSourceById.get(id);
+  if (!src) return [];
+  if (id.startsWith("pld:chests/")) {
+    // 宝箱须用 judge 发给玩家的数量，而不是抽签时临时实体的堆叠数。
+    const rolls: PlannerRoll[] = [];
+    for (const [idx, prob, lo, hi] of src.drops) {
+      const item = LOOT_TABLES.items[idx];
+      const itemId = item.id ?? (item.n.startsWith("附灵石") ? "enchant_stone_t3_any" : "");
+      if (!itemId) continue;
+      const prev = rolls.find(r => r[0] === itemId);
+      if (prev) {
+        prev[2] += prob;
+        prev[3] += prob * (lo + hi) / 2;
       } else {
-        continue;
+        rolls.push([itemId, "base", prob, prob * (lo + hi) / 2, lo, hi]);
       }
     }
-
-    const prev = acc.get(canonicalId) ?? { total: 0, alchBonus: 0 };
-    prev.total += addCount;
-    if (alchOnly) prev.alchBonus += addCount;
-    acc.set(canonicalId, prev);
+    return rolls;
   }
+  const rolls: PlannerRoll[] = [];
+  for (const [idx, prob, lo, hi, conds, customMean] of src.drops) {
+    const itemId = LOOT_TABLES.items[idx]?.id;
+    if (!itemId) continue;
+    const channel: LootChannel = (conds.length === 1 && CONDITION_CHANNEL[conds[0]]) || "base";
+    if (
+      channel === "base" ||
+      (channel === "alchemy" && isAlchemist) ||
+      (channel === "honor" && opts.lootHead) ||
+      (channel === "earth" && opts.earthBonus)
+    ) {
+      rolls.push([itemId, channel, prob, customMean ?? prob * (lo + hi) / 2, lo, hi]);
+    }
+  }
+  return rolls;
 }
 
 function buildSmartConversions(
@@ -1960,6 +1953,7 @@ function resolvePrimaryMetric(
   const perHr = (id: string) => (dropMap.get(id)?.total ?? 0) * scaleToHour;
   const fmt = (n: number) => (n >= 100 ? Math.round(n).toLocaleString("zh-CN") : n >= 10 ? n.toFixed(1) : n.toFixed(2));
 
+  const tokens = [1, 2, 3, 4, 5].reduce((sum, i) => sum + perHr(`instance${i}_collection`), 0);
   const effectiveFocus: PlanningFocus =
     focus === "auto"
       ? recommendedNextTier <= 2
@@ -1977,7 +1971,7 @@ function resolvePrimaryMetric(
     case "tier3": {
       const acore3Equiv = perHr("acore3") + perHr("teren") / 30 + perHr("old_lock");
       const wcore3Equiv = perHr("wcore3") + perHr("teren") / 60;
-      const score = acore3Equiv * 32 + wcore3Equiv * 60 + (perHr("wood") + perHr("earth") + perHr("water")) * 0.25;
+      const score = acore3Equiv * 32 + perHr("wcore3") * 60 + (perHr("wood") + perHr("earth") + perHr("water")) * 0.25;
       return {
         label: "三阶原核等效",
         value: acore3Equiv >= 0.1 ? `${fmt(acore3Equiv)} 枚/时` : wcore3Equiv > 0 ? `赤铜锭 ${fmt(wcore3Equiv)}/时` : "—",
@@ -1987,26 +1981,20 @@ function resolvePrimaryMetric(
     case "tier4": {
       const acore4Equiv = perHr("acore4") + perHr("tezhan") / 20 + perHr("te1") / 20;
       const wcore4Equiv = perHr("wcore4") + perHr("tezhan") / 40 + perHr("te1") / 40;
-      const score = acore4Equiv * 45 + wcore4Equiv * 85 + (perHr("fire") + perHr("wood") + perHr("earth")) * 0.2;
+      const score = acore4Equiv * 45 + perHr("wcore4") * 85 + (perHr("fire") + perHr("wood") + perHr("earth")) * 0.2;
       return {
         label: "四阶原核等效",
-        value: acore4Equiv >= 0.1 ? `${fmt(acore4Equiv)} 枚/时` : "—",
+        value: acore4Equiv > 0 ? `${fmt(acore4Equiv)} 枚/时` : wcore4Equiv > 0 ? `${getMaterialMeta("wcore4").name} ${fmt(wcore4Equiv)}/时` : "—",
         score,
       };
     }
     case "tier5": {
-      const tokenSum =
-        perHr("instance1_collection") +
-        perHr("instance2_collection") +
-        perHr("instance3_collection") +
-        perHr("instance4_collection") +
-        perHr("instance5_collection");
-      const acore5Equiv = perHr("acore5") + tokenSum / 2;
-      const wcore5Equiv = perHr("wcore5") + tokenSum / 4;
+      const acore5Equiv = perHr("acore5") + tokens / 2;
+      const wcore5Equiv = perHr("wcore5") + tokens / 4;
       return {
-        label: "五阶原核 / 灵玉简",
-        value: acore5Equiv >= 0.1 ? `${fmt(acore5Equiv)} 核 · ${fmt(wcore5Equiv)} 简/时` : "—",
-        score: acore5Equiv * 65 + wcore5Equiv * 120,
+        label: "信物择一兑换",
+        value: acore5Equiv + wcore5Equiv > 0 ? `${fmt(acore5Equiv)} 核 或 ${fmt(wcore5Equiv)} 简/时` : "—",
+        score: acore5Equiv * 65 + perHr("wcore5") * 120,
       };
     }
     case "tier6": {
@@ -2016,12 +2004,6 @@ function resolvePrimaryMetric(
         perHr("core_iron_armor_leggings") +
         perHr("core_iron_armor_boots");
       const iron = perHr("core_iron_weapon");
-      const tokens =
-        perHr("instance1_collection") +
-        perHr("instance2_collection") +
-        perHr("instance3_collection") +
-        perHr("instance4_collection") +
-        perHr("instance5_collection");
       return {
         label: "秘境信物产出",
         value: tokens >= 0.1 ? `${fmt(tokens)} 信物/时` : "—",
@@ -2079,11 +2061,12 @@ function resolvePrimaryMetric(
         (perHr("yy40") + perHr("yy41")) * 15 +
         (perHr("texian") + perHr("teyao")) * 2.6 +
         perHr("teshen") * 3.2 +
-        perHr("te2") * 6.5 +
+        (perHr("te2") + perHr("te3") * 8) * 6.5 +
+        tokens * 88 +
         perHr("salmon") * 10 +
         perHr("medicinal_liquor") * 4;
-      const yy2Eq = perHr("yy2") + ((perHr("texian") + perHr("teyao")) / 20) * 3;
-      const yy3Eq = perHr("yy3") + (perHr("te2") / 20) * 2;
+      const yy2Eq = perHr("yy2") + ((perHr("texian") + perHr("teyao")) / 20) * 3 + perHr("medicinal_liquor") / 20 + tokens * 4;
+      const yy3Eq = perHr("yy3") + (perHr("te2") + perHr("te3") * 8) / 10 + tokens / 2;
       const salmon = perHr("salmon");
       const val =
         salmon >= 5
@@ -2108,7 +2091,7 @@ function calcEffectiveActiveSpawners(slice: SpawnerMobSlice, paceMode: FarmingPa
   if (paceMode === "stand") {
     return slice.standSpawners * 0.88;
   }
-  const outer = Math.max(0, slice.patrolSpawners - slice.standSpawners);
+  const outer = Math.max(0, sliceCount(slice, paceMode) - slice.standSpawners);
   if (paceMode === "party") {
     return slice.standSpawners * 0.92 + outer * 0.76;
   }
@@ -2123,7 +2106,23 @@ export function simulateSpotYield(
   const mins = Math.max(1, Math.min(720, Number(opts.durationMinutes) || 30));
   const isAlchemist = profile.job === "alchemist";
   const affinity = spot.jobAffinity[profile.job] ?? 1.0;
-  const dropAcc = new Map<string, { total: number; alchBonus: number }>();
+  const dropAcc = new Map<string, { total: number; alchBonus: number; equipmentBonus: number }>();
+  const origins: LootOrigin[] = [];
+  const addSource = (name: string, actions: number, unit: string, rolls: PlannerRoll[], sourceId?: string) => {
+    if (!rolls.length || !actions) return;
+    origins.push({ name, actions, unit, rolls, sourceId });
+    for (const [itemId, channel, , mean] of rolls) {
+      if (itemId === "bird_tear") continue;
+      const prev = dropAcc.get(itemId) ?? { total: 0, alchBonus: 0, equipmentBonus: 0 };
+      const count = actions * mean;
+      prev.total += count;
+      if (channel === "alchemy") prev.alchBonus += count;
+      if (channel === "honor" || channel === "earth") prev.equipmentBonus += count;
+      dropAcc.set(itemId, prev);
+    }
+  };
+  const addLoot = (id: string, actions: number, name: string, unit: string) =>
+    addSource(name, actions, unit, sourceRolls(id, isAlchemist, opts), id);
 
   let safety: SafetyGrade = "optimal";
   let safetyLabel = "适中";
@@ -2131,6 +2130,7 @@ export function simulateSpotYield(
   let expectedActions = 0;
   let runMinutes: number | undefined;
   let actionUnit: "只怪" | "竿" | "趟" = "只怪";
+  const encounteredMobs = buildEncounteredMobs(spot, profile, opts);
   let activeSpawnersCount = 0;
   let spawnerBottlenecked = false;
 
@@ -2152,8 +2152,9 @@ export function simulateSpotYield(
     let totalSpawners = 0;
     let totalSpawnRatePerMin = 0;
 
+    const spawnRates = new Map<SpawnerMobSlice, number>();
     for (const slice of activeSlices) {
-      const rawCount = opts.paceMode === "stand" ? slice.standSpawners : slice.patrolSpawners;
+      const rawCount = sliceCount(slice, opts.paceMode);
       if (rawCount <= 0) continue;
       const effSpawners = calcEffectiveActiveSpawners(slice, opts.paceMode);
       const mob = mobById.get(slice.mobId);
@@ -2169,6 +2170,7 @@ export function simulateSpotYield(
       maxMobDmg = Math.max(maxMobDmg, dmg);
       totalSpawners += rawCount;
       totalSpawnRatePerMin += sliceSpawnPerMin;
+      spawnRates.set(slice, sliceSpawnPerMin);
     }
 
     activeSpawnersCount = totalSpawners;
@@ -2180,11 +2182,13 @@ export function simulateSpotYield(
     const incomingAfterDR = maxMobDmg * (1 - profile.physDR10Pct / 100);
     const dangerRatio = incomingAfterDR / Math.max(10, profile.maxHealth);
 
+    // 沿用单只击杀用时门槛，避免首领的危险程度被大量小怪平均掉。
+    const slowBoss = encounteredMobs.find(m => m.isBoss && m.estKillSec > 8.5);
     let dangerPenalty = 1.0;
-    if (dangerRatio >= 0.36 || rawKillSec > 8.5 || profile.effectiveArmorTier < spot.recommendedTier - 1) {
+    if (slowBoss || dangerRatio >= 0.36 || rawKillSec > 8.5 || profile.effectiveArmorTier < spot.recommendedTier - 1) {
       safety = "hard";
       safetyLabel = "吃力";
-      safetyDetail = `单次受击折后最高约 ${incomingAfterDR.toFixed(1)} 伤（占生命 ${(dangerRatio * 100).toFixed(0)}%），耗药较快。`;
+      safetyDetail = slowBoss ? `击杀${slowBoss.name}约需 ${slowBoss.estKillSec} 秒，注意拉开距离回血。` : `单次受击折后最高约 ${incomingAfterDR.toFixed(1)} 伤（占生命 ${(dangerRatio * 100).toFixed(0)}%），耗药较快。`;
       dangerPenalty = 0.52;
     } else if (dangerRatio <= 0.16 && rawKillSec <= 2.2) {
       safety = "easy";
@@ -2201,21 +2205,15 @@ export function simulateSpotYield(
     const moveOverheadSec = opts.paceMode === "stand" ? 1.3 : opts.paceMode === "party" ? 0.85 : 1.75;
     const playerKillCapPerMin = (60 / (rawKillSec + moveOverheadSec)) * dangerPenalty;
     const actualKillsPerMin = Math.min(totalSpawnRatePerMin, playerKillCapPerMin);
-    spawnerBottlenecked = playerKillCapPerMin >= totalSpawnRatePerMin * 0.96;
+    spawnerBottlenecked = playerKillCapPerMin >= totalSpawnRatePerMin;
     expectedActions = actualKillsPerMin * mins;
 
-    for (const slice of activeSlices) {
-      const rawCount = opts.paceMode === "stand" ? slice.standSpawners : slice.patrolSpawners;
-      if (rawCount <= 0) continue;
-      const effSpawners = calcEffectiveActiveSpawners(slice, opts.paceMode);
+    for (const [slice, sliceSpawnPerMin] of spawnRates) {
       const mob = mobById.get(slice.mobId);
-      const avgDelay = mob?.spawnRule ? (mob.spawnRule.minDelaySec + mob.spawnRule.maxDelaySec) / 2 : 35;
-      const spawnCnt = mob?.spawnRule?.spawnCount ?? 1;
-      const sliceSpawnPerMin = effSpawners * (60 / avgDelay) * spawnCnt;
       const share = totalSpawnRatePerMin > 0 ? sliceSpawnPerMin / totalSpawnRatePerMin : 0;
       const sliceKills = expectedActions * share;
       if (mob?.lootId) {
-        accumulateLootSource(mob.lootId, sliceKills, isAlchemist, dropAcc);
+        addLoot(mob.lootId, sliceKills, mob.name, "只");
       }
     }
   } else if (spot.kind === "fishing") {
@@ -2227,33 +2225,7 @@ export function simulateSpotYield(
     const catches = (mins * 60) / rod.avgCycleSec;
     expectedActions = catches;
 
-    const src = lootSourceById.get("minecraft:gameplay/fishing");
-    if (src) {
-      const luck = rod.luck;
-      const wf = Math.max(0, 85 - luck);
-      const wj = Math.max(0, 10 - 2 * luck);
-      const wt = Math.max(0, 5 + 2 * luck);
-      const tot = wf + wj + wt || 1;
-
-      for (const [idx, baseProb, minC, maxC, conds] of src.drops) {
-        const it = LOOT_TABLES.items[idx];
-        if (!it.id) continue;
-        let prob = baseProb;
-        if (conds.includes("需开阔水域")) {
-          prob = (baseProb / 0.05) * (wt / tot);
-        } else if (FISH_POOL_NAMES.has(it.n)) {
-          prob = (baseProb / 0.85) * (wf / tot);
-        } else {
-          prob = (baseProb / 0.1) * (wj / tot);
-        }
-        const addCount = catches * prob * ((minC + maxC) / 2);
-        if (addCount > 0) {
-          const prev = dropAcc.get(it.id) ?? { total: 0, alchBonus: 0 };
-          prev.total += addCount;
-          dropAcc.set(it.id, prev);
-        }
-      }
-    }
+    addLoot("minecraft:gameplay/fishing", catches, "开阔水域", "竿");
   } else if (spot.kind === "dungeon" && spot.dungeonConfig) {
     actionUnit = "趟";
     const cfg = spot.dungeonConfig;
@@ -2285,26 +2257,22 @@ export function simulateSpotYield(
     expectedActions = runs;
 
     if (runs > 0) {
+      const guaranteed: PlannerRoll[] = [];
       for (const rw of cfg.guaranteedRewards) {
         if (rw.alchemistOnly && !isAlchemist) continue;
-        const prev = dropAcc.get(rw.itemId) ?? { total: 0, alchBonus: 0 };
-        prev.total += runs * rw.count;
-        if (rw.alchemistOnly) prev.alchBonus += runs * rw.count;
-        dropAcc.set(rw.itemId, prev);
+        guaranteed.push([rw.itemId, rw.alchemistOnly ? "alchemy" : "base", 1, rw.count, rw.count, rw.count]);
       }
-      for (const aw of cfg.alongWayKills) {
-        accumulateLootSource(aw.lootSourceId, runs * aw.count, isAlchemist, dropAcc);
+      addSource("通关领奖", runs, "趟", guaranteed);
+      if (opts.includeAlongWay) {
+        for (const aw of cfg.alongWayKills) {
+          const kills = opts.killsPerRun?.[spot.id + "/" + aw.lootSourceId] ?? aw.count;
+          if (kills > 0) addLoot(aw.lootSourceId, runs * kills, alongWayName(aw.lootSourceId), "只");
+        }
       }
       if (opts.useChestKeys) {
-        if (cfg.copperChests) {
-          accumulateLootSource("pld:chests/copperchests/instance1", runs * cfg.copperChests, isAlchemist, dropAcc);
-        }
-        if (cfg.silverChests) {
-          accumulateLootSource("pld:chests/silverchests/instance1", runs * cfg.silverChests, isAlchemist, dropAcc);
-        }
-        if (cfg.goldChestLootId) {
-          accumulateLootSource(cfg.goldChestLootId, runs, isAlchemist, dropAcc);
-        }
+        if (cfg.copperChests) addLoot("pld:chests/copperchests/instance1", runs * cfg.copperChests, "铜宝箱", "箱");
+        if (cfg.silverChests) addLoot("pld:chests/silverchests/instance1", runs * cfg.silverChests, "银宝箱", "箱");
+        if (cfg.goldChestLootId) addLoot(cfg.goldChestLootId, runs, "金宝箱", "箱");
       }
     }
   }
@@ -2314,7 +2282,7 @@ export function simulateSpotYield(
   let totalValueEquivCopper = 0;
   const hourFactor = 60 / mins;
 
-  for (const [itemId, { total, alchBonus }] of dropAcc.entries()) {
+  for (const [itemId, { total, alchBonus, equipmentBonus }] of dropAcc.entries()) {
     if (total <= 0) continue;
     if (
       ["instance3_0", "instance3_1", "in3_0_black", "in3_0_white", "instance5_dirt", "instance5_snowball", "bird_tear"].includes(
@@ -2329,6 +2297,7 @@ export function simulateSpotYield(
       meta,
       expectedCount: total,
       alchemistBonusCount: alchBonus,
+      equipmentBonusCount: equipmentBonus,
       perHourRate: total * hourFactor,
     });
     if (meta.category === "currency" || meta.category === "junk") {
@@ -2376,7 +2345,6 @@ export function simulateSpotYield(
     badges.push({ text: "高压掉血", tone: "warn" });
   }
 
-  const encounteredMobs = buildEncounteredMobs(spot, profile, opts);
 
   return {
     spot,
@@ -2385,10 +2353,13 @@ export function simulateSpotYield(
     safetyDetail,
     runMinutes,
     chestsEnabled: opts.useChestKeys,
-    expectedActions: Math.round(expectedActions * 10) / 10,
+    origins,
+    expectedActions,
     actionUnit,
-    actionsPerHour: Math.round(expectedActions * hourFactor * 10) / 10,
+    actionsPerHour: expectedActions * hourFactor,
     activeSpawnersCount,
+    standCount: spot.mobSlices?.reduce((n, s) => n + s.standSpawners, 0) ?? 0,
+    patrolCount: spot.mobSlices?.reduce((n, s) => n + s.patrolSpawners, 0) ?? 0,
     spawnerBottlenecked,
     encounteredMobs,
     primaryMetricLabel: metric.label,

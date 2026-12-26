@@ -106,11 +106,11 @@ category:
 
 ## 洗炼石条目
 
-- [词条洗炼石·一](./refine_stone1.md)
-- [词条洗炼石·二](./refine_stone2.md)
-- [词条洗炼石·三](./refine_stone3.md)
-- [词条洗炼石·四](./refine_stone4.md)
-- [七星洗炼石·帽](./refine_stone_legend0.md)
-- [七星洗炼石·衣](./refine_stone_legend1.md)
-- [七星洗炼石·裤](./refine_stone_legend2.md)
-- [七星洗炼石·鞋](./refine_stone_legend3.md)
+- <McGuideLink item="/items/common/refine/refine_stone1.html">词条洗炼石·一</McGuideLink>
+- <McGuideLink item="/items/common/refine/refine_stone2.html">词条洗炼石·二</McGuideLink>
+- <McGuideLink item="/items/common/refine/refine_stone3.html">词条洗炼石·三</McGuideLink>
+- <McGuideLink item="/items/common/refine/refine_stone4.html">词条洗炼石·四</McGuideLink>
+- <McGuideLink item="/items/common/refine/refine_stone_legend0.html">七星洗炼石·帽</McGuideLink>
+- <McGuideLink item="/items/common/refine/refine_stone_legend1.html">七星洗炼石·衣</McGuideLink>
+- <McGuideLink item="/items/common/refine/refine_stone_legend2.html">七星洗炼石·裤</McGuideLink>
+- <McGuideLink item="/items/common/refine/refine_stone_legend3.html">七星洗炼石·鞋</McGuideLink>

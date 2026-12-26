@@ -14,9 +14,11 @@ const props = defineProps<{
   region?: string;
   /** Custom inline mode: X Y Z coordinates */
   coords?: string;
+  /** Optional combat/attribute summary line (used by monster links) */
+  stats?: string;
   /** Custom inline mode: target route URL */
   to?: string;
-  kind?: "npc" | "item";
+  kind?: "npc" | "item" | "mob";
   icon?: string;
 }>();
 
@@ -62,6 +64,7 @@ const nativeTitle = computed(() => {
   if (!loc) return "";
   const parts = [loc.n];
   if (loc.r && loc.r !== loc.n) parts.push(`（${loc.r}）`);
+  if (props.stats) parts.push(`属性：${props.stats}`);
   if (loc.c) parts.push(`坐标：${loc.c}`);
   return parts.join(" ");
 });
@@ -79,6 +82,7 @@ const nativeTitle = computed(() => {
       <McTexture v-if="icon" :src="icon" alt="" class="mc-map-link__icon" no-view />
       <svg v-else-if="kind" class="mc-map-link__pin" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor">
         <path v-if="kind === 'npc'" d="M8 1a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7ZM1.5 15a6.5 6 0 0 1 13 0Z" />
+        <path v-else-if="kind === 'mob'" d="M1 1h2.6l7.7 7.7 1.5-1.5 1.1 1.1-1.9 1.9 2.5 2.5-1.8 1.8-2.5-2.5-1.9 1.9-1.1-1.1 1.5-1.5L1 3.6ZM15 1v2.6l-7.7 7.7 1.5 1.5-1.1 1.1-1.9-1.9-2.5 2.5-1.8-1.8 2.5-2.5-1.9-1.9 1.1-1.1 1.5 1.5L12.4 1Z" />
         <path v-else d="M8 0 15 4 8 8 1 4ZM1 5.5 7.3 9v7L1 12.5ZM15 5.5 8.7 9v7l6.3-3.5Z" />
       </svg>
       <svg v-else
@@ -99,11 +103,15 @@ const nativeTitle = computed(() => {
         <span class="mc-map-link__tip-name">{{ resolved.n }}</span>
         <span v-if="resolved.r && resolved.r !== resolved.n" class="mc-map-link__tip-region">{{ resolved.r }}</span>
       </span>
+      <span v-if="stats" class="mc-map-link__tip-coords">
+        <span class="mc-map-link__tip-axis">属性</span>
+        <code>{{ stats }}</code>
+      </span>
       <span v-if="resolved.c" class="mc-map-link__tip-coords">
         <span class="mc-map-link__tip-axis">X Y Z</span>
         <code>{{ resolved.c }}</code>
       </span>
-      <span class="mc-map-link__tip-hint">{{ link?.href ? "在 3D 地图中查看" : kind === "npc" ? "查看 NPC 图鉴" : kind === "item" ? "查看物品图鉴" : "点击前往地图查看" }} ↗</span>
+      <span class="mc-map-link__tip-hint">{{ link?.href ? "在 3D 地图中查看" : kind === "npc" ? "查看 NPC 图鉴" : kind === "mob" ? "查看怪物图鉴" : kind === "item" ? "查看物品图鉴" : "点击前往地图查看" }} ↗</span>
     </span>
   </span>
   <span v-else><slot>{{ label }}</slot></span>
@@ -301,10 +309,12 @@ const nativeTitle = computed(() => {
 }
 .mc-map-link--npc { --guide-color: #ac3948; }
 .mc-map-link--item { --guide-color: #355bc1; }
+.mc-map-link--mob { --guide-color: #84369e; }
 :root[data-theme="dark"] .mc-map-link--npc { --guide-color: #ff999f; }
 :root[data-theme="dark"] .mc-map-link--item { --guide-color: #9ebdff; }
+:root[data-theme="dark"] .mc-map-link--mob { --guide-color: #d8b4fe; }
 
-.mc-map-link:is(.mc-map-link--npc, .mc-map-link--item) {
+.mc-map-link:is(.mc-map-link--npc, .mc-map-link--item, .mc-map-link--mob) {
   max-width: 100%;
   .mc-map-link__anchor {
     max-width: 100%;

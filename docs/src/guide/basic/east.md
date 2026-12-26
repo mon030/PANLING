@@ -18,7 +18,7 @@ next: ./dragontest
 
 ## 从废弃村庄到神庙
 
-1. 村庄附近可能遇到[蜘蛛女王](/mobs/east.md#mob-east_bossspider)。主线任务无需击杀蜘蛛女王，绕过后向南走约 50 格可见青龙祭坛。
+1. 村庄附近可能遇到<McGuideLink mob="east/bossspider">蜘蛛女王</McGuideLink>。主线任务无需击杀蜘蛛女王，绕过后向南走约 50 格可见青龙祭坛。
 2. 从<McMapLink loc-id="east:青龙祭坛">青龙祭坛</McMapLink>向东走约 12 格，使用传送点进入<McMapLink loc-id="east:青龙祭坛/青龙神庙">青龙神庙</McMapLink>。
 3. **先找剧情NPC，再上二楼**。人族、仙族和妖族找<McGuideLink npc="east/dragonsoul">青龙分魂</McGuideLink>，战神族找<McGuideLink npc="east/zhanmain7">左焰</McGuideLink>（[剧情](/stories/zhan/main/07.md)）。神族按[长老的指引](/stories/shen/main/08.md)收集祝福。
 4. 到神庙二楼<McMapLink loc-id="east:青龙祭坛/青龙神庙" name="雕像" coords="1697 118 713">雕像</McMapLink>参加[青龙试炼](./dragontest.md)。
@@ -31,7 +31,7 @@ next: ./dragontest
 
 ![石制祭坛](https://s21.ax1x.com/2025/01/05/pEpOPmR.png)
 
-此地刷新[<span style="color: #FFAA00;"><span style="font-weight: bold;">神速破军的&nbsp;蜘蛛女王</span></span>](/mobs/east.md#mob-east_bossspider)，掉落<McGuideLink item="/items/common/acorep/acore3.html">三阶装备原核</McGuideLink>，<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink>与<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。
+此地刷新<McGuideLink mob="east/bossspider">神速破军的 蜘蛛女王</McGuideLink>，掉落<McGuideLink item="/items/common/acorep/acore3.html">三阶装备原核</McGuideLink>，<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink>与<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。
 
 <McMapLink loc-id="east:石制祭坛">查看位置</McMapLink>
 
@@ -67,7 +67,7 @@ next: ./dragontest
 
 ![废弃村庄](https://s21.ax1x.com/2025/01/05/pEpOl7t.png)
 
-此地刷新<span style="color: #FFAA00;"><span style="font-weight: bold;">神速破军的&nbsp;蜘蛛女王</span></span>，掉落三阶装备原核，赤铜锭与重生石。
+此地刷新<McGuideLink mob="east/bossspider">神速破军的 蜘蛛女王</McGuideLink>，掉落三阶装备原核，赤铜锭与重生石。
 
 <McMapLink loc-id="east:废弃村庄">查看位置</McMapLink>
 

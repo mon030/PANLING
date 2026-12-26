@@ -61,3 +61,15 @@ category:
 把 **1 枚对应部位的七星洗炼石**放进「元素」，六阶七星防具放进「核心」，「部位材料」留空。按下按钮后，装备保留原有部位、职业、五行和附灵，换成另一个七星前缀。
 
 <McGuideLink item="/equipments/armor/armorskill.html#legend_prefixes">七种传说词缀</McGuideLink>中，每次洗炼都会排除当前前缀，其余六种出现的概率相同。从「天枢」洗到减伤 8% 的「天璇」，单次概率为 **1/6（约 16.7%）**，连续洗六次也不保证出现。
+
+<div class="pl-advanced">
+
+::: info 熔铸产出与洗炼去重实现
+
+武器熔铸（`dzweapon/convert`）读取 `Slot:3b` 武器的 `rare`（`2`～`5` 对应词条洗炼石一～四）与当前锻数 `enhance_lvl`，直接生成 `enhance_lvl + 1` 枚对应洗炼石并移除原武器。
+
+武器词条洗炼（`dzweapon/refine`）先读取其余槽位的 `enhance*_id` 建立排除标记，再按原武器的 `rare`、`limit`、`branch` 与洗炼石指定的槽位编号（洗第 4 槽时 `dzenhance_lvl=4`，可抽出 `36`～`41` 红色特性）重新抽取并覆写对应 Lore 行。七星防具洗炼（`dzlegend/refine`）读取防具当前的 `legend_id`（`0`～`6`），排除旧值后从其余 6 种词缀中等概率抽取并更新 `legend_id`。
+
+:::
+
+</div>

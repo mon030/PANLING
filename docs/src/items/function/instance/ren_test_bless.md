@@ -22,6 +22,12 @@ itemIds:
   - **主动【谷息】**：主手或副手持握时右键使用，获得 5 秒 **饱和 III**（瞬间回满饱食度与饱和度），冷却时间 5 分钟。
   - **被动【适应力】**：激活女娲守护且种族庇佑生效期间，非人族玩家常驻 **抗性提升 I**；自身已为人族（自带抗性庇佑）的玩家则转为常驻 **生命提升 III**（+12 点最大生命值）。
 
+<div class="pl-advanced">
+
+右键胡萝卜钓竿基底的 `panling:ren_test_bless` 调用 `pld:system/test_bless/ren/main`，赋予 5 秒 `saturation` 等级 2，并将三种试炼祝福共用的 `bless_cool` 设为 `1500`（每 4 刻减 1，合 5 分钟；战役 `inpvp=1` 期间暂停）。被动由 `test_bless_act=4` 与 `raceeffect=1` 共同控制。
+
+</div>
+
 ## 描述
 
 ~~~minecraft-lore

@@ -3900,6 +3900,22 @@
       "itemId": "panling:hsw"
     }
   ],
+  "in3_0_black": [
+    {
+      "name": "黑色羊毛",
+      "base": "minecraft:black_wool",
+      "source": "loot_tables/instance3/in3_0_black.json",
+      "command": "/give @s minecraft:black_wool{instance:30} 1"
+    }
+  ],
+  "in3_0_white": [
+    {
+      "name": "白色羊毛",
+      "base": "minecraft:white_wool",
+      "source": "loot_tables/instance3/in3_0_white.json",
+      "command": "/give @s minecraft:white_wool{instance:31} 1"
+    }
+  ],
   "instance1_collection": [
     {
       "name": "皇陵信物",
@@ -5336,6 +5352,15 @@
       "itemId": "panling:silverkey"
     }
   ],
+  "southm1": [
+    {
+      "name": "抵抗岩浆的试验丹药",
+      "base": "minecraft:potion",
+      "source": "functions/npcs/south/southmain3.mcfunction",
+      "command": "/give @s minecraft:potion{id:\"panling:southm1\",CustomPotionColor:14270531,CustomPotionEffects:[{Id:12b,Amplifier:0b,Duration:1200}],display:{Name:'{\"translate\":\"pl.item.name.southm1\"}',Lore:['{\"translate\":\"pl.item.lore.southm1a\"}','{\"translate\":\"pl.item.lore.southm1b\"}']}} 1",
+      "itemId": "panling:southm1"
+    }
+  ],
   "spidereye": [
     {
       "name": "蜘蛛眼",
@@ -6216,13 +6241,12 @@
       "itemId": "panling:zm_ren"
     }
   ],
-  "southm1": [
+  "wet_sponge": [
     {
-      "name": "抵抗岩浆的试验丹药",
-      "base": "minecraft:potion",
-      "source": "functions/npcs/south/southmain3.mcfunction",
-      "command": "/give @s minecraft:potion{id:\"panling:southm1\",CustomPotionColor:14270531,CustomPotionEffects:[{Id:12b,Amplifier:0b,Duration:1200}],display:{Name:'{\"translate\":\"pl.item.name.southm1\"}',Lore:['{\"translate\":\"pl.item.lore.southm1a\"}','{\"translate\":\"pl.item.lore.southm1b\"}']}} 1",
-      "itemId": "panling:southm1"
+      "name": "湿海绵",
+      "base": "minecraft:wet_sponge",
+      "source": "assets/minecraft/models/block/wet_sponge.json",
+      "command": "/give @s minecraft:wet_sponge 1"
     }
   ]
 }

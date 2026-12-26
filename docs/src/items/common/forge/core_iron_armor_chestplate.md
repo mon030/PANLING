@@ -18,7 +18,7 @@ itemIds:
 
 - **稀有度**：六阶传说（★★★★★★）｜**适用部位**：胸甲
 - **获取方式**：火焰魔王的巢穴首次通关成就必得 ×1（背包满自动发邮件）；[火焰魔王的巢穴金宝箱](../../../loots/chests.md#loot-chests_goldchests_instance2) 10% 概率掉落。
-- **主要用途**：在锻造台搭配五阶胸甲与 16 枚[燃火种](../instance/instance2_collection.md)锻造[六阶七星圣兽胸甲](../../../equipments/armor/tier6/)；也可在[旅行收藏家-火焰魔王巢穴](../../../npcs/south.md#npc-trader_instance2)处兑换 16 枚燃火种。
+- **主要用途**：在锻造台搭配五阶胸甲与 16 枚<McGuideLink item="/items/common/instance/instance2_collection.html">燃火种</McGuideLink>锻造[六阶七星圣兽胸甲](../../../equipments/armor/tier6/)；也可在<McGuideLink npc="south/trader_instance2">旅行收藏家-火焰魔王巢穴</McGuideLink>处兑换 16 枚燃火种。
 
 ## 描述
 

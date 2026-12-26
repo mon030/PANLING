@@ -41,7 +41,7 @@ next: false
 
 ## 七星传说词缀 {#legend_prefixes}
 
-六阶七星圣兽防具在锻造时会随机获得以下七星词缀之一（前缀加在装备名前），可使用对应部位的七星洗炼石（见[词条洗炼石](../../items/common/refine/refine_stone.md)）重新洗炼。
+六阶七星圣兽防具在锻造时会随机获得以下七星词缀之一（前缀加在装备名前），可使用对应部位的七星洗炼石（见<McGuideLink item="/items/common/refine/refine_stone.html">词条洗炼石</McGuideLink>）重新洗炼。
 
 | ID | 名称前缀 | 效果 |
 | --- | --- | --- |

@@ -16,10 +16,10 @@ category:
 
 | 副本货币 | 产出副本 | 关联锻造材料 | 对应兑换商人 |
 | --- | --- | --- | --- |
-| [皇陵信物](./instance1_collection.md) | [始皇陵](../../../mobs/instance1.md) | [化玉血珀·帽](../forge/core_iron_armor_helmet.md) | [旅行收藏家-始皇陵](../../../npcs/east.md#npc-trader_instance1) |
-| [燃火种](./instance2_collection.md) | [火焰魔王的巢穴](../../../mobs/instance2.md) | [化玉血珀·衣](../forge/core_iron_armor_chestplate.md) | [旅行收藏家-火焰魔王巢穴](../../../npcs/south.md#npc-trader_instance2) |
-| [太极碎星](./instance3_collection.md) | [镇妖塔](../../../mobs/instance3.md) | [化玉血珀·裤](../forge/core_iron_armor_leggings.md) | [旅行收藏家-镇妖塔](../../../npcs/west.md#npc-trader_instance3) |
-| [余泪](./instance4_collection.md) | [回荡着哭声的山谷](../../../mobs/instance4.md) | [化玉血珀·鞋](../forge/core_iron_armor_boots.md) | [旅行收藏家-哭声回荡山谷](../../../npcs/west.md#npc-trader_instance4) |
-| [圣兽徽记](./instance5_collection.md) | [圣山](../../../mobs/instance5.md) | [九转镔铁](../forge/core_iron_weapon.md) | [旅行收藏家-圣山](../../../npcs/penglai.md#npc-trader_instance5) |
+| <McGuideLink item="/items/common/instance/instance1_collection.html">皇陵信物</McGuideLink> | [始皇陵](../../../mobs/instance1.md) | <McGuideLink item="/items/common/forge/core_iron_armor_helmet.html">化玉血珀·帽</McGuideLink> | <McGuideLink npc="east/trader_instance1">旅行收藏家-始皇陵</McGuideLink> |
+| <McGuideLink item="/items/common/instance/instance2_collection.html">燃火种</McGuideLink> | [火焰魔王的巢穴](../../../mobs/instance2.md) | <McGuideLink item="/items/common/forge/core_iron_armor_chestplate.html">化玉血珀·衣</McGuideLink> | <McGuideLink npc="south/trader_instance2">旅行收藏家-火焰魔王巢穴</McGuideLink> |
+| <McGuideLink item="/items/common/instance/instance3_collection.html">太极碎星</McGuideLink> | [镇妖塔](../../../mobs/instance3.md) | <McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink> | <McGuideLink npc="west/trader_instance3">旅行收藏家-镇妖塔</McGuideLink> |
+| <McGuideLink item="/items/common/instance/instance4_collection.html">余泪</McGuideLink> | [回荡着哭声的山谷](../../../mobs/instance4.md) | <McGuideLink item="/items/common/forge/core_iron_armor_boots.html">化玉血珀·鞋</McGuideLink> | <McGuideLink npc="west/trader_instance4">旅行收藏家-哭声回荡山谷</McGuideLink> |
+| <McGuideLink item="/items/common/instance/instance5_collection.html">圣兽徽记</McGuideLink> | [圣山](../../../mobs/instance5.md) | <McGuideLink item="/items/common/forge/core_iron_weapon.html">九转镔铁</McGuideLink> | <McGuideLink npc="penglai/trader_instance5">旅行收藏家-圣山</McGuideLink> |
 
 <Catalog />

@@ -9,7 +9,7 @@ category:
   - 创作指南
 ---
 
-本指南面向盘灵古域 Wiki 创作者与维护者，整理了本站已在 `.vuepress/client.ts` 中全局注册的全部 **14 个自定义全局组件**，以及内置的 **Minecraft Lore 渲染语法**、**剧情双主题彩色文本类** 与 **音频播放器**。所有组件均可直接在任意 Markdown 页面中使用，无需手动 `import`，并已适配亮色与暗色主题。
+本指南面向盘灵古域 Wiki 创作者与维护者，整理了本站已在 `.vuepress/client.ts` 中全局注册的全部 **24 个自定义全局组件**（含 20 个面向创作者直写的内容组件与 4 个由插件自动注入的底层组件），以及内置的 **Minecraft Lore 渲染语法**、**剧情双主题彩色文本类** 与 **音频播放器**。所有组件均可直接在任意 Markdown 页面中使用，无需手动 `import`，并已适配亮色与暗色主题。
 
 ## 组件速查总览
 
@@ -21,8 +21,12 @@ category:
 | `<McFireworkViewer />` | 3D 烟花粒子绽放模拟与六族试放台（可选 Web Audio 音效） | `.vuepress/data/fireworks.ts` |
 | `<McEquipmentCalc />` | 装备搭配与面板属性计算器（含 3D 穿戴、附灵、种族与试炼/任务增益） | `.vuepress/data/equipments.ts` |
 | `<McMaterialPlanner />` | 材料刷取规划器（按职业/等级/装备推荐刷点、特定时长掉落与换装缺口倒推） | `.vuepress/data/mobs.ts`、`lootTables.ts`、`equipments.ts` |
-| `<McMapLink />` | 剧情/攻略行内地名超链接与悬停坐标提示卡片，点击直达 `/maps/` 对应锚点 | `.vuepress/data/mapLocations.ts` / 自定义 |
-| `<McGuideLink />` | 在剧情中显示物品、装备或 NPC 的图鉴链接 | `.vuepress/data/villagerTrades.ts` 与图鉴页面 |
+| `<McMapLink />` | 剧情/攻略行内地名超链接与悬停坐标提示卡片，点击直达 `/maps/` 对应锚点（或 3D 地图） | `.vuepress/data/mapLocations.ts` / 自定义 |
+| `<McGuideLink />` | 在剧情、攻略与图鉴正文中显示物品、装备、NPC 或怪物的悬浮提示卡片链接 | `.vuepress/data/villagerTrades.ts`、`storyItems.json`、`guideMobs.json` |
+| `<McMobCard />` | 怪物图鉴详情卡片（3D 生物模型、血甲攻与战斗特性、Boss 技能、掉落物、刷怪笼坐标） | `.vuepress/data/mobs.ts`、`lootTables.ts` |
+| `<McGuideRoute />` | 攻略实景路线 SVG 容器（支持点击放大灯箱与起点脉冲高亮） | 页面内联 `<svg>` |
+| `<McHeartRoute />` | 蚩尤试炼「心之关」九间房随机传送路线记录与最短路径推导器 | 内置房间拓扑规则 |
+| `<McAdvancementViewer />` | 游戏进度树、搜索总表、种族存档追踪与自定义节点编辑器 | `.vuepress/data/advancements.json` |
 | `<McArmorViewer />` | WebGL 3D 玩家防具试穿展示（支持分部位勾选、混搭与皮革染色/头颅） | 资源包防具与头颅贴图 |
 | `<McModelViewer />` | WebGL 3D 武器 / 物品 JSON 模型交互预览 | 资源包 3D JSON 模型 |
 | `<McFoodStats />` | 食物饱食度（盘灵包子）与饱和度（AppleSkin 金边）图标 | 资源包 HUD 贴图 |
@@ -370,19 +374,21 @@ category:
 
 ---
 
-### 8.1 书文中的物品与 NPC
+### 8.1 书文与攻略中的物品、NPC 与怪物 `<McGuideLink />`
 
-用 `npc` 指定交易索引中的 NPC ID，用 `item` 指定物品或装备图鉴的站内地址。两个属性只选一个。同名 NPC 按地区和交易阶段选取，标签内保留原文称呼。
+用 `item` 指定物品或装备图鉴的站内 `.html` 地址，用 `npc` 指定交易索引中的 NPC ID，或用 `mob` 指定怪物索引中的怪物 ID（如 `instance5/boss_37_silverfish`）。三个属性只选一个。悬停时分别展示物品像素图标、NPC 所属区域与坐标，或怪物的 Boss 标记与血甲攻属性摘要。
 
 ```md
 ~~~story-page 1
 用五条§9<McGuideLink item="/items/common/fish/salmon.html">生鲑鱼</McGuideLink>§0向§4§n<McGuideLink npc="penglai/tong1c">太上老君</McGuideLink>§0换取秘术。
 ~~~
+
+圣山震雷阵眼需击杀双角上的<McGuideLink mob="instance5/boss_37_silverfish">靐</McGuideLink>，艮山阵眼需进入白虎柱击杀<McGuideLink mob="instance5/boss_39_slime">芔</McGuideLink>。
 ```
 
-用五条<McGuideLink item="/items/common/fish/salmon.html">生鲑鱼</McGuideLink>向<McGuideLink npc="penglai/tong1c">太上老君</McGuideLink>换取秘术。
+用五条<McGuideLink item="/items/common/fish/salmon.html">生鲑鱼</McGuideLink>向<McGuideLink npc="penglai/tong1c">太上老君</McGuideLink>换取秘术；圣山震雷阵眼需击杀双角上的<McGuideLink mob="instance5/boss_37_silverfish">靐</McGuideLink>，艮山阵眼需进入白虎柱击杀<McGuideLink mob="instance5/boss_39_slime">芔</McGuideLink>。
 
-在书页内，地名和图鉴标签要写在同一行，格式码放在标签外。多品阶道具可链接到分类页，任务物品可使用 `/items/task/story.html#newchange` 这样的条目地址。
+在书页内，地名和图鉴标签要写在同一行，格式码放在标签外。多品阶道具可链接到分类页，任务物品可使用 `/items/task/story.html#newchange` 这样的条目地址。新增或修改 `<McGuideLink>` 后请运行 `python docs/scripts/sync-story-books.py --write` 校验目标有效性并同步 `storyItems.json` 与 `guideMobs.json`。
 
 ## 9. 丹药状态效果 `<McPotionEffects />`
 

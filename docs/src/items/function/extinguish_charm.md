@@ -14,7 +14,7 @@ itemIds:
 
 ## 基本信息
 
-- **主要用途**：针对[焱砂大漠](../../mobs/south.md)与[火焰魔王的巢穴](../../mobs/instance2.md)中的火焰魔特制的投掷符咒，对普通怪物仅具击退作用（圣山乾天阵眼掉落的同图标道具见[击退符](./instance/knockback_charm.md)）。
+- **主要用途**：针对[焱砂大漠](../../mobs/south.md)与[火焰魔王的巢穴](../../mobs/instance2.md)中的火焰魔特制的投掷符咒，对普通怪物仅具击退作用（圣山乾天阵眼掉落的同图标道具见<McGuideLink item="/items/function/instance/knockback_charm.html">击退符</McGuideLink>）。
 
 ## 描述
 

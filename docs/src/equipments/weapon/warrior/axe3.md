@@ -20,7 +20,7 @@ itemIds:
 - **限制职业**：战士｜**等级限制**：20 级
 - **基础属性**：近战伤害 +5.8、攻击速度 2.0
 - **强化与附灵**：强化上限：二锻｜附灵上限：壹级
-- **锻造方式**：铁匠铺锻造台使用 [赤铜剑雏形[破军]](../../../items/common/wcorep/wcorep300.md) + 4 枚 [精炼土元素](../../../items/common/element/refined/rearth.md) 锻造
+- **锻造方式**：铁匠铺锻造台使用 [赤铜剑雏形[破军]](../../../items/common/wcorep/wcorep300.md) + 4 枚 <McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink> 锻造
 
 ## 锻造配方
 

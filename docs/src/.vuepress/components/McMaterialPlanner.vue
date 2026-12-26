@@ -10,6 +10,7 @@ import {
   ELEMENT_LABELS,
   FISHING_ROD_OPTIONS,
   PLANNING_FOCUS_OPTIONS,
+  alongWayName,
   computePlayerCombatProfile,
   computeUpgradeGapPlan,
   evaluateAllFarmingSpots,
@@ -34,8 +35,8 @@ import { useMapLink } from "./useMapLink.js";
 const STORAGE_KEY = "panling:material-planner:v1";
 
 const uid = useId();
-const advancedTips = useAdvancedTips();
 const resolveMapLink = useMapLink();
+const advancedTips = useAdvancedTips();
 
 type ActiveTab = "recommend" | "upgrade" | "matrix";
 type KindFilter = "all" | "wild" | "dungeon" | "fishing";
@@ -56,6 +57,21 @@ const hasEnchant = ref<boolean>(false);
 const durationMinutes = ref<number>(30);
 const paceMode = ref<FarmingPaceMode>("patrol");
 const includeAreaBoss = ref<boolean>(false);
+const lootHead = ref(false);
+const earthBonus = ref(false);
+const includeAlongWay = ref(false);
+const killsPerRun = reactive<Record<string, number>>({});
+const channelNames = { base: "基础", alchemy: "炼丹师", honor: "掠夺头饰", earth: "土系套装" };
+function setKills(id: string, input: HTMLInputElement) {
+  const key = selectedSpotId.value + "/" + id;
+  if (input.value === "") {
+    delete killsPerRun[key];
+    input.value = String(selectedSpotResult.value?.spot.dungeonConfig?.alongWayKills.find(k => k.lootSourceId === id)?.count ?? 0);
+    return;
+  }
+  killsPerRun[key] = Math.min(9999, cleanCount(input.value));
+  input.value = String(killsPerRun[key]);
+}
 const useChestKeys = ref<boolean>(true);
 const fishingRodId = ref<string>("fishing_rod0");
 const focus = ref<PlanningFocus>("auto");
@@ -187,7 +203,7 @@ function syncPresetFromLevel(lvl: number) {
 }
 
 const mounted = ref(false);
-const booleanSettings = { includeArmor, includeWeapon, hideCompletedRows, hasFourBlessings, showAllRoutes };
+const booleanSettings = { lootHead, earthBonus, includeAlongWay, includeArmor, includeWeapon, hideCompletedRows, hasFourBlessings, showAllRoutes };
 const selectSettings = {
   activeTab: [activeTab, ["recommend", "upgrade", "matrix"]],
   strategy: [strategy, ["fast", "safe", "compact"]],
@@ -204,6 +220,7 @@ const settings = computed(() => ({
   ...Object.fromEntries(Object.entries(booleanSettings).map(([k, v]) => [k, v.value])),
   ...Object.fromEntries(Object.entries(selectSettings).map(([k, [v]]) => [k, v.value])),
   armorElements: { ...armorElements }, clearedCoreIds: clearedCoreIds.value,
+  killsPerRun: { ...killsPerRun },
   measurements: { ...measurements }, selectedSpotId: selectedSpotId.value,
 }));
 function restoreSettings(s: Record<string, any>) {
@@ -220,6 +237,8 @@ function restoreSettings(s: Record<string, any>) {
     }
   }
   if (Array.isArray(s.clearedCoreIds)) clearedCoreIds.value = cores.filter(id => s.clearedCoreIds.includes(id));
+  for (const [key, count] of Object.entries(s.killsPerRun ?? {}))
+    if (/^dungeon_\w+\/pld:instance\d\/\w+$/.test(key)) killsPerRun[key] = Math.min(9999, cleanCount(count));
   for (const [key, samples] of Object.entries(s.measurements ?? {}))
     if (Array.isArray(samples) && /^(solo|party)\/dungeon_\w+$/.test(key))
       measurements[key] = samples.filter(n => typeof n === "number" && n >= 1 && n <= 720).slice(-10);
@@ -426,6 +445,10 @@ const allEvaluatedSpots = computed(() =>
     useChestKeys: useChestKeys.value,
     hasFourBlessings: hasFourBlessings.value,
     measuredMinutes: measuredMinutes.value,
+    lootHead: lootHead.value,
+    earthBonus: earthBonus.value,
+    includeAlongWay: includeAlongWay.value,
+    killsPerRun: { ...killsPerRun },
     focus: focus.value,
   }),
 );
@@ -512,12 +535,16 @@ const rawStockIds = computed(() => [...new Set([...exchangeInputs, ...Object.key
   .map(id => getMaterialMeta(id)));
 
 function getElementPerHour(res: SimulatedSpotResult, el: ElementId): number {
-  return Math.round(res.drops.find((d) => d.itemId === el)?.perHourRate ?? 0);
+  return res.drops.find((d) => d.itemId === el)?.perHourRate ?? 0;
 }
 
 function getCustomInspectPerHour(res: SimulatedSpotResult): number {
   const ratePerMin = getSpotEffectiveMaterialRatePerMin(res, matrixInspectItemId.value, durationMinutes.value);
-  return Math.round(ratePerMin * 60 * 10) / 10;
+  return ratePerMin * 60;
+}
+
+function copperPerHour(res: SimulatedSpotResult): number {
+  return getSpotEffectiveMaterialRatePerMin(res, "copper") * 60;
 }
 
 const inspectMaterialMeta = computed(() => getMaterialMeta(matrixInspectItemId.value));
@@ -525,13 +552,12 @@ const inspectMaterialMeta = computed(() => getMaterialMeta(matrixInspectItemId.v
 const sortedMatrixSpots = computed(() => {
   const list = allEvaluatedSpots.value.filter(s => [s.spot.name, s.spot.shortName, s.spot.regionName, ...s.encounteredMobs.map(m => m.name)]
     .some(name => name.includes(matrixSearch.value.trim())));
-  const hourFactor = 60 / Math.max(1, durationMinutes.value);
   list.sort((a, b) => {
     switch (matrixSort.value) {
       case "custom":
         return getCustomInspectPerHour(b) - getCustomInspectPerHour(a);
       case "liquid":
-        return b.liquidCopperTotal * hourFactor - a.liquidCopperTotal * hourFactor;
+        return copperPerHour(b) - copperPerHour(a);
       case "equiv":
         return b.valuePerHourCopper - a.valuePerHourCopper;
       case "metal":
@@ -565,6 +591,7 @@ function faceOverlayStyle(face: MobFaceVisual) {
 }
 
 function formatCount(n: number): string {
+  if (n > 0 && n < 0.01) return "<0.01";
   if (n >= 100) return Math.round(n).toLocaleString("zh-CN");
   if (n >= 10) return (Math.round(n * 10) / 10).toString();
   return (Math.round(n * 100) / 100).toString();
@@ -899,7 +926,10 @@ const customMaterialGroups = computed(() =>
       </div>
 
       <div class="pl-planner__options">
-        <label class="pl-planner__checkbox"><input v-model="includeAreaBoss" type="checkbox" />计入野外 Boss</label>
+        <label class="pl-planner__checkbox"><input v-model="lootHead" type="checkbox" />「掠夺的」头饰</label>
+        <label class="pl-planner__checkbox"><input v-model="earthBonus" type="checkbox" />土系传说套装效果已激活</label>
+        <label class="pl-planner__checkbox"><input v-model="includeAreaBoss" type="checkbox" :disabled="paceMode === 'stand'" />巡逻绕路打首领</label>
+        <label class="pl-planner__checkbox"><input v-model="includeAlongWay" type="checkbox" />计入副本沿途掉落</label>
         <label class="pl-planner__checkbox"><input v-model="useChestKeys" type="checkbox" />开启副本宝箱</label>
         <label class="pl-planner__checkbox"><input v-model="hasFourBlessings" type="checkbox" />已集齐四圣兽祝福</label>
       </div>
@@ -1089,7 +1119,7 @@ const customMaterialGroups = computed(() =>
                   <strong class="pl-planner__metric-em">{{ item.primaryMetricValue }}</strong>
                   <small class="pl-planner__metric-sub">{{ item.primaryMetricLabel }}</small>
                 </td>
-                <td class="is-num">{{ item.expectedActions }} {{ item.actionUnit }}</td>
+                <td class="is-num">{{ formatCount(item.expectedActions) }} {{ item.actionUnit }}</td>
                 <td>
                   <span class="pl-planner__status" :class="`is-${item.safety}`">{{ item.safetyLabel }}</span>
                 </td>
@@ -1111,16 +1141,20 @@ const customMaterialGroups = computed(() =>
         </button>
         <header class="pl-planner__detail-header">
           <div class="pl-planner__detail-title-group">
-            <h3>{{ selectedSpotResult.spot.name }}</h3>
+            <h3>
+              {{ selectedSpotResult.spot.name }}
+              <code v-if="advancedTips" class="pl-planner__tech-id">{{ selectedSpotResult.spot.id }}</code>
+            </h3>
             <p>{{ selectedSpotResult.spot.convenienceNote }}</p>
           </div>
           <div class="pl-planner__detail-btns">
             <button
               type="button"
               class="pl-planner__btn"
-              @click="copyText(selectedSpotResult.spot.coords, '坐标')"
+              :title="advancedTips ? `点击复制 /tp @s ${selectedSpotResult.spot.coords}` : `点击复制坐标 ${selectedSpotResult.spot.coords}`"
+              @click="copyText(advancedTips ? `/tp @s ${selectedSpotResult.spot.coords}` : selectedSpotResult.spot.coords, advancedTips ? ' /tp 指令' : '坐标')"
             >
-              复制坐标 {{ selectedSpotResult.spot.coords }}
+              {{ advancedTips ? `复制 /tp ${selectedSpotResult.spot.coords}` : `复制坐标 ${selectedSpotResult.spot.coords}` }}
             </button>
             <component
               :is="resolveMapLink(selectedSpotResult.spot.mapUrl, selectedSpotResult.spot.coords).href ? 'a' : 'RouterLink'"
@@ -1177,7 +1211,7 @@ const customMaterialGroups = computed(() =>
         </div>
         <!-- 垂钓模式钓竿选择 -->
         <div v-if="selectedSpotResult.spot.kind === 'fishing'" class="pl-planner__subbar">
-          <span class="pl-planner__field-label">当前使用钓竿：</span>
+          <span class="pl-planner__field-label">钓竿只影响估算速度，单竿宝藏概率为 5%</span>
           <div class="pl-planner__seg">
             <button
               v-for="r in FISHING_ROD_OPTIONS"
@@ -1192,15 +1226,51 @@ const customMaterialGroups = computed(() =>
           </div>
         </div>
 
+        <details v-if="selectedSpotResult.spot.dungeonConfig?.alongWayKills.length" class="pl-planner__materials">
+          <summary>沿途掉落 · {{ includeAlongWay ? "已按估计击杀数计入" : "未计入" }}</summary>
+          <label class="pl-planner__checkbox"><input type="checkbox" v-model="includeAlongWay" />计入副本沿途掉落（所有副本）</label>
+          <div>每趟击杀数随打法而变。请按本人实际拾取的份额填写，填 0 可排除该怪物。通关和开箱单独计算。</div>
+          <div v-if="includeAlongWay" class="pl-planner__stock">
+            <label v-for="kill in selectedSpotResult.spot.dungeonConfig.alongWayKills" :key="kill.lootSourceId">
+              {{ alongWayName(kill.lootSourceId) }}
+              <input type="number" class="pl-planner__input-num" min="0" max="9999"
+                :value="killsPerRun[selectedSpotId + '/' + kill.lootSourceId] ?? kill.count"
+                @change="setKills(kill.lootSourceId, $event.target as HTMLInputElement)" />
+            </label>
+          </div>
+        </details>
+        <details v-if="selectedSpotResult.origins.length" class="pl-planner__materials" :key="selectedSpotId">
+          <summary>掉落概率与产出来源 · {{ selectedSpotResult.origins.length }} 项</summary>
+          <div>概率表示单次至少获得 1 件的机会。均值包含空手的次数，乘以预计次数即为该项产出。各加成独立列出。</div>
+          <details v-for="origin in selectedSpotResult.origins" :key="origin.name" class="pl-planner__origin">
+            <summary>
+              {{ origin.name }}
+              <code v-if="advancedTips && origin.sourceId" class="pl-planner__tech-id">{{ origin.sourceId }}</code>
+              · 预计 {{ formatCount(origin.actions) }} {{ origin.unit }}
+            </summary>
+            <div class="pl-planner__roll"><span>物品</span><span>概率</span><span>单次均值</span><span>预计产出</span></div>
+            <div v-for="[id, channel, prob, mean, lo, hi] of origin.rolls" :key="id + channel" class="pl-planner__roll">
+              <span>{{ getMaterialMeta(id).name }}<small v-if="hi > 1"> ×{{ lo === hi ? hi : lo + '～' + hi }}</small>
+                <small v-if="channel !== 'base'"> · {{ channelNames[channel] }}</small>
+                <small v-if="id === 'bird_tear'">（关卡道具，不计入）</small>
+                <code v-if="advancedTips" class="pl-planner__tech-id">{{ id }}</code>
+              </span>
+              <span>{{ Number((prob * 100).toFixed(3)) }}%</span>
+              <span>{{ Number(mean.toPrecision(4)) }}</span>
+              <span>{{ formatCount(mean * origin.actions) }}</span>
+            </div>
+          </details>
+        </details>
+
         <!-- 4 栏关键指标摘要表 -->
         <div class="pl-planner__summary-grid">
           <div class="pl-planner__summary-item">
             <span class="pl-planner__summary-k">{{ durationMinutes }} 分钟预计进度</span>
             <strong class="pl-planner__summary-v">
-              {{ selectedSpotResult.expectedActions }} {{ selectedSpotResult.actionUnit }}
+              {{ formatCount(selectedSpotResult.expectedActions) }} {{ selectedSpotResult.actionUnit }}{{ selectedSpotResult.runMinutes ? "（均值）" : "" }}
             </strong>
             <span class="pl-planner__summary-s">
-              折合 {{ selectedSpotResult.actionsPerHour }} {{ selectedSpotResult.actionUnit }} / 小时
+              折合 {{ formatCount(selectedSpotResult.actionsPerHour) }} {{ selectedSpotResult.actionUnit }} / 小时
             </span>
           </div>
           <div class="pl-planner__summary-item">
@@ -1237,13 +1307,12 @@ const customMaterialGroups = computed(() =>
               </strong>
             </span>
           </div>
-          <div v-if="advancedTips && selectedSpotResult.spot.kind === 'wild'" class="pl-planner__info-row">
+          <div v-if="selectedSpotResult.spot.kind === 'wild'" class="pl-planner__info-row">
             <span class="pl-planner__info-k">刷怪笼判定</span>
             <span class="pl-planner__info-v pl-planner__muted">
-              当前模式涉及 {{ selectedSpotResult.activeSpawnersCount }} 处刷怪笼（该地标共
-              {{ selectedSpotResult.spot.totalLandmarkSpawners }} 处）｜{{
+              18 格内 {{ selectedSpotResult.standCount }} 处，36 格内 {{ selectedSpotResult.patrolCount }} 处。当前计入 {{ selectedSpotResult.activeSpawnersCount }} 处，{{
                 selectedSpotResult.spawnerBottlenecked
-                  ? "清怪速率已达 18 格激活圈刷新上限"
+                  ? "预计已达刷新上限"
                   : "受当前输出与走位间隔限制，未达刷怪笼上限"
               }}
             </span>
@@ -1387,6 +1456,7 @@ const customMaterialGroups = computed(() =>
                       <span v-if="d.alchemistBonusCount > 0" class="pl-planner__alch-badge">
                         炼丹师 +{{ formatCount(d.alchemistBonusCount) }}
                       </span>
+                      <span v-if="d.equipmentBonusCount" class="pl-planner__alch-badge">装备 +{{ formatCount(d.equipmentBonusCount) }}</span>
                     </div>
                   </td>
                   <td class="is-num" :data-label="durationMinutes + ' 分钟预计'"><strong>{{ formatCount(d.expectedCount) }}</strong></td>
@@ -1410,6 +1480,7 @@ const customMaterialGroups = computed(() =>
                     <template v-else-if="d.meta.category === 'core'">
                       防具锻核或武器雏形核心材料
                     </template>
+                    <template v-else-if="d.itemId === 'enchant_stone_t3_any'">敲碎每枚可返还 16 个碎片</template>
                     <template v-else-if="d.meta.category === 'enchant'">
                       4 / 16 / 64 枚分别换壹 / 贰 / 叁级附灵石
                     </template>
@@ -1818,19 +1889,19 @@ const customMaterialGroups = computed(() =>
               <td>
                 <span class="pl-planner__status" :class="`is-${r.safety}`">{{ r.safetyLabel }}</span>
               </td>
-              <td class="is-num">{{ r.actionsPerHour }} {{ r.actionUnit }}</td>
+              <td class="is-num">{{ formatCount(r.actionsPerHour) }} {{ r.actionUnit }}</td>
               <td class="is-num" :data-label="inspectMaterialMeta.name + '/时'">
-                <strong v-if="getCustomInspectPerHour(r) > 0">{{ getCustomInspectPerHour(r) }}</strong>
+                <strong v-if="getCustomInspectPerHour(r) > 0">{{ formatCount(getCustomInspectPerHour(r)) }}</strong>
                 <span v-else class="pl-planner__muted">—</span>
               </td>
               <td class="is-num">
-                {{ Math.round(r.liquidCopperTotal * (60 / Math.max(1, durationMinutes))).toLocaleString("zh-CN") }}
+                {{ formatCount(copperPerHour(r)) }}
               </td>
-              <td class="is-num">{{ getElementPerHour(r, "metal") || "—" }}</td>
-              <td class="is-num">{{ getElementPerHour(r, "wood") || "—" }}</td>
-              <td class="is-num">{{ getElementPerHour(r, "water") || "—" }}</td>
-              <td class="is-num">{{ getElementPerHour(r, "fire") || "—" }}</td>
-              <td class="is-num">{{ getElementPerHour(r, "earth") || "—" }}</td>
+              <td class="is-num">{{ getElementPerHour(r, "metal") ? formatCount(getElementPerHour(r, "metal")) : "—" }}</td>
+              <td class="is-num">{{ getElementPerHour(r, "wood") ? formatCount(getElementPerHour(r, "wood")) : "—" }}</td>
+              <td class="is-num">{{ getElementPerHour(r, "water") ? formatCount(getElementPerHour(r, "water")) : "—" }}</td>
+              <td class="is-num">{{ getElementPerHour(r, "fire") ? formatCount(getElementPerHour(r, "fire")) : "—" }}</td>
+              <td class="is-num">{{ getElementPerHour(r, "earth") ? formatCount(getElementPerHour(r, "earth")) : "—" }}</td>
             </tr>
           </tbody>
         </table>
@@ -1851,6 +1922,13 @@ const customMaterialGroups = computed(() =>
   font-size: 13px;
   line-height: 1.5;
 
+  &__tech-id {
+    margin-left: 0.35rem;
+    padding: 0.08rem 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 400;
+    vertical-align: middle;
+  }
   &__toast {
     padding: 7px 12px;
     border: 1px solid var(--vp-c-accent, #c4432b);
@@ -2821,6 +2899,27 @@ const customMaterialGroups = computed(() =>
 
 
 .pl-planner {
+  &__origin {
+    padding: 7px 0;
+    border-top: 1px solid var(--vp-c-divider);
+    summary { color: var(--vp-c-accent); }
+  }
+  &__roll {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) repeat(3, minmax(52px, 15%));
+    gap: 4px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-size: 12px;
+    padding: 5px 0;
+    span:first-child { text-align: left; }
+    small { color: var(--vp-c-text-mute); }
+    &:nth-child(even) { background: var(--vp-c-bg-elv); }
+    @container (max-width: 415px) {
+      grid-template-columns: minmax(0, 1fr) 50px 47px 47px;
+      font-size: 11px;
+    }
+  }
   &__options, &__first, &__progress {
     display: flex;
     align-items: center;
@@ -2866,6 +2965,13 @@ const customMaterialGroups = computed(() =>
   &__bill .pl-planner__table tr.is-done td { opacity: 0.8; }
   &__matrix .pl-planner__table td:first-child, &__matrix .pl-planner__table th:first-child {
     position: sticky; left: 0; z-index: 1; background: var(--vp-c-bg-elv, #fff); white-space: nowrap;
+  }
+  &__tech-id {
+    margin-left: 0.35rem;
+    padding: 0.08rem 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 400;
+    vertical-align: middle;
   }
   &__toast {
     position: fixed; z-index: 21; inset: auto 50% 20px auto;

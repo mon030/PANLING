@@ -39,10 +39,10 @@ import OpCommand from "./OpCommand.vue"
 
 | 阶级 | 防具 | 战士 | 弓箭手 | 炼丹师 |
 | --- | --- | --- | --- | --- |
-| 一阶 | [初心者](../../../equipments/armor/tier1/chuxinzhe.md) | 桃木剑 | 藤木弓 | 防身短匕 |
-| 二阶 | [飞金](../../../equipments/armor/tier2/feijin.md) | 青铜剑、开山刀 | 青铜弓、黑铁弩 | 防身短匕 |
-| 三阶 | [金系](../../../equipments/armor/tier3/metal.md) | 巨铜战锤、赤铜剑 | 焰铁弓、红翎弩 | 炼丹炉 |
-| 四阶 | [金系](../../../equipments/armor/tier4/metal.md) | 太极剑、破空斧 | 重锤弓、蛟龙弩 | 锁魂炉 |
-| 五阶 | [白虎](../../../equipments/armor/tier5/metal.md) | 昆仑飞仙剑、三宝玉如意 | 北斗灭神弓、日月流星弩 | 七煞鼎 |
+| 一阶 | <McGuideLink item="/equipments/armor/tier1/chuxinzhe.html">初心者</McGuideLink> | 桃木剑 | 藤木弓 | 防身短匕 |
+| 二阶 | <McGuideLink item="/equipments/armor/tier2/feijin.html">飞金</McGuideLink> | 青铜剑、开山刀 | 青铜弓、黑铁弩 | 防身短匕 |
+| 三阶 | <McGuideLink item="/equipments/armor/tier3/metal.html">金系</McGuideLink> | 巨铜战锤、赤铜剑 | 焰铁弓、红翎弩 | 炼丹炉 |
+| 四阶 | <McGuideLink item="/equipments/armor/tier4/metal.html">金系</McGuideLink> | 太极剑、破空斧 | 重锤弓、蛟龙弩 | 锁魂炉 |
+| 五阶 | <McGuideLink item="/equipments/armor/tier5/metal.html">白虎</McGuideLink> | 昆仑飞仙剑、三宝玉如意 | 北斗灭神弓、日月流星弩 | 七煞鼎 |
 
-原书只列出职业与阶级。本版从二阶起选用对应职业的金系防具，战士和弓箭手各发两种分支武器。新版丹炉从三阶开始，一、二阶炼丹师配发全职业通用的[防身短匕](../../../equipments/weapon/dagger.md)。
+原书只列出职业与阶级。本版从二阶起选用对应职业的金系防具，战士和弓箭手各发两种分支武器。新版丹炉从三阶开始，一、二阶炼丹师配发全职业通用的<McGuideLink item="/equipments/weapon/dagger.html">防身短匕</McGuideLink>。

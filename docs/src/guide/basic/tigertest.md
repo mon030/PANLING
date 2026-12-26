@@ -16,7 +16,7 @@ next: ./penglai
 
 ### 支线推荐
 
-从皇城西门出发，先找<McGuideLink npc="west/teshen">陈大夫</McGuideLink>接[陈大夫的烦恼](/stories/sidestory/errands.md#teshen)。沿途认准名字带「携带草药的」的[僵尸](/mobs/west.md#mob-west_box_zombie)、[枯骨弓箭手](/mobs/west.md#mob-west_box_skeleton)和[毒牙蜘蛛](/mobs/west.md#mob-west_box_cave_spider)。攒齐 20 个<McGuideLink item="/items/task/teshen.html">陈大夫需要的草药束</McGuideLink>可以换 5 枚<McGuideLink item="/items/function/potion/td2.html">中级疗愈丹</McGuideLink>。
+从皇城西门出发，先找<McGuideLink npc="west/teshen">陈大夫</McGuideLink>接[陈大夫的烦恼](/stories/sidestory/errands.md#teshen)。沿途认准名字带「携带草药的」的<McGuideLink mob="west/box_zombie">僵尸</McGuideLink>、<McGuideLink mob="west/box_skeleton">枯骨弓箭手</McGuideLink>和<McGuideLink mob="west/box_cave_spider">毒牙蜘蛛</McGuideLink>。攒齐 20 个<McGuideLink item="/items/task/teshen.html">陈大夫需要的草药束</McGuideLink>可以换 5 枚<McGuideLink item="/items/function/potion/td2.html">中级疗愈丹</McGuideLink>。
 
 ## 白虎神庙
 
@@ -65,7 +65,7 @@ next: ./penglai
 
 ![白虎试炼起点与守卫](https://i.111666.best/image/LFxMbekQcWhY5RqfhfRk9B.jpeg)
 
-[强力的 白虎试炼守卫](/mobs/west.md#mob-west_tiger_skeleton)有 500 点生命值，头盔带荆棘 II，弓带**冲击 V**。准备起跳时，先看清守卫的位置，尽量避开正对箭路的落脚点。通关只看有没有到达终点，不必逐只清掉守卫。
+<McGuideLink mob="west/tiger_skeleton">强力的 白虎试炼守卫</McGuideLink>有 500 点生命值，头盔带荆棘 II，弓带**冲击 V**。准备起跳时，先看清守卫的位置，尽量避开正对箭路的落脚点。通关只看有没有到达终点，不必逐只清掉守卫。
 
 ### 南端回弯
 

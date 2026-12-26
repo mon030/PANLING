@@ -1,0 +1,860 @@
+{
+  "east/bossspider": {
+    "name": "神速破军的 蜘蛛女王",
+    "region": "龙鳞之森",
+    "stats": "BOSS · 生命 240 · 伤害 7",
+    "to": "/mobs/east.html#mob-east_bossspider"
+  },
+  "east/box_skeleton": {
+    "name": "携带供品的 枯骨弓箭手",
+    "region": "龙鳞之森",
+    "stats": "生命 12 · 护甲 1 · 伤害 约 4",
+    "to": "/mobs/east.html#mob-east_box_skeleton"
+  },
+  "east/box_spider": {
+    "name": "携带供品的 蜘蛛",
+    "region": "龙鳞之森",
+    "stats": "生命 8 · 伤害 3",
+    "to": "/mobs/east.html#mob-east_box_spider"
+  },
+  "east/box_zombie": {
+    "name": "携带供品的 僵尸",
+    "region": "龙鳞之森",
+    "stats": "生命 18 · 护甲 3 · 伤害 2",
+    "to": "/mobs/east.html#mob-east_box_zombie"
+  },
+  "east/ex_ren_rabbit": {
+    "name": "兔子村庄守卫",
+    "region": "龙鳞之森",
+    "stats": "生命 10 · 伤害 10",
+    "to": "/mobs/east.html#mob-east_ex_ren_rabbit"
+  },
+  "east/skeleton": {
+    "name": "枯骨弓箭手",
+    "region": "龙鳞之森",
+    "stats": "生命 12 · 护甲 1 · 伤害 约 4",
+    "to": "/mobs/east.html#mob-east_skeleton"
+  },
+  "east/skeleton2": {
+    "name": "精英 枯骨弓箭手",
+    "region": "龙鳞之森",
+    "stats": "生命 23.4 · 护甲 1 · 伤害 约 4",
+    "to": "/mobs/east.html#mob-east_skeleton2"
+  },
+  "east/spider": {
+    "name": "蜘蛛",
+    "region": "龙鳞之森",
+    "stats": "生命 8 · 伤害 3",
+    "to": "/mobs/east.html#mob-east_spider"
+  },
+  "east/spider2": {
+    "name": "精英 蜘蛛",
+    "region": "龙鳞之森",
+    "stats": "生命 15.6 · 伤害 5",
+    "to": "/mobs/east.html#mob-east_spider2"
+  },
+  "east/zombie": {
+    "name": "僵尸",
+    "region": "龙鳞之森",
+    "stats": "生命 18 · 护甲 3 · 伤害 2",
+    "to": "/mobs/east.html#mob-east_zombie"
+  },
+  "east/zombie2": {
+    "name": "精英 僵尸",
+    "region": "龙鳞之森",
+    "stats": "生命 35 · 护甲 3 · 伤害 4",
+    "to": "/mobs/east.html#mob-east_zombie2"
+  },
+  "final_battle/blaze": {
+    "name": "混沌之炎",
+    "region": "真盘古",
+    "stats": "生命 50 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/final_battle.html#mob-final_battle_blaze"
+  },
+  "final_battle/cave_spider": {
+    "name": "混沌之网",
+    "region": "真盘古",
+    "stats": "生命 40 · 伤害 4",
+    "to": "/mobs/final_battle.html#mob-final_battle_cave_spider"
+  },
+  "final_battle/creeper": {
+    "name": "混沌之怒",
+    "region": "真盘古",
+    "stats": "生命 6 · 伤害 最高 43",
+    "to": "/mobs/final_battle.html#mob-final_battle_creeper"
+  },
+  "final_battle/endermite": {
+    "name": "混沌之蛊",
+    "region": "真盘古",
+    "stats": "生命 20 · 伤害 5",
+    "to": "/mobs/final_battle.html#mob-final_battle_endermite"
+  },
+  "final_battle/skeleton": {
+    "name": "混沌之梭",
+    "region": "真盘古",
+    "stats": "生命 35 · 护甲 1 · 伤害 约 15",
+    "to": "/mobs/final_battle.html#mob-final_battle_skeleton"
+  },
+  "final_battle/wither_skeleton": {
+    "name": "混沌之秽",
+    "region": "真盘古",
+    "stats": "生命 50 · 伤害 6",
+    "to": "/mobs/final_battle.html#mob-final_battle_wither_skeleton"
+  },
+  "final_battle/zombie": {
+    "name": "混沌之灵",
+    "region": "真盘古",
+    "stats": "生命 70 · 护甲 3 · 伤害 2",
+    "to": "/mobs/final_battle.html#mob-final_battle_zombie"
+  },
+  "instance1/boss_1_husk": {
+    "name": "始皇帝的红衣御林军",
+    "region": "始皇陵",
+    "stats": "生命 150 · 护甲 6 · 伤害 8",
+    "to": "/mobs/instance1.html#mob-instance1_boss_1_husk"
+  },
+  "instance1/boss_2_zombie": {
+    "name": "始皇帝的白衣御林军",
+    "region": "始皇陵",
+    "stats": "生命 80 · 护甲 6 · 伤害 10",
+    "to": "/mobs/instance1.html#mob-instance1_boss_2_zombie"
+  },
+  "instance1/boss_3_skeleton": {
+    "name": "始皇帝的绿衣御林军",
+    "region": "始皇陵",
+    "stats": "生命 100 · 护甲 4 · 伤害 约 20",
+    "to": "/mobs/instance1.html#mob-instance1_boss_3_skeleton"
+  },
+  "instance1/boss_4_skeleton": {
+    "name": "始皇帝亲卫弓兵",
+    "region": "始皇陵",
+    "stats": "生命 150 · 护甲 11 · 伤害 约 19",
+    "to": "/mobs/instance1.html#mob-instance1_boss_4_skeleton"
+  },
+  "instance1/boss_5_wither_skeleton": {
+    "name": "始皇帝亲卫斧兵",
+    "region": "始皇陵",
+    "stats": "生命 200 · 护甲 15 · 伤害 16",
+    "to": "/mobs/instance1.html#mob-instance1_boss_5_wither_skeleton"
+  },
+  "instance1/boss_6_cave_spider": {
+    "name": "神速的 始皇帝座骑",
+    "region": "始皇陵",
+    "stats": "生命 200 · 伤害 6",
+    "to": "/mobs/instance1.html#mob-instance1_boss_6_cave_spider"
+  },
+  "instance1/boss_7_wither_skeleton": {
+    "name": "强力的 始皇帝亡魂",
+    "region": "始皇陵",
+    "stats": "BOSS · 生命 800 · 护甲 16 · 伤害 14",
+    "to": "/mobs/instance1.html#mob-instance1_boss_7_wither_skeleton"
+  },
+  "instance1/husk": {
+    "name": "千斤的 守墓兵马俑傀儡",
+    "region": "始皇陵",
+    "stats": "生命 150 · 护甲 2 · 伤害 10",
+    "to": "/mobs/instance1.html#mob-instance1_husk"
+  },
+  "instance1/skeleton": {
+    "name": "守墓弓兵",
+    "region": "始皇陵",
+    "stats": "生命 80 · 伤害 约 17",
+    "to": "/mobs/instance1.html#mob-instance1_skeleton"
+  },
+  "instance1/zombie": {
+    "name": "千斤的 守墓亡兵",
+    "region": "始皇陵",
+    "stats": "生命 100 · 护甲 2 · 伤害 15",
+    "to": "/mobs/instance1.html#mob-instance1_zombie"
+  },
+  "instance2/blaze": {
+    "name": "反抗的 火焰魔",
+    "region": "火焰魔王的巢穴",
+    "stats": "生命 80 · 护甲 1 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/instance2.html#mob-instance2_blaze"
+  },
+  "instance2/boss_10_blaze": {
+    "name": "火焰魔王的部下",
+    "region": "火焰魔王的巢穴",
+    "stats": "生命 100 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/instance2.html#mob-instance2_boss_10_blaze"
+  },
+  "instance2/boss_11_magma_cube": {
+    "name": "火焰魔王的宠物",
+    "region": "火焰魔王的巢穴",
+    "stats": "生命 100 · 护甲 125 · 伤害 10",
+    "to": "/mobs/instance2.html#mob-instance2_boss_11_magma_cube"
+  },
+  "instance2/boss_8_blaze": {
+    "name": "火焰魔王的心脏",
+    "region": "火焰魔王的巢穴",
+    "stats": "BOSS · 生命 1000 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/instance2.html#mob-instance2_boss_8_blaze"
+  },
+  "instance2/boss_9_skeleton": {
+    "name": "火焰魔王的护心侍卫",
+    "region": "火焰魔王的巢穴",
+    "stats": "生命 150 · 护甲 11 · 伤害 约 12",
+    "to": "/mobs/instance2.html#mob-instance2_boss_9_skeleton"
+  },
+  "instance2/husk": {
+    "name": "强力燃烧的 兵马俑傀儡",
+    "region": "火焰魔王的巢穴",
+    "stats": "生命 120 · 护甲 2 · 伤害 8",
+    "to": "/mobs/instance2.html#mob-instance2_husk"
+  },
+  "instance2/magma_cube": {
+    "name": "恶土之魂",
+    "region": "火焰魔王的巢穴",
+    "stats": "生命 60 · 护甲 12 · 伤害 4",
+    "to": "/mobs/instance2.html#mob-instance2_magma_cube"
+  },
+  "instance3/10_skeleton": {
+    "name": "妖族长老派出的白无常",
+    "region": "镇妖塔",
+    "stats": "生命 100 · 护甲 2 · 伤害 约 18",
+    "to": "/mobs/instance3.html#mob-instance3_10_skeleton"
+  },
+  "instance3/10_wither_skeleton": {
+    "name": "妖族长老派出的黑无常",
+    "region": "镇妖塔",
+    "stats": "生命 120 · 伤害 9",
+    "to": "/mobs/instance3.html#mob-instance3_10_wither_skeleton"
+  },
+  "instance3/2_spider": {
+    "name": "蜘蛛精",
+    "region": "镇妖塔",
+    "stats": "生命 16 · 伤害 3",
+    "to": "/mobs/instance3.html#mob-instance3_2_spider"
+  },
+  "instance3/2_zombie": {
+    "name": "僵尸",
+    "region": "镇妖塔",
+    "stats": "生命 20 · 护甲 2 · 伤害 2",
+    "to": "/mobs/instance3.html#mob-instance3_2_zombie"
+  },
+  "instance3/3_skeleton": {
+    "name": "白骨精",
+    "region": "镇妖塔",
+    "stats": "生命 20 · 伤害 约 4",
+    "to": "/mobs/instance3.html#mob-instance3_3_skeleton"
+  },
+  "instance3/3_spider": {
+    "name": "蜘蛛精",
+    "region": "镇妖塔",
+    "stats": "生命 18 · 伤害 3",
+    "to": "/mobs/instance3.html#mob-instance3_3_spider"
+  },
+  "instance3/4_blaze": {
+    "name": "火焰妖精",
+    "region": "镇妖塔",
+    "stats": "生命 20 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/instance3.html#mob-instance3_4_blaze"
+  },
+  "instance3/4_skeleton": {
+    "name": "燃烧的 白骨精",
+    "region": "镇妖塔",
+    "stats": "生命 18 · 伤害 约 4",
+    "to": "/mobs/instance3.html#mob-instance3_4_skeleton"
+  },
+  "instance3/5_blaze": {
+    "name": "火焰妖精",
+    "region": "镇妖塔",
+    "stats": "生命 25 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/instance3.html#mob-instance3_5_blaze"
+  },
+  "instance3/5_magma_cube": {
+    "name": "巨石妖",
+    "region": "镇妖塔",
+    "stats": "生命 20 · 护甲 12 · 伤害 3",
+    "to": "/mobs/instance3.html#mob-instance3_5_magma_cube"
+  },
+  "instance3/6_magma_cube": {
+    "name": "小石妖",
+    "region": "镇妖塔",
+    "stats": "生命 30 · 护甲 6 · 伤害 5",
+    "to": "/mobs/instance3.html#mob-instance3_6_magma_cube"
+  },
+  "instance3/6_zombie": {
+    "name": "僵尸",
+    "region": "镇妖塔",
+    "stats": "生命 50 · 护甲 2 · 伤害 8",
+    "to": "/mobs/instance3.html#mob-instance3_6_zombie"
+  },
+  "instance3/7_cave_spider": {
+    "name": "毒蜘蛛精",
+    "region": "镇妖塔",
+    "stats": "生命 40 · 伤害 4",
+    "to": "/mobs/instance3.html#mob-instance3_7_cave_spider"
+  },
+  "instance3/7_skeleton": {
+    "name": "燃烧的 白骨精",
+    "region": "镇妖塔",
+    "stats": "生命 50 · 伤害 约 13",
+    "to": "/mobs/instance3.html#mob-instance3_7_skeleton"
+  },
+  "instance3/7_zombie": {
+    "name": "僵尸",
+    "region": "镇妖塔",
+    "stats": "生命 60 · 护甲 2 · 伤害 9",
+    "to": "/mobs/instance3.html#mob-instance3_7_zombie"
+  },
+  "instance3/8_blaze": {
+    "name": "火焰妖精",
+    "region": "镇妖塔",
+    "stats": "生命 80 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/instance3.html#mob-instance3_8_blaze"
+  },
+  "instance3/8_husk": {
+    "name": "傀儡妖",
+    "region": "镇妖塔",
+    "stats": "生命 100 · 护甲 2 · 伤害 10",
+    "to": "/mobs/instance3.html#mob-instance3_8_husk"
+  },
+  "instance3/8_magma_cube": {
+    "name": "千斤的 巨石妖",
+    "region": "镇妖塔",
+    "stats": "生命 80 · 护甲 12 · 伤害 7",
+    "to": "/mobs/instance3.html#mob-instance3_8_magma_cube"
+  },
+  "instance3/9_skeleton": {
+    "name": "燃烧的 白骨精",
+    "region": "镇妖塔",
+    "stats": "生命 100 · 护甲 2 · 伤害 约 15",
+    "to": "/mobs/instance3.html#mob-instance3_9_skeleton"
+  },
+  "instance3/9_wither_skeleton": {
+    "name": "枯骨妖",
+    "region": "镇妖塔",
+    "stats": "生命 120 · 伤害 8",
+    "to": "/mobs/instance3.html#mob-instance3_9_wither_skeleton"
+  },
+  "instance3_0/boss_12_zombie": {
+    "name": "仙族持剑守卫",
+    "region": "镇妖塔",
+    "stats": "生命 90 · 护甲 12 · 伤害 10",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_12_zombie"
+  },
+  "instance3_0/boss_13_skeleton": {
+    "name": "仙族神射守卫",
+    "region": "镇妖塔",
+    "stats": "生命 60 · 护甲 9 · 伤害 约 13",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_13_skeleton"
+  },
+  "instance3_0/boss_14_zombie": {
+    "name": "傀儡-茗",
+    "region": "镇妖塔",
+    "stats": "BOSS · 生命 400 · 护甲 12 · 伤害 8",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_14_zombie"
+  },
+  "instance3_0/boss_15_zombie": {
+    "name": "千斤的 仙族重装守卫",
+    "region": "镇妖塔",
+    "stats": "生命 120 · 护甲 14 · 伤害 13",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_15_zombie"
+  },
+  "instance3_0/boss_16_skeleton": {
+    "name": "仙族焱袭守卫",
+    "region": "镇妖塔",
+    "stats": "生命 80 · 护甲 9 · 伤害 约 15",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_16_skeleton"
+  },
+  "instance3_0/boss_17_zombie": {
+    "name": "傀儡-梓",
+    "region": "镇妖塔",
+    "stats": "BOSS · 生命 600 · 护甲 12 · 伤害 16",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_17_zombie"
+  },
+  "instance3_0/boss_18_zombie": {
+    "name": "千斤的 仙族持剑守卫",
+    "region": "镇妖塔",
+    "stats": "生命 120 · 护甲 12 · 伤害 13",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_18_zombie"
+  },
+  "instance3_0/boss_19_skeleton": {
+    "name": "反抗的 仙族焱袭守卫",
+    "region": "镇妖塔",
+    "stats": "生命 100 · 护甲 9 · 伤害 约 17",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_19_skeleton"
+  },
+  "instance3_0/boss_20_skeleton": {
+    "name": "傀儡-珑",
+    "region": "镇妖塔",
+    "stats": "BOSS · 生命 800 · 护甲 10 · 伤害 约 20",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_20_skeleton"
+  },
+  "instance3_0/boss_21_zombie": {
+    "name": "归偶上仙",
+    "region": "镇妖塔",
+    "stats": "BOSS · 生命 1024 · 护甲 12 · 伤害 18",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_21_zombie"
+  },
+  "instance3_0/boss_22_skeleton": {
+    "name": "阵法玄儡-阳",
+    "region": "镇妖塔",
+    "stats": "生命 800 · 伤害 5",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_22_skeleton"
+  },
+  "instance3_0/boss_23_wither_skeleton": {
+    "name": "阵法玄儡-阴",
+    "region": "镇妖塔",
+    "stats": "生命 800 · 伤害 5",
+    "to": "/mobs/instance3.html#mob-instance3_0_boss_23_wither_skeleton"
+  },
+  "instance4/boss_24_drowned": {
+    "name": "持戟的 远古金乌教众",
+    "region": "回荡着哭声的山谷",
+    "stats": "生命 150 · 护甲 4 · 伤害 25",
+    "to": "/mobs/instance4.html#mob-instance4_boss_24_drowned"
+  },
+  "instance4/boss_25_guardian": {
+    "name": "深海水魂",
+    "region": "回荡着哭声的山谷",
+    "stats": "生命 120 · 伤害 6",
+    "to": "/mobs/instance4.html#mob-instance4_boss_25_guardian"
+  },
+  "instance4/boss_26_elder_guardian": {
+    "name": "远古深海水魂",
+    "region": "回荡着哭声的山谷",
+    "stats": "生命 500 · 护甲 1 · 伤害 8",
+    "to": "/mobs/instance4.html#mob-instance4_boss_26_elder_guardian"
+  },
+  "instance4/boss_27_skeleton": {
+    "name": "燃烧强力的 金乌教教众",
+    "region": "回荡着哭声的山谷",
+    "stats": "生命 120 · 护甲 2 · 伤害 约 15",
+    "to": "/mobs/instance4.html#mob-instance4_boss_27_skeleton"
+  },
+  "instance4/boss_28_wither_skeleton": {
+    "name": "燃烧强力的 金乌教教众",
+    "region": "回荡着哭声的山谷",
+    "stats": "生命 150 · 伤害 12",
+    "to": "/mobs/instance4.html#mob-instance4_boss_28_wither_skeleton"
+  },
+  "instance4/boss_29_ghast": {
+    "name": "金乌妖鸟的元神",
+    "region": "回荡着哭声的山谷",
+    "stats": "BOSS · 生命 500 · 伤害 最高 17",
+    "to": "/mobs/instance4.html#mob-instance4_boss_29_ghast"
+  },
+  "instance4/ghast1": {
+    "name": "金乌妖鸟",
+    "region": "回荡着哭声的山谷",
+    "stats": "生命 300 · 伤害 最高 17",
+    "to": "/mobs/instance4.html#mob-instance4_ghast1"
+  },
+  "instance4/skeleton1": {
+    "name": "燃烧反抗的 金乌教守护者",
+    "region": "回荡着哭声的山谷",
+    "stats": "生命 100 · 护甲 2 · 伤害 约 17",
+    "to": "/mobs/instance4.html#mob-instance4_skeleton1"
+  },
+  "instance5/boss_30_wither": {
+    "name": "垚",
+    "region": "圣山",
+    "stats": "BOSS · 生命 500 · 护甲 4 · 伤害 8",
+    "to": "/mobs/instance5.html#mob-instance5_boss_30_wither"
+  },
+  "instance5/boss_31_skeleton": {
+    "name": "强力燃烧的 褪火射手",
+    "region": "圣山",
+    "stats": "生命 80 · 伤害 约 15",
+    "to": "/mobs/instance5.html#mob-instance5_boss_31_skeleton"
+  },
+  "instance5/boss_32_magma_cube": {
+    "name": "焦土之魂",
+    "region": "圣山",
+    "stats": "生命 60 · 护甲 15 · 伤害 5",
+    "to": "/mobs/instance5.html#mob-instance5_boss_32_magma_cube"
+  },
+  "instance5/boss_33_blaze": {
+    "name": "烈火魔精",
+    "region": "圣山",
+    "stats": "生命 120 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/instance5.html#mob-instance5_boss_33_blaze"
+  },
+  "instance5/boss_34_wither_skeleton": {
+    "name": "焱",
+    "region": "圣山",
+    "stats": "BOSS · 生命 1000",
+    "to": "/mobs/instance5.html#mob-instance5_boss_34_wither_skeleton"
+  },
+  "instance5/boss_35_magma_cube": {
+    "name": "凶神太岁",
+    "region": "圣山",
+    "stats": "生命 200 · 护甲 30 · 伤害 20",
+    "to": "/mobs/instance5.html#mob-instance5_boss_35_magma_cube"
+  },
+  "instance5/boss_36_silverfish": {
+    "name": "震雷魂",
+    "region": "圣山",
+    "stats": "生命 80 · 伤害 6",
+    "to": "/mobs/instance5.html#mob-instance5_boss_36_silverfish"
+  },
+  "instance5/boss_37_silverfish": {
+    "name": "靐",
+    "region": "圣山",
+    "stats": "BOSS · 生命 500",
+    "to": "/mobs/instance5.html#mob-instance5_boss_37_silverfish"
+  },
+  "instance5/boss_38_endermite": {
+    "name": "艮山魂",
+    "region": "圣山",
+    "stats": "生命 10 · 伤害 6",
+    "to": "/mobs/instance5.html#mob-instance5_boss_38_endermite"
+  },
+  "instance5/boss_39_slime": {
+    "name": "芔",
+    "region": "圣山",
+    "stats": "BOSS · 生命 1000",
+    "to": "/mobs/instance5.html#mob-instance5_boss_39_slime"
+  },
+  "instance5/boss_40_blaze": {
+    "name": "显露出的盘古内核",
+    "region": "圣山",
+    "stats": "BOSS · 生命 1024 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/instance5.html#mob-instance5_boss_40_blaze"
+  },
+  "instance5/boss_41_skeleton": {
+    "name": "强力燃烧的 褪火射手",
+    "region": "圣山",
+    "stats": "生命 40 · 伤害 约 15",
+    "to": "/mobs/instance5.html#mob-instance5_boss_41_skeleton"
+  },
+  "instance5/boss_42_ghast": {
+    "name": "乾天金乌",
+    "region": "圣山",
+    "stats": "生命 100 · 伤害 最高 17",
+    "to": "/mobs/instance5.html#mob-instance5_boss_42_ghast"
+  },
+  "instance5/boss_43_guardian": {
+    "name": "坎水魂",
+    "region": "圣山",
+    "stats": "生命 40 · 伤害 6",
+    "to": "/mobs/instance5.html#mob-instance5_boss_43_guardian"
+  },
+  "instance5/boss_44_slime": {
+    "name": "巨大沼精",
+    "region": "圣山",
+    "stats": "生命 121 · 伤害 11",
+    "to": "/mobs/instance5.html#mob-instance5_boss_44_slime"
+  },
+  "instance5/boss_45_zombie": {
+    "name": "晶",
+    "region": "圣山",
+    "stats": "BOSS · 生命 1 · 护甲 2",
+    "to": "/mobs/instance5.html#mob-instance5_boss_45_zombie"
+  },
+  "instance5/boss_46_slime": {
+    "name": "幼年沼精(分裂体)",
+    "region": "圣山",
+    "stats": "生命 25 · 伤害 5",
+    "to": "/mobs/instance5.html#mob-instance5_boss_46_slime"
+  },
+  "instance5/boss_47_slime": {
+    "name": "成年沼精(分裂体)",
+    "region": "圣山",
+    "stats": "生命 49 · 伤害 7",
+    "to": "/mobs/instance5.html#mob-instance5_boss_47_slime"
+  },
+  "instance5/boss_48_slime": {
+    "name": "成年沼精(分裂体)",
+    "region": "圣山",
+    "stats": "生命 81 · 伤害 9",
+    "to": "/mobs/instance5.html#mob-instance5_boss_48_slime"
+  },
+  "instance5/boss_49_slime": {
+    "name": "幼年沼精",
+    "region": "圣山",
+    "stats": "生命 1",
+    "to": "/mobs/instance5.html#mob-instance5_boss_49_slime"
+  },
+  "instance5/boss_50_elder_guardian": {
+    "name": "淼",
+    "region": "圣山",
+    "stats": "BOSS · 生命 1000 · 伤害 8",
+    "to": "/mobs/instance5.html#mob-instance5_boss_50_elder_guardian"
+  },
+  "instance5/swamp_adult_slime": {
+    "name": "成年沼精",
+    "region": "圣山",
+    "stats": "生命 25 · 伤害 5",
+    "to": "/mobs/instance5.html#mob-instance5_swamp_adult_slime"
+  },
+  "north/boss_skeleton": {
+    "name": "反抗的 千里神射手",
+    "region": "玄水湖泊",
+    "stats": "BOSS · 生命 700 · 护甲 2 · 伤害 约 14",
+    "to": "/mobs/north.html#mob-north_boss_skeleton"
+  },
+  "north/box_skeleton": {
+    "name": "带着怨气的 骷髅",
+    "region": "玄水湖泊",
+    "stats": "生命 35 · 护甲 1 · 伤害 约 12",
+    "to": "/mobs/north.html#mob-north_box_skeleton"
+  },
+  "north/box_spider": {
+    "name": "带着怨气的 蜘蛛",
+    "region": "玄水湖泊",
+    "stats": "生命 23 · 伤害 6",
+    "to": "/mobs/north.html#mob-north_box_spider"
+  },
+  "north/box_zombie": {
+    "name": "带着怨气的 僵尸",
+    "region": "玄水湖泊",
+    "stats": "生命 52 · 护甲 3 · 伤害 9",
+    "to": "/mobs/north.html#mob-north_box_zombie"
+  },
+  "north/cave_spider": {
+    "name": "神速的 毒牙蜘蛛",
+    "region": "玄水湖泊",
+    "stats": "生命 23 · 伤害 4",
+    "to": "/mobs/north.html#mob-north_cave_spider"
+  },
+  "north/ex_doctor": {
+    "name": "恶医李大夫",
+    "region": "玄水湖泊",
+    "stats": "BOSS · 生命 200 · 护甲 8 · 伤害 11",
+    "to": "/mobs/north.html#mob-north_ex_doctor"
+  },
+  "north/skeleton": {
+    "name": "枯骨弓箭手",
+    "region": "玄水湖泊",
+    "stats": "生命 35 · 护甲 1 · 伤害 约 12",
+    "to": "/mobs/north.html#mob-north_skeleton"
+  },
+  "north/spider": {
+    "name": "蜘蛛",
+    "region": "玄水湖泊",
+    "stats": "生命 52 · 伤害 6",
+    "to": "/mobs/north.html#mob-north_spider"
+  },
+  "south/bird_blaze": {
+    "name": "燃火之力",
+    "region": "焱砂大漠",
+    "stats": "生命 25 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/south.html#mob-south_bird_blaze"
+  },
+  "south/bird_magma_cube": {
+    "name": "炬火之力",
+    "region": "焱砂大漠",
+    "stats": "生命 30 · 护甲 9 · 伤害 4",
+    "to": "/mobs/south.html#mob-south_bird_magma_cube"
+  },
+  "south/bird_zombie": {
+    "name": "穿火之力",
+    "region": "焱砂大漠",
+    "stats": "生命 30 · 护甲 2 · 伤害 8",
+    "to": "/mobs/south.html#mob-south_bird_zombie"
+  },
+  "south/blaze": {
+    "name": "火焰魔",
+    "region": "焱砂大漠",
+    "stats": "生命 35 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/south.html#mob-south_blaze"
+  },
+  "south/bosscube": {
+    "name": "凶神太岁",
+    "region": "焱砂大漠",
+    "stats": "BOSS · 生命 300 · 护甲 125 · 伤害 8",
+    "to": "/mobs/south.html#mob-south_bosscube"
+  },
+  "south/bosshusk": {
+    "name": "神速燃烧的 马贼团团长",
+    "region": "焱砂大漠",
+    "stats": "BOSS · 生命 700 · 护甲 4 · 伤害 9",
+    "to": "/mobs/south.html#mob-south_bosshusk"
+  },
+  "south/box2_blaze": {
+    "name": "携带补给品的 火焰魔",
+    "region": "焱砂大漠",
+    "stats": "生命 35 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/south.html#mob-south_box2_blaze"
+  },
+  "south/box2_husk": {
+    "name": "携带补给品的 兵马俑傀儡",
+    "region": "焱砂大漠",
+    "stats": "生命 52 · 护甲 2 · 伤害 3",
+    "to": "/mobs/south.html#mob-south_box2_husk"
+  },
+  "south/box2_magma_cube": {
+    "name": "携带补给品的 恶土之魂",
+    "region": "焱砂大漠",
+    "stats": "生命 40 · 护甲 12 · 伤害 4",
+    "to": "/mobs/south.html#mob-south_box2_magma_cube"
+  },
+  "south/box_blaze": {
+    "name": "携带文献的 火焰魔",
+    "region": "焱砂大漠",
+    "stats": "生命 35 · 伤害 火球 5 / 近战 5",
+    "to": "/mobs/south.html#mob-south_box_blaze"
+  },
+  "south/box_husk": {
+    "name": "携带文献的 兵马俑傀儡",
+    "region": "焱砂大漠",
+    "stats": "生命 52 · 护甲 2 · 伤害 3",
+    "to": "/mobs/south.html#mob-south_box_husk"
+  },
+  "south/box_magma_cube": {
+    "name": "携带文献的 恶土之魂",
+    "region": "焱砂大漠",
+    "stats": "生命 40 · 护甲 12 · 伤害 4",
+    "to": "/mobs/south.html#mob-south_box_magma_cube"
+  },
+  "south/husk": {
+    "name": "燃烧千斤的 兵马俑傀儡",
+    "region": "焱砂大漠",
+    "stats": "生命 52 · 护甲 2 · 伤害 3",
+    "to": "/mobs/south.html#mob-south_husk"
+  },
+  "south/magma_cube": {
+    "name": "恶土之魂",
+    "region": "焱砂大漠",
+    "stats": "生命 40 · 护甲 12 · 伤害 4",
+    "to": "/mobs/south.html#mob-south_magma_cube"
+  },
+  "south/skeleton": {
+    "name": "燃烧反抗的 马贼团射手",
+    "region": "焱砂大漠",
+    "stats": "生命 35 · 护甲 2 · 伤害 约 12",
+    "to": "/mobs/south.html#mob-south_skeleton"
+  },
+  "south/wither_skeleton": {
+    "name": "燃烧的 马贼团战士",
+    "region": "焱砂大漠",
+    "stats": "生命 35 · 护甲 2 · 伤害 7",
+    "to": "/mobs/south.html#mob-south_wither_skeleton"
+  },
+  "south/zombie": {
+    "name": "燃烧的 马贼团士兵",
+    "region": "焱砂大漠",
+    "stats": "生命 52 · 护甲 4 · 伤害 7",
+    "to": "/mobs/south.html#mob-south_zombie"
+  },
+  "te17/skeleton": {
+    "name": "魑魅",
+    "region": "玄水湖泊",
+    "stats": "生命 52 · 伤害 约 20",
+    "to": "/mobs/north.html#mob-te17_skeleton"
+  },
+  "te17/wither_skeleton": {
+    "name": "犼",
+    "region": "玄水湖泊",
+    "stats": "生命 52 · 伤害 8",
+    "to": "/mobs/north.html#mob-te17_wither_skeleton"
+  },
+  "te17/zombie": {
+    "name": "旱魃",
+    "region": "玄水湖泊",
+    "stats": "生命 80 · 护甲 2 · 伤害 5",
+    "to": "/mobs/north.html#mob-te17_zombie"
+  },
+  "test_ren/skeleton": {
+    "name": "火之关的试炼木偶",
+    "region": "种族试炼",
+    "stats": "生命 35 · 伤害 约 17",
+    "to": "/mobs/trials.html#mob-test_ren_skeleton"
+  },
+  "test_ren/wither_skeleton": {
+    "name": "火之关的试炼黑偶",
+    "region": "种族试炼",
+    "stats": "生命 80 · 伤害 11",
+    "to": "/mobs/trials.html#mob-test_ren_wither_skeleton"
+  },
+  "test_ren/zombie": {
+    "name": "火之关的试炼金偶",
+    "region": "种族试炼",
+    "stats": "生命 52 · 护甲 2 · 伤害 12",
+    "to": "/mobs/trials.html#mob-test_ren_zombie"
+  },
+  "test_zhan/magma_cube": {
+    "name": "体之关的巨石傀儡",
+    "region": "种族试炼",
+    "stats": "生命 80 · 护甲 12 · 伤害 5",
+    "to": "/mobs/trials.html#mob-test_zhan_magma_cube"
+  },
+  "test_zhan/spider": {
+    "name": "体之关的八爪傀儡",
+    "region": "种族试炼",
+    "stats": "生命 78 · 伤害 7",
+    "to": "/mobs/trials.html#mob-test_zhan_spider"
+  },
+  "test_zhan/wither_skeleton": {
+    "name": "体之关的焦火傀儡",
+    "region": "种族试炼",
+    "stats": "生命 52 · 伤害 7",
+    "to": "/mobs/trials.html#mob-test_zhan_wither_skeleton"
+  },
+  "trials/ex_zhan_ze_skeleton": {
+    "name": "公孙王府护卫",
+    "region": "种族试炼",
+    "stats": "生命 50 · 护甲 9 · 伤害 约 6",
+    "to": "/mobs/trials.html#mob-trials_ex_zhan_ze_skeleton"
+  },
+  "trials/ex_zhan_ze_zombie": {
+    "name": "公孙王府武师",
+    "region": "种族试炼",
+    "stats": "生命 75 · 护甲 15 · 伤害 13",
+    "to": "/mobs/trials.html#mob-trials_ex_zhan_ze_zombie"
+  },
+  "west/boss_wither_skeleton": {
+    "name": "神速强力的 焦骨战士",
+    "region": "虎爪山脉",
+    "stats": "BOSS · 生命 700 · 护甲 2 · 伤害 9",
+    "to": "/mobs/west.html#mob-west_boss_wither_skeleton"
+  },
+  "west/box_cave_spider": {
+    "name": "携带草药的 毒牙蜘蛛",
+    "region": "虎爪山脉",
+    "stats": "生命 23 · 伤害 6",
+    "to": "/mobs/west.html#mob-west_box_cave_spider"
+  },
+  "west/box_skeleton": {
+    "name": "携带草药的 枯骨弓箭手",
+    "region": "虎爪山脉",
+    "stats": "生命 35 · 护甲 1 · 伤害 约 12",
+    "to": "/mobs/west.html#mob-west_box_skeleton"
+  },
+  "west/box_zombie": {
+    "name": "携带草药的 僵尸",
+    "region": "虎爪山脉",
+    "stats": "生命 52 · 护甲 3 · 伤害 7",
+    "to": "/mobs/west.html#mob-west_box_zombie"
+  },
+  "west/cave_spider": {
+    "name": "毒牙蜘蛛",
+    "region": "虎爪山脉",
+    "stats": "生命 23 · 伤害 6",
+    "to": "/mobs/west.html#mob-west_cave_spider"
+  },
+  "west/ex_murder": {
+    "name": "杀人魔-客栈老板",
+    "region": "虎爪山脉",
+    "stats": "BOSS · 生命 250 · 护甲 6 · 伤害 8",
+    "to": "/mobs/west.html#mob-west_ex_murder"
+  },
+  "west/ex_xian_buffalo": {
+    "name": "发抖的水牛精",
+    "region": "虎爪山脉",
+    "stats": "生命 10 · 护甲 8",
+    "to": "/mobs/west.html#mob-west_ex_xian_buffalo"
+  },
+  "west/skeleton": {
+    "name": "反抗的 枯骨弓箭手",
+    "region": "虎爪山脉",
+    "stats": "生命 35 · 护甲 1 · 伤害 约 12",
+    "to": "/mobs/west.html#mob-west_skeleton"
+  },
+  "west/tiger_skeleton": {
+    "name": "强力的 白虎试炼守卫",
+    "region": "虎爪山脉",
+    "stats": "生命 500 · 护甲 2 · 伤害 约 4",
+    "to": "/mobs/west.html#mob-west_tiger_skeleton"
+  },
+  "west/zombie": {
+    "name": "千斤的 僵尸",
+    "region": "虎爪山脉",
+    "stats": "生命 52 · 护甲 3 · 伤害 7",
+    "to": "/mobs/west.html#mob-west_zombie"
+  }
+}

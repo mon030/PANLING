@@ -28,13 +28,13 @@ category:
 
 | 阵法 | 破阵方法 |
 | --- | --- |
-| 震雷·风驰电掣 | 两只角上各有一只「靐」，分别在<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="震雷北角·靐" coords="3153 190 -1845">北角</McMapLink>和<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="震雷南角·靐" coords="3153 190 -1835">南角</McMapLink>，两只都要杀。 |
-| 乾天·金乌火雨 | 杀乾天金乌拿<McGuideLink item="/items/function/instance/knockback_charm.html">击退符</McGuideLink>，从正面把<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="乾天本源·晶" coords="3126 141 -1839">云台前沿的「晶」</McMapLink>打下云台。站在<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="乾天云心" coords="3123 141 -1839">云心</McMapLink> 6 格范围外投符，靠得太近会被传走。 |
-| 坎水·恶水狂啸 | 到绿色的玄武石柱高处，击杀<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="坎水本源·淼" coords="3063 172 -1822">柱顶白砖缺口里的「淼」</McMapLink>。 |
-| 艮山·地虫倾巢 | 从白虎柱北侧的泥土缺口进去，击杀柱内的「芔」。 |
-| 离火·熔岩炼狱 | 从朱雀柱西侧有火光的窄门进去，击杀「焱」。 |
-| 坤地·地府使者 | 避开三只「垚」，从<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="坤地跑酷起点" coords="3132 147 -1818">朱雀柱东侧起点</McMapLink>沿青金石块往上跳，踩蓝白平台顶面的红圈踏板。 |
-| 兑泽·毒菌之潮 | 击杀沼精收集<McGuideLink item="/items/function/instance/xirang.html">息壤</McGuideLink>，四处漏斗各补 16 枚，共 64 枚。每填平一片毒沼就少一处刷怪点。 |
+| 震雷·风驰电掣 | 两只角上各有一只「<McGuideLink mob="instance5/boss_37_silverfish">靐</McGuideLink>」，分别在<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="震雷北角·靐" coords="3153 190 -1845">北角</McMapLink>和<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="震雷南角·靐" coords="3153 190 -1835">南角</McMapLink>，两只都要杀。 |
+| 乾天·金乌火雨 | 杀<McGuideLink mob="instance5/boss_42_ghast">乾天金乌</McGuideLink>拿<McGuideLink item="/items/function/instance/knockback_charm.html">击退符</McGuideLink>，从正面把<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="乾天本源·晶" coords="3126 141 -1839">云台前沿</McMapLink>的「<McGuideLink mob="instance5/boss_45_zombie">晶</McGuideLink>」打下云台。站在<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="乾天云心" coords="3123 141 -1839">云心</McMapLink> 6 格范围外投符，靠得太近会被传走。 |
+| 坎水·恶水狂啸 | 到绿色的玄武石柱高处，击杀<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="坎水本源·淼" coords="3063 172 -1822">柱顶白砖缺口</McMapLink>里的「<McGuideLink mob="instance5/boss_50_elder_guardian">淼</McGuideLink>」。 |
+| 艮山·地虫倾巢 | 从白虎柱北侧的泥土缺口进去，击杀柱内的「<McGuideLink mob="instance5/boss_39_slime">芔</McGuideLink>」。 |
+| 离火·熔岩炼狱 | 从朱雀柱西侧有火光的窄门进去，击杀「<McGuideLink mob="instance5/boss_34_wither_skeleton">焱</McGuideLink>」。 |
+| 坤地·地府使者 | 避开三只「<McGuideLink mob="instance5/boss_30_wither">垚</McGuideLink>」，从<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="坤地跑酷起点" coords="3132 147 -1818">朱雀柱东侧起点</McMapLink>沿青金石块往上跳，踩蓝白平台顶面的红圈踏板。 |
+| 兑泽·毒菌之潮 | 击杀<McGuideLink mob="instance5/boss_44_slime">沼精</McGuideLink>收集<McGuideLink item="/items/function/instance/xirang.html">息壤</McGuideLink>，四处漏斗各补 16 枚，共 64 枚。每填平一片毒沼就少一处刷怪点。 |
 | 巽风·腐蚀之雾 | 避开毒雾，打碎盘古身边和四圣兽石柱上的 8 颗末地水晶。 |
 
 <div class="pl-advanced">
@@ -64,11 +64,11 @@ category:
 
 ### 震雷的双角
 
-从进场处朝西抬头，找黑色额头两侧的金角。画面左边是南角，右边是北角。两边各派一人盯住角根，地面的[震雷魂](/mobs/instance5.md#mob-instance5_boss_36_silverfish)可以绕开。
+从进场处朝西抬头，找黑色额头两侧的金角。画面左边是南角，右边是北角。两边各派一人盯住角根，地面的<McGuideLink mob="instance5/boss_36_silverfish">震雷魂</McGuideLink>可以绕开。
 
 ![盘古额头两侧的金角，朝西看左南右北](https://i.111666.best/image/u4BEIPfpw8zQHmhk6YOObb.jpeg)
 
-[靐](/mobs/instance5.md#mob-instance5_boss_37_silverfish)和金砖颜色相近。沿金砖往额头看，瞄准两根短栅栏之间贴着砖面的小虫。每只 500 点生命值，两条震雷血条都要打空。
+<McGuideLink mob="instance5/boss_37_silverfish">靐</McGuideLink>和金砖颜色相近。沿金砖往额头看，瞄准两根短栅栏之间贴着砖面的小虫。每只 500 点生命值，两条震雷血条都要打空。
 
 ::: details 查看角根的靐
 
@@ -78,11 +78,11 @@ category:
 
 ### 乾天的云台 {#sky}
 
-白色云台在朱雀柱旁边，头顶带黑鸟图案的金色方块是[乾天金乌](/mobs/instance5.md#mob-instance5_boss_42_ghast)。每只掉落 4～8 枚击退符，容易与杂货商出售的<McGuideLink item="/items/function/extinguish_charm.html">退火符</McGuideLink>混淆。
+白色云台在朱雀柱旁边，头顶带黑鸟图案的金色方块是<McGuideLink mob="instance5/boss_42_ghast">乾天金乌</McGuideLink>。每只掉落 4～8 枚击退符，容易与杂货商出售的<McGuideLink item="/items/function/extinguish_charm.html">退火符</McGuideLink>混淆。
 
 ![红色朱雀柱旁的白云台，金乌在上方，晶在云台边缘](https://i.111666.best/image/mQ7oU190QDUD5RyAp66cL2.jpeg)
 
-从盘古头部一侧往西看，云台前沿站着红眼的[晶](/mobs/instance5.md#mob-instance5_boss_45_zombie)。对准它的正面投符，把它推离云台。直接打死还会再刷。看到「云朵的法力，将你排斥了出去…」就从传送落点回来，下次站远一点。
+从盘古头部一侧往西看，云台前沿站着红眼的<McGuideLink mob="instance5/boss_45_zombie">晶</McGuideLink>。对准它的正面投符，把它推离云台。直接打死还会再刷。看到「云朵的法力，将你排斥了出去…」就从传送落点回来，下次站远一点。
 
 ::: details 查看投符方向
 
@@ -94,7 +94,7 @@ category:
 
 ### 坎水 · 玄武柱
 
-沿南侧经过朱雀柱，继续往西找绿色柱顶。开阵后，柱身会挂下一整面瀑布。沿水流向上游，到了绿色横梁高度绕到西面，从白砖缺口里找[淼](/mobs/instance5.md#mob-instance5_boss_50_elder_guardian)。淼有 1000 点生命值。小怪被水流冲落时，留在柱上继续攻击淼。
+沿南侧经过朱雀柱，继续往西找绿色柱顶。开阵后，柱身会挂下一整面瀑布。沿水流向上游，到了绿色横梁高度绕到西面，从白砖缺口里找<McGuideLink mob="instance5/boss_50_elder_guardian">淼</McGuideLink>。淼有 1000 点生命值。小怪被水流冲落时，留在柱上继续攻击淼。
 
 ![玄武柱绿色横梁下方的水帘](https://i.111666.best/image/b4i9WRuYCEDfkWv2KhDI65.jpeg)
 
@@ -106,7 +106,7 @@ category:
 
 ### 艮山 · 白虎柱
 
-沿北侧经过青龙柱，继续向西走到白虎柱。绕到柱子和山壁之间，沿草坡上到能看见泥土的位置。朝南看，白砖中间有一道竖直缺口。进缺口后往左看，棕白色的大方块就是[芔](/mobs/instance5.md#mob-instance5_boss_39_slime)。
+沿北侧经过青龙柱，继续向西走到白虎柱。绕到柱子和山壁之间，沿草坡上到能看见泥土的位置。朝南看，白砖中间有一道竖直缺口。进缺口后往左看，棕白色的大方块就是<McGuideLink mob="instance5/boss_39_slime">芔</McGuideLink>。
 
 ![从北侧草坡看白虎柱，泥土露出的地方是入口](https://i.111666.best/image/wejAtPK5WkeEB8oOxpOEJ5.jpeg)
 
@@ -116,11 +116,11 @@ category:
 
 :::
 
-芔有 1000 点生命值。进场处两侧的土石堆会刷出[艮山魂](/mobs/instance5.md#mob-instance5_boss_38_endermite)，留人掩护通往白虎柱的路，破阵的人直接进柱。
+芔有 1000 点生命值。进场处两侧的土石堆会刷出<McGuideLink mob="instance5/boss_38_endermite">艮山魂</McGuideLink>，留人掩护通往白虎柱的路，破阵的人直接进柱。
 
 ### 离火 · 朱雀柱
 
-从红色朱雀柱绕到西面，朝东看白色柱身。红色方块下方有一道透出火光的<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="朱雀柱窄门" coords="3119 148 -1821">窄门</McMapLink>。进门稍向右转，找站在红圈上的黑色骷髅[焱](/mobs/instance5.md#mob-instance5_boss_34_wither_skeleton)。
+从红色朱雀柱绕到西面，朝东看白色柱身。红色方块下方有一道透出火光的<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="朱雀柱窄门" coords="3119 148 -1821">窄门</McMapLink>。进门稍向右转，找站在红圈上的黑色骷髅<McGuideLink mob="instance5/boss_34_wither_skeleton">焱</McGuideLink>。
 
 ![朱雀柱西面，红色方块下方透出火光的入口](https://i.111666.best/image/FQ5IGrtre85bnjUiz85GhX.jpeg)
 
@@ -134,7 +134,7 @@ category:
 
 ## 坤地跑酷 {#earth}
 
-开阵后有三只[垚](/mobs/instance5.md#mob-instance5_boss_30_wither)先后出现。让队友引开它们，跑酷的人先上朱雀柱东面的红色方块。第一块青金石紧挨着红色横枝，材质包里看起来像灰褐色的花纹方块。
+开阵后有三只<McGuideLink mob="instance5/boss_30_wither">垚</McGuideLink>先后出现。让队友引开它们，跑酷的人先上朱雀柱东面的红色方块。第一块青金石紧挨着红色横枝，材质包里看起来像灰褐色的花纹方块。
 
 ![从朱雀柱旁看跑酷起点，沿右侧悬空的花纹方块向上跳](https://i.111666.best/image/D8OOT1F3dc9Gh9dMnO1zZH.jpeg)
 
@@ -258,7 +258,7 @@ category:
 
 ## 盘古内核
 
-本轮阵法全部破解后，队伍会被送回<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="破阵后集合落点" coords="3175 133 -1839">战场东侧落点</McMapLink>。往西进入盘古体内，击破<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="盘古内核" coords="3084 131 -1840">体内外壳深处</McMapLink>的[显露出的盘古内核](/mobs/instance5.md#mob-instance5_boss_40_blaze)。内核有 1024 点生命值。护核守卫会在内核被击破后一起消失，能直接打到内核就不用先清场。
+本轮阵法全部破解后，队伍会被送回<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="破阵后集合落点" coords="3175 133 -1839">战场东侧落点</McMapLink>。往西进入盘古体内，击破<McMapLink loc-id="Penglai:圣山内部/假盘古战斗" name="盘古内核" coords="3084 131 -1840">体内外壳深处</McMapLink>的<McGuideLink mob="instance5/boss_40_blaze">显露出的盘古内核</McGuideLink>。内核有 1024 点生命值。护核守卫会在内核被击破后一起消失，能直接打到内核就不用先清场。
 
 从落点往西走，左手边是红色方块。穿过护核守卫，沿白色骨架中间的台阶往上，直到脚下变成红黑相间的地面。
 
@@ -297,6 +297,18 @@ category:
 ![复活房西侧的返回按钮，上方有三个绿色「命」字](https://i.111666.best/image/ToBpWUGjnbRxzNHR0AyoV0.jpeg)
 
 东侧木阶通向另一扇门。选择「放弃战斗，离开圣山」会被送到<McMapLink loc-id="other:奈何桥">奈何桥</McMapLink>，重生点也会改到那里。
+
+<div class="pl-advanced">
+
+::: info 兑泽满仓检测与复活计数
+
+兑泽开启时，`swamp/start_up` 在四处漏斗的首格（`Slot:0b`）各预置 `48` 枚 `panling:instance5_dirt`，其余四格由不可堆叠物品占位；投入 `16` 枚补满 `64` 枚即触发比较器满仓信号填平对应毒沼。此外圣山战场每刻执行 `kill @e[type=minecraft:fishing_bobber]`，禁用钓竿拉怪。
+
+个人复活次数 `instance5_relife` 在开场时归零，`pld:instances/instance5/back` 按当前次数 `0`～`4` 及 `5..` 依次扣除 `1`、`2`、`4`、`8`、`16`、`32` 枚 `panling:relive_stone` 并将次数加 `1`。
+
+:::
+
+</div>
 
 如果场内五个种族各有至少一名完成本族隐藏剧情的玩家，当前没有战役进行，且真盘古决战尚未通关，第八次击破内核后会接上[真盘古](/mobs/final_battle.md)的剧情，这时不会传送到圣山奖励房。布阵和护送路线见[真盘古通关攻略](./final_battle.md)。
 

@@ -119,7 +119,7 @@ async function copy() {
     </label>
     <small v-if="failed">命令加载失败，请联网刷新。</small>
     <template v-else-if="item">
-      <div>{{ item.name }} · <code>{{ item.itemId }}</code> · <code>{{ item.base }}</code>
+      <div>{{ item.name }}<template v-if="item.itemId"> · <code>{{ item.itemId }}</code></template> · <code>{{ item.base }}</code>
         <template v-if="variant?.model !== undefined"> · CustomModelData <code>{{ variant.model }}</code></template>
       </div>
       <details>

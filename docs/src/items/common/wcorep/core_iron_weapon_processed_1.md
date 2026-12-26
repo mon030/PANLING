@@ -16,9 +16,9 @@ itemIds:
 
 ## 基本信息
 
-- **适用职业**：弓箭手（等级限制 50 级）｜**对应成品**：[逐日](../../../equipments/weapon/archer/bow6.md)
-- **获取方式**：在蓬莱[神匠-无名](../../../npcs/penglai.md#npc-trader_legend_forge)处以 1 枚[九转镔铁](../forge/core_iron_weapon.md) + 16 张银票兑换。
-- **主要用途**：在锻造台搭配 16 枚[圣兽徽记](../instance/instance5_collection.md)锻造或强化[逐日](../../../equipments/weapon/archer/bow6.md)。
+- **适用职业**：弓箭手（等级限制 50 级）｜**对应成品**：<McGuideLink item="/equipments/weapon/archer/bow6.html">逐日</McGuideLink>
+- **获取方式**：在蓬莱<McGuideLink npc="penglai/trader_legend_forge">神匠-无名</McGuideLink>处以 1 枚<McGuideLink item="/items/common/forge/core_iron_weapon.html">九转镔铁</McGuideLink> + 16 张银票兑换。
+- **主要用途**：在锻造台搭配 16 枚<McGuideLink item="/items/common/instance/instance5_collection.html">圣兽徽记</McGuideLink>锻造或强化<McGuideLink item="/equipments/weapon/archer/bow6.html">逐日</McGuideLink>。
 
 ## 描述
 

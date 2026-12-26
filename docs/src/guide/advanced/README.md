@@ -14,6 +14,7 @@ category:
 | 改善现有装备 | [强化](./enhancement.md) · [洗炼](./refining.md) · [附灵](./enchanting.md) |
 | [试炼祝福](./blessing/README.md) | [盘古试炼·盘古命脉](./blessing/shen.md) · [蚩尤试炼·战神之力](./blessing/zhan.md) · [女娲试炼·女娲守护](./blessing/ren.md) |
 | 组队通关 | [副本准备与奖励](./instances/README.md) · [圣山](./instances/instance5.md) |
+| [战役](./campaign/README.md) | [战役玩法介绍](./campaign/README.md) · [逆天计划](./campaign/rebellion.md) · [斩妖除魔](./campaign/demons.md) · [进攻镇妖塔](./campaign/tower.md) |
 | 解锁隐藏结局 | [五族隐藏任务](./truth.md) · [真盘古](./instances/final_battle.md) |
 
 <Catalog />

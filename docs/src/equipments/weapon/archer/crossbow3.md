@@ -20,7 +20,7 @@ itemIds:
 - **限制职业**：弓箭手｜**等级限制**：20 级
 - **基础属性**：箭矢强度 3.0
 - **强化与附灵**：强化上限：二锻｜附灵上限：壹级
-- **锻造方式**：铁匠铺锻造台使用 [红翎弩雏形[游侠]](../../../items/common/wcorep/wcorep311.md) + 4 枚 [精炼火元素](../../../items/common/element/refined/rfire.md) 锻造
+- **锻造方式**：铁匠铺锻造台使用 [红翎弩雏形[游侠]](../../../items/common/wcorep/wcorep311.md) + 4 枚 <McGuideLink item="/items/common/element/refined/rfire.html">精炼火元素</McGuideLink> 锻造
 
 ## 锻造配方
 

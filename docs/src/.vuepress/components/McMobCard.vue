@@ -630,7 +630,7 @@ onBeforeUnmount(() => {
           <div class="pl-mob-card__section-head">
             <span class="pl-mob-card__section-title">
               掉落物
-              <span v-if="dropList.length" class="pl-mob-card__count">（{{ dropList.length }} 种）</span>
+              <span v-if="dropList.length" class="pl-mob-card__count">（{{ dropList.length }} 条）</span>
             </span>
           </div>
 
@@ -657,7 +657,7 @@ onBeforeUnmount(() => {
               class="pl-mob-card__toggle-btn"
               @click="dropsExpanded = !dropsExpanded"
             >
-              {{ dropsExpanded ? "收起掉落物" : `展开全部 ${dropList.length} 种掉落物` }}
+              {{ dropsExpanded ? "收起掉落物" : `展开全部 ${dropList.length} 条掉落记录` }}
             </button>
           </div>
           <p v-else class="pl-mob-card__empty">无独立击杀掉落</p>

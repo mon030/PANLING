@@ -10,9 +10,9 @@ category:
   - 武器图鉴
 ---
 
-武器在锻造台[强化](../../guide/advanced/enhancement.md)至一～四锻时，会从对应职业、分支与品阶的词条池中随机抽取一条**与已有特性不重复**的强化特性，也可使用对应编号的[词条洗炼石](../../items/common/refine/refine_stone.md)重洗指定槽位（详见[装备洗炼](../../guide/advanced/refining.md)）。
+武器在锻造台[强化](../../guide/advanced/enhancement.md)至一～四锻时，会从对应职业、分支与品阶的词条池中随机抽取一条**与已有特性不重复**的强化特性，也可使用对应编号的<McGuideLink item="/items/common/refine/refine_stone.html">词条洗炼石</McGuideLink>重洗指定槽位（详见[装备洗炼](../../guide/advanced/refining.md)）。
 
-本页依据数据包 `pld:dz/enhance` 收录全部 **42 条** 武器强化特性：
+本页<span class="pl-advanced">依据数据包 `pld:dz/enhance` </span>收录全部 **42 条** 武器强化特性：
 
 - **强化等级上限**：二阶一锻、三阶二锻、四阶三锻（炼丹师锁魂炉二锻）、五阶三锻、六阶四锻。一阶武器与初始三阶炼丹炉无法强化。
 - **六阶四锻专属**：编号 `36–41` 的 **6 条红色特性**仅在**六阶武器达到四锻（第 4 条槽位）**或使用「词条洗炼石·四」重洗第 4 条时进入词条池。

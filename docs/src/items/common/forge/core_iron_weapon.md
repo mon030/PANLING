@@ -18,7 +18,7 @@ itemIds:
 
 - **稀有度**：六阶传说（★★★★★★）｜**适用类型**：六阶传说武器
 - **获取方式**：圣山首次通关成就必得 ×1（背包满自动发邮件）；[圣山金宝箱](../../../loots/chests.md#loot-chests_goldchests_instance5) 12.5% 概率掉落。
-- **主要用途**：在蓬莱[神匠-无名](../../../npcs/penglai.md#npc-trader_legend_forge)处搭配 16 张银票加工为各职业六阶武器雏形（[金箍棒雏形](../wcorep/core_iron_weapon_processed_0.md) / [逐日雏形](../wcorep/core_iron_weapon_processed_1.md) / [混元神鼎雏形](../wcorep/core_iron_weapon_processed_2.md)），也可直接兑换 16 枚[圣兽徽记](../instance/instance5_collection.md)。
+- **主要用途**：在蓬莱<McGuideLink npc="penglai/trader_legend_forge">神匠-无名</McGuideLink>处搭配 16 张银票加工为各职业六阶武器雏形（<McGuideLink item="/items/common/wcorep/core_iron_weapon_processed_0.html">金箍棒雏形</McGuideLink> / <McGuideLink item="/items/common/wcorep/core_iron_weapon_processed_1.html">逐日雏形</McGuideLink> / <McGuideLink item="/items/common/wcorep/core_iron_weapon_processed_2.html">混元神鼎雏形</McGuideLink>），也可直接兑换 16 枚<McGuideLink item="/items/common/instance/instance5_collection.html">圣兽徽记</McGuideLink>。
 
 ## 描述
 

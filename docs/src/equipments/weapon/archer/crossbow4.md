@@ -20,7 +20,7 @@ itemIds:
 - **限制职业**：弓箭手｜**等级限制**：30 级
 - **基础属性**：箭矢强度 4.5
 - **强化与附灵**：强化上限：三锻｜附灵上限：贰级及以下
-- **锻造方式**：铁匠铺锻造台使用 [蛟龙弩雏形[游侠]](../../../items/common/wcorep/wcorep411.md) + 10 枚 [精炼土元素](../../../items/common/element/refined/rearth.md) 锻造
+- **锻造方式**：铁匠铺锻造台使用 [蛟龙弩雏形[游侠]](../../../items/common/wcorep/wcorep411.md) + 10 枚 <McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink> 锻造
 
 ## 锻造配方
 

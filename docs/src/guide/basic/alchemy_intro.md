@@ -51,3 +51,13 @@ next: ./alchemy_guide
 只有**逢木回春露、封喉**支持双倍。万灵丹的速、跃两种配方和洛神丹只用初级药引。起死回生泉、见血封喉各有专用的究极药引。其余药方和每炉产量见[炼丹集注](./alchemy_guide.md)。
 
 游戏内教学书见[《炼丹入门》与《丹药集注》原文](/stories/other/alchemy.md)。
+
+<div class="pl-advanced">
+
+::: info 五格漏斗配方匹配机制
+
+炼丹炉实为五格漏斗（`minecraft:hopper`）。按下按钮后，`pld:system/ld/ldmain1` 先将漏斗克隆至上方 7 格作为对照副本，统计非空格数 `ld_count` 后遍历 `#pld:ld_recipes` 严格校验 `Slot:0b`～`4b` 的物品 ID 与精确堆叠数 `Count`（多放材料、拆成多格或中间留空均不会命中任何配方，原物品保持不变）；比对副本检测到漏斗内容被替换为成品后即判定 `ldsuccess=1`，并授予进度 `pld:experience/job/2/ld`。
+
+:::
+
+</div>

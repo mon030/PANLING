@@ -85,13 +85,13 @@ category:
 
 | 羊毛 | 留下 | 击杀 |
 | --- | --- | --- |
-| 白色 | [白衣御林军](/mobs/instance1.md#mob-instance1_boss_2_zombie)（僵尸） | 红衣、绿衣 |
-| 红色 | [红衣御林军](/mobs/instance1.md#mob-instance1_boss_1_husk)（尸壳） | 白衣、绿衣 |
-| 绿色 | [绿衣御林军](/mobs/instance1.md#mob-instance1_boss_3_skeleton)（骷髅） | 红衣、白衣 |
+| 白色 | <McGuideLink mob="instance1/boss_2_zombie">白衣御林军</McGuideLink>（僵尸） | 红衣、绿衣 |
+| 红色 | <McGuideLink mob="instance1/boss_1_husk">红衣御林军</McGuideLink>（尸壳） | 白衣、绿衣 |
+| 绿色 | <McGuideLink mob="instance1/boss_3_skeleton">绿衣御林军</McGuideLink>（骷髅） | 红衣、白衣 |
 
-每种颜色各刷 5 名[御林军](/mobs/instance1.md#mob-instance1_boss_1_husk)，约有 4 分钟清掉其中两色。白衣只有 80 点生命值，遇到白色羊毛时，把白衣引到一边再打，别在人堆里横扫。
+每种颜色各刷 5 名<McGuideLink mob="instance1/boss_1_husk">御林军</McGuideLink>，约有 4 分钟清掉其中两色。白衣只有 80 点生命值，遇到白色羊毛时，把白衣引到一边再打，别在人堆里横扫。
 
-两色清完后，留下的御林军会退场。约 2 秒后，棺木旁会刷出两名[亲卫弓兵](/mobs/instance1.md#mob-instance1_boss_4_skeleton)和两名[亲卫斧兵](/mobs/instance1.md#mob-instance1_boss_5_wither_skeleton)。弓兵在西边，斧兵在东边，队友可以从两侧分头打。**3 分钟内杀完四名亲卫**，棺椁耐久才会减 1。
+两色清完后，留下的御林军会退场。约 2 秒后，棺木旁会刷出两名<McGuideLink mob="instance1/boss_4_skeleton">亲卫弓兵</McGuideLink>和两名<McGuideLink mob="instance1/boss_5_wither_skeleton">亲卫斧兵</McGuideLink>。弓兵在西边，斧兵在东边，队友可以从两侧分头打。**3 分钟内杀完四名亲卫**，棺椁耐久才会减 1。
 
 <div class="pl-advanced">
 
@@ -111,7 +111,7 @@ category:
 
 ![始皇帝](https://i.111666.best/image/mCWC6f3rJOCWNA20pKQqYy.png)
 
-打完 **9 轮**后，[强力的 始皇帝亡魂](/mobs/instance1.md#mob-instance1_boss_7_wither_skeleton)会骑着[神速的 始皇帝座骑](/mobs/instance1.md#mob-instance1_boss_6_cave_spider)在<McMapLink loc-id="east:始皇陵/金砖" name="棺木前" coords="2807 71 -414">棺木前</McMapLink>出现。座骑有 200 点生命值，亡魂有 800 点。先杀座骑，亡魂落地后再集中打。两只都死了才算通关。
+打完 **9 轮**后，<McGuideLink mob="instance1/boss_7_wither_skeleton">强力的 始皇帝亡魂</McGuideLink>会骑着<McGuideLink mob="instance1/boss_6_cave_spider">神速的 始皇帝座骑</McGuideLink>在<McMapLink loc-id="east:始皇陵/金砖" name="棺木前" coords="2807 71 -414">棺木前</McMapLink>出现。座骑有 200 点生命值，亡魂有 800 点。先杀座骑，亡魂落地后再集中打。两只都死了才算通关。
 
 <div class="pl-advanced">
 

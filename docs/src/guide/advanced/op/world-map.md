@@ -59,7 +59,7 @@ import OpCommand from "./OpCommand.vue"
 
 ## 第 4 页 · 播放音乐
 
-加载盘灵资源包并开启「唱片机和音符盒」音量。点击「战斗一」「战斗二」「战神驻地」或「叶灵谷」播放[对应配乐](../../../items/music/battle_event.md)。切歌和「停止播放」只对你生效，仅针对这四首曲目的唱片声道。
+加载盘灵资源包并开启「唱片机和音符盒」音量。点击「战斗一」「战斗二」「战神驻地」或「叶灵谷」播放<McGuideLink item="/items/music/battle_event.html">对应配乐</McGuideLink>。切歌和「停止播放」只对你生效，仅针对这四首曲目的唱片声道。
 
 ## 新版坐标速查
 

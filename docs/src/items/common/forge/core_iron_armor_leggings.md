@@ -18,7 +18,7 @@ itemIds:
 
 - **稀有度**：六阶传说（★★★★★★）｜**适用部位**：护腿
 - **获取方式**：镇妖塔地上第 10 层首次通关成就必得 ×1（背包满自动发邮件）；[镇妖塔（地上层）金宝箱](../../../loots/chests.md#loot-chests_goldchests_instance3) 10% 概率掉落，[镇妖塔（地下层）金宝箱](../../../loots/chests.md#loot-chests_goldchests_instance30) 20% 概率掉落。
-- **主要用途**：在锻造台搭配五阶护腿与 16 枚[太极碎星](../instance/instance3_collection.md)锻造[六阶七星圣兽护腿](../../../equipments/armor/tier6/)；也可在[旅行收藏家-镇妖塔](../../../npcs/west.md#npc-trader_instance3)处兑换 16 枚太极碎星。
+- **主要用途**：在锻造台搭配五阶护腿与 16 枚<McGuideLink item="/items/common/instance/instance3_collection.html">太极碎星</McGuideLink>锻造[六阶七星圣兽护腿](../../../equipments/armor/tier6/)；也可在<McGuideLink npc="west/trader_instance3">旅行收藏家-镇妖塔</McGuideLink>处兑换 16 枚太极碎星。
 
 ## 描述
 

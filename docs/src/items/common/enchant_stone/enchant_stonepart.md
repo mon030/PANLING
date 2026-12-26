@@ -17,7 +17,7 @@ itemIds:
 ## 基本信息
 
 - **获取方式**：野外怪物与 Boss 掉落、副本铜/银宝箱掉落、各副本旅行收藏家处用副本货币兑换、竹简管理员处用古老的竹简兑换，或在锻造台敲碎附灵石返还（壹级返 1 / 贰级返 4 / 叁级返 16）。
-- **主要用途**：在皇城[附灵师-太一](../../../npcs/middle.md#npc-tong18)（4 枚换壹级）、[高阶附灵师](../../../npcs/middle.md#npc-tong19)（16 枚换贰级）与叶灵谷[竹简管理员](../../../npcs/yao.md#npc-tong20)（64 枚换叁级）处兑换各类附灵石。
+- **主要用途**：在皇城<McGuideLink npc="middle/tong18">附灵师-太一</McGuideLink>（4 枚换壹级）、<McGuideLink npc="middle/tong19">高阶附灵师</McGuideLink>（16 枚换贰级）与叶灵谷<McGuideLink npc="yao/tong20">竹简管理员</McGuideLink>（64 枚换叁级）处兑换各类附灵石。
 
 ## 描述
 

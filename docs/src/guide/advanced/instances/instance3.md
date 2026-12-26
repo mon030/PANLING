@@ -10,7 +10,7 @@ category:
   - 副本通关攻略
 ---
 
-正塔 **10 级**可进。想拿首通的<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink>，要打到第十层并领奖。<span id="underground"></span>归偶上仙在[镇妖塔·反塔](./instance3_0.md#underground)。
+正塔 **10 级**可进。想拿首通的<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink>，要打到第十层并领奖。<span id="underground"></span><McGuideLink mob="instance3_0/boss_21_zombie">归偶上仙</McGuideLink>在[镇妖塔·反塔](./instance3_0.md#underground)。
 
 ## 进塔准备 {#tower}
 
@@ -28,7 +28,7 @@ category:
 
 :::
 
-二至五层可以用二阶武器和防具单人挑战，先打通第五层，解锁第六层入口。准备上塔顶时，推荐 **30 级、四阶武器和防具，3～5 人同行**。第九层的枯骨妖有 120 点生命值，塔顶还要在限时内反复收集勾玉。
+二至五层可以用二阶武器和防具单人挑战，先打通第五层，解锁第六层入口。准备上塔顶时，推荐 **30 级、四阶武器和防具，3～5 人同行**。第九层的<McGuideLink mob="instance3/9_wither_skeleton">枯骨妖</McGuideLink>有 120 点生命值，塔顶还要在限时内反复收集勾玉。
 
 ## 第二至第九层
 
@@ -40,14 +40,14 @@ category:
 
 | 楼层 | 怪物 | 打法 |
 | --- | --- | --- |
-| 二层 | [蜘蛛精](/mobs/instance3.md#mob-instance3_2_spider)、[僵尸](/mobs/instance3.md#mob-instance3_2_zombie) | 怪物只有 16～20 点生命值，能快速击杀就多打几只缩短倒计时。 |
-| 三层 | [白骨精](/mobs/instance3.md#mob-instance3_3_skeleton)、[蜘蛛精](/mobs/instance3.md#mob-instance3_3_spider) | 蜘蛛精贴身时先清掉，再去追白骨精。 |
-| 四层 | [火焰妖精](/mobs/instance3.md#mob-instance3_4_blaze)、[燃烧的 白骨精](/mobs/instance3.md#mob-instance3_4_skeleton) | 两种怪都能远攻，先清一侧，别站在中间挨打。 |
-| 五层 | [火焰妖精](/mobs/instance3.md#mob-instance3_5_blaze)、[巨石妖](/mobs/instance3.md#mob-instance3_5_magma_cube) | 快过层时先保命，倒计时走完就能解锁第六层。 |
-| 六层 | [小石妖](/mobs/instance3.md#mob-instance3_6_magma_cube)、[僵尸](/mobs/instance3.md#mob-instance3_6_zombie) | 小石妖有 30 点生命值，僵尸有 50 点。想缩短时间可以先打小石妖。 |
-| 七层 | [毒蜘蛛精](/mobs/instance3.md#mob-instance3_7_cave_spider)、[燃烧的 白骨精](/mobs/instance3.md#mob-instance3_7_skeleton)、[僵尸](/mobs/instance3.md#mob-instance3_7_zombie) | 带上<McGuideLink item="/items/function/potion/td0.html">解毒丹</McGuideLink>，先清贴身的毒蜘蛛精。 |
-| 八层 | [火焰妖精](/mobs/instance3.md#mob-instance3_8_blaze)、[傀儡妖](/mobs/instance3.md#mob-instance3_8_husk)、[千斤的 巨石妖](/mobs/instance3.md#mob-instance3_8_magma_cube) | 近战拖住傀儡妖和巨石妖，弓箭手先处理火焰妖精。 |
-| 九层 | [燃烧的 白骨精](/mobs/instance3.md#mob-instance3_9_skeleton)、[枯骨妖](/mobs/instance3.md#mob-instance3_9_wither_skeleton) | 两种怪都有至少 100 点生命值，清怪吃力就守住一侧等倒计时。 |
+| 二层 | <McGuideLink mob="instance3/2_spider">蜘蛛精</McGuideLink>、<McGuideLink mob="instance3/2_zombie">僵尸</McGuideLink> | 怪物只有 16～20 点生命值，能快速击杀就多打几只缩短倒计时。 |
+| 三层 | <McGuideLink mob="instance3/3_skeleton">白骨精</McGuideLink>、<McGuideLink mob="instance3/3_spider">蜘蛛精</McGuideLink> | 蜘蛛精贴身时先清掉，再去追白骨精。 |
+| 四层 | <McGuideLink mob="instance3/4_blaze">火焰妖精</McGuideLink>、<McGuideLink mob="instance3/4_skeleton">燃烧的 白骨精</McGuideLink> | 两种怪都能远攻，先清一侧，别站在中间挨打。 |
+| 五层 | <McGuideLink mob="instance3/5_blaze">火焰妖精</McGuideLink>、<McGuideLink mob="instance3/5_magma_cube">巨石妖</McGuideLink> | 快过层时先保命，倒计时走完就能解锁第六层。 |
+| 六层 | <McGuideLink mob="instance3/6_magma_cube">小石妖</McGuideLink>、<McGuideLink mob="instance3/6_zombie">僵尸</McGuideLink> | 小石妖有 30 点生命值，僵尸有 50 点。想缩短时间可以先打小石妖。 |
+| 七层 | <McGuideLink mob="instance3/7_cave_spider">毒蜘蛛精</McGuideLink>、<McGuideLink mob="instance3/7_skeleton">燃烧的 白骨精</McGuideLink>、<McGuideLink mob="instance3/7_zombie">僵尸</McGuideLink> | 带上<McGuideLink item="/items/function/potion/td0.html">解毒丹</McGuideLink>，先清贴身的毒蜘蛛精。 |
+| 八层 | <McGuideLink mob="instance3/8_blaze">火焰妖精</McGuideLink>、<McGuideLink mob="instance3/8_husk">傀儡妖</McGuideLink>、<McGuideLink mob="instance3/8_magma_cube">千斤的 巨石妖</McGuideLink> | 近战拖住傀儡妖和巨石妖，弓箭手先处理火焰妖精。 |
+| 九层 | <McGuideLink mob="instance3/9_skeleton">燃烧的 白骨精</McGuideLink>、<McGuideLink mob="instance3/9_wither_skeleton">枯骨妖</McGuideLink> | 两种怪都有至少 100 点生命值，清怪吃力就守住一侧等倒计时。 |
 
 第六、七层过关后有铜宝箱，带上<McGuideLink item="/items/function/key/copperkey.html">铜钥匙</McGuideLink>。第八、九层的银宝箱用<McGuideLink item="/items/function/key/silverkey.html">银钥匙</McGuideLink>。各层怪物见[镇妖塔怪物图鉴](/mobs/instance3.md)。
 
@@ -91,8 +91,8 @@ category:
 
 | 长老双眼 | 击杀目标 | 投入的<McGuideLink item="/items/function/instance/gouyu.html">勾玉</McGuideLink> | 柱脚投放口 |
 | --- | --- | --- | --- |
-| 白色 | [白无常](/mobs/instance3.md#mob-instance3_10_skeleton) | 白色勾玉 8 枚 | 北边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="少阳眼东侧漏斗" coords="2716 68 -895">阴鱼的少阳眼</McMapLink> |
-| 黑色 | [黑无常](/mobs/instance3.md#mob-instance3_10_wither_skeleton) | 黑色勾玉 8 枚 | 南边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="少阴眼东侧漏斗" coords="2716 68 -875">阳鱼的少阴眼</McMapLink> |
+| 白色 | <McGuideLink mob="instance3/10_skeleton">白无常</McGuideLink> | 白色勾玉 8 枚 | 北边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="少阳眼东侧漏斗" coords="2716 68 -895">阴鱼的少阳眼</McMapLink> |
+| 黑色 | <McGuideLink mob="instance3/10_wither_skeleton">黑无常</McGuideLink> | 黑色勾玉 8 枚 | 南边，<McMapLink loc-id="west:镇妖塔/正塔金砖" name="少阴眼东侧漏斗" coords="2716 68 -875">阳鱼的少阴眼</McMapLink> |
 
 每轮限时 **150 秒**。弓箭手优先打白无常，近战负责黑无常。把本轮需要的 8 枚勾玉交给一人，走到对应红柱的东侧，面朝西，**把勾玉丢进柱脚贴着地面的灰色漏斗**。箱子埋在柱子下方，漏斗会把勾玉送进去，给它留出传输时间。
 

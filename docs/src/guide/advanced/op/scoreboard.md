@@ -43,7 +43,7 @@ import OpCommand from "./OpCommand.vue"
 | `job` | `dummy` | 职业编号：`0` 战士、`1` 弓箭手、`2` 炼丹师 |
 | `racefriend0` ~ `racefriend4` | `dummy` | 五族友好度（依次对应神、妖、仙、战神、人族；本族庇佑需 `≥ 1`，真相剧情默认需 `≥ 50`） |
 | `raceeffect` | `dummy` | 种族庇佑生效标记（修改种族或友好度后可执行 `/function pld:test/raceeffect_check` 重新判定） |
-| `honor` | `dummy` | [功勋值](../../../items/function/currency/honor.md)（PVP 战役与兑换用计分板货币，重选种族会清零） |
+| `honor` | `dummy` | <McGuideLink item="/items/function/currency/honor.html">功勋值</McGuideLink>（PVP 战役与兑换用计分板货币，重选种族会清零） |
 | `achievement_point` | `dummy` | 资历 / 成就点（开启隐藏真相剧情默认需 `≥ 300`） |
 | `dragon` / `bird` / `tiger` / `turtle` | `dummy` | 青龙 / 朱雀 / 白虎 / 玄武四圣兽试炼通过标记（`1` 为通过） |
 | `test_bless` | `dummy` | 试炼祝福状态标记 |

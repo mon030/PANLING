@@ -18,7 +18,7 @@ itemIds:
 
 - **稀有度**：六阶传说（★★★★★★）｜**适用部位**：靴子
 - **获取方式**：回荡着哭声的山谷首次通关成就必得 ×1（背包满自动发邮件）；[回荡着哭声的山谷金宝箱](../../../loots/chests.md#loot-chests_goldchests_instance4) 10% 概率掉落。
-- **主要用途**：在锻造台搭配五阶靴子与 16 枚[余泪](../instance/instance4_collection.md)锻造[六阶七星圣兽靴子](../../../equipments/armor/tier6/)；也可在[旅行收藏家-哭声回荡山谷](../../../npcs/west.md#npc-trader_instance4)处兑换 16 枚余泪。
+- **主要用途**：在锻造台搭配五阶靴子与 16 枚<McGuideLink item="/items/common/instance/instance4_collection.html">余泪</McGuideLink>锻造[六阶七星圣兽靴子](../../../equipments/armor/tier6/)；也可在<McGuideLink npc="west/trader_instance4">旅行收藏家-哭声回荡山谷</McGuideLink>处兑换 16 枚余泪。
 
 ## 描述
 

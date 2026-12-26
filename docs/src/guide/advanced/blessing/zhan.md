@@ -24,6 +24,16 @@ category:
 
 两种攻击共用冷却。例如远程命中并回血后，改用近战也要等满 8 秒。
 
+<div class="pl-advanced">
+
+::: info 嗜血心眼持握与命中判定
+
+近战（进度 `pld:system/test_bless/zhan0`）与投射物命中（`zhan1`）分别调用 `pld:system/test_bless/zhan/check0` 与 `check1`：要求 `test_bless_act=3`、未处于 `bless_cool` 冷却，且主副手之一为 `panling:zhan_test_bless`、另一手物品带 `act:1, type:1`（已激活武器）。近战 `check0` 额外兼容炼丹师（`job=2`）持 `CustomModelData:1, type:1` 的初始丹炉，远程 `check1` 未设该兼容分支。触发时给予 `instant_health 1 0`（4 点生命），并将 `bless_cool` 设为 `20`（近战 4 秒）或 `40`（远程 8 秒）。
+
+:::
+
+</div>
+
 ## 试炼准备
 
 推荐 **30 级、[四阶武器和防具](../gear.md#armor)**。体之关需在不断刷新的傀儡中存活，穿两件<McGuideLink item="/equipments/armor/tier4/earth.html">四阶土系防具</McGuideLink>可每 10 秒获得 8 点护盾。另带<McGuideLink item="/items/function/potion/td2.html">中级疗愈丹</McGuideLink>和几枚<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。
@@ -118,6 +128,16 @@ category:
 一人按下按钮时，站在房间中央的队友也会被传送。每人按自己的路线判定，同按一个按钮可能到达不同房间。建议错开入场，各自记录路线。
 :::
 
+<div class="pl-advanced">
+
+::: info 心之关随机映射计分板
+
+每次从大厅进入心之关时，`pld:test/zhan/heart/radom_room` 为该玩家独立生成 `test_room0_0`～`test_room8_3` 共 36 个计分项：`room0`～`room8` 依次对应元素、挂画、证明、钥匙、葫芦、钱币、食物、树木、花草，后缀 `0`～`3` 依次对应北、东、南、西墙按钮，取值 `0`～`8` 为目标房间编号、`9` 为通关。按钮对房间中心范围内的所有玩家执行对应的 `roomX_Y` 函数，但每人按自身计分板数值落向各自的目标房间。
+
+:::
+
+</div>
+
 ## 力之关
 
 走东北路。入场后处于失明状态，面朝北。沿黑曜石路中间前进，避开地上的岩浆。第一处岩浆在路中间，从旁边绕过，随路向右转。转弯处可潜行探边，走到<McMapLink loc-id="zhan:蚩尤试炼/试炼" name="力之关终点" coords="2916 48 -287">金块上的踏板</McMapLink>后解除失明。
@@ -132,9 +152,9 @@ category:
 
 | 傀儡 | 生命值 | 刷新位置 | 应对 |
 | --- | ---: | --- | --- |
-| [八爪傀儡](/mobs/trials.md#mob-test_zhan_spider) | 78 | 四周共 4 处 | 攻击 7，防止被数只围住 |
-| [焦火傀儡](/mobs/trials.md#mob-test_zhan_wither_skeleton) | 52 | 西南、东北各 1 处 | 攻击 7，金剑带火焰附加 I，优先击杀 |
-| [巨石傀儡](/mobs/trials.md#mob-test_zhan_magma_cube) | 80 | 东、西各 1 处 | 攻击 5，护甲 12，带抗性提升 III，可绕开 |
+| <McGuideLink mob="test_zhan/spider">八爪傀儡</McGuideLink> | 78 | 四周共 4 处 | 攻击 7，防止被数只围住 |
+| <McGuideLink mob="test_zhan/wither_skeleton">焦火傀儡</McGuideLink> | 52 | 西南、东北各 1 处 | 攻击 7，金剑带火焰附加 I，优先击杀 |
+| <McGuideLink mob="test_zhan/magma_cube">巨石傀儡</McGuideLink> | 80 | 东、西各 1 处 | 攻击 5，护甲 12，带抗性提升 III，可绕开 |
 
 八处刷怪点各自刷新，每处一次 1 只，间隔约 5～30 秒。刷怪点周围 20 格内已有 10 只以上怪物时，该处暂停生成。
 
@@ -157,6 +177,18 @@ category:
 ::: warning 多人轮流放车
 再次按下召车按钮会清除附近 300 格内的矿车。前一人还在跑道上时，等他通过铁门再按。
 :::
+
+<div class="pl-advanced">
+
+::: info 关卡标记、体之关计时与召车指令
+
+心、力、体、技、速五关通过时分别置位 `zhan_test_heart`、`zhan_test_power`、`zhan_test_body`、`zhan_test_skill`、`zhan_test_speed`。
+
+体之关入场将个人 `test_bodytick` 设为 `1550`（每 4 刻减 1，合 310 秒），每次击杀计入 `test_bodycheck` 额外扣 `25`（5 秒），归零时须位于 `2930 27 -197` 半径 `20` 格内才触发过关。速之关依靠试炼期 `feather_mainland=-1` 暂停背包羽毛移速加成；召车函数 `pld:test/zhan/speed/summon` 先执行 `kill @e[type=minecraft:minecart,distance=..300]`，再于 `2828 14 -159` 生成新矿车。
+
+:::
+
+</div>
 
 ## 领取祝福
 

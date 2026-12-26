@@ -50,6 +50,6 @@ category:
 
 - **战利品表**：`pld:gashapon1`｜**掉落项**：14 种
 
-每次消耗 1 枚 [PG纪念币](/items/function/currency/PGcoin.md)，随机获得 1 个纪念版限定玩偶或 64 个水狼捏面人。点击下方缩略图即可切换预览。
+每次消耗 1 枚 <McGuideLink item="/items/function/currency/PGcoin.html">PG纪念币</McGuideLink>，随机获得 1 个纪念版限定玩偶或 64 个水狼捏面人。点击下方缩略图即可切换预览。
 
 <McLootTable source-id="pld:gashapon1" />

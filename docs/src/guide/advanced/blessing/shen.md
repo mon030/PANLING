@@ -26,6 +26,16 @@ category:
 
 神族原有生命提升 III，人族原有抗性提升 I。这两族选盘古命脉或[女娲守护](./ren.md)都能同时获得这两项效果。
 
+<div class="pl-advanced">
+
+::: info 免死结晶形态切换
+
+未处于冷却时发放不死图腾基底的 `panling:shen_test_bless`（`[启]`）。原版图腾免死触发进度 `pld:system/test_bless/shen` 后，`bless_cool` 设为 `2400`（8 分钟），系统清除背包内剩余的 `[启]` 并替换为胡萝卜钓竿基底的 `[熄]`（`CustomModelData:10`）；当 `bless_cool` 归零且 `test_bless_act=0` 时自动回收 `[熄]` 并补发 `[启]`。
+
+:::
+
+</div>
+
 ## 前往昆仑
 
 从皇城的<McMapLink loc-id="ImperialCity:种族村庄传送点" name="神族传送踏板" coords="229 49 37">神族传送踏板</McMapLink>前往<McMapLink loc-id="shen">昆仑</McMapLink>，沿山路到<McMapLink loc-id="shen:盘古试炼/入口">盘古试炼入口</McMapLink>。从两名神族村庄守卫之间进去，踩旗帜前的<McMapLink loc-id="shen:盘古试炼/入口" name="盘古试炼入场踏板" coords="3270 99 260">红圈踏板</McMapLink>。
@@ -185,3 +195,15 @@ category:
 按重生室另一侧的<McMapLink loc-id="shen:盘古试炼" name="离开试炼之地" coords="2851 26 329">离开按钮</McMapLink>可中途退出。已通过的关卡保留，三项试炼共用 **10 分钟**的重进冷却，离线期间不计时。正常结算没有这项限制。
 
 盘古试炼内下线，重新登录时可能被送往奈何桥。需要中断挑战时，建议从重生室按按钮离开。
+
+<div class="pl-advanced">
+
+::: info 关卡标记与下线传往奈何桥的原因
+
+山川、日月、林、星辰、海五关通过时分别将 `shen_test_mont`、`shen_test_sun`、`shen_test_forest`、`shen_test_star`、`shen_test_sea` 设为 `1`，结算时统一清零。
+
+女娲与蚩尤试炼入场均会将 `in_test_check` 设为 `1`；唯独盘古试炼的 `pld:test/shen/inallow` 在将 `feather_mainland` 设为 `-1` 的同时，误写了 `scoreboard players reset @s in_test_check`。玩家在试炼内下线重登时，`pld:system/online/check` 检测到 `feather_mainland=-1` 且无 `in_test_check=1`，会触发异常状态保护并将其送往奈何桥。
+
+:::
+
+</div>
