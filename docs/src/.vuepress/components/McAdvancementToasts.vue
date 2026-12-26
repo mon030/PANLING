@@ -49,6 +49,7 @@ onMounted(() => {
       >
         <McTexture
           class="mc-toast-icon"
+          no-view
           :src="t.icon"
           alt=""
           draggable="false"

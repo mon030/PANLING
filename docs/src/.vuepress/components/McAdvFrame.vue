@@ -116,6 +116,7 @@ const palette = computed(() => {
     <img
       v-if="resolvedSrc"
       class="mc-adv-frame-icon"
+      no-view
       :src="resolvedSrc"
       :alt="alt"
       loading="lazy"

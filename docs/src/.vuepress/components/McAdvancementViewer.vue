@@ -1112,7 +1112,7 @@ onBeforeUnmount(() => {
             role="radio"
             @click="selectRace(race.id)"
           >
-            <McTexture :src="race.badge" :alt="race.name" class="pl-race-badge" />
+            <McTexture :src="race.badge" :alt="race.name" class="pl-race-badge" no-view />
             <span>{{ race.name }}</span>
           </button>
         </div>
@@ -1193,6 +1193,7 @@ onBeforeUnmount(() => {
         >
           <McTexture
             class="mc-tab-icon"
+            no-view
             :src="tab.icon"
             :alt="tab.title"
             draggable="false"
@@ -1514,7 +1515,7 @@ onBeforeUnmount(() => {
                   :title="ic.label"
                   @click="toastCfg.icon = ic.src"
                 >
-                  <McTexture :src="ic.src" :alt="ic.label" loading="lazy" />
+                  <McTexture :src="ic.src" :alt="ic.label" loading="lazy" no-view />
                 </button>
               </div>
             </div>
@@ -1571,12 +1572,14 @@ onBeforeUnmount(() => {
                     :src="activeTab.icon"
                     alt=""
                     class="pl-wiki-banner-icon"
+                    no-view
                   />
                   <McTexture
                     v-else
                     :src="currentRaceObj.badge"
                     alt=""
                     class="pl-wiki-banner-icon"
+                    no-view
                   />
                   <span>
                     {{ tableScope === 'tab' && activeTab ? activeTab.title : `${currentRaceObj.name} · 全部进度总览` }}
@@ -1804,7 +1807,7 @@ onBeforeUnmount(() => {
                     :title="ic.label"
                     @click="editorForm.icon = ic.src"
                   >
-                    <McTexture :src="ic.src" :alt="ic.label" loading="lazy" />
+                    <McTexture :src="ic.src" :alt="ic.label" loading="lazy" no-view />
                   </button>
                 </div>
               </div>
