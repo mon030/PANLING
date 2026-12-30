@@ -5,6 +5,7 @@ import McTradeRow, { type ResolvedTradeRow } from "./McTradeRow.vue";
 
 const props = defineProps<{
   npcId: string;
+  hideId?: boolean;
 }>();
 
 const npc = computed(() => VILLAGER_TRADES.npcs.find((n) => n.id === props.npcId) ?? null);
@@ -25,10 +26,7 @@ const rows = computed<ResolvedTradeRow[]>(() => {
 </script>
 
 <template>
-  <div v-if="npc" class="pl-advanced">
-    NPC ID <code>{{ npc.id }}</code>
-    <McQuickCommand v-if="/^-?\d+ -?\d+ -?\d+$/.test(npc.coords)" label="传送命令" :command="`/tp @s ${npc.coords}`" />
-  </div>
+  <McNpcTips v-if="npc && !hideId" :npc-id="npc.id" />
   <div v-if="npc && rows.length" class="mc-npc-trades">
     <McTradeRow v-for="(row, idx) in rows" :key="idx" :row="row" />
   </div>

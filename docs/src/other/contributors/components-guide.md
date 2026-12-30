@@ -273,6 +273,11 @@ category:
 | 参数 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | `npc-id` | `string` | 是 | NPC 唯一标识（对应 `villagerTrades.ts` 中的 `npcs[].id`，格式如 `middle/tong4`） |
+| `hide-id` | `boolean` | 否 | 已在标题旁放置 ID 时，隐藏交易表自带的 ID |
+
+图鉴在 NPC 名称右侧使用 `<McNpcCoords coords="182 47 202" label="坐标" />`。点击徽标默认复制 `182 47 202`，开启「高级提示」后只复制 `/tp @s 182 47 202`。
+
+开启「高级提示」后，点击 NPC ID 即可复制对应的生成指令。将指令粘贴到脉冲命令方块，激活一次，NPC 会出现在上方一格。图鉴使用 `<McNpcTips npc-id="middle/chat01" />` 把 ID 放在名称旁，分阶段的交易则放在各阵法名称旁。
 
 ```html
 <McNpcTrades npc-id="middle/tong4" />

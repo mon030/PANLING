@@ -15,7 +15,7 @@ category:
 
 前面的人好像有话要说？ 快去问问他怎么了吧
 
-[按地区查看 NPC 闲聊原文和坐标](/npcs/chat/README.md)
+[按地区查看 NPC 闲聊、坐标与交易](/npcs/README.md)
 
 ## 获取方式
 

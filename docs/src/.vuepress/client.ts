@@ -2,6 +2,8 @@ import { defineAsyncComponent } from "vue";
 import { defineClientConfig } from "vuepress/client";
 import McFoodStats from "./components/McFoodStats.vue";
 import McItemTips from "./components/McItemTips.vue";
+import McNpcCoords from "./components/McNpcCoords.vue";
+import McNpcTips from "./components/McNpcTips.vue";
 import McQuickCommand from "./components/McQuickCommand.vue";
 import McTexture from "./components/McTexture.vue";
 import PwaUpdate from "./components/PwaUpdate.vue";
@@ -27,6 +29,8 @@ export default defineClientConfig({
     }
     app.component("McFoodStats", McFoodStats);
     app.component("McItemTips", McItemTips);
+    app.component("McNpcCoords", McNpcCoords);
+    app.component("McNpcTips", McNpcTips);
     app.component("McQuickCommand", McQuickCommand);
     app.component("McTexture", McTexture);
 

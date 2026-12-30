@@ -63,7 +63,6 @@ export default navbar([
         children: [
           { text: "地图与坐标", icon: "solar:map-bold-duotone", link: "/maps/" },
           "/npcs/",
-          "/npcs/chat/",
           "/stories/",
         ],
       },

@@ -4,101 +4,467 @@ index: true
 order: 12
 icon: solar:wind-bold-duotone
 editLink: false
+redirectFrom:
+  - /npcs/chat/qiansi.html
 category:
-  - NPC 交易图鉴
+  - NPC 图鉴
 ---
 
-千丝谷共收录 **12 位** 交易 NPC（商店兑换 9 位、任务书/剧情兑换 3 位，合计 36 条交易）。
+[NPC 图鉴](./README.md) · 26 位 NPC · 17 条闲聊 · 36 条交易
 
-## NPC 速查表
+::: details NPC 速查表
 
-| NPC 名称 | 坐标 | 商店交易 | 任务兑换 |
-| --- | --- | --- | --- |
-| [曾经的元素商人](#npc-chat16) | `-848 192 480` | 1 | 0 |
-| [杂货铺掌柜](#npc-tong6) | `-710 102 523` | 9 | 0 |
-| [杂货铺杂物收购员](#npc-tong5) | `-711 102 521` | 5 | 0 |
-| [炼丹铺掌柜](#npc-tong4) | `-734 102 505` | 3 | 0 |
-| [老渔翁-姜尚](#npc-te33) | `-589 104 454` | 2 | 0 |
-| [邵斌](#npc-chat9) | `-834 83 438` | 1 | 0 |
-| [钱庄掌柜](#npc-tong7) | `-704 102 534` | 4 | 0 |
-| [铁匠铺武器销售员](#npc-tong2) | `-717 102 510` | 4 | 0 |
-| [铁匠铺装备销售员](#npc-tong3) | `-717 102 508` | 4 | 0 |
-| [忘尘](#npc-zh3) | `-678 139 354` | 0 | 1 |
-| [曾经的尘嚣天君](#npc-zh4) | `-678 139 346` | 0 | 1 |
-| [曾经的尘嚣天君-忘尘](#npc-se4) | `-698 142 351` | 0 | 1 |
+| NPC 名称 | 坐标（X Y Z） | 内容 |
+| --- | --- | --- |
+| [应太爷](#chat-qiansi1) | `-647 109 448` | 闲聊 |
+| [伏雷](#chat-qiansi2) | `-665 130 453` | 闲聊 |
+| [顾老板](#chat-qiansi3) | `-633 114 424` | 闲聊 |
+| [顾小宝](#chat-qiansi4) | `-631 114 421` | 闲聊 |
+| [顾小优](#chat-qiansi5) | `-631 114 419` | 闲聊 |
+| [紫叶](#chat-qiansi6) | `-675 113 411` | 闲聊 |
+| [逃亡士兵](#chat-qiansi7) | `-803 102 406` | 闲聊 |
+| [司若](#chat-qiansi8) | `-845 101 440` | 闲聊 |
+| [白小云](#chat-qiansi10) | `-795 102 430` | 闲聊 |
+| [莫平](#chat-qiansi11) | `-659 112 424` | 闲聊 |
+| [王晓](#chat-qiansi12) | `-687 115 400` | 闲聊 |
+| [王培](#chat-qiansi13) | `-685 115 400` | 闲聊 |
+| [李岳](#chat-qiansi14) | `-640 140 367` | 闲聊 |
+| [弘武](#chat-qiansi15) | `-785 143 560` | 闲聊 |
+| [邵斌](#npc-chat9) | `-834 83 438` | 闲聊、商店 1 |
+| [曾经的元素商人](#npc-chat16) | `-848 192 480` | 闲聊、商店 1 |
+| [老渔翁-姜尚](#npc-te33) | `-589 104 454` | 闲聊、商店 2 |
+| [杂货铺掌柜](#npc-tong6) | `-710 102 523` | 商店 9 |
+| [杂货铺杂物收购员](#npc-tong5) | `-711 102 521` | 商店 5 |
+| [炼丹铺掌柜](#npc-tong4) | `-734 102 505` | 商店 3 |
+| [钱庄掌柜](#npc-tong7) | `-704 102 534` | 商店 4 |
+| [铁匠铺武器销售员](#npc-tong2) | `-717 102 510` | 商店 4 |
+| [铁匠铺装备销售员](#npc-tong3) | `-717 102 508` | 商店 4 |
+| [忘尘](#npc-zh3) | `-678 139 354` | 任务 1 |
+| [曾经的尘嚣天君](#npc-zh4) | `-678 139 346` | 任务 1 |
+| [曾经的尘嚣天君-忘尘](#npc-se4) | `-698 142 351` | 任务 1 |
 
-## 商店与物品兑换
+:::
 
-### 曾经的元素商人 {#npc-chat16}
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
 
-- **坐标**：`-848 192 480`｜**交易数**：1 条
+## 应太爷 {#chat-qiansi1}
 
-<McNpcTrades npc-id="qiansi/chat16" />
+<McNpcTips npc-id="qiansi/chat1" />
+</div>
 
-### 杂货铺掌柜 {#npc-tong6}
+<McNpcCoords coords="-647 109 448" label="坐标" />
+</div>
 
-- **坐标**：`-710 102 523`｜**交易数**：9 条
+~~~minecraft-lore
+§7§o执掌天下，靠的不是能力或是权势
 
-<McNpcTrades npc-id="qiansi/tong6" />
+§7§o靠的是深知世间万物的中庸之道
+~~~
 
-### 杂货铺杂物收购员 {#npc-tong5}
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
 
-- **坐标**：`-711 102 521`｜**交易数**：5 条
+## 伏雷 {#chat-qiansi2}
 
-<McNpcTrades npc-id="qiansi/tong5" />
+<McNpcTips npc-id="qiansi/chat2" />
+</div>
 
-### 炼丹铺掌柜 {#npc-tong4}
+<McNpcCoords coords="-665 130 453" label="坐标" />
+</div>
 
-- **坐标**：`-734 102 505`｜**交易数**：3 条
+~~~minecraft-lore
+§7§o你知道千丝谷有很多地方灵气盈生吗？
 
-<McNpcTrades npc-id="qiansi/tong4" />
+§7§o这就是我为什么喜欢呆在这里的原因
+~~~
 
-### 老渔翁-姜尚 {#npc-te33}
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
 
-- **坐标**：`-589 104 454`｜**交易数**：2 条
+## 顾老板 {#chat-qiansi3}
 
-<McNpcTrades npc-id="qiansi/te33" />
+<McNpcTips npc-id="qiansi/chat3" />
+</div>
 
-### 邵斌 {#npc-chat9}
+<McNpcCoords coords="-633 114 424" label="坐标" />
+</div>
 
-- **坐标**：`-834 83 438`｜**交易数**：1 条
+~~~minecraft-lore
+§7§o在过些时日，我们就要搬出这里了。
 
-<McNpcTrades npc-id="qiansi/chat9" />
+§7§o我会怀念这里的。
+~~~
 
-### 钱庄掌柜 {#npc-tong7}
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
 
-- **坐标**：`-704 102 534`｜**交易数**：4 条
+## 顾小宝 {#chat-qiansi4}
 
-<McNpcTrades npc-id="qiansi/tong7" />
+<McNpcTips npc-id="qiansi/chat4" />
+</div>
 
-### 铁匠铺武器销售员 {#npc-tong2}
+<McNpcCoords coords="-631 114 421" label="坐标" />
+</div>
 
-- **坐标**：`-717 102 510`｜**交易数**：4 条
+~~~minecraft-lore
+§7§o我不知道我们为什么要搬家。
 
-<McNpcTrades npc-id="qiansi/tong2" />
+§7§o我不想和巧巧说再见。
+~~~
 
-### 铁匠铺装备销售员 {#npc-tong3}
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
 
-- **坐标**：`-717 102 508`｜**交易数**：4 条
+## 顾小优 {#chat-qiansi5}
 
-<McNpcTrades npc-id="qiansi/tong3" />
+<McNpcTips npc-id="qiansi/chat5" />
+</div>
 
-## 任务书与剧情兑换
+<McNpcCoords coords="-631 114 419" label="坐标" />
+</div>
 
-### 忘尘 {#npc-zh3}
+~~~minecraft-lore
+§7§o那天，爹爹回家就大声嚷着：
 
-- **坐标**：`-678 139 354`｜**交易数**：1 条
+§7§o我们得搬出这里。
+~~~
 
-<McNpcTrades npc-id="qiansi/zh3" />
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
 
-### 曾经的尘嚣天君 {#npc-zh4}
+## 紫叶 {#chat-qiansi6}
 
-- **坐标**：`-678 139 346`｜**交易数**：1 条
+<McNpcTips npc-id="qiansi/chat6" />
+</div>
 
-<McNpcTrades npc-id="qiansi/zh4" />
+<McNpcCoords coords="-675 113 411" label="坐标" />
+</div>
 
-### 曾经的尘嚣天君-忘尘 {#npc-se4}
+~~~minecraft-lore
+§7§o你打从叶灵谷来吗？
 
-- **坐标**：`-698 142 351`｜**交易数**：1 条
+§7§o谷里还好吗？我已经离开叶灵谷很多年了…
+~~~
 
-<McNpcTrades npc-id="qiansi/se4" />
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 逃亡士兵 {#chat-qiansi7}
+
+<McNpcTips npc-id="qiansi/chat7" />
+</div>
+
+<McNpcCoords coords="-803 102 406" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o我不想再回去当兵了
+
+§7§o连年征战，我已经没有家人了
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 司若 {#chat-qiansi8}
+
+<McNpcTips npc-id="qiansi/chat8" />
+</div>
+
+<McNpcCoords coords="-845 101 440" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o世人好高骛远
+§7§o总是以贪婪的心思去修仙
+
+§7§o凡人若是想要成仙
+§7§o需要无欲无求啊…
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 白小云 {#chat-qiansi10}
+
+<McNpcTips npc-id="qiansi/chat10" />
+</div>
+
+<McNpcCoords coords="-795 102 430" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o你看谷里的云雾
+§7§o是否让人看不清它的面目
+
+§7§o好像我的名字
+§7§o就是与此有关
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 莫平 {#chat-qiansi11}
+
+<McNpcTips npc-id="qiansi/chat11" />
+</div>
+
+<McNpcCoords coords="-659 112 424" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o当年人族侵略了我的部落。
+
+§7§o一把火，一整个部落一夜就没了。
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 王晓 {#chat-qiansi12}
+
+<McNpcTips npc-id="qiansi/chat12" />
+</div>
+
+<McNpcCoords coords="-687 115 400" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o当云雾被夕阳晕染，我身误入桃花源~
+
+§7§o鸟唽虫鸣人语不现，游离在天外边~
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 王培 {#chat-qiansi13}
+
+<McNpcTips npc-id="qiansi/chat13" />
+</div>
+
+<McNpcCoords coords="-685 115 400" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o王晓姐以前是城里的歌姬。
+
+§7§o后来倒了嗓，和我流落到了这里。
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 李岳 {#chat-qiansi14}
+
+<McNpcTips npc-id="qiansi/chat14" />
+</div>
+
+<McNpcCoords coords="-640 140 367" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o千丝谷风景秀丽，气候温和。
+
+§7§o今年的收成特别好。
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 弘武 {#chat-qiansi15}
+
+<McNpcTips npc-id="qiansi/chat15" />
+</div>
+
+<McNpcCoords coords="-785 143 560" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o强弩之末，兵败如山倒啊。
+§7§o当年的战争是如此惨烈…
+
+§7§o你在附近见到那位静修老战士了吗？
+§7§o他似乎有意出售他那面不错的盾牌。
+~~~
+
+<div class="pl-chat-heading" id="chat-qiansi9">
+<div class="pl-npc-name">
+
+## <span class="pl-mc-c-a pl-mc-b">邵斌</span> {#npc-chat9}
+
+<McNpcTips npc-id="qiansi/chat9" />
+</div>
+
+<McNpcCoords coords="-834 83 438" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o是从谷外来的吗？
+§7§o我在此静修多年，杀意已无。
+
+§7§o你若是带些我家乡的特产来
+§7§o我可以将这面盾卖给你
+~~~
+
+<McNpcTrades npc-id="qiansi/chat9" hide-id />
+
+<div class="pl-chat-heading" id="chat-qiansi16">
+<div class="pl-npc-name">
+
+## 曾经的元素商人 {#npc-chat16}
+
+<McNpcTips npc-id="qiansi/chat16" />
+</div>
+
+<McNpcCoords coords="-848 192 480" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o你好，年轻人
+§7§o云峰塔顶的风景不错吧。
+
+§7§o什么？找我买东西？
+§7§o那已经是过去的事情了。
+~~~
+
+<McNpcTrades npc-id="qiansi/chat16" hide-id />
+
+<div class="pl-chat-heading" id="chat-te33">
+<div class="pl-npc-name">
+
+## <span class="pl-mc-c-a pl-mc-b">老渔翁-姜尚</span> {#npc-te33}
+
+<McNpcTips npc-id="qiansi/te33" />
+</div>
+
+<McNpcCoords coords="-589 104 454" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o短杆长线守磻溪，这个机关那个知？
+§7§o只钓当朝君与相，何尝意在水中鱼。
+
+§7§o日逐洪涛歌浩浩，夜观星斗垂孤钓。
+§7§o孤钓不如天地宽，白头俯仰天地老。
+~~~
+
+<McNpcTrades npc-id="qiansi/te33" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 杂货铺掌柜 {#npc-tong6}
+
+<McNpcTips npc-id="qiansi/tong6" />
+</div>
+
+<McNpcCoords coords="-710 102 523" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="qiansi/tong6" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 杂货铺杂物收购员 {#npc-tong5}
+
+<McNpcTips npc-id="qiansi/tong5" />
+</div>
+
+<McNpcCoords coords="-711 102 521" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="qiansi/tong5" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 炼丹铺掌柜 {#npc-tong4}
+
+<McNpcTips npc-id="qiansi/tong4" />
+</div>
+
+<McNpcCoords coords="-734 102 505" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="qiansi/tong4" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 钱庄掌柜 {#npc-tong7}
+
+<McNpcTips npc-id="qiansi/tong7" />
+</div>
+
+<McNpcCoords coords="-704 102 534" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="qiansi/tong7" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 铁匠铺武器销售员 {#npc-tong2}
+
+<McNpcTips npc-id="qiansi/tong2" />
+</div>
+
+<McNpcCoords coords="-717 102 510" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="qiansi/tong2" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 铁匠铺装备销售员 {#npc-tong3}
+
+<McNpcTips npc-id="qiansi/tong3" />
+</div>
+
+<McNpcCoords coords="-717 102 508" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="qiansi/tong3" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 忘尘 {#npc-zh3}
+
+<McNpcTips npc-id="qiansi/zh3" />
+</div>
+
+<McNpcCoords coords="-678 139 354" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="qiansi/zh3" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 曾经的尘嚣天君 {#npc-zh4}
+
+<McNpcTips npc-id="qiansi/zh4" />
+</div>
+
+<McNpcCoords coords="-678 139 346" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="qiansi/zh4" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 曾经的尘嚣天君-忘尘 {#npc-se4}
+
+<McNpcTips npc-id="qiansi/se4" />
+</div>
+
+<McNpcCoords coords="-698 142 351" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="qiansi/se4" hide-id />

@@ -270,7 +270,29 @@ html:not(.pl-advanced-tips) .pl-advanced { display: none !important; }
   }
 }
 
+.pl-npc-name {
+  --npc-offset: calc(var(--navbar-height, 3.75rem) + 3.75rem);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.6rem;
+  margin-block-start: 1.5rem;
+
+  > :is(h2, h3) {
+    // 路由直达按标题位置滚动，原生锚点也需要避开固定导航和目录。
+    margin: calc(-1 * var(--npc-offset)) 0 0;
+    padding: var(--npc-offset) 0 0;
+    pointer-events: none;
+    border: 0;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+
+    a { pointer-events: auto; }
+  }
+}
+
 .pl-chat-heading {
+  --npc-offset: calc(var(--navbar-height, 3.75rem) + 3.75rem);
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
@@ -279,12 +301,13 @@ html:not(.pl-advanced-tips) .pl-advanced { display: none !important; }
   padding-block-end: 0.35rem;
   border-block-end: 1px solid var(--vp-c-divider);
 
-  > :is(h2, h3) {
-    margin: 0;
-    padding: 0;
-    border: 0;
-    overflow-wrap: anywhere;
-    text-wrap: balance;
+  > .pl-npc-name { margin-block-start: 0; }
+
+  &[id] {
+    margin-block-start: calc(2rem - var(--npc-offset));
+    padding-block-start: var(--npc-offset);
+    pointer-events: none;
+    .pl-chat-coords { pointer-events: auto; }
   }
 
   .pl-chat-coords {
@@ -298,7 +321,12 @@ html:not(.pl-advanced-tips) .pl-advanced { display: none !important; }
     color: var(--vp-c-text);
     font: 500 0.84rem/1.45 var(--vp-font-mono, monospace);
     white-space: nowrap;
-    user-select: all;
+    cursor: pointer;
+
+    &:is(:hover, :focus-visible, .is-copied) {
+      border-color: var(--vp-c-accent);
+      color: var(--vp-c-accent);
+    }
 
     &::before {
       content: "";
@@ -308,12 +336,19 @@ html:not(.pl-advanced-tips) .pl-advanced { display: none !important; }
       border-radius: 50% 50% 50% 0;
       transform: translateY(-0.08rem) rotate(-45deg);
     }
+
+    &.is-copied::before {
+      width: 0.64rem;
+      height: 0.32rem;
+      border-width: 0 0 0.16rem 0.16rem;
+      border-radius: 0;
+    }
   }
 
   @media (max-width: 480px) {
     gap: 0.4rem;
 
-    > :is(h2, h3) {
+    .pl-npc-name > :is(h2, h3) {
       font-size: 1.2rem;
     }
 

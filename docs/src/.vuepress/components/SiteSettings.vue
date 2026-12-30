@@ -113,7 +113,7 @@ async function reset() {
         <input v-model="prefs.readingAchievements" type="checkbox" role="switch" aria-label="攻略成就提示">
       </label>
       <label>
-        <span>高级提示<small>显示内部 ID、触发详情和资源路径，支持复制物品、进度、音效和 NPC 传送命令。</small></span>
+        <span>高级提示<small>显示内部 ID、触发详情和资源路径，支持复制物品、进度、音效及 NPC 传送与生成指令。</small></span>
         <input v-model="prefs.advancedTips" type="checkbox" role="switch" aria-label="高级提示">
       </label>
       <label>
