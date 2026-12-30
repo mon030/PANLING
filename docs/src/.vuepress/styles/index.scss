@@ -163,6 +163,19 @@ html:not(.pl-advanced-tips) .pl-advanced { display: none !important; }
   aspect-ratio: auto 16 / 9;
 }
 
+// 实景对照图按正文可用宽度换行，保留单图的图注和放大预览。
+#markdown-content .pl-scene-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+
+  > figure {
+    min-width: 0;
+    margin: 0;
+  }
+}
+
 // 物品与装备材质通常为 16、32 或 64 像素宽。按整数倍放大可保留像素边缘。
 #markdown-content > :is(figure, p) > img:is(
   [src*="/assets/panling/minecraft/textures/item/"],
@@ -254,6 +267,60 @@ html:not(.pl-advanced-tips) .pl-advanced { display: none !important; }
 
   [class*="minecraft-lore--color-"] {
     word-break: keep-all;
+  }
+}
+
+.pl-chat-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 0.6rem;
+  margin-block-start: 2rem;
+  padding-block-end: 0.35rem;
+  border-block-end: 1px solid var(--vp-c-divider);
+
+  > :is(h2, h3) {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
+  .pl-chat-coords {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.22rem 0.65rem;
+    border: 1px solid var(--vp-c-divider);
+    border-radius: 999px;
+    background: var(--vp-c-bg-alt);
+    color: var(--vp-c-text);
+    font: 500 0.84rem/1.45 var(--vp-font-mono, monospace);
+    white-space: nowrap;
+    user-select: all;
+
+    &::before {
+      content: "";
+      width: 0.42rem;
+      height: 0.42rem;
+      border: 0.2rem solid var(--vp-c-accent);
+      border-radius: 50% 50% 50% 0;
+      transform: translateY(-0.08rem) rotate(-45deg);
+    }
+  }
+
+  @media (max-width: 480px) {
+    gap: 0.4rem;
+
+    > :is(h2, h3) {
+      font-size: 1.2rem;
+    }
+
+    .pl-chat-coords {
+      padding-inline: 0.5rem;
+      font-size: 0.78rem;
+    }
   }
 }
 

@@ -32,6 +32,8 @@ next: ./south
 
 从皇城出发，可以直接去皇宫东侧的<McMapLink loc-id="ImperialCity:护国殿">护国殿</McMapLink>找<McMapLink loc-id="other:重华镜">重华镜</McMapLink>。
 
+![重华镜内的金色平台与两侧玻璃前的传送踏板](https://i.111666.best/image/hasmKDrhqURPSNU6NdgXkS.jpeg)
+
 ## 集齐祝福后回报
 
 带上本族的剧情书，找下表中的 NPC 换取下一本。战神族要找<McMapLink loc-id="ImperialCity:月老庙">月老庙</McMapLink>的蚀日，别跑到地下同名的 NPC 那里。

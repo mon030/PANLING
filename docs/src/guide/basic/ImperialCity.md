@@ -76,6 +76,8 @@ next: ./economy
 
 在服务器游玩时，铁匠铺的公共箱子里可能有其他玩家分享的装备或三剑意任务道具。先确认箱子允许取用，再按需拿取。
 
+![皇城铁匠铺内成排的公共箱子](https://i.111666.best/image/GeZDagm2xbXoZAzV1p1beq.jpeg)
+
 :::
 
 ## 钱庄
@@ -86,6 +88,8 @@ next: ./economy
 - 末影箱/仓库
 - 钱庄服务(查看个人信息、使用仓库、收取信件、提示信息设置)
 - 物品垃圾桶
+
+![皇城钱庄柜台旁的红黑色末影箱](https://i.111666.best/image/ugSV4QpvDAg0om8WmEsgIq.jpeg)
 
 ## 忠烈祠
 
@@ -113,7 +117,7 @@ next: ./economy
 
 - 查询种族风评
 - 提升种族好感
-- [五族隐藏任务所需的好感与友好证明](../advanced/truth.md#requirements)
+- [五族隐藏任务所需的好感与友好证明](../advanced/race/README.md#requirements)
 - !!不可以色色!!
 
 ## 妖族出城路线

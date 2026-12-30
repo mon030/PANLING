@@ -40,7 +40,7 @@ export default navbar([
           "instances/",
           "blessing/",
           { text: "战役玩法介绍", icon: "ph:sword-duotone", link: "campaign/" },
-          "truth",
+          "race/",
         ],
       },
     ],
@@ -63,6 +63,7 @@ export default navbar([
         children: [
           { text: "地图与坐标", icon: "solar:map-bold-duotone", link: "/maps/" },
           "/npcs/",
+          "/npcs/chat/",
           "/stories/",
         ],
       },

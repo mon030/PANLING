@@ -22,7 +22,7 @@ itemIds:
 
 | 战役限定喷溅丹药 | 战役限定饮用丹药 | 包子 | 烤地瓜 | 囍饼 | 牛排 | 猪排 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| ![喷溅丹药](/assets/panling/items/derived/splash_potion.webp) | ![饮用丹药](/assets/panling/minecraft/textures/item/potion.png) | ![包子](/assets/panling/minecraft/textures/item/bread.png) | ![烤地瓜](/assets/panling/minecraft/textures/item/baked_potato.png) | ![囍饼](/assets/panling/minecraft/textures/item/pumpkin_pie.png) | ![牛排](/assets/panling/minecraft/textures/item/cooked_beef.png) | ![猪排](/assets/panling/minecraft/textures/item/cooked_porkchop.png) |
+| ![喷溅丹药](/assets/panling/items/derived/splash_potion.webp) | ![饮用丹药](/assets/panling/items/derived/potion_d9c043.png) | ![包子](/assets/panling/minecraft/textures/item/bread.png) | ![烤地瓜](/assets/panling/minecraft/textures/item/baked_potato.png) | ![囍饼](/assets/panling/minecraft/textures/item/pumpkin_pie.png) | ![牛排](/assets/panling/minecraft/textures/item/cooked_beef.png) | ![猪排](/assets/panling/minecraft/textures/item/cooked_porkchop.png) |
 
 ## 基本信息
 

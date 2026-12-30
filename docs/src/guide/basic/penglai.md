@@ -17,6 +17,8 @@ next: ./sacred-mountain
 
 ![大陆北方渡口，沿两支火把之间的栈桥登上白帆船](https://i.111666.best/image/UsoeqkirZnMKxdHVrrhwOG.jpeg)
 
+![白帆船甲板，货箱和木台阶之间的两块红圈踏板紧挨桅杆](https://i.111666.best/image/O0Jn3eittbGvCFFZxLdJy5.jpeg)
+
 ### 抵达蓬莱
 
 蓬莱使者允许通行后会传送到<McMapLink loc-id="Penglai:渡口">蓬莱岛渡口</McMapLink>，眩晕持续 8 秒。沿栈桥向北上岸，再向西进村。要回大陆，沿这座栈桥向南返回船上踩踏板。

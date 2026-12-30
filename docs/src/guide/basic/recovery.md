@@ -51,7 +51,9 @@ next: ./bg-intro
 
 踩上平台后，聊天栏出现「重生石已记忆此位置」表示记录成功。新位置会覆盖原记录。
 
-前往<McMapLink loc-id="east:青龙祭坛">青龙祭坛</McMapLink>前，可在<McMapLink loc-id="east:茶点铺">龙鳞之森茶点铺</McMapLink>的重生平台记录位置。
+前往<McMapLink loc-id="east:青龙祭坛">青龙祭坛</McMapLink>前，可在<McMapLink loc-id="east:茶点铺">龙鳞之森茶点铺</McMapLink>的重生平台记录位置。白色踏板就在茶棚前的绿色「命」字方块上。
+
+![龙鳞之森茶点铺，茶桌前绿色「命」字方块上的白色踏板为重生平台](https://i.111666.best/image/r3Y7cOBdiKZnX5Tq1VlNNd.jpeg)
 
 ### 种族风评对复活的影响
 
@@ -83,7 +85,9 @@ next: ./bg-intro
 | 妖族 | <McMapLink loc-id="yao" name="妖族告示牌" coords="2814 46 855">妖族告示牌</McMapLink> |
 | 战神族 | <McMapLink loc-id="zhan" name="战神族告示牌" coords="3279 21 -136">战神族告示牌</McMapLink> |
 
-使用告示牌旁的领取设施补领菜单书。右键告示牌只会显示保管提示。
+使用告示牌旁的领取设施补领菜单书。右键告示牌只会显示保管提示。人族的领取按钮位于石门右侧，在发光告示牌的正下方。
+
+![人族出生地石门右侧，紫字告示牌下方的石按钮用于补领菜单书](https://i.111666.best/image/FMrzJB8Gg57yO6aqkD85Ee.jpeg)
 
 多人补领时依次使用。
 
@@ -127,7 +131,7 @@ next: ./bg-intro
 
 在皇城无法交任务时，核对[五族离村时应携带的剧情书](./supplies.md#前往皇城)。仍持有上一步剧情书的，回上一位 NPC 处查看后续交易。妖族还要检查背包中是否有<McGuideLink item="/items/task/story.html#yaomain3">图书管理员的包裹</McGuideLink>。
 
-[五族隐藏任务](../advanced/truth.md#talk)用的交谈书在点击后会被收回。若提示距离太远，回到该 NPC 身边用本族证明重新换书。密室钥匙等道具从更新后的任务书领取。
+[五族隐藏任务](../advanced/race/README.md#talk)用的交谈书在点击后会被收回。若提示距离太远，回到该 NPC 身边用本族证明重新换书。密室钥匙等道具从更新后的任务书领取。
 
 ### 装备锻造
 

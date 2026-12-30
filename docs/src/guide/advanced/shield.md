@@ -16,6 +16,8 @@ category:
 
 [茶馆情报](../../stories/other/tea/tea2.md)中提到的「世外桃源」指的是焱砂大漠的<McMapLink loc-id="south:千丝谷">千丝谷</McMapLink>。过吊桥后，到桥下的<McMapLink loc-id="south:千丝谷/老战士">老战士隐居处</McMapLink>找到<McGuideLink npc="qiansi/chat9">邵斌</McGuideLink>，交付岩烤肉和银票换取旧盾。
 
+![千丝谷吊桥下，戴面具、系红腰带的邵斌站在石阶旁的木栏前](https://i.111666.best/image/Rh6DqaBjdn48CpXA70kwt1.jpeg)
+
 | 所需物品 | 在哪里准备 |
 | --- | --- |
 | 5 份<McGuideLink item="/items/food/food3.html">岩烤肉</McGuideLink> | 战神族的<McGuideLink npc="zhan/zhantong6">补给室管理员</McGuideLink>每份收 2 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>。也可以在皇城找<McGuideLink npc="middle/tong21a_2">茶楼小二</McGuideLink>，每份收 1 个<McGuideLink item="/items/function/currency/gold.html">金元宝</McGuideLink>。 |

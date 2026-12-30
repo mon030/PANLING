@@ -11,6 +11,10 @@ category:
   - 战役
 ---
 
+<script setup>
+import CampaignStart from "./CampaignStart.vue";
+</script>
+
 妖族游击队趁镇妖塔守门阵法减弱，从塔顶突入，设法让太极阵上的两处阵眼空出一处。15 分钟内救出 15 名妖族，游击队获胜。仙族守备队要把逃脱人数压在 14 名以内。双方分别按解救人数和守塔时间获得功勋。
 
 ## 战役准备
@@ -22,6 +26,16 @@ category:
 | 装备与补给 | 使用场内武器、防具和丹药，无装备阶级或支线要求，无需携带副本入场物品 |
 | 时间 | [报名准备](./README.md#参与战役)和正式攻防各 15 分钟 |
 
+<div class="pl-advanced">
+
+::: details OP 单人测试 · 跳过等待和人数限制
+
+<CampaignStart :battle="3" />
+
+:::
+
+</div>
+
 **游击队**到<McMapLink loc-id="yao:「进攻镇妖塔」战役发起点" coords="2750 81 871">叶灵谷</McMapLink><McQuickCommand command="2750 81 871" label="坐标" />，在<McGuideLink npc="yao/pvp3_atk">叶灵谷游击队长-唐狼</McGuideLink>旁按墙上按钮，进内室报名。任务原文见[进攻方指南](/stories/battles/tower.md#pvp3_atk)。
 
 ![唐狼身旁，木阶上方的石质按钮](https://i.111666.best/image/YsPJtG8rXwiT7KoVbgvax6.jpeg)
@@ -32,7 +46,11 @@ category:
 
 ## 进入塔内
 
-开战后在保管室存好全部随身物品。沿黑白地板交界处找木质活板门，打开后下到隔间，面向告示牌按下石质按钮。
+开战后在保管室存好全部随身物品。沿黑白地板交界处找木质活板门，门板中央有一块方形小窗。
+
+![冒险模式下的镇妖塔保管室，黑白地板交界处是橡木活板门](https://i.111666.best/image/NgV2xXhsC6wW3COomAAL2U.jpeg)
+
+打开活板门，下到隔间，面向告示牌按下石质按钮。
 
 ![活板门下方隔间尽头的进场按钮](https://i.111666.best/image/BbxCCQgPGEQSJJFbuTkEqz.jpeg)
 
@@ -149,7 +167,7 @@ category:
 胜方另加 50 点功勋，表中友好度增减翻倍。游击队胜利增加妖族的<McGuideLink item="/items/function/currency/money1.html">灵木枝</McGuideLink>补给，守备队胜利增加仙族的<McGuideLink item="/items/function/currency/money2.html">飞仙璧</McGuideLink>补给。按[战役结算](./README.md#战役结算)取回物品并领奖。
 
 ::: warning 镇妖塔封闭
-游击队获胜，或游击队报名人数足够而守备队不足 3 人时，[普通镇妖塔副本](../instances/instance3.md#tower)的选层传送会封闭 2 小时。需要进塔炼丹时，先安排好进塔时间。
+游击队获胜，或游击队报名人数足够而守备队不足 3 人时，[普通镇妖塔副本](../instances/instance3.md#tower)的选层传送会封闭 2 小时。需要进入镇妖塔副本时，先安排好进塔时间。
 :::
 
 <div class="pl-advanced">

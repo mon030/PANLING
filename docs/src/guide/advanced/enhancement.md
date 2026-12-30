@@ -17,7 +17,16 @@ category:
 战士的<McGuideLink item="/equipments/weapon/warrior/axe3.html">赤铜剑［破军］</McGuideLink>从零锻升至一锻需消耗赤铜剑雏形和精炼土元素。携带原剑前往<McMapLink loc-id="ImperialCity:铁匠铺">皇城铁匠铺</McMapLink>兑换材料。
 
 1. 在<McGuideLink npc="middle/tong10">武器锻造师</McGuideLink>处用 1 个<McGuideLink item="/items/common/forge/wcore3.html">赤铜锭</McGuideLink>和 20 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>换 1 个<McGuideLink item="/items/common/wcorep/wcorep300.html">赤铜剑雏形</McGuideLink>。同阶的<McGuideLink item="/items/common/wcorep/wcorep301.html">战锤雏形</McGuideLink>不能用来强化赤铜剑。
-2. 在<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>处用 20 个普通<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>换 4 个<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>。材料齐全后前往锻造室。
+2. 在<McGuideLink npc="middle/tong8">元素精炼师</McGuideLink>处用 20 个普通<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>换 4 个<McGuideLink item="/items/common/element/refined/rearth.html">精炼土元素</McGuideLink>。材料齐全后前往锻造室。入口在铁匠铺的石阶上，门前并排有三个红圈。
+
+   <div class="pl-scene-pair">
+
+   ![铁匠铺内通往锻造室的石阶](https://i.111666.best/image/bouwM6cYlV0ZwOpYtOsq1S.jpeg)
+
+   ![红砖炉旁带铁锤图案的锻造台，按钮在红色方块上](https://i.111666.best/image/MG0vdOmLaVgKHWuWQt0E7f.jpeg)
+
+   </div>
+
 3. 打开装备锻造台，清空右侧成品格，按图放入材料和原剑。按下按钮，取回赤铜剑，查看物品说明中的「强化特性」。
 
 <McForgeRecipe

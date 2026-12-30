@@ -35,6 +35,15 @@ category:
 1. 集齐青龙、白虎、朱雀、玄武的祝福后，前往北方的<McMapLink loc-id="north:前往蓬莱的港口(渡口)">渡口</McMapLink>，在码头尽头[乘船前往蓬莱](../basic/penglai.md#北方渡口)。
 2. 到<McMapLink loc-id="Penglai:太上君府">太上君府</McMapLink>，在府门两侧任选一个投入口，投入 1 条<McGuideLink item="/items/common/fish/salmon.html">生鲑鱼</McGuideLink>或<McGuideLink item="/items/food/food0.html">琼浆鲑鱼</McGuideLink>。每次进门只投一条。
 3. 进入府内后向西走，找到<McMapLink loc-id="Penglai:太上君府" name="「试炼之池」的入口" coords="332 33 -718">「试炼之池」的入口</McMapLink>。该区域仅对炼丹师开放。进入后，可在<McGuideLink npc="penglai/tong1b">太上老君</McGuideLink>处使用 1 个<McGuideLink item="/items/function/npc_bubble.html">NPC 对话泡泡</McGuideLink>兑换[《关于元素炼化大法》](../../stories/other/element-mastery.md#te30)。
+
+   <div class="pl-scene-pair">
+
+   ![太上君府门前，两侧均可投入鲑鱼](https://i.111666.best/image/PICXcs98I3R1BeImNOV7Un.jpeg)
+
+   ![府内左侧为书房，右侧红圈通往试炼之池](https://i.111666.best/image/jbcRhAhUw6ACeCB15prDYI.jpeg)
+
+   </div>
+
 4. 面向西侧的丹炉，沿水池中间的两块踏石跳到<McMapLink loc-id="other:太上老君试炼之池" name="金色地板" coords="1371 105 436">金色地板</McMapLink>上。看到「试炼开始」后会传送到布局相似的房间，留在原地观察炉顶。
 
 ![试炼之池前厅，沿水面上的两块灰色踏石走到丹炉前的金砖](https://i.111666.best/image/HeXIAp6zmI7llTL3HS5nav.jpeg)
@@ -54,6 +63,8 @@ category:
 | 约 3 分 20 秒 | 播放升级音效，地面出现黄色物品 | 不要拾取物品。 |
 | 约 4 分 45 秒 | 炉顶出现灰烟，约 5 秒后收到老君的离场提示 | 继续等待。 |
 | 约 5 分 35 秒 | 灰烟消散，炉顶出现白色云团 | **立即离开试炼。** |
+
+![试炼约 2 分 15 秒时，金砖与出口之间的第一块踏石上出现箱子](https://i.111666.best/image/IGGGiaVklXa2lBtCM38AeK.jpeg)
 
 服务器卡顿会影响计时，离场以炉顶出现白色云团为准。
 

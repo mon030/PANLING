@@ -165,7 +165,9 @@ category:
 
 爻阳和太初均可领取 1 个玄铁锭，在太初领奖可额外获得 2 枚四阶装备原核。太极碎星需通过无极后领取。
 
-通过末层后会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
+通过末层后会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再到北侧告示牌下踩踏板领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
+
+![镇妖塔奖励房南侧，金宝箱位于十字形金砖上](https://i.111666.best/image/O91iOSKl2stcmYreT2uXwt.jpeg)
 
 反塔无极不计入「封妖之力」。想拿<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink>，要去[正塔第十层](./instance3.md#rewards)首次领奖。
 

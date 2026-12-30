@@ -15,7 +15,7 @@ next: ../advanced/instances/instance5
 
 - 首通建议 40 级、[五阶武器和防具](../advanced/gear.md)。缺<McGuideLink item="/items/common/forge/wcore5.html">灵玉简</McGuideLink>或<McGuideLink item="/items/common/acorep/acore5.html">五阶装备原核</McGuideLink>，可先打[镇妖塔正塔](../advanced/leveling.md#fifth)。普通副本的通关顺序不影响圣山入场。
 - 每人携带<McGuideLink item="/items/function/potion/td3.html">高级痊愈丹</McGuideLink>和<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。复活 3 次共需 7 枚重生石，5 次共需 31 枚。单人需独自处理同时开启的阵法，组队首通推荐至少 4 人，分两组破阵。
-- 接续真盘古剧情至少需要 5 人，五族各有一名完成[本族隐藏任务](../advanced/truth.md)的代表。首次通关也可先走普通结局。
+- 接续真盘古剧情至少需要 5 人，五族各有一名完成[本族隐藏任务](../advanced/race/README.md#truth)的代表。首次通关也可先走普通结局。
 
 ## 从蓬莱岛出发
 

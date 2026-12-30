@@ -11,6 +11,10 @@ category:
   - 战役
 ---
 
+<script setup>
+import CampaignStart from "./CampaignStart.vue";
+</script>
+
 人族要把两份供品送往昆仑传送阵。战神族发起「逆天计划」，派潜行者沿途破坏铁轨。**进攻方负责拦车，防守方负责运车**。潜行者按拖延时间、护镖队按送达份数获得额外功勋。
 
 ## 战役准备
@@ -21,6 +25,16 @@ category:
 | 建议配置 | 10 级起，3 对 3。水炮需要 3 人同时操作 |
 | 装备与补给 | 配发弓箭、战备食物和阵营装备，无装备阶级要求，无需自备丹药或完成支线 |
 | 时间 | [报名准备](./README.md#参与战役) 15 分钟，正式护送限时 15 分钟 |
+
+<div class="pl-advanced">
+
+::: details OP 单人测试 · 跳过等待和人数限制
+
+<CampaignStart :battle="1" />
+
+:::
+
+</div>
 
 **进攻方**前往<McMapLink loc-id="zhan:「逆天计划」战役发起点" coords="3267 21 -137">战神族议事厅</McMapLink><McQuickCommand command="3267 21 -137" label="坐标" />，在<McGuideLink npc="zhan/pvp1_atk">军团参谋-冀升渔</McGuideLink>身后按墙上的按钮，进入内室再按一次报名。可先阅读[进攻方指南](/stories/battles/rebellion.md#pvp1_atk)。
 

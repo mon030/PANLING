@@ -14,7 +14,20 @@ export default sidebar({
       icon: "solar:book-bookmark-bold-duotone",
       prefix: "guide/",
       link: "guide/",
-      children: ["basic/start", "basic/recovery", "advanced/leveling", "advanced/gear"],
+      children: [
+        "basic/start",
+        "basic/recovery",
+        "advanced/leveling",
+        "advanced/gear",
+        {
+          text: "种族专属支线",
+          icon: "solar:route-bold-duotone",
+          link: "advanced/race/",
+          prefix: "advanced/race/",
+          collapsible: true,
+          children: ["ren", "xian", "yao", "shen", "zhan"],
+        },
+      ],
     },
     {
       text: "剧情记录",

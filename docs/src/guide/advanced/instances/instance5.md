@@ -16,7 +16,7 @@ category:
 
 ## 队伍与补给
 
-首通推荐 40 级，配五阶武器和防具。4 人以上便于分两组破阵。接续[真盘古](./final_battle.md#start)剧情至少需要五人，每族一人，开场前按[五族隐藏任务](../truth.md#finish)核对进度。圣山场内仍有玩家时，场外队员无法通过机关补进。
+首通推荐 40 级，配五阶武器和防具。4 人以上便于分两组破阵。接续[真盘古](./final_battle.md#start)剧情至少需要五人，每族一人，开场前按[五族隐藏任务](../race/README.md#finish)核对进度。圣山场内仍有玩家时，场外队员无法通过机关补进。
 
 每人带好<McGuideLink item="/items/function/potion/td3.html">高级痊愈丹</McGuideLink>和<McGuideLink item="/items/function/relifestone.html">重生石</McGuideLink>。准备复活 3 次就留 7 枚，5 次留 31 枚。炼丹师带<McGuideLink item="/items/common/element/normal/wood.html">木</McGuideLink>、<McGuideLink item="/items/common/element/normal/earth.html">土元素</McGuideLink>，在破阵后全队传回同一处时用[若木露、厚土御](../element-refining.md#五行阵法效果)补血和护盾，再一起进盘古体内。
 
@@ -314,9 +314,11 @@ category:
 
 ## 通关奖励 {#rewards}
 
-第一次完成本族主线时，进场后可核对「真相？」进度。第八次击破内核后，留在战场等待结算，查看本族的「暂告段落」进度。之后可去做[五族隐藏任务](../truth.md#requirements)。若只拿到副本奖励，先核对[蓬莱的最后一笔主线交易](../../basic/penglai.md#岛上主线)。
+第一次完成本族主线时，进场后可核对「真相？」进度。第八次击破内核后，留在战场等待结算，查看本族的「暂告段落」进度。之后可去做[五族隐藏任务](../race/README.md#requirements)。若只拿到副本奖励，先核对[蓬莱的最后一笔主线交易](../../basic/penglai.md#岛上主线)。
 
-普通结局下，队伍会传送到<McMapLink loc-id="Penglai:圣山内部/假盘奖励房">奖励房</McMapLink>。要开[金宝箱](/loots/chests.md#loot-chests_goldchests_instance5)，先往东走到金砖上的红色宝箱，用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱。领完宝箱或不打算开箱时，往西走到白墙上的告示牌下，踩红圈踏板领取通关奖励并离场。
+普通结局下，队伍会传送到<McMapLink loc-id="Penglai:圣山内部/假盘奖励房">奖励房</McMapLink>。要开[金宝箱](/loots/chests.md#loot-chests_goldchests_instance5)，先往东走到金砖上的宝箱，用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱。领完宝箱或不打算开箱时，往西走到白墙上的告示牌下，踩红圈踏板领取通关奖励并离场。
+
+![圣山奖励房东侧，沿金砖找到红盖的金宝箱](https://i.111666.best/image/to99oCb8v4Z1tBSsv6ruqc.jpeg)
 
 ![奖励房西侧的离场踏板，在告示牌下方的黑色凹槽里](https://i.111666.best/image/KU9NCgi3k87GreKdov5OdR.jpeg)
 

@@ -20,7 +20,7 @@ category:
 | <span id="valley"></span>[回荡着哭声的山谷](./instance4.md) | 40 级 | <McMapLink loc-id="north:哭声回荡的山谷/哭霸金砖">哭霸金砖</McMapLink> | <McGuideLink item="/items/common/instance/instance4_collection.html">余泪</McGuideLink> |
 | <span id="mountain"></span>[圣山](./instance5.md) | 集齐四圣兽的祝福 | <McMapLink loc-id="Penglai:圣山内部/圣山集合点">集合点</McMapLink> | <McGuideLink item="/items/common/instance/instance5_collection.html">圣兽徽记</McGuideLink> |
 
-触发真盘古需要五族代表各自完成[本族隐藏任务](../truth.md)。满足圣山的[决战条件](./final_battle.md#start)后，第八次击破内核将跳过奖励房，进入全服决战。五行阵位、死士护送路线和终章奖励见[真盘古](./final_battle.md)。
+触发真盘古需要五族代表各自完成[本族隐藏任务](../race/README.md#truth)。满足圣山的[决战条件](./final_battle.md#start)后，第八次击破内核将跳过奖励房，进入全服决战。五行阵位、死士护送路线和终章奖励见[真盘古](./final_battle.md)。
 
 除圣山外，进首领房前先在金砖集合，等人到齐再按按钮，每次最多进 **5 人**。镇妖塔正塔和反塔共用入口，进塔后再选路线。
 

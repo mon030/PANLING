@@ -51,6 +51,14 @@ category:
 
 第六、七层过关后有铜宝箱，带上<McGuideLink item="/items/function/key/copperkey.html">铜钥匙</McGuideLink>。第八、九层的银宝箱用<McGuideLink item="/items/function/key/silverkey.html">银钥匙</McGuideLink>。各层怪物见[镇妖塔怪物图鉴](/mobs/instance3.md)。
 
+<div class="pl-scene-pair">
+
+![第六层，棕色花纹砖上的铜宝箱](https://i.111666.best/image/LnBa6myCttVFmnqPM060X4.jpeg)
+
+![第八层，银灰色花纹砖上的银宝箱](https://i.111666.best/image/knZW4zQSaLg6gG2JPkQWqa.jpeg)
+
+</div>
+
 <div class="pl-advanced">
 
 ::: info 个人计时与第六层入口
@@ -136,7 +144,9 @@ category:
 
 只需赤铜锭时，通过第五层后可直接领取 1 个。已解锁第六层的玩家也可从第六层开始挑战，过关后直接领奖。通过第八层可领取玄铁锭，继续通过第九层再领奖可额外获得 2 枚四阶装备原核。
 
-通过末层后会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
+通过末层后会传送到<McMapLink loc-id="west:镇妖塔/镇妖塔奖励房">奖励房</McMapLink>。先用<McGuideLink item="/items/function/key/goldkey.html">金钥匙</McGuideLink>开箱，再到北侧告示牌下踩踏板领奖离开。[正塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance3)和[反塔金宝箱](/loots/chests.md#loot-chests_goldchests_instance30)的掉落不同。领奖后回到镇妖塔外。
+
+![镇妖塔奖励房南侧，金宝箱位于十字形金砖上](https://i.111666.best/image/O91iOSKl2stcmYreT2uXwt.jpeg)
 
 **正塔第十层首次领奖**解锁「封妖之力」，另得<McGuideLink item="/items/common/forge/core_iron_armor_leggings.html">化玉血珀·裤</McGuideLink> 1 枚，资历点增加 15 点，无需开箱。
 

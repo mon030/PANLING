@@ -11,6 +11,10 @@ category:
   - 战役
 ---
 
+<script setup>
+import CampaignStart from "./CampaignStart.vue";
+</script>
+
 人族佣兵团要在 15 分钟内伐倒妖族居住的 11 棵妖树。守卫队只需保住其中一棵。佣兵团按伐倒的棵数获得功勋，守卫队按守住森林的时间获得功勋。
 
 ## 战役准备
@@ -21,6 +25,16 @@ category:
 | 建议配置 | 10 级起，4 对 4。佣兵可分为两组，每组一人站板、一人掩护 |
 | 装备与补给 | 场内配发武器、防具及食物。无需准备特定阶级装备、消耗品或支线道具 |
 | 时间 | [报名准备](./README.md#参与战役) 15 分钟，伐木限时 15 分钟 |
+
+<div class="pl-advanced">
+
+::: details OP 单人测试 · 跳过等待和人数限制
+
+<CampaignStart :battle="2" />
+
+:::
+
+</div>
 
 **佣兵团**到<McMapLink loc-id="ren:「斩妖除魔」战役发起点" coords="1662 181 187">人族领地的岗楼</McMapLink><McQuickCommand command="1662 181 187" label="坐标" />，在<McGuideLink npc="ren/pvp2_atk">佣兵团长-柳伯</McGuideLink>身旁按木柱上的按钮，进内室逐人报名。任务原文见[进攻方指南](/stories/battles/demons.md#pvp2_atk)。
 

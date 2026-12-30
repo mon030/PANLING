@@ -7,8 +7,6 @@ category:
   - 游戏指南
 ---
 
-[奈何桥怎么选、重生石怎么投、菜单书和道具怎么补领](./recovery.md)
-
 ## 主线流程 {#从哪里开始}
 
 | 当前进度 | 下一步 |
@@ -24,7 +22,7 @@ category:
 | 已获得朱雀的祝福 | 去[玄水湖泊](./north.md)帮洛禾准备供品，进入[玄武试炼](./turtletest.md) |
 | 已获得玄武的祝福 | 到[虎爪山脉](./west.md)找虎子，穿过迷宫参加[白虎试炼](./tigertest.md) |
 | 已集齐四项祝福 | [回报本族主线](./blessings.md#集齐祝福后回报)，搭船[前往蓬莱](./penglai.md)，从岛北渡口[进入圣山](./sacred-mountain.md) |
-| 已通关圣山 | 核对本族主线进度，完成[五族隐藏任务](../advanced/truth.md)，组队挑战[真盘古](../advanced/instances/final_battle.md) |
+| 已通关圣山 | 核对本族主线进度，完成[五族隐藏任务](../advanced/race/README.md#truth)，组队挑战[真盘古](../advanced/instances/final_battle.md) |
 
 ## 职业专用装备与技能 {#选完职业后学什么}
 

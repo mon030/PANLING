@@ -6,6 +6,8 @@ category:
   - NPC 交易图鉴
 ---
 
+查找 NPC 的台词与坐标，请前往 [NPC 闲聊](./chat/README.md)。
+
 | 地区 | NPC 数量 | 交易条数 |
 | --- | --- | --- |
 | [皇城](./middle.md) | 59 | 223 |
