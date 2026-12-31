@@ -588,6 +588,10 @@
     "icon": "/assets/panling/minecraft/textures/item/poisonous_potato.png",
     "name": "究极药引-见血封喉"
   },
+  "/items/food/apple.html": {
+    "icon": "/assets/panling/minecraft/textures/item/apple.png",
+    "name": "苹果(4)"
+  },
   "/items/food/baked_potato.html": {
     "icon": "/assets/panling/minecraft/textures/item/baked_potato.png",
     "name": "烤地瓜(5)"
@@ -661,6 +665,10 @@
   "/items/function/back_stone.html": {
     "icon": "/assets/panling/panling/textures/item/back_stone.png",
     "name": "回音玉"
+  },
+  "/items/function/batpost_flag.html": {
+    "icon": "/assets/panling/items/legacy/yellow_banner.svg",
+    "name": "信蝠宅急便-招福旗"
   },
   "/items/function/convert_material.html": {
     "icon": "/assets/panling/minecraft/textures/item/nether_wart.png",

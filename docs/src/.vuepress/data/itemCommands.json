@@ -134,6 +134,14 @@
       "itemId": "panling:acorep523"
     }
   ],
+  "apple": [
+    {
+      "name": "苹果",
+      "base": "minecraft:apple",
+      "source": "functions/npcs/middle/food4.mcfunction",
+      "command": "/give @s minecraft:apple 1"
+    }
+  ],
   "arearth": [
     {
       "name": "浓缩土元素",
@@ -1960,6 +1968,22 @@
       "itemId": "panling:convert_material"
     }
   ],
+  "cooked_beef": [
+    {
+      "name": "牛排",
+      "base": "minecraft:cooked_beef",
+      "source": "functions/npcs/middle/food3.mcfunction",
+      "command": "/give @s minecraft:cooked_beef 1"
+    }
+  ],
+  "cooked_chicken": [
+    {
+      "name": "熟鸡肉",
+      "base": "minecraft:cooked_chicken",
+      "source": "functions/npcs/middle/food3.mcfunction",
+      "command": "/give @s minecraft:cooked_chicken 1"
+    }
+  ],
   "cooked_cod": [
     {
       "name": "烤鱼",
@@ -1967,6 +1991,30 @@
       "source": "functions/npcs/east/tong6.mcfunction",
       "command": "/give @s minecraft:cooked_cod{display:{Name:'{\"translate\":\"pl.item.name.cooked_cod\"}'},id:\"panling:cooked_cod\"} 1",
       "itemId": "panling:cooked_cod"
+    }
+  ],
+  "cooked_mutton": [
+    {
+      "name": "熟羊肉",
+      "base": "minecraft:cooked_mutton",
+      "source": "functions/npcs/middle/food3.mcfunction",
+      "command": "/give @s minecraft:cooked_mutton 1"
+    }
+  ],
+  "cooked_porkchop": [
+    {
+      "name": "熟猪排",
+      "base": "minecraft:cooked_porkchop",
+      "source": "functions/npcs/middle/food3.mcfunction",
+      "command": "/give @s minecraft:cooked_porkchop 1"
+    }
+  ],
+  "cooked_salmon": [
+    {
+      "name": "熟鲑鱼",
+      "base": "minecraft:cooked_salmon",
+      "source": "functions/npcs/middle/food1.mcfunction",
+      "command": "/give @s minecraft:cooked_salmon 1"
     }
   ],
   "copper": [
@@ -2373,6 +2421,15 @@
       "source": "functions/npcs/east/fishbuy.mcfunction",
       "command": "/give @s minecraft:enchanted_book{id:\"panling:enchanted_book\",display:{Name:'{\"translate\":\"pl.item.name.enchanted_book\"}',Lore:['{\"translate\":\"pl.item.lore.enchanted_book\"}']}} 1",
       "itemId": "panling:enchanted_book"
+    }
+  ],
+  "example_item": [
+    {
+      "name": "范例任务道具",
+      "base": "minecraft:nether_wart",
+      "source": "functions/npcs/select/example2.mcfunction",
+      "command": "/give @s minecraft:nether_wart{id:\"panling:example_item\",display:{Name:'{\"translate\":\"pl.item.name.example_item\"}',Lore:['{\"translate\":\"pl.item.lore.example_itema\"}','{\"translate\":\"pl.item.lore.example_itemb\"}']}} 1",
+      "itemId": "panling:example_item"
     }
   ],
   "example_potion": [
@@ -4945,6 +5002,15 @@
       "itemId": "panling:old_lock"
     }
   ],
+  "peach": [
+    {
+      "name": "仙桃",
+      "base": "minecraft:golden_carrot",
+      "source": "functions/npcs/middle/tong21a.mcfunction",
+      "command": "/give @s minecraft:golden_carrot{id:\"panling:peach\",display:{Name:'{\"translate\":\"pl.item.name.peach\"}',Lore:['{\"translate\":\"pl.item.lore.peach\"}']}} 1",
+      "itemId": "panling:peach"
+    }
+  ],
   "potionfornew": [
     {
       "name": "新手疗愈丹",
@@ -5500,6 +5566,15 @@
       "source": "loot_tables/items/te3.json",
       "command": "/loot give @s loot pld:items/te3",
       "itemId": "panling:te3"
+    }
+  ],
+  "tea0": [
+    {
+      "name": "奉茶",
+      "base": "minecraft:melon_slice",
+      "source": "functions/npcs/middle/armstand5.mcfunction",
+      "command": "/give @s minecraft:melon_slice{id:\"panling:tea0\",display:{Name:'{\"translate\":\"pl.item.name.tea0\"}',Lore:['{\"translate\":\"pl.item.lore.tea0a\"}','{\"translate\":\"pl.item.lore.tea0b\"}']}} 1",
+      "itemId": "panling:tea0"
     }
   ],
   "tea1": [

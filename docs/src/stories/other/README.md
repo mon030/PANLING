@@ -17,6 +17,7 @@ category:
 - [五族补给领取说明](./supplies.md)
 - [你也喜欢钓鱼吗](./fishing.md)
 - [凤花楼服务介绍](./feng.md)
+- [信蝠宅急便-您贴心的好伙伴](./batpost.md)
 
 ## 炼丹与锻造
 

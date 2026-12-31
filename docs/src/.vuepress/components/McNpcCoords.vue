@@ -4,6 +4,11 @@ import { useAdvancedTips } from "../preferences.js";
 
 const props = defineProps<{ coords: string; label: string }>();
 const advanced = useAdvancedTips();
+const prefix = computed(() => {
+  if (props.label === "参考坐标") return "参考 ";
+  if (props.label === "触发点" || props.label === "领取点") return props.label + " ";
+  return "";
+});
 const value = computed(() => advanced.value ? `/tp @s ${props.coords}` : props.coords);
 const action = computed(() => advanced.value ? "复制传送指令" : "复制坐标");
 const copied = ref(false);
@@ -34,7 +39,7 @@ async function copy() {
   <button type="button" class="pl-chat-coords" :class="{ 'is-copied': copied }"
     :title="copied ? '已复制' : action + ' ' + value"
     :aria-label="action + '，' + label + ' ' + coords" @click="copy">
-    {{ label === "参考坐标" ? "参考 " : "" }}{{ coords }}
+    {{ prefix }}{{ coords }}
     <span role="status">{{ copied ? "已复制" : "" }}</span>
   </button>
 </template>

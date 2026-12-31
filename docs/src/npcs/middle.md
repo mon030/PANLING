@@ -10,7 +10,7 @@ category:
   - NPC 图鉴
 ---
 
-[NPC 图鉴](./README.md) · 116 位 NPC · 70 条闲聊 · 223 条交易
+[NPC 图鉴](./README.md) · 129 位 NPC · 81 条闲聊 · 232 条交易
 
 ::: details NPC 速查表
 
@@ -73,6 +73,15 @@ category:
 | [夏紫薇](#chat-middle65) | `185 65 -224` | 闲聊 |
 | [小勋子](#chat-middle67) | `199 64 -216` | 闲聊 |
 | [小春子](#chat-middle68) | `176 65 -219` | 闲聊 |
+| [道士小坤](#chat-armor_stand1) | 触发点 `82 42 183` | 范围对话 |
+| [说书人-水狼阳介](#chat-armor_stand2) | 触发点 `69 42 172` | 范围对话 |
+| [奉茶人-奥迪](#chat-armor_stand3) | 领取点 `72 46 159` | 范围对话 |
+| [武斗家-杰瑞](#chat-armor_stand4) | 触发点 `64 40 154` | 范围对话 |
+| [昏迷的黑熊](#chat-armor_stand7) | `50 48 31` | 范围对话 |
+| [曲线大湿-阿城](#chat-armor_stand8) | `58 7 18` | 1.8旧版NPC、范围对话 |
+| [盛地亚哥](#chat-middle-shengdiyage) | `108 50 216` | 1.8旧版NPC、闲聊 |
+| [夏刑](#chat-middle-xiaxing) | `114 50 227` | 1.8旧版NPC、闲聊 |
+| [凤璃稣](#chat-middle-fenglisu) | `57 7 0` | 1.8旧版NPC、闲聊 |
 | [凤阳花](#npc-chat03) | `54 7 18` | 闲聊、商店 1 |
 | [楚楚可怜的炼丹师](#npc-chat17) | `96 46 152` | 闲聊、商店 1 |
 | [霸气的炼丹师](#npc-chat18) | `101 46 153` | 闲聊、商店 1 |
@@ -86,6 +95,7 @@ category:
 | [御厨筱隆褒](#npc-chat66) | `210 65 -230` | 闲聊、商店 2 |
 | [感激的辛齐天](#npc-chat71) | `162 47 163` | 闲聊、商店 1 |
 | [竹简管理员](#npc-tong20) | `247 59 -159` | 闲聊、商店 1 |
+| [神秘商人-密斯特P](#npc-armstand3) | `86 46 170` | 范围对话、商店 1 |
 | [丹药铺小二](#npc-tong4) | `260 49 23` | 商店 5 |
 | [人皇-轩辕氏](#npc-shenmain5) | `179 68 -166` | 商店 1、任务 1 |
 | [元素回收员](#npc-tong12) | `256 48 34` | 商店 15 |
@@ -119,7 +129,10 @@ category:
 | [铁匠铺装备销售员](#npc-tong3) | `87 46 140` | 商店 4 |
 | [附灵师-太一](#npc-tong18) | `79 46 145` | 商店 8、任务 1 |
 | [高阶附灵师](#npc-tong19) | `77 46 145` | 商店 8 |
-| [神秘商人-密斯特P](#npc-armstand3) | `86 46 170` | 商店 1 |
+| [旅行用具销售员](#npc-middle-travel) | `72 44 -100` | 1.8旧版NPC、商店 2 |
+| [马具销售员](#npc-middle-horsegear) | `80 44 -104` | 1.8旧版NPC、商店 4 |
+| [驿站管理员](#npc-middle-stable) | `77 44 -104` | 1.8旧版NPC、商店 1 |
+| [信蝠宅急便-掌柜](#npc-middle-batpost) | `89 48 94` | 1.8旧版NPC、商店 2 |
 | [传说驻使](#npc-tong22) | `237 45 -210` | 任务 1 |
 | [公孙老爷](#npc-ze3) | `293 44 -30` | 任务 1 |
 | [凤娘](#npc-te27) | `54 7 28` | 任务 1 |
@@ -1146,6 +1159,204 @@ category:
 §7§o若是不小心说错了话，可就身首异处了！
 ~~~
 
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 道士小坤 {#chat-armor_stand1}
+
+<McNpcTips npc-id="middle/armstand1" />
+<Badge text="盔甲架" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="82 42 183" label="触发点" />
+</div>
+
+<div class="pl-advanced">
+
+命令方块触发时，周围 6 格内的玩家会收到这条消息。坐标指向方块本身，传送前请切换至旁观模式。
+
+</div>
+
+~~~minecraft-lore
+§b道士小坤:§f这位大侠，您看起来面色蜡黄，印堂发紫，明显是有灾厄傍身，需要贫道为您卜上一卦否？
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 说书人-水狼阳介 {#chat-armor_stand2}
+
+<McNpcTips npc-id="middle/armstand2" />
+<Badge text="盔甲架" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="69 42 172" label="触发点" />
+</div>
+
+<div class="pl-advanced">
+
+命令方块触发时，周围 6 格内的玩家会收到这条消息。坐标指向方块本身，传送前请切换至旁观模式。
+
+</div>
+
+~~~minecraft-lore
+§b说书人-水狼阳介:§f 如此如此这般这般！{啪的一声把惊堂木拍在桌上} 欲知后事如何，且待下回分解！
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 奉茶人-奥迪 {#chat-armor_stand3}
+
+<McNpcTips npc-id="middle/armstand5" />
+<Badge text="盔甲架" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="72 46 159" label="领取点" />
+</div>
+
+<div class="pl-advanced">
+
+在茶桶前排队。触发时，领取点 1 格内最近的玩家会获得一杯奉茶，并向东传送 5 格。
+
+</div>
+
+~~~minecraft-lore
+§b奉茶人-奥迪:§f您好，一路辛苦了，请用茶。如果还有需要，请排队再来～
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 武斗家-杰瑞 {#chat-armor_stand4}
+
+<McNpcTips npc-id="middle/armstand4" />
+<Badge text="盔甲架" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="64 40 154" label="触发点" />
+</div>
+
+<div class="pl-advanced">
+
+命令方块触发时，周围 6 格内的玩家会收到这条消息。坐标指向方块本身，传送前请切换至旁观模式。
+
+</div>
+
+~~~minecraft-lore
+§b武斗家-杰瑞:§f元神在盘古大陆游历之余，肉身也要记得休息运动喔！
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 昏迷的黑熊 {#chat-armor_stand7}
+
+<McNpcTips npc-id="middle/armstand7" />
+<Badge text="盔甲架" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="50 48 31" label="坐标" />
+</div>
+
+<div class="pl-advanced">
+
+原地图的命令方块触发时，距离该坐标 5 格以内的玩家会收到这条消息。
+
+</div>
+
+~~~minecraft-lore
+§8昏迷的黑熊：§f呜……呃……女侠饶命啊……
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 曲线大湿-阿城 {#chat-armor_stand8}
+
+<McNpcTips npc-id="middle/armstand8" />
+<Badge text="盔甲架" type="note" vertical="middle" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="58 7 18" label="坐标" />
+</div>
+
+<div class="pl-advanced">
+
+现版语言文件中的台词
+
+</div>
+
+~~~minecraft-lore
+§4曲线大湿-阿城：§f好小子！对人体曲线抱着好奇的态度就对了！跟着我以后包你吃香喝辣！
+~~~
+
+<div class="pl-advanced">
+
+1.8 旧版中，触发时距离 `58 6 19` 2 格以内的所有玩家都会收到以下消息（已转简体）。
+
+</div>
+
+~~~minecraft-lore
+§4躯线大湿-阿城：§f好小子!对人体躯线抱持着好奇的态度就对了!跟着我以后包你吃香喝辣!!
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 盛地亚哥 {#chat-middle-shengdiyage}
+
+<McNpcTips npc-id="middle/shengdiyage" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="108 50 216" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o我最爱用银科拉，小麦亩产一千八。
+
+§7§o近来肥料大涨，肥料掺了银科拉，一袋能抵两袋洒。
+§7§o没有银科拉，我要怎样种庄稼。
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 夏刑 {#chat-middle-xiaxing}
+
+<McNpcTips npc-id="middle/xiaxing" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="114 50 227" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o这前天我好像看见了有人跳进井里了，今早又看他跳出来了。
+
+§7§o你说这里面会不会有什么东西啊?
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 凤璃稣 {#chat-middle-fenglisu}
+
+<McNpcTips npc-id="middle/fenglisu" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="57 7 0" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o奴家被石玖大爷所救
+
+§7§o他将奴家藏在厢房内以免被人再抓走
+~~~
+
 <div class="pl-chat-heading" id="chat-middle3">
 <div class="pl-npc-name">
 
@@ -1424,6 +1635,40 @@ category:
 ~~~
 
 <McNpcTrades npc-id="middle/tong20" hide-id />
+
+<div class="pl-chat-heading" id="chat-armor_stand5">
+<div class="pl-npc-name">
+
+## 神秘商人-密斯特P {#npc-armstand3}
+
+<McNpcTips npc-id="middle/armstand3" />
+<Badge text="盔甲架" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="86 46 170" label="坐标" />
+</div>
+
+<div class="pl-advanced">
+
+触发时，距离 `84 45 170` 5 格内的玩家会收到招呼。
+
+</div>
+
+~~~minecraft-lore
+§b神秘商人-密斯特P:§f尼号，握不太回说众闻，泥像要买剩命吗？一条剩命一院保就行了～
+~~~
+
+<div class="pl-advanced">
+
+向 `84 44 170` 的漏斗投入金元宝后，以 `84 45 170` 为中心，10 格内最近的玩家会收到答谢。
+
+</div>
+
+~~~minecraft-lore
+§b神秘商人-密斯特P:§f谢谢泥～者是泥的剩命，请受虾～
+~~~
+
+<McNpcTrades npc-id="middle/armstand3" hide-id />
 
 <div class="pl-chat-heading">
 <div class="pl-npc-name">
@@ -1857,15 +2102,64 @@ category:
 <div class="pl-chat-heading">
 <div class="pl-npc-name">
 
-## 神秘商人-密斯特P {#npc-armstand3}
+## <span class="pl-mc-c-a pl-mc-b">旅行用具销售员</span> {#npc-middle-travel}
 
-<McNpcTips npc-id="middle/armstand3" />
+<McNpcTips npc-id="middle/travel" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
 </div>
 
-<McNpcCoords coords="86 46 170" label="坐标" />
+<McNpcCoords coords="72 44 -100" label="坐标" />
 </div>
 
-<McNpcTrades npc-id="middle/armstand3" hide-id />
+<McNpcTrades npc-id="middle/travel" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## <span class="pl-mc-c-a pl-mc-b">马具销售员</span> {#npc-middle-horsegear}
+
+<McNpcTips npc-id="middle/horsegear" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="80 44 -104" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="middle/horsegear" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## <span class="pl-mc-c-a pl-mc-b">驿站管理员</span> {#npc-middle-stable}
+
+<McNpcTips npc-id="middle/stable" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="77 44 -104" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="middle/stable" hide-id />
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## <span class="pl-mc-c-a pl-mc-b">信蝠宅急便-掌柜</span> {#npc-middle-batpost}
+
+<McNpcTips npc-id="middle/batpost" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="89 48 94" label="坐标" />
+</div>
+
+<McNpcTrades npc-id="middle/batpost" hide-id />
+
+<div class="pl-advanced">
+
+旧版指令中的 NPC 对话泡泡数量为 0。图鉴提供的现版生成指令按 1 枚兑换，寄送包裹仍需原地图的机关。
+
+</div>
 
 <div class="pl-chat-heading">
 <div class="pl-npc-name">

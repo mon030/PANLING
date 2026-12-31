@@ -25,4 +25,4 @@ category:
 
 任务道具
 
-与旅行用具销售员进行兑换 <Badge text="旧版功能" type="note" vertical="middle" />
+与<McGuideLink npc="middle/travel">旅行用具销售员</McGuideLink>进行兑换 <Badge text="旧版功能" type="note" vertical="middle" />

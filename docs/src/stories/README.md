@@ -41,6 +41,7 @@ category:
 
 - [茶馆情报](./other/tea/)
 - [凤花楼服务介绍](./other/feng.md)
+- [信蝠宅急便-您贴心的好伙伴](./other/batpost.md)
 - [忠烈祠与蚩尤的传说](./other/memorial.md)
 
 </div>

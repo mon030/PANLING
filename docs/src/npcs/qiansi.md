@@ -10,7 +10,7 @@ category:
   - NPC 图鉴
 ---
 
-[NPC 图鉴](./README.md) · 26 位 NPC · 17 条闲聊 · 36 条交易
+[NPC 图鉴](./README.md) · 29 位 NPC · 20 条闲聊 · 36 条交易
 
 ::: details NPC 速查表
 
@@ -30,6 +30,9 @@ category:
 | [王培](#chat-qiansi13) | `-685 115 400` | 闲聊 |
 | [李岳](#chat-qiansi14) | `-640 140 367` | 闲聊 |
 | [弘武](#chat-qiansi15) | `-785 143 560` | 闲聊 |
+| [纪清](#chat-qiansi-jiqing) | `-608 114 417` | 1.8旧版NPC、闲聊 |
+| [郑主](#chat-qiansi-zhengzhu) | `-604 114 417` | 1.8旧版NPC、闲聊 |
+| [古弄仙](#chat-qiansi-gunongxian) | `-613 114 421` | 1.8旧版NPC、闲聊 |
 | [邵斌](#npc-chat9) | `-834 83 438` | 闲聊、商店 1 |
 | [曾经的元素商人](#npc-chat16) | `-848 192 480` | 闲聊、商店 1 |
 | [老渔翁-姜尚](#npc-te33) | `-589 104 454` | 闲聊、商店 2 |
@@ -287,6 +290,60 @@ category:
 
 §7§o你在附近见到那位静修老战士了吗？
 §7§o他似乎有意出售他那面不错的盾牌。
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 纪清 {#chat-qiansi-jiqing}
+
+<McNpcTips npc-id="qiansi/jiqing" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="-608 114 417" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o东方，是一日的精神所在，
+
+§7§o西方，象征着万物演变而终。
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 郑主 {#chat-qiansi-zhengzhu}
+
+<McNpcTips npc-id="qiansi/zhengzhu" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="-604 114 417" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o淡忘凡尘俗事，
+
+§7§o便得通世仙术。
+~~~
+
+<div class="pl-chat-heading">
+<div class="pl-npc-name">
+
+## 古弄仙 {#chat-qiansi-gunongxian}
+
+<McNpcTips npc-id="qiansi/gunongxian" />
+<Badge text="1.8旧版NPC" type="note" vertical="middle" />
+</div>
+
+<McNpcCoords coords="-613 114 421" label="坐标" />
+</div>
+
+~~~minecraft-lore
+§7§o能和我拼酒量的，就只剩酒仙杜康了，
+
+§7§o你敢和我这千杯不醉较量吗?
 ~~~
 
 <div class="pl-chat-heading" id="chat-qiansi9">

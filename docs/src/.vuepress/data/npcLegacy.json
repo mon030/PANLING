@@ -1,0 +1,122 @@
+[
+  {
+    "id": "middle/shengdiyage",
+    "name": "盛地亚哥",
+    "coords": "108 50 216",
+    "profession": "farmer",
+    "left": ["我最爱用银科拉，小麦亩产一千八。"],
+    "right": [
+      "近来肥料大涨，肥料掺了银科拉，一袋能抵两袋洒。",
+      "没有银科拉，我要怎样种庄稼。"
+    ]
+  },
+  {
+    "id": "middle/xiaxing",
+    "name": "夏刑",
+    "coords": "114 50 227",
+    "profession": "librarian",
+    "left": ["这前天我好像看见了有人跳进井里了，今早又看他跳出来了。"],
+    "right": ["你说这里面会不会有什么东西啊?"]
+  },
+  {
+    "id": "middle/fenglisu",
+    "name": "凤璃稣",
+    "coords": "57 7 0",
+    "profession": "armorer",
+    "left": ["奴家被石玖大爷所救"],
+    "right": ["他将奴家藏在厢房内以免被人再抓走"]
+  },
+  {
+    "id": "middle/travel",
+    "name": "旅行用具销售员",
+    "coords": "72 44 -100",
+    "profession": "farmer",
+    "recipes": [
+      { "buy": "gold", "count": 1, "sell": "lead", "name": "拴绳", "item": "/items/function/lead.html" },
+      { "buy": "silver", "count": 5, "sell": "chest", "name": "驴子专用背袋", "customName": true, "item": "/items/function/mount/donkey_bag.html" }
+    ]
+  },
+  {
+    "id": "middle/horsegear",
+    "name": "马具销售员",
+    "coords": "80 44 -104",
+    "profession": "farmer",
+    "recipes": [
+      { "buy": "gold", "count": 8, "sell": "saddle", "name": "鞍", "item": "/items/function/mount/saddle.html" },
+      { "buy": "gold", "count": 5, "sell": "iron_horse_armor", "name": "铁马铠", "item": "/items/function/mount/iron_horse_armor.html" },
+      { "buy": "gold", "count": 7, "sell": "golden_horse_armor", "name": "金马铠", "item": "/items/function/mount/golden_horse_armor.html" },
+      { "buy": "silver", "count": 1, "buyB": "gold", "countB": 5, "sell": "diamond_horse_armor", "name": "钻石马铠", "item": "/items/function/mount/diamond_horse_armor.html" }
+    ]
+  },
+  {
+    "id": "middle/stable",
+    "name": "驿站管理员",
+    "coords": "77 44 -104",
+    "profession": "farmer",
+    "silent": false,
+    "recipes": [
+      {
+        "buy": "silver", "count": 1, "sell": "horse_spawn_egg", "name": "马刷怪蛋（上等战马）",
+        "item": "/items/function/mount/horse_spawn_egg.html",
+        "lore": [
+          "仙族发明可以召唤生物的封印葫芦",
+          "里面封印了一匹上等战马",
+          "请在草地上进行召唤",
+          "并请注意，马不能跟随主人通过传送阵"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "middle/batpost",
+    "name": "信蝠宅急便-掌柜",
+    "coords": "89 48 94",
+    "profession": "farmer",
+    "recipes": [
+      {
+        "buy": "npcbubble", "count": 1, "sell": "written_book", "name": "信蝠宅急便-您贴心的好伙伴",
+        "story": "other/batpost",
+        "author": "信蝠宅急便掌柜",
+        "pages": [
+          "客官您好，请问需要我为您说明一下本店的服务项目吗？\n\n好的。\n\n本店名为「信蝠宅急便」，顾名思义，就是让客户的包裹能够送达给指定的人。\n我们和蝠妖合作，提供了空运的送货管道。\n不过，由于蝙蝠的视力不太好，因此§4§n收件人§0必须要用力挥舞我们这里贩卖的§9专属旗帜§0，才能够准确的收到包裹喔。",
+          "使用方法非常简单，只要先请\n§4§n收件人§0站在原地，然后手上拿着§9本店的旗帜§0。\n\n然后请您将想要运送的物品放到店里的台子上，再投入一枚金元宝到一旁桶子里就可以了。\n\n我们的蝙蝠朋友会协助将您的物品送到§4§n收件人§0手上的。",
+          "不过呢，由于不能辨别拿着旗帜的人，或许会有其他手持旗帜的朋友被认作是收件人，因此使用时请低调些以免货物被劫走。\n\n此外，若是找不到§4§n收件人§0，蝙蝠是不会运送货物的，也会退回您的付款，请放心使用吧。"
+        ]
+      },
+      {
+        "buy": "silver", "count": 1, "sell": "yellow_banner", "name": "信蝠宅急便-招福旗", "customName": true,
+        "item": "/items/function/batpost_flag.html",
+        "lore": [
+          "拿在手上就可以让蝙蝠注意到你，",
+          "若是朋友寄出包裹就能够收到啰。",
+          "不过这面旗子重量不轻，",
+          "请在安全的地方使用吧。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qiansi/jiqing",
+    "name": "纪清",
+    "coords": "-608 114 417",
+    "profession": "librarian",
+    "left": ["东方，是一日的精神所在，"],
+    "right": ["西方，象征着万物演变而终。"]
+  },
+  {
+    "id": "qiansi/zhengzhu",
+    "name": "郑主",
+    "coords": "-604 114 417",
+    "profession": "librarian",
+    "left": ["淡忘凡尘俗事，"],
+    "right": ["便得通世仙术。"]
+  },
+  {
+    "id": "qiansi/gunongxian",
+    "name": "古弄仙",
+    "coords": "-613 114 421",
+    "profession": "librarian",
+    "left": ["能和我拼酒量的，就只剩酒仙杜康了，"],
+    "right": ["你敢和我这千杯不醉较量吗?"]
+  }
+]

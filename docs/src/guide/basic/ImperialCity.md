@@ -57,7 +57,12 @@ next: ./economy
 
 :::tip
 
-找<McGuideLink npc="middle/food1">海鲜摊贩</McGuideLink>，6 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>可以买 15 条<McGuideLink item="/items/food/cooked_cod.html">烤鱼</McGuideLink>。
+**省钱首选苹果。** 在<McGuideLink npc="middle/food4">素食专卖</McGuideLink>花 1 枚<McGuideLink item="/items/function/currency/copper.html">铜钱</McGuideLink>就能买 5 个<McGuideLink item="/items/food/apple.html">苹果</McGuideLink>。赶路时想少停下来吃东西，可向<McGuideLink npc="middle/food1">海鲜摊贩</McGuideLink>买<McGuideLink item="/items/food/cooked_cod.html">烤鱼</McGuideLink>，每条比一个苹果多恢复 1 点饱食度和 3.6 点饱和度。
+
+| 6 枚铜钱可买 | 饱食度合计 | 饱和度合计 |
+| --- | ---: | ---: |
+| 30 个苹果 | 120 | 72 |
+| 15 条烤鱼 | 75 | 90 |
 
 第一张银票可换成零钱购买补给，也可留作兑换<McGuideLink item="/equipments/armor/arrowpack.html">箭袋</McGuideLink>或<McGuideLink item="/equipments/armor/shield.html">旧盾</McGuideLink>。<McGuideLink item="/items/function/feather/feather1.html">新芽之羽</McGuideLink>和<McGuideLink item="/items/function/feather/feather2.html">轻盈之羽</McGuideLink>在大陆的常驻移速加成相同。开销见[各职业的开荒预算](./economy.md)。
 

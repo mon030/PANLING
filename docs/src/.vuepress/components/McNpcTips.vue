@@ -32,7 +32,12 @@ onUnmounted(() => clearTimeout(timer));
 const hint = computed(() => {
   if (failed.value) return "指令加载失败，点击重试";
   if (!command.value) return "正在加载生成指令";
-  if (props.npcId === "middle/armstand3") return "复制盔甲架生成指令，兑换功能依赖原地图";
+  if (props.npcId === "middle/armstand3") return "复制盔甲架生成指令，对话和兑换依赖原地图";
+  if (props.npcId === "middle/armstand4") return "复制仅含名称的盔甲架生成指令，对话依赖原地图";
+  if (props.npcId === "middle/armstand5") return "复制盔甲架生成指令，对话和奉茶依赖原地图";
+  if (props.npcId === "middle/armstand7") return "复制黑熊盔甲架生成指令，范围对话由原地图的命令方块触发";
+  if (props.npcId === "middle/armstand8") return "复制阿城的盔甲架生成指令，不含对话触发指令";
+  if (command.value.startsWith("summon armor_stand ")) return "复制盔甲架生成指令，对话由原地图的命令方块触发";
   if (props.npcId.startsWith("final_battle/")) return "复制死士生成指令，不启动护送";
   if (props.npcId.startsWith("final_story/8")) return "复制本阵商人的生成指令，不改变战役进度";
   return "点击复制生成指令，粘贴到脉冲命令方块后激活一次";

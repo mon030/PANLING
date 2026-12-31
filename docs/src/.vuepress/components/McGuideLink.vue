@@ -1,5 +1,6 @@
 <script lang="ts">
 import { VILLAGER_TRADES } from "../data/villagerTrades.js";
+import legacyNpcs from "../data/npcLegacy.json";
 import storyItems from "../data/storyItems.json";
 import guideMobs from "../data/guideMobs.json";
 
@@ -10,7 +11,13 @@ export interface GuideMobEntry {
   to: string;
 }
 
-const npcs = new Map(VILLAGER_TRADES.npcs.map(npc => [npc.id, npc]));
+const npcs = new Map<string, { name: string; region: string; coords: string; anchor: string }>(
+  VILLAGER_TRADES.npcs.map(npc => [npc.id, npc]),
+);
+for (const { id, name, coords, recipes } of legacyNpcs) {
+  const [region, key] = id.split("/");
+  npcs.set(id, { name, coords, region, anchor: `${recipes ? "npc" : "chat"}-${region}-${key}` });
+}
 const items: Record<string, { name: string; icon?: string }> = storyItems;
 const mobs: Record<string, GuideMobEntry> = guideMobs;
 const mobsByAnchor = new Map(

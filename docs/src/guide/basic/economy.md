@@ -13,22 +13,25 @@ next: ./longxutown
 
 ## 前期预算
 
-下表按基础补给和一套二阶装备计算各职业的开销。炼丹师沿用三阶炼丹炉，无需另做武器。
+下表按基础补给和一套二阶装备计算各职业的开销。食物预算为 6 枚铜钱，可买 30 个苹果或 15 条烤鱼，详见[南门市集](./ImperialCity.md#南门市集)。炼丹师沿用三阶炼丹炉，无需另做武器。
 
 | 职业 | 基础补给 | 装备锻造 | 合计 |
 | --- | --- | --- | --- |
-| 战士 | 15 条烤鱼（6 铜钱） | 四枚锻核（20 铜钱）、一个雏形（10 铜钱） | **36 铜钱** |
-| 弓箭手 | 15 条烤鱼、64 支箭（10 铜钱） | 四枚锻核（20 铜钱）、一个雏形（10 铜钱） | **40 铜钱** |
-| 炼丹师 | 15 条烤鱼（6 铜钱） | 四枚锻核（20 铜钱） | **26 铜钱** |
+| 战士 | 30 个苹果（6 铜钱） | 四枚锻核（20 铜钱）、一个雏形（10 铜钱） | **36 铜钱** |
+| 弓箭手 | 30 个苹果、64 支箭（共 10 铜钱） | 四枚锻核（20 铜钱）、一个雏形（10 铜钱） | **40 铜钱** |
+| 炼丹师 | 30 个苹果（6 铜钱） | 四枚锻核（20 铜钱） | **26 铜钱** |
 
 | 商品 | 商人 | 价格 |
 | --- | --- | --- |
+| <McGuideLink item="/items/food/apple.html">苹果</McGuideLink> × 5 | <McGuideLink npc="middle/food4">素食专卖</McGuideLink> | 1 铜钱 |
 | <McGuideLink item="/items/food/cooked_cod.html">烤鱼</McGuideLink> × 15 | <McGuideLink npc="middle/food1">海鲜摊贩</McGuideLink> | 6 铜钱 |
 | <McGuideLink item="/items/function/arrow.html">箭</McGuideLink> × 64 | <McGuideLink npc="middle/tong11">南北杂货批发</McGuideLink> | 4 铜钱 |
 | <McGuideLink item="/items/common/acorep/">二阶锻核</McGuideLink> × 1 | <McGuideLink npc="middle/tong9">装备锻造师</McGuideLink> | 5 铜钱 |
 | <McGuideLink item="/items/common/wcorep/">二阶雏形</McGuideLink> × 1 | <McGuideLink npc="middle/tong10">武器锻造师</McGuideLink> | 10 铜钱 |
 
 预算按自行收集元素计算，不含额外购药、兑换元素和箭袋的费用。已有的补给可从预算中扣除。
+
+到达<McMapLink loc-id="south:千丝谷">千丝谷</McMapLink>后，可向<McGuideLink npc="qiansi/tong6">杂货铺掌柜</McGuideLink>购买<McGuideLink item="/items/food/baozi.html">包子</McGuideLink>。3 枚铜钱可买 12 个，每个恢复 5 点饱食度和 6 点饱和度，与烤鱼相同。
 
 ## 货币兑换
 

@@ -39,6 +39,7 @@ export default defineClientConfig({
     app.component("McArmorViewer", defineAsyncComponent(() => import("./components/McArmorViewer.vue")));
     app.component("McEquipmentCalc", defineAsyncComponent(() => import("./components/McEquipmentCalc.vue")));
     app.component("McFireworkViewer", defineAsyncComponent(() => import("./components/McFireworkViewer.vue")));
+    app.component("McFoodRanking", defineAsyncComponent(() => import("./components/McFoodRanking.vue")));
     app.component("McForgeRecipe", defineAsyncComponent(() => import("./components/McForgeRecipe.vue")));
     app.component("McItemDrops", defineAsyncComponent(() => import("./components/McItemDrops.vue")));
     app.component("McItemTrades", defineAsyncComponent(() => import("./components/McItemTrades.vue")));
