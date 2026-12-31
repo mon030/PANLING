@@ -59,7 +59,7 @@ next: ./bg-intro
 
 当本族风评不高于 0 时，选择返回种族村庄会被传送至<McMapLink loc-id="ImperialCity">皇城</McMapLink>，聊天栏将出现「被你的原生种族给放逐了」的提示。
 
-玩家可以前往[皇城凤花楼](./ImperialCity.md)查询并改善本族风评。
+玩家可以前往[皇城凤花楼](./ImperialCity.md)查询并改善本族风评，详见[种族好感度与风评](../advanced/affinity.md#exile)。
 
 ## 菜单书补领 {#menu}
 

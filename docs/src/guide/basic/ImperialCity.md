@@ -120,8 +120,7 @@ next: ./economy
 
 ![凤花楼](https://s21.ax1x.com/2024/12/23/pAXsDpR.png)
 
-- 查询种族风评
-- 提升种族好感
+- 查询种族风评与提升好感（见[种族好感度与风评](../advanced/affinity.md)）
 - [五族隐藏任务所需的好感与友好证明](../advanced/race/README.md#requirements)
 - !!不可以色色!!
 

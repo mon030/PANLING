@@ -185,6 +185,6 @@ import CampaignStart from "./CampaignStart.vue";
 
 参战后，己方种族的友好度上升，敌方种族的友好度下降。胜方的增减幅度都翻倍。各场数值见对应攻略。准备做[五族隐藏任务](../race/README.md#requirements)时，留意本族友好度是否仍有 50 点。
 
-在皇城<McMapLink loc-id="ImperialCity:风花楼/种族友好度查询">种族友好度查询处</McMapLink>检查数值。需要补足时，到<McMapLink loc-id="ImperialCity:风花楼/种族友好度兑换">兑换处</McMapLink>逐枚投入[友好证明](../race/README.md#提升本族好感)，每枚增加对应种族 5 点。
+在皇城<McMapLink loc-id="ImperialCity:风花楼/种族友好度查询">种族友好度查询处</McMapLink>检查数值。需要补足时，到<McMapLink loc-id="ImperialCity:风花楼/种族友好度兑换">兑换处</McMapLink>逐枚投入[友好证明](../race/README.md#提升本族好感)，每枚增加对应种族 5 点。详见[种族好感度与风评](../affinity.md)。
 
 胜方村庄的补给加成持续 **4 小时**。期间照常领取村庄补给邮件，每份中的种族货币由 1 个增加到 2 个。
