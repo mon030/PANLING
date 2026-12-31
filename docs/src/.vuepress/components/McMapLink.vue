@@ -1,5 +1,8 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import { firstMapCoords } from "../blueMap.js";
+import { prefs } from "../preferences.js";
+import { copyText } from "./clipboard.js";
 import { useMapLink } from "./useMapLink.js";
 import { MAP_LOCATIONS, type MapLocationDef } from "../data/mapLocations.js";
 
@@ -47,6 +50,45 @@ const resolved = computed<MapLocationDef | null>(() => {
 
 const mapLink = useMapLink();
 const link = computed(() => resolved.value && mapLink(resolved.value.u, resolved.value.c));
+const coords = computed(() => firstMapCoords(resolved.value?.c || "")?.join(" "));
+
+function copyCoords() {
+  const value = coords.value;
+  if (value) void copyText(prefs.advancedTips ? `/tp @s ${value}` : value);
+}
+
+let press: { x: number; y: number; start: number; menu: boolean } | undefined;
+
+function onContextMenu(event: MouseEvent) {
+  if (!coords.value) return;
+  event.preventDefault();
+  // 触屏可能先触发系统菜单，统一在松手时复制，避免重复写入。
+  if (press) press.menu = true;
+  else copyCoords();
+}
+
+function startPress(event: TouchEvent) {
+  const touch = event.touches[0];
+  press = coords.value && event.touches.length === 1
+    ? { x: touch.clientX, y: touch.clientY, start: event.timeStamp, menu: false }
+    : undefined;
+}
+
+function movePress(event: TouchEvent) {
+  if (!press) return;
+  const touch = event.touches[0];
+  if (event.touches.length !== 1 || Math.hypot(touch.clientX - press.x, touch.clientY - press.y) > 10) {
+    press = undefined;
+  }
+}
+
+function endPress(event: TouchEvent) {
+  const current = press;
+  press = undefined;
+  if (!current || event.touches.length || (!current.menu && event.timeStamp - current.start < 500)) return;
+  event.preventDefault();
+  copyCoords();
+}
 
 function alignTip(event: Event) {
   const wrapper = event.currentTarget as HTMLElement;
@@ -77,7 +119,13 @@ const nativeTitle = computed(() => {
       :is="link?.href ? 'a' : 'RouterLink'"
       v-bind="link"
       class="mc-map-link__anchor"
+      :class="{ 'is-copyable': coords }"
       :title="nativeTitle"
+      @contextmenu="onContextMenu"
+      @touchstart.passive="startPress"
+      @touchmove.passive="movePress"
+      @touchcancel="press = undefined"
+      @touchend="endPress"
     >
       <McTexture v-if="icon" :src="icon" alt="" class="mc-map-link__icon" no-view />
       <svg v-else-if="kind" class="mc-map-link__pin" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor">
@@ -135,6 +183,12 @@ const nativeTitle = computed(() => {
     text-decoration-color: rgba(14, 138, 74, 0.55);
     text-underline-offset: 3px;
     transition: color 0.15s ease, text-decoration-color 0.15s ease;
+
+    &.is-copyable {
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      user-select: none;
+    }
 
     &:hover,
     &:focus-visible {

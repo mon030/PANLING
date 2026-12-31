@@ -36,11 +36,11 @@ import CampaignStart from "./CampaignStart.vue";
 
 </div>
 
-**游击队**到<McMapLink loc-id="yao:「进攻镇妖塔」战役发起点" coords="2750 81 871">叶灵谷</McMapLink><McQuickCommand command="2750 81 871" label="坐标" />，在<McGuideLink npc="yao/pvp3_atk">叶灵谷游击队长-唐狼</McGuideLink>旁按墙上按钮，进内室报名。任务原文见[进攻方指南](/stories/battles/tower.md#pvp3_atk)。
+**游击队**到<McMapLink loc-id="yao:「进攻镇妖塔」战役发起点" coords="2750 81 871">叶灵谷</McMapLink>，在<McGuideLink npc="yao/pvp3_atk">叶灵谷游击队长-唐狼</McGuideLink>旁按墙上按钮，进内室报名。任务原文见[进攻方指南](/stories/battles/tower.md#pvp3_atk)。
 
 ![唐狼身旁，木阶上方的石质按钮](https://i.111666.best/image/YsPJtG8rXwiT7KoVbgvax6.jpeg)
 
-**守备队**在准备期到<McMapLink loc-id="west:「进攻镇妖塔」战役 防守方参与点" coords="-172 62 -180">虎爪山脉镇妖塔前</McMapLink><McQuickCommand command="-172 62 -180" label="坐标" />，在<McGuideLink npc="west/pvp3_def">镇妖塔管理员-应莲</McGuideLink>旁按台阶上的按钮。留在塔外报名，不要踩进普通副本的传送点。任务原文见[防守方指南](/stories/battles/tower.md#pvp3_def)。
+**守备队**在准备期到<McMapLink loc-id="west:「进攻镇妖塔」战役 防守方参与点" coords="-172 62 -180">虎爪山脉镇妖塔前</McMapLink>，在<McGuideLink npc="west/pvp3_def">镇妖塔管理员-应莲</McGuideLink>旁按台阶上的按钮。留在塔外报名，不要踩进普通副本的传送点。任务原文见[防守方指南](/stories/battles/tower.md#pvp3_def)。
 
 ![应莲与塔门前台阶上的报名按钮](https://i.111666.best/image/PKNMB7napXCJq41CzbM94O.jpeg)
 

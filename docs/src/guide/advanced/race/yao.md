@@ -17,13 +17,13 @@ category:
 
 ## 神木妖精的愿望 {#side}
 
-从<McMapLink loc-id="east:青龙祭坛">青龙祭坛</McMapLink>往东走，到<McMapLink loc-id="east:神木妖精">神木</McMapLink><McQuickCommand command="633 54 384" label="坐标" icon-only />北面。树干上绕着一圈红缎带，<McGuideLink npc="east/ye1">神木妖精</McGuideLink>站在缎带下方的树根上。用 1 枚<McGuideLink item="/items/task/proof/zm1.html">妖族证明</McGuideLink>换取<McGuideLink item="/items/task/story.html#ye">红色的缎带</McGuideLink>。另花 1 枚证明可换剧情书[《神木妖精的愿望》](/stories/yao/tree.md#ye1)。
+从<McMapLink loc-id="east:青龙祭坛">青龙祭坛</McMapLink>往东走，到<McMapLink loc-id="east:神木妖精">神木</McMapLink>北面。树干上绕着一圈红缎带，<McGuideLink npc="east/ye1">神木妖精</McGuideLink>站在缎带下方的树根上。用 1 枚<McGuideLink item="/items/task/proof/zm1.html">妖族证明</McGuideLink>换取<McGuideLink item="/items/task/story.html#ye">红色的缎带</McGuideLink>。另花 1 枚证明可换剧情书[《神木妖精的愿望》](/stories/yao/tree.md#ye1)。
 
 ![龙鳞之森中缠着红缎带的神木，妖精站在伸向草地的树根上](https://i.111666.best/image/VaqjXLKmaYuMpssWrWLMux.jpeg)
 
 ### 绿洲小镇的杂货铺
 
-到焱砂大漠的<McMapLink loc-id="south:绿洲小镇">绿洲小镇</McMapLink>，往东南找挂蓝底「货」字牌的摊位。沿木阶走到<McGuideLink npc="south/tong6">杂货铺掌柜</McGuideLink>身旁，面向摊位内侧，在「将物品交给杂货铺掌柜」牌子下的<McMapLink loc-id="south:绿洲小镇" name="漏斗" coords="9 48 827">漏斗</McMapLink><McQuickCommand command="9 48 827" label="坐标" icon-only />投入缎带。
+到焱砂大漠的<McMapLink loc-id="south:绿洲小镇">绿洲小镇</McMapLink>，往东南找挂蓝底「货」字牌的摊位。沿木阶走到<McGuideLink npc="south/tong6">杂货铺掌柜</McGuideLink>身旁，面向摊位内侧，在「将物品交给杂货铺掌柜」牌子下的<McMapLink loc-id="south:绿洲小镇" name="漏斗" coords="9 48 827">漏斗</McMapLink>投入缎带。
 
 ![绿洲小镇东南的杂货铺，木棚前挂着蓝底货字牌](https://i.111666.best/image/Uh1BtV5N7hed0o1C1vnIE1.jpeg)
 
@@ -45,13 +45,13 @@ category:
 
 达到[真相任务开启条件](./README.md#requirements)后，在叶灵谷、皇城和蓬莱岛依次换取 5 本对话书。每本需要 1 枚妖族证明，靠近相应 NPC 打开书，点击交谈。
 
-到叶灵谷的<McMapLink loc-id="yao:丹药铺">丹药铺</McMapLink><McQuickCommand command="2656 89 895" label="坐标" icon-only />。沿木桥走到蓝底「丹」字牌前，进树干里的铺子找<McGuideLink npc="yao/yaomain4">炼丹铺掌柜</McGuideLink>。
+到叶灵谷的<McMapLink loc-id="yao:丹药铺">丹药铺</McMapLink>。沿木桥走到蓝底「丹」字牌前，进树干里的铺子找<McGuideLink npc="yao/yaomain4">炼丹铺掌柜</McGuideLink>。
 
 ![叶灵谷丹药铺，入口在两侧藤蔓之间](https://i.111666.best/image/ZuHubRS2b5MYLOkz7ig70R.jpeg)
 
 1. 到<McMapLink loc-id="ImperialCity:丹药铺">皇城丹药铺</McMapLink>找<McGuideLink npc="middle/yh2">药童</McGuideLink>，再进<McMapLink loc-id="ImperialCity:江山社稷">皇宫</McMapLink>找<McGuideLink npc="middle/renmain5">大内总管李公公</McGuideLink>。
 2. [乘船上蓬莱岛](../../basic/penglai.md)，向<McMapLink loc-id="Penglai:太上君府">太上君府</McMapLink>门前任一投入口交 1 条<McGuideLink item="/items/common/fish/salmon.html">生鲑鱼</McGuideLink>或<McGuideLink item="/items/food/food0.html">琼浆鲑鱼</McGuideLink>。找<McGuideLink npc="penglai/tong1a">太上老君</McGuideLink>交谈，打开更新后的书领取<McGuideLink item="/items/task/story.html#yao_hide_key">太上老君书房的钥匙</McGuideLink>。
-3. 面向府内两处入口，将钥匙投入左侧的<McMapLink loc-id="Penglai:太上君府" name="书房投入口" coords="333 33 -715">书房投入口</McMapLink><McQuickCommand command="333 33 -715" label="坐标" icon-only />。右侧红圈通往试炼之池。
+3. 面向府内两处入口，将钥匙投入左侧的<McMapLink loc-id="Penglai:太上君府" name="书房投入口" coords="333 33 -715">书房投入口</McMapLink>。右侧红圈通往试炼之池。
 4. 进书房后，再向<McGuideLink npc="penglai/yh5">书房里的太上老君</McGuideLink>换书交谈。等书本更新，按按钮离开，获得「真相：妖」、20 资历点和 2 点生命上限。
 
 <div class="pl-scene-pair">

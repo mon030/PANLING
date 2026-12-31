@@ -23,6 +23,7 @@ function loadMobCommandsOnce(): Promise<Record<string, MobCommandEntry>> {
 
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, shallowRef, useSlots, watch } from "vue";
+import { copyText } from "./clipboard.js";
 import { LOOT_TABLES, type LootItemDef } from "../data/lootTables.js";
 import {
   MOBS_BY_ID,
@@ -302,36 +303,10 @@ const visibleSpawns = computed(() =>
 const copiedCoordKey = ref<string | null>(null);
 let copyTimer: ReturnType<typeof setTimeout> | null = null;
 
-function fallbackCopyText(text: string): boolean {
-  if (typeof document === "undefined") return false;
-  const ta = document.createElement("textarea");
-  ta.value = text;
-  ta.setAttribute("readonly", "");
-  ta.style.position = "fixed";
-  ta.style.opacity = "0";
-  document.body.appendChild(ta);
-  ta.select();
-  let ok = false;
-  try {
-    ok = document.execCommand("copy");
-  } catch {
-    ok = false;
-  }
-  document.body.removeChild(ta);
-  return ok;
-}
-
 async function copyCoord(c: [number, number, number]): Promise<void> {
   const key = `${c[0]},${c[1]},${c[2]}`;
   const text = advancedTips.value ? `/tp @s ${c[0]} ${c[1]} ${c[2]}` : `${c[0]} ${c[1]} ${c[2]}`;
-  let copied = false;
-  try {
-    await navigator.clipboard.writeText(text);
-    copied = true;
-  } catch {
-    copied = fallbackCopyText(text);
-  }
-  if (copied) {
+  if (await copyText(text)) {
     copiedCoordKey.value = key;
     if (copyTimer) clearTimeout(copyTimer);
     copyTimer = setTimeout(() => {
@@ -384,14 +359,7 @@ function setCmdFeedback(msg: string): void {
 async function copyActiveCommand(): Promise<void> {
   const text = activeSummonCommand.value;
   if (!text) return;
-  let ok = false;
-  try {
-    await navigator.clipboard.writeText(text);
-    ok = true;
-  } catch {
-    ok = fallbackCopyText(text);
-  }
-  if (ok) {
+  if (await copyText(text)) {
     setCmdFeedback(cmdMode.value === "chat" && hasChatCmd.value ? "已复制聊天栏指令" : "已复制命令方块指令");
   } else {
     cmdInputRef.value?.focus();
@@ -432,14 +400,7 @@ function selectCmdMode(mode: "chat" | "block"): void {
 async function copyLootCommand(): Promise<void> {
   if (!resolvedLootId.value) return;
   const text = `/loot give @s loot ${resolvedLootId.value}`;
-  let ok = false;
-  try {
-    await navigator.clipboard.writeText(text);
-    ok = true;
-  } catch {
-    ok = fallbackCopyText(text);
-  }
-  if (ok) {
+  if (await copyText(text)) {
     lootCopied.value = true;
     if (lootCopyTimer) clearTimeout(lootCopyTimer);
     lootCopyTimer = setTimeout(() => {

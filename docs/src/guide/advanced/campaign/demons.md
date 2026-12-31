@@ -36,11 +36,11 @@ import CampaignStart from "./CampaignStart.vue";
 
 </div>
 
-**佣兵团**到<McMapLink loc-id="ren:「斩妖除魔」战役发起点" coords="1662 181 187">人族领地的岗楼</McMapLink><McQuickCommand command="1662 181 187" label="坐标" />，在<McGuideLink npc="ren/pvp2_atk">佣兵团长-柳伯</McGuideLink>身旁按木柱上的按钮，进内室逐人报名。任务原文见[进攻方指南](/stories/battles/demons.md#pvp2_atk)。
+**佣兵团**到<McMapLink loc-id="ren:「斩妖除魔」战役发起点" coords="1662 181 187">人族领地的岗楼</McMapLink>，在<McGuideLink npc="ren/pvp2_atk">佣兵团长-柳伯</McGuideLink>身旁按木柱上的按钮，进内室逐人报名。任务原文见[进攻方指南](/stories/battles/demons.md#pvp2_atk)。
 
 ![岗楼内柳伯与木柱下方的按钮](https://i.111666.best/image/kdxCIOpB6WAPhZSJhw0jKD.jpeg)
 
-**守卫队**在准备期到<McMapLink loc-id="east:「斩妖除魔」战役 防守方参与点" coords="404 50 80">龙鳞之森的妖族传送点</McMapLink><McQuickCommand command="404 50 80" label="坐标" />，找<McGuideLink npc="east/pvp2_def">斥候-夜枭</McGuideLink>，按「妖」字标记旁的按钮。任务原文见[防守方指南](/stories/battles/demons.md#pvp2_def)。
+**守卫队**在准备期到<McMapLink loc-id="east:「斩妖除魔」战役 防守方参与点" coords="404 50 80">龙鳞之森的妖族传送点</McMapLink>，找<McGuideLink npc="east/pvp2_def">斥候-夜枭</McGuideLink>，按「妖」字标记旁的按钮。任务原文见[防守方指南](/stories/battles/demons.md#pvp2_def)。
 
 ![夜枭右侧，树下告示牌旁的防守报名点](https://i.111666.best/image/fGWb7lDfKb2gkIOB1wc4qJ.jpeg)
 

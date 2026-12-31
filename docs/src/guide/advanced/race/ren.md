@@ -17,7 +17,7 @@ category:
 
 ## 送小兔子回家 {#side}
 
-沿<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>北面的湖岸走到红花旁。穿粉衣的<McGuideLink npc="east/re1">路边的小妹妹</McGuideLink><McQuickCommand command="533 33 41" label="坐标" icon-only />有两项交易。用 1 枚<McGuideLink item="/items/task/proof/zm4.html">人族证明</McGuideLink>换取<McGuideLink item="/items/task/story.html#re1">装着小兔子的笼子</McGuideLink>。另花 1 枚证明可换剧情书[《帮小兔子回家》](/stories/ren/rabbit.md#re1)。
+沿<McMapLink loc-id="east:龙须镇">龙须镇</McMapLink>北面的湖岸走到红花旁。穿粉衣的<McGuideLink npc="east/re1">路边的小妹妹</McGuideLink>有两项交易。用 1 枚<McGuideLink item="/items/task/proof/zm4.html">人族证明</McGuideLink>换取<McGuideLink item="/items/task/story.html#re1">装着小兔子的笼子</McGuideLink>。另花 1 枚证明可换剧情书[《帮小兔子回家》](/stories/ren/rabbit.md#re1)。
 
 ![龙须镇湖边的石板路，路边的小妹妹站在红花旁](https://i.111666.best/image/uLdqP6jUNMi99j09Ubx0fv.jpeg)
 
@@ -28,12 +28,12 @@ category:
 ### 沿小动物的脚印找树洞
 
 1. 从龙鳞之森东侧的<McMapLink loc-id="east:山神庙">山神庙</McMapLink>往北，到写着<McMapLink loc-id="east" name="「往森林入口」的路牌" coords="851 59 -82">「往森林入口」的路牌</McMapLink>处，向西走约 13 格。
-2. 右键<McMapLink loc-id="east" name="「???」告示牌" coords="838 57 -82">「???」告示牌</McMapLink><McQuickCommand command="838 57 -82" label="坐标" icon-only />，看到「地上似乎有小动物踩过的痕迹…」后，再往西走两格，向南钻进树叶间的缺口。
-3. 顺坡下到树根旁，往右看树干东面的红圈。走上<McMapLink loc-id="east" name="树洞入口" coords="835 53 -75">树洞入口</McMapLink><McQuickCommand command="835 53 -75" label="坐标" icon-only />的踏板，落到下方的村庄。
+2. 右键<McMapLink loc-id="east" name="「???」告示牌" coords="838 57 -82">「???」告示牌</McMapLink>，看到「地上似乎有小动物踩过的痕迹…」后，再往西走两格，向南钻进树叶间的缺口。
+3. 顺坡下到树根旁，往右看树干东面的红圈。走上<McMapLink loc-id="east" name="树洞入口" coords="835 53 -75">树洞入口</McMapLink>的踏板，落到下方的村庄。
 
 ### 交还笼子
 
-往西走到村里的石室。两支火把之间是粉色头发的兔子妖王。面向妖王，把笼子丢进<McMapLink loc-id="east" name="右侧地面的漏斗" coords="805 25 -70">右侧地面的漏斗</McMapLink><McQuickCommand command="805 25 -70" label="坐标" icon-only />，传出树洞即完成任务。
+往西走到村里的石室。两支火把之间是粉色头发的兔子妖王。面向妖王，把笼子丢进<McMapLink loc-id="east" name="右侧地面的漏斗" coords="805 25 -70">右侧地面的漏斗</McMapLink>，传出树洞即完成任务。
 
 ![兔子妖王站在两支火把之间，画面右下方是交还笼子的漏斗](https://i.111666.best/image/DJqhkMAT2MYuGkLd9IAdFy.jpeg)
 
@@ -57,12 +57,12 @@ category:
 
 ![雪山之间的人族村庄，木桥连接两侧的聚落](https://i.111666.best/image/NobCesCKm7u6XFvEBCB3KC.jpeg)
 
-从村中的<McMapLink loc-id="ren:女娲试炼/井口">井口</McMapLink><McQuickCommand command="1732 124 176" label="坐标" icon-only />[下井](../blessing/ren.md#从人族村庄下井)。落水后向西上岸，在瀑布左边的石阶上找紫衣的<McGuideLink npc="ren/rh1">刘子骥</McGuideLink><McQuickCommand command="1713 49 159" label="坐标" icon-only />。交谈后离开即可，无需进入女娲试炼。
+从村中的<McMapLink loc-id="ren:女娲试炼/井口">井口</McMapLink>[下井](../blessing/ren.md#从人族村庄下井)。落水后向西上岸，在瀑布左边的石阶上找紫衣的<McGuideLink npc="ren/rh1">刘子骥</McGuideLink>。交谈后离开即可，无需进入女娲试炼。
 
 ![井下水潭与瀑布，刘子骥站在岸边的石阶上](https://i.111666.best/image/ytV4qLBF7TUVoDv0thm0Vi.jpeg)
 
 1. 到蜀山找<McGuideLink npc="xian/xianmain2">仙族盟主</McGuideLink>，对话结束后从皇城西门前往<McMapLink loc-id="west:陈大夫的草药寨">草药寨</McMapLink>。
-2. 与<McGuideLink npc="west/teshen">陈大夫</McGuideLink>交谈，从更新后的书中领取<McGuideLink item="/items/task/story.html#ren_hide_key">密室的钥匙</McGuideLink>。绕到柜台后方，把钥匙投入<McMapLink loc-id="west:陈大夫的草药寨" name="书架与白墙之间的漏斗" coords="-117 46 140">书架与白墙之间的漏斗</McMapLink><McQuickCommand command="-117 46 140" label="坐标" icon-only />。
+2. 与<McGuideLink npc="west/teshen">陈大夫</McGuideLink>交谈，从更新后的书中领取<McGuideLink item="/items/task/story.html#ren_hide_key">密室的钥匙</McGuideLink>。绕到柜台后方，把钥匙投入<McMapLink loc-id="west:陈大夫的草药寨" name="书架与白墙之间的漏斗" coords="-117 46 140">书架与白墙之间的漏斗</McMapLink>。
 3. 进密室后向<McGuideLink npc="west/rh4">神农氏</McGuideLink>换书交谈。等书本更新，按按钮离开，获得「真相：人」、20 资历点和 2 点生命上限。
 
 <div class="pl-scene-pair">

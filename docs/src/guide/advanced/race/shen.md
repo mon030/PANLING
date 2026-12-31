@@ -17,7 +17,7 @@ category:
 
 ## 下落不明的爱人 {#side}
 
-集齐四圣兽祝福后[乘船前往蓬莱](../../basic/penglai.md#北方渡口)。从岛上渡口往西北走，在太上君府东侧找浅色拱顶的两层木屋。沿门前的木阶进屋，找名为「<McGuideLink npc="penglai/se1">愁眉不展的神族女性</McGuideLink>」的芊无<McQuickCommand command="356 38 -708" label="坐标" icon-only />。
+集齐四圣兽祝福后[乘船前往蓬莱](../../basic/penglai.md#北方渡口)。从岛上渡口往西北走，在太上君府东侧找浅色拱顶的两层木屋。沿门前的木阶进屋，找名为「<McGuideLink npc="penglai/se1">愁眉不展的神族女性</McGuideLink>」的芊无。
 
 ![芊无所在的木屋，门前木阶两侧有浅色原木扶手](https://i.111666.best/image/K84FHBOpgX4QfMEZY01SfY.jpeg)
 
@@ -37,7 +37,7 @@ category:
 
 ### 将玉佩交给忘尘
 
-从温泉客栈后方的温泉沿石板路前往<McMapLink loc-id="south:千丝谷">千丝谷</McMapLink>。过木桥找两边各挂两盏红灯笼的<McMapLink loc-id="south:千丝谷/谷主-忘尘居所">谷主居所</McMapLink>。门外站着蓝发的忘尘。走到门前，将玉佩丢进<McMapLink loc-id="south:千丝谷/谷主-忘尘居所" name="木地板中央的漏斗" coords="-678 138 351">木地板中央的漏斗</McMapLink><McQuickCommand command="-678 138 351" label="坐标" icon-only />。
+从温泉客栈后方的温泉沿石板路前往<McMapLink loc-id="south:千丝谷">千丝谷</McMapLink>。过木桥找两边各挂两盏红灯笼的<McMapLink loc-id="south:千丝谷/谷主-忘尘居所">谷主居所</McMapLink>。门外站着蓝发的忘尘。走到门前，将玉佩丢进<McMapLink loc-id="south:千丝谷/谷主-忘尘居所" name="木地板中央的漏斗" coords="-678 138 351">木地板中央的漏斗</McMapLink>。
 
 ![千丝谷木桥尽头，忘尘居所的浅色屋顶和两对红灯笼](https://i.111666.best/image/7rDwOq1IJd75EHVk1ipDCo.jpeg)
 
@@ -59,7 +59,7 @@ category:
 
 满足[开启条件](./README.md#requirements)后，依次用神族证明换取 4 本对话书。每站靠近 NPC 打开书，点击交谈，等对话结束再离开。
 
-在<McMapLink loc-id="shen">昆仑</McMapLink>沿石板路找有金色顶棚和两只大木轮的车驾，<McGuideLink npc="shen/sh1">燃灯</McGuideLink><McQuickCommand command="3318 115 354" label="坐标" icon-only />就在车上。
+在<McMapLink loc-id="shen">昆仑</McMapLink>沿石板路找有金色顶棚和两只大木轮的车驾，<McGuideLink npc="shen/sh1">燃灯</McGuideLink>就在车上。
 
 <div class="pl-scene-pair">
 
@@ -69,11 +69,11 @@ category:
 
 </div>
 
-到叶灵谷的<McMapLink loc-id="yao:妖族图书馆">图书馆</McMapLink>，上到长柜台所在的一层，找<McGuideLink npc="yao/yaomain5">图书馆管理员</McGuideLink><McQuickCommand command="2742 53 867" label="坐标" icon-only />。书名中写作「图书管理员」。
+到叶灵谷的<McMapLink loc-id="yao:妖族图书馆">图书馆</McMapLink>，上到长柜台所在的一层，找<McGuideLink npc="yao/yaomain5">图书馆管理员</McGuideLink>。书名中写作「图书管理员」。
 
 ![叶灵谷图书馆长柜台后方的管理员](https://i.111666.best/image/S1KnznKe9vu2RhFimzvPgf.jpeg)
 
-前往焱砂大漠的<McMapLink loc-id="south:大石碑">大石碑</McMapLink>，向<McGuideLink npc="south/texian">篆元真人</McGuideLink>换《与篆元上仙对话...》。交谈后从书中领取<McGuideLink item="/items/task/story.html#shen_hide_key">胡椒粉</McGuideLink>。面向石碑有方格纹的一面，沿碑脚往右走到沙坡，投入碑旁的<McMapLink loc-id="south:大石碑" name="漏斗" coords="121 48 811">漏斗</McMapLink><McQuickCommand command="121 48 811" label="坐标" icon-only />。
+前往焱砂大漠的<McMapLink loc-id="south:大石碑">大石碑</McMapLink>，向<McGuideLink npc="south/texian">篆元真人</McGuideLink>换《与篆元上仙对话...》。交谈后从书中领取<McGuideLink item="/items/task/story.html#shen_hide_key">胡椒粉</McGuideLink>。面向石碑有方格纹的一面，沿碑脚往右走到沙坡，投入碑旁的<McMapLink loc-id="south:大石碑" name="漏斗" coords="121 48 811">漏斗</McMapLink>。
 
 ![焱砂大漠大石碑，胡椒粉投入口在碑面右下角](https://i.111666.best/image/ewBVG8jSS80eCnwKW5yoGX.jpeg)
 

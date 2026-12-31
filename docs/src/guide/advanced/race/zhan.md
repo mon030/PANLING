@@ -17,21 +17,21 @@ category:
 
 ## 离家出走的小少爷 {#side}
 
-从皇城南门往焱砂大漠走，在进入沙漠前的草地上找<McMapLink loc-id="south:公孙小少爷">灰色尖顶的木亭</McMapLink>。穿紫衣的<McGuideLink npc="south/ze1">公孙小少爷</McGuideLink><McQuickCommand command="-52 51 325" label="坐标" icon-only />就在亭内。用 1 枚<McGuideLink item="/items/task/proof/zm3.html">战神族证明</McGuideLink>换取<McGuideLink item="/items/task/story.html#ze">娘亲的发钗</McGuideLink>。想读完剧情，可再花 1 枚证明换[《离家出走的小少爷》](/stories/zhan/reunion.md#ze1)，带去月老庙。
+从皇城南门往焱砂大漠走，在进入沙漠前的草地上找<McMapLink loc-id="south:公孙小少爷">灰色尖顶的木亭</McMapLink>。穿紫衣的<McGuideLink npc="south/ze1">公孙小少爷</McGuideLink>就在亭内。用 1 枚<McGuideLink item="/items/task/proof/zm3.html">战神族证明</McGuideLink>换取<McGuideLink item="/items/task/story.html#ze">娘亲的发钗</McGuideLink>。想读完剧情，可再花 1 枚证明换[《离家出走的小少爷》](/stories/zhan/reunion.md#ze1)，带去月老庙。
 
 ![林边草地上的灰顶凉亭，公孙小少爷站在亭内](https://i.111666.best/image/aWR6pjJAh7CFwT7AY1FzyK.jpeg)
 
 ### 将发钗交给蚀日
 
-回皇城的<McMapLink loc-id="ImperialCity:月老庙">月老庙</McMapLink>。从两棵树之间上台阶，走到<McGuideLink npc="middle/zhanmain5">月老庙管理人-蚀日</McGuideLink>身后。将发钗丢进「将东西交给蚀日」牌子下的<McMapLink loc-id="ImperialCity:月老庙" name="漏斗" coords="272 46 -187">漏斗</McMapLink><McQuickCommand command="272 46 -187" label="坐标" icon-only />。
+回皇城的<McMapLink loc-id="ImperialCity:月老庙">月老庙</McMapLink>。从两棵树之间上台阶，走到<McGuideLink npc="middle/zhanmain5">月老庙管理人-蚀日</McGuideLink>身后。将发钗丢进「将东西交给蚀日」牌子下的<McMapLink loc-id="ImperialCity:月老庙" name="漏斗" coords="272 46 -187">漏斗</McMapLink>。
 
 ![月老庙前的树木和嵌着亮石的台阶](https://i.111666.best/image/qbEvUsO32MZSwxzYHtdr8A.jpeg)
 
-进屋后可用上一本书向<McGuideLink npc="middle/ze2">蚀日</McGuideLink>换[《蚀日的委托》](/stories/zhan/reunion.md#ze2)。走到「和蚀日交谈完毕后 由此离开」的牌子旁，**踩踏板离开**<McQuickCommand command="276 24 -178" label="坐标" icon-only />，再去公孙王府。
+进屋后可用上一本书向<McGuideLink npc="middle/ze2">蚀日</McGuideLink>换[《蚀日的委托》](/stories/zhan/reunion.md#ze2)。走到「和蚀日交谈完毕后 由此离开」的牌子旁，**踩<McMapLink loc-id="ImperialCity:月老庙" name="出口踏板" coords="276 24 -178">踏板</McMapLink>离开**，再去公孙王府。
 
 ### 击退王府武师和护卫
 
-<McMapLink loc-id="ImperialCity:公孙王府">公孙王府</McMapLink>正门有灰瓦、红柱和成对的灯笼。走到木门前<McQuickCommand command="283 44 -7" label="坐标" icon-only />稍候，自动传入院中开战，无需钥匙。院内同时有四名敌人，单人挑战建议升到 30 级，穿四阶装备，备好疗伤丹。
+<McMapLink loc-id="ImperialCity:公孙王府">公孙王府</McMapLink>正门有灰瓦、红柱和成对的灯笼。走到木门前稍候，自动传入院中开战，无需钥匙。院内同时有四名敌人，单人挑战建议升到 30 级，穿四阶装备，备好疗伤丹。
 
 ![公孙王府正门，在红柱之间的木门前等候传送](https://i.111666.best/image/MKcjNhP2XTShotKWurUiT2.jpeg)
 
@@ -40,9 +40,9 @@ category:
 | <McGuideLink mob="trials/ex_zhan_ze_zombie">公孙王府武师</McGuideLink> | 2 | 75 | 铁斧近战，攻击力 13 |
 | <McGuideLink mob="trials/ex_zhan_ze_skeleton">公孙王府护卫</McGuideLink> | 2 | 50 | 弓箭远射，伤害约 6 点 |
 
-先与武师拉开距离，避开护卫的箭。清场后不用捡任务物品。面向内院红门，按左侧「击退武师后 按下按钮 和公孙老爷谈谈吧」旁的按钮<McQuickCommand command="280 45 -23" label="坐标" icon-only />。
+先与武师拉开距离，避开护卫的箭。清场后不用捡任务物品。面向内院红门，按左侧「击退武师后 按下按钮 和公孙老爷谈谈吧」旁的<McMapLink loc-id="ImperialCity:公孙王府" name="内院红门左侧的按钮" coords="280 45 -23">按钮</McMapLink>。
 
-进屋后可用《蚀日的委托》向<McGuideLink npc="middle/ze3">公孙老爷</McGuideLink>换[《父子重逢》](/stories/zhan/reunion.md#ze3)。按出口按钮<McQuickCommand command="293 44 -26" label="坐标" icon-only />离开即完成任务，无需再回凉亭。
+进屋后可用《蚀日的委托》向<McGuideLink npc="middle/ze3">公孙老爷</McGuideLink>换[《父子重逢》](/stories/zhan/reunion.md#ze3)。按<McMapLink loc-id="ImperialCity:公孙王府" name="出口按钮" coords="293 44 -26">出口按钮</McMapLink>离开即完成任务，无需再回凉亭。
 
 ### 王府奖励 {#reward}
 
@@ -68,7 +68,7 @@ category:
 
 ## 神族四兽的恐怖 {#truth}
 
-达到[真相任务开启条件](./README.md#requirements)后，回战神驻地，沿石板大道穿过拱门，登上台阶进入<McMapLink loc-id="zhan:战神族议事厅">议事厅</McMapLink>。在石座之间找<McGuideLink npc="zhan/zhanmain2">族长</McGuideLink><McQuickCommand command="3264 20 -148" label="坐标" icon-only />。每站用 1 枚战神族证明换一本对话书，靠近 NPC 打开书，点击交谈。全程共需 4 枚。
+达到[真相任务开启条件](./README.md#requirements)后，回战神驻地，沿石板大道穿过拱门，登上台阶进入<McMapLink loc-id="zhan:战神族议事厅">议事厅</McMapLink>。在石座之间找<McGuideLink npc="zhan/zhanmain2">族长</McGuideLink>。每站用 1 枚战神族证明换一本对话书，靠近 NPC 打开书，点击交谈。全程共需 4 枚。
 
 <div class="pl-scene-pair">
 
@@ -78,7 +78,7 @@ category:
 
 </div>
 
-1. 到<McMapLink loc-id="shen">昆仑</McMapLink>，沿台阶进红柱敞厅找<McGuideLink npc="shen/zh2">九幽</McGuideLink><McQuickCommand command="3259 115 375" label="坐标" icon-only />。
+1. 到<McMapLink loc-id="shen">昆仑</McMapLink>，沿台阶进红柱敞厅找<McGuideLink npc="shen/zh2">九幽</McGuideLink>。
 2. 到焱砂大漠的<McMapLink loc-id="south:千丝谷">千丝谷</McMapLink>，过木桥找门前挂着两对红灯笼的屋子。和门外蓝发的<McGuideLink npc="qiansi/zh3">忘尘</McGuideLink>交谈，从书中领取<McGuideLink item="/items/task/story.html#zhan_hide_key">谷主忘尘家的钥匙</McGuideLink>。
 
 <div class="pl-scene-pair">
@@ -89,7 +89,7 @@ category:
 
 </div>
 
-将钥匙丢进<McMapLink loc-id="south:千丝谷/谷主-忘尘居所" name="门前的漏斗" coords="-678 138 351">门前的漏斗</McMapLink><McQuickCommand command="-678 138 351" label="坐标" icon-only />。[神族送玉佩](./shen.md#side)也用这个漏斗。战神族交钥匙后，进屋向<McGuideLink npc="qiansi/zh4">曾经的尘嚣天君</McGuideLink>换书交谈。等书本更新，按按钮离开，获得「真相：战神」、20 资历点和 2 点生命上限。
+将钥匙丢进<McMapLink loc-id="south:千丝谷/谷主-忘尘居所" name="门前的漏斗" coords="-678 138 351">门前的漏斗</McMapLink>。[神族送玉佩](./shen.md#side)也用这个漏斗。战神族交钥匙后，进屋向<McGuideLink npc="qiansi/zh4">曾经的尘嚣天君</McGuideLink>换书交谈。等书本更新，按按钮离开，获得「真相：战神」、20 资历点和 2 点生命上限。
 
 <div class="pl-advanced">
 

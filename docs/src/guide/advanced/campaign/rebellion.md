@@ -36,11 +36,11 @@ import CampaignStart from "./CampaignStart.vue";
 
 </div>
 
-**进攻方**前往<McMapLink loc-id="zhan:「逆天计划」战役发起点" coords="3267 21 -137">战神族议事厅</McMapLink><McQuickCommand command="3267 21 -137" label="坐标" />，在<McGuideLink npc="zhan/pvp1_atk">军团参谋-冀升渔</McGuideLink>身后按墙上的按钮，进入内室再按一次报名。可先阅读[进攻方指南](/stories/battles/rebellion.md#pvp1_atk)。
+**进攻方**前往<McMapLink loc-id="zhan:「逆天计划」战役发起点" coords="3267 21 -137">战神族议事厅</McMapLink>，在<McGuideLink npc="zhan/pvp1_atk">军团参谋-冀升渔</McGuideLink>身后按墙上的按钮，进入内室再按一次报名。可先阅读[进攻方指南](/stories/battles/rebellion.md#pvp1_atk)。
 
 ![冀升渔身后两支火把间的告示牌和按钮](https://i.111666.best/image/pfPgZWwjbEdZDBOcaGO0L6.jpeg)
 
-**防守方**在准备期前往<McMapLink loc-id="ImperialCity:「逆天计划」战役 防守方参与点" coords="124 59 -147">皇宫正殿西侧谷仓</McMapLink><McQuickCommand command="124 59 -147" label="坐标" />，在<McGuideLink npc="middle/pvp1_def">奉神官-陈太极</McGuideLink>旁按告示牌下的按钮。护送任务见[防守方指南](/stories/battles/rebellion.md#pvp1_def)。
+**防守方**在准备期前往<McMapLink loc-id="ImperialCity:「逆天计划」战役 防守方参与点" coords="124 59 -147">皇宫正殿西侧谷仓</McMapLink>，在<McGuideLink npc="middle/pvp1_def">奉神官-陈太极</McGuideLink>旁按告示牌下的按钮。护送任务见[防守方指南](/stories/battles/rebellion.md#pvp1_def)。
 
 ![陈太极与谷仓外墙的护镖报名按钮](https://i.111666.best/image/tzYxmQ6MrpwIILLFiVOZoZ.jpeg)
 
